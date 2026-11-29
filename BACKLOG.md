@@ -50,3 +50,30 @@ over-counted Sonnet by 50% without anyone noticing. Anthropic has no pricing API
 - A banner in Gesprek and Settings when a price has changed or couldn't be checked.
 
 Limit: it only runs while WordNomad is running. That's fine, because prices only matter when calls are made.
+
+## Far future
+
+Ideas agreed as the direction, not planned yet. Pick up after the backlog above.
+
+### Answers that improve with use (a growing database, not a smarter model)
+Added 2026-11-29. The LLM itself never learns from use; what it is given can. So keep the data that makes
+answers better, and feed it back in. Four layers, in this order:
+
+1. **Learner memory.** Store every marked mistake per learner (type, wrong, right; markings already produce this).
+   Put the learner's own recurring weak spots into the prompt instead of today's fixed `learnerFocus` text.
+   Cheap (a table and a query), and the biggest gain: answers that know *this* learner.
+2. **Server-side cache of exact repeats.** Same text + model + language + dialect = the stored answer, free and
+   instant. The browser already does this per session for sentence checks; make it permanent on the server.
+   No "semantic" (fuzzy) cache for corrections: "het huis" and "de huis" look alike but need different answers.
+   Fuzzy matching only where it's safe, such as grammar-rule explanations.
+3. **Anthropic prompt caching.** Cache the long fixed start of each prompt (rules, local-speech profiles) so repeat
+   calls cost less. Needs the fixed part first and byte-identical: reorder the templates in
+   `resources/prompts/`; `ConversationPromptsTest` will show what changed. Check the minimum cacheable length per
+   model first.
+4. **Feedback loop.** A thumbs up or down on each correction, stored with the prompt and the answer. Bad ones
+   become test cases (checked before any model or prompt change); good ones become examples in the prompt. Later,
+   with enough of them: find similar past examples by meaning with pgvector (an extension for the PostgreSQL
+   already in use) and include the closest few.
+
+Start with two tables: learner mistakes (1) and rated corrections (4). The rest builds on them.
+
