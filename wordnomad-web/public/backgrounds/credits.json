@@ -1,0 +1,202 @@
+{
+  "slots": {
+    "nl": {
+      "file": "nl.jpg",
+      "page": "File:Colorful canal houses at golden hour in Damrak avenue Amsterdam the Netherlands.jpg",
+      "title": "Colorful canal houses at golden hour in Damrak avenue Amsterdam the Netherlands",
+      "artist": "Basile Morin",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Colorful_canal_houses_at_golden_hour_in_Damrak_avenue_Amsterdam_the_Netherlands.jpg"
+    },
+    "nl/cafe": {
+      "file": "nl-cafe.jpg",
+      "page": "File:Delft standbeeld Hugo de Groot op de Markt foto3 2016-03-13 10.08.jpg",
+      "title": "Delft standbeeld Hugo de Groot op de Markt foto3 2016-03-13 10.08",
+      "artist": "Michielverbeek",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Delft_standbeeld_Hugo_de_Groot_op_de_Markt_foto3_2016-03-13_10.08.jpg"
+    },
+    "nl/intro": {
+      "file": "nl-intro.jpg",
+      "page": "File:Cube houses (DSC 3076).jpg",
+      "title": "Cube houses (DSC 3076)",
+      "artist": "Trougnouf (Benoit Brummer)",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cube_houses_(DSC_3076).jpg"
+    },
+    "nl/werk": {
+      "file": "nl-werk.jpg",
+      "page": "File:Wereldhavendagen Erasmusbrug Rotterdam 2024.jpg",
+      "title": "Wereldhavendagen Erasmusbrug Rotterdam 2024",
+      "artist": "JakobHosp",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wereldhavendagen_Erasmusbrug_Rotterdam_2024.jpg"
+    },
+    "nl/dokter": {
+      "file": "nl-dokter.jpg",
+      "page": "File:Utrecht, de Domtoren (RM36075) vanaf de Oudegracht 230 ongeveer foto5 2015-11-01 08.56.jpg",
+      "title": "Utrecht, de Domtoren (RM36075) vanaf de Oudegracht 230 ongeveer foto5 2015-11-01 08.56",
+      "artist": "Michielverbeek",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Utrecht,_de_Domtoren_(RM36075)_vanaf_de_Oudegracht_230_ongeveer_foto5_2015-11-01_08.56.jpg"
+    },
+    "nl/weekend": {
+      "file": "nl-weekend.jpg",
+      "page": "File:Keukenhof 2018 DSC 0059.jpg",
+      "title": "Keukenhof 2018 DSC 0059",
+      "artist": "Atamari",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Keukenhof_2018_DSC_0059.jpg"
+    },
+    "nl/vrij": {
+      "file": "nl-vrij.jpg",
+      "page": "File:The windmills of Kinderdijk.JPG",
+      "title": "The windmills of Kinderdijk",
+      "artist": "Tarod",
+      "licence": "CC BY-SA 3.0 nl",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:The_windmills_of_Kinderdijk.JPG"
+    },
+    "ar": {
+      "file": "ar.jpg",
+      "page": "File:Abra ferry boats, Dubai Creek.jpg",
+      "title": "Abra ferry boats, Dubai Creek",
+      "artist": "Jpbowen",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Abra_ferry_boats,_Dubai_Creek.jpg"
+    },
+    "ar-EG": {
+      "file": "ar-EG.jpg",
+      "page": "File:Nile 7.JPG",
+      "title": "Nile 7",
+      "artist": "Waelfouda",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nile_7.JPG"
+    },
+    "ar/gahwa": {
+      "file": "ar-gahwa.jpg",
+      "page": "File:Saudi Ardha (Najdi Sword Dance) in At-Turaif district, Diriyah, Saudi Arabia.jpg",
+      "title": "Saudi Ardha (Najdi Sword Dance) in At-Turaif district, Diriyah, Saudi Arabia",
+      "artist": "Ahad.F",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Saudi_Ardha_(Najdi_Sword_Dance)_in_At-Turaif_district,_Diriyah,_Saudi_Arabia.jpg"
+    },
+    "ar/taxi": {
+      "file": "ar-taxi.jpg",
+      "page": "File:Old Jeddah (Al Balad), Saudi Arabia in November 2022.jpg",
+      "title": "Old Jeddah (Al Balad), Saudi Arabia in November 2022",
+      "artist": "Anne and David",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Jeddah_(Al_Balad),_Saudi_Arabia_in_November_2022.jpg"
+    },
+    "ar/usbuu": {
+      "file": "ar-usbuu.jpg",
+      "page": "File:Dubai Marina Mall interior view, Dubai.jpg",
+      "title": "Dubai Marina Mall interior view, Dubai",
+      "artist": "Jpbowen",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dubai_Marina_Mall_interior_view,_Dubai.jpg"
+    },
+    "ar/hurr": {
+      "file": "ar-hurr.jpg",
+      "page": "File:Uruq Bani Ma'arid Reserve, Saudi Arabia (2025).jpg",
+      "title": "Uruq Bani Ma'arid Reserve, Saudi Arabia (2025)",
+      "artist": "Saudi Press Agency (SPA)",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Uruq_Bani_Ma%27arid_Reserve,_Saudi_Arabia_(2025).jpg"
+    },
+    "ar/koshary": {
+      "file": "ar-koshary.jpg",
+      "page": "File:Busy Talaat Harb street in Cairo near Tahrir Square.JPG",
+      "title": "Busy Talaat Harb street in Cairo near Tahrir Square",
+      "artist": "MusikAnimal",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Busy_Talaat_Harb_street_in_Cairo_near_Tahrir_Square.JPG"
+    },
+    "ar/taksi-masr": {
+      "file": "ar-taksi-masr.jpg",
+      "page": "File:NB 20th Street at US 84 Intersection, Cairo, Grady County dashcam.jpg",
+      "title": "NB 20th Street at US 84 Intersection, Cairo, Grady County dashcam",
+      "artist": "Michael Rivera",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:NB_20th_Street_at_US_84_Intersection,_Cairo,_Grady_County_dashcam.jpg"
+    },
+    "ar/taaruf": {
+      "file": "ar-taaruf.jpg",
+      "page": "File:Al Fahidi Historical Neighbourhood, Dubai.jpg",
+      "title": "Al Fahidi Historical Neighbourhood, Dubai",
+      "artist": "Delta.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Al_Fahidi_Historical_Neighbourhood,_Dubai.jpg"
+    },
+    "ar/metro": {
+      "file": "ar-metro.jpg",
+      "page": "File:Entrance to Cairo Metro Station 01.JPG",
+      "title": "Entrance to Cairo Metro Station 01",
+      "artist": "Stolbovsky",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Cairo_Metro_Station_01.JPG"
+    },
+    "ar/khan": {
+      "file": "ar-khan.jpg",
+      "page": "File:Mercado de Khan el-Khalili, El Cairo, Egipto4.jpg",
+      "title": "Mercado de Khan el-Khalili, El Cairo, Egipto4",
+      "artist": "Diego Delso",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercado_de_Khan_el-Khalili,_El_Cairo,_Egipto4.jpg"
+    },
+    "ar/kushk": {
+      "file": "ar-kushk.jpg",
+      "page": "File:Muizz street, photo by Hatem Moushir 31.jpg",
+      "title": "Muizz street, photo by Hatem Moushir 31",
+      "artist": "Hatem Moushir",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Muizz_street,_photo_by_Hatem_Moushir_31.jpg"
+    },
+    "ar/geran": {
+      "file": "ar-geran.jpg",
+      "page": "File:Maadi Corniche.jpg",
+      "title": "Maadi Corniche",
+      "artist": "Mohamed Ouda",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Maadi_Corniche.jpg"
+    },
+    "ar/dardasha": {
+      "file": "ar-dardasha.jpg",
+      "page": "File:Nile waterfront in Zamalek 03.jpg",
+      "title": "Nile waterfront in Zamalek 03",
+      "artist": "Slyronit",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nile_waterfront_in_Zamalek_03.jpg"
+    },
+    "ar/souq": {
+      "file": "ar-souq.jpg",
+      "page": "File:Souq Al Jubail , Sharjah.jpg",
+      "title": "Souq Al Jubail , Sharjah",
+      "artist": "Ayshamarjana",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Souq_Al_Jubail_,_Sharjah.jpg"
+    }
+  }
+}

@@ -1,0 +1,3736 @@
+{
+ "words": {
+  "مَرْحَبًا": {
+   "text": "أَهْلًا",
+   "transliteration": "ahlan"
+  },
+  "نَعَمْ": {
+   "text": "أَيْوَه",
+   "transliteration": "aywa"
+  },
+  "لَا": {
+   "text": "لَأْ",
+   "transliteration": "laʾ"
+  },
+  "مِنْ فَضْلِكَ": {
+   "text": "لَوْ سَمَحْت",
+   "transliteration": "law samaḥt"
+  },
+  "أَنْتَ": {
+   "text": "إِنْتَ",
+   "transliteration": "inta"
+  },
+  "أَنْتِ": {
+   "text": "إِنْتِي",
+   "transliteration": "inti"
+  },
+  "هُوَ": {
+   "text": "هُوَّ",
+   "transliteration": "huwwa"
+  },
+  "هِيَ": {
+   "text": "هِيَّ",
+   "transliteration": "hiyya"
+  },
+  "نَحْنُ": {
+   "text": "إِحْنَا",
+   "transliteration": "iḥna"
+  },
+  "هُمْ": {
+   "text": "هُمَّ",
+   "transliteration": "humma"
+  },
+  "مَاذَا": {
+   "text": "إِيه",
+   "transliteration": "ēh"
+  },
+  "أَيْنَ": {
+   "text": "فِين",
+   "transliteration": "fēn"
+  },
+  "مَتَى": {
+   "text": "إِمْتَى",
+   "transliteration": "imta"
+  },
+  "كَيْفَ": {
+   "text": "إِزَّاي",
+   "transliteration": "izzāy"
+  },
+  "لِمَاذَا": {
+   "text": "لِيه",
+   "transliteration": "lēh"
+  },
+  "مَنْ": {
+   "text": "مِين",
+   "transliteration": "mīn"
+  },
+  "كَمْ": {
+   "text": "كَام",
+   "transliteration": "kām"
+  },
+  "الْآنَ": {
+   "text": "دِلْوَقْتِي",
+   "transliteration": "dilwaʾti"
+  },
+  "الْيَوْمَ": {
+   "text": "النَّهَارْدَه",
+   "transliteration": "innahārda"
+  },
+  "غَدًا": {
+   "text": "بُكْرَه",
+   "transliteration": "bukra"
+  },
+  "أَمْسِ": {
+   "text": "إِمْبَارِح",
+   "transliteration": "imbāriḥ"
+  },
+  "جَيِّد": {
+   "text": "كْوَيِّس",
+   "transliteration": "kwayyis"
+  },
+  "كَثِيرًا": {
+   "text": "كِتِير",
+   "transliteration": "kitīr"
+  },
+  "جِدًّا": {
+   "text": "أَوِي",
+   "transliteration": "ʾawi"
+  },
+  "قَلِيلًا": {
+   "text": "شْوَيَّة",
+   "transliteration": "shwayya"
+  },
+  "أُرِيدُ": {
+   "text": "عَايِز",
+   "transliteration": "ʿāyiz"
+  },
+  "أَذْهَبُ": {
+   "text": "بَرُوح",
+   "transliteration": "barūḥ"
+  },
+  "أَعْرِفُ": {
+   "text": "عَارِف",
+   "transliteration": "ʿārif"
+  },
+  "أُحِبُّ": {
+   "text": "بَحِبّ",
+   "transliteration": "baḥibb"
+  },
+  "أَتَكَلَّمُ": {
+   "text": "بَتْكَلِّم",
+   "transliteration": "batkallim"
+  },
+  "أَفْهَمُ": {
+   "text": "فَاهِم",
+   "transliteration": "fāhim"
+  },
+  "أَسْكُنُ": {
+   "text": "سَاكِن",
+   "transliteration": "sākin"
+  },
+  "أَشْرَبُ": {
+   "text": "بَشْرَب",
+   "transliteration": "bashrab"
+  },
+  "آكُلُ": {
+   "text": "بَاكُل",
+   "transliteration": "bākul"
+  },
+  "أَنَامُ": {
+   "text": "بَنَام",
+   "transliteration": "banām"
+  },
+  "أَعْمَلُ": {
+   "text": "بَشْتَغَل",
+   "transliteration": "bashtaghal"
+  },
+  "أَشْتَرِي": {
+   "text": "بَشْتِرِي",
+   "transliteration": "bashtiri"
+  },
+  "أَرَى": {
+   "text": "بَشُوف",
+   "transliteration": "bashūf"
+  },
+  "أَقُولُ": {
+   "text": "بَقُول",
+   "transliteration": "baʾūl"
+  },
+  "أَجْلِسُ": {
+   "text": "بَقْعُد",
+   "transliteration": "baʾʿud"
+  },
+  "أَسْتَطِيعُ": {
+   "text": "أَقْدَر",
+   "transliteration": "aʾdar"
+  },
+  "أَحْتَاجُ": {
+   "text": "مِحْتَاج",
+   "transliteration": "miḥtāg"
+  },
+  "عِنْدِي": {
+   "text": "عَنْدِي",
+   "transliteration": "ʿandi"
+  },
+  "بَيْت": {
+   "text": "بِيت",
+   "transliteration": "bēt"
+  },
+  "مَاء": {
+   "text": "مَيَّه",
+   "transliteration": "mayya"
+  },
+  "خُبْز": {
+   "text": "عِيش",
+   "transliteration": "ʿēsh"
+  },
+  "طَعَام": {
+   "text": "أَكْل",
+   "transliteration": "akl"
+  },
+  "سَيَّارَة": {
+   "text": "عَرَبِيَّة",
+   "transliteration": "ʿarabiyya"
+  },
+  "عَمَل": {
+   "text": "شُغْل",
+   "transliteration": "shughl"
+  },
+  "صَدِيق": {
+   "text": "صَاحِب",
+   "transliteration": "ṣāḥib"
+  },
+  "أَب": {
+   "text": "بَابَا",
+   "transliteration": "bāba"
+  },
+  "أُمّ": {
+   "text": "مَامَا",
+   "transliteration": "māma"
+  },
+  "رَجُل": {
+   "text": "رَاجِل",
+   "transliteration": "rāgil"
+  },
+  "امْرَأَة": {
+   "text": "سِتّ",
+   "transliteration": "sitt"
+  },
+  "طِفْل": {
+   "text": "عَيِّل",
+   "transliteration": "ʿayyil"
+  },
+  "يَوْم": {
+   "text": "يُوم",
+   "transliteration": "yōm"
+  },
+  "لَيْلَة": {
+   "text": "لِيلَة",
+   "transliteration": "lēla"
+  },
+  "صَبَاح": {
+   "text": "الصُّبْح",
+   "transliteration": "iṣ-ṣubḥ"
+  },
+  "مَسَاء": {
+   "text": "بِاللِّيل",
+   "transliteration": "bil-lēl"
+  },
+  "كَبِير": {
+   "text": "كْبِير",
+   "transliteration": "kbīr"
+  },
+  "صَغِير": {
+   "text": "صُغَيَّر",
+   "transliteration": "ṣughayyar"
+  },
+  "جَدِيد": {
+   "text": "جْدِيد",
+   "transliteration": "gdīd"
+  },
+  "حَارّ": {
+   "text": "حَرّ",
+   "transliteration": "ḥarr"
+  },
+  "جَمِيل": {
+   "text": "حِلْو",
+   "transliteration": "ḥilw"
+  },
+  "سَعِيد": {
+   "text": "مَبْسُوط",
+   "transliteration": "mabsūṭ"
+  },
+  "جَائِع": {
+   "text": "جَعَان",
+   "transliteration": "gaʿān"
+  },
+  "اِثْنَان": {
+   "text": "اِتْنِين",
+   "transliteration": "itnēn"
+  },
+  "ثَلَاثَة": {
+   "text": "تَلَاتَة",
+   "transliteration": "talāta"
+  },
+  "ثَمَانِيَة": {
+   "text": "تَمَانْيَة",
+   "transliteration": "tamanya"
+  },
+  "هُنَا": {
+   "text": "هِنَا",
+   "transliteration": "hina"
+  },
+  "هُنَاكَ": {
+   "text": "هِنَاك",
+   "transliteration": "hināk"
+  },
+  "هَذَا": {
+   "text": "دَه",
+   "transliteration": "da"
+  },
+  "ذَلِكَ": {
+   "text": "دُكْهَه",
+   "transliteration": "dukha"
+  },
+  "يَمِين": {
+   "text": "يِمِين",
+   "transliteration": "yimīn"
+  },
+  "يَسَار": {
+   "text": "شِمَال",
+   "transliteration": "shimāl"
+  },
+  "مَسْجِد": {
+   "text": "جَامِع",
+   "transliteration": "gāmiʿ"
+  },
+  "نُقُود": {
+   "text": "فُلُوس",
+   "transliteration": "filūs"
+  },
+  "أَيْضًا": {
+   "text": "كَمَان",
+   "transliteration": "kamān"
+  },
+  "لَكِنْ": {
+   "text": "بَسّ",
+   "transliteration": "bass"
+  },
+  "تَعَالَ": {
+   "text": "تَعَالَى",
+   "transliteration": "taʿāla"
+  },
+  "اِذْهَبْ": {
+   "text": "رُوح",
+   "transliteration": "rūḥ"
+  },
+  "اِنْتَظِرْ": {
+   "text": "اِسْتَنَّى",
+   "transliteration": "istanna"
+  },
+  "حَسَنًا": {
+   "text": "مَاشِي",
+   "transliteration": "māshi"
+  },
+  "آسِف": {
+   "text": "مِتْأَسِّف",
+   "transliteration": "mitʾassif"
+  },
+  "صَبَاحُ الْخَيْر": {
+   "text": "صَبَاح الْخِير",
+   "transliteration": "ṣabāḥ il-khēr"
+  },
+  "مَسَاءُ الْخَيْر": {
+   "text": "مَسَاء الْخِير",
+   "transliteration": "masāʾ il-khēr"
+  },
+  "كَيْفَ حَالُكَ": {
+   "text": "إِزَّيَّك",
+   "transliteration": "izzayyak"
+  },
+  "بِخَيْر": {
+   "text": "كْوَيِّس",
+   "transliteration": "kwayyis"
+  },
+  "قَرِيب": {
+   "text": "قُرَيِّب",
+   "transliteration": "ʾurayyib"
+  },
+  "بَعِيد": {
+   "text": "بِعِيد",
+   "transliteration": "biʿīd"
+  },
+  "لَا شَيْء": {
+   "text": "وَلَا حَاجَة",
+   "transliteration": "wala ḥāga"
+  },
+  "رُبَّمَا": {
+   "text": "يِمْكِن",
+   "transliteration": "yimkin"
+  },
+  "جَدّ": {
+   "text": "جِدّ",
+   "transliteration": "gidd"
+  },
+  "جَدَّة": {
+   "text": "تِيتَة",
+   "transliteration": "tēta"
+  },
+  "اِبْنَة": {
+   "text": "بِنْت",
+   "transliteration": "bint"
+  },
+  "زَوْج": {
+   "text": "جُوز",
+   "transliteration": "gōz"
+  },
+  "عَائِلَة": {
+   "text": "عِيلَة",
+   "transliteration": "ʿēla"
+  },
+  "أَطْفَال": {
+   "text": "عِيَال",
+   "transliteration": "ʿiyāl"
+  },
+  "ضَيْف": {
+   "text": "ضِيف",
+   "transliteration": "ḍēf"
+  },
+  "مُعَلِّم": {
+   "text": "مُدَرِّس",
+   "transliteration": "mudarris"
+  },
+  "طَبِيب": {
+   "text": "دُكْتُور",
+   "transliteration": "duktūr"
+  },
+  "سَائِق": {
+   "text": "سَوَّاق",
+   "transliteration": "sawwāʾ"
+  },
+  "شُرْطِيّ": {
+   "text": "ظَابِط",
+   "transliteration": "ẓābiṭ"
+  },
+  "بَائِع": {
+   "text": "بَيَّاع",
+   "transliteration": "bayyāʿ"
+  },
+  "رَأْس": {
+   "text": "رَاس",
+   "transliteration": "rās"
+  },
+  "وَجْه": {
+   "text": "وِشّ",
+   "transliteration": "wishsh"
+  },
+  "عَيْن": {
+   "text": "عِين",
+   "transliteration": "ʿēn"
+  },
+  "أُذُن": {
+   "text": "وِدْن",
+   "transliteration": "widn"
+  },
+  "أَنْف": {
+   "text": "مَنَاخِير",
+   "transliteration": "manakhīr"
+  },
+  "فَم": {
+   "text": "بُقّ",
+   "transliteration": "buʾʾ"
+  },
+  "يَد": {
+   "text": "إِيد",
+   "transliteration": "īd"
+  },
+  "ظَهْر": {
+   "text": "ضَهْر",
+   "transliteration": "ḍahr"
+  },
+  "إِصْبَع": {
+   "text": "صُبَاع",
+   "transliteration": "ṣubāʿ"
+  },
+  "صَوْت": {
+   "text": "صُوت",
+   "transliteration": "ṣōt"
+  },
+  "مَرِيض": {
+   "text": "عَيَّان",
+   "transliteration": "ʿayyān"
+  },
+  "أَلَم": {
+   "text": "وَجَع",
+   "transliteration": "wagaʿ"
+  },
+  "دَوَاء": {
+   "text": "دَوَا",
+   "transliteration": "dawa"
+  },
+  "غُرْفَة": {
+   "text": "أُوضَة",
+   "transliteration": "ōḍa"
+  },
+  "شُبَّاك": {
+   "text": "شِبَّاك",
+   "transliteration": "shibbāk"
+  },
+  "كُرْسِيّ": {
+   "text": "كُرْسِي",
+   "transliteration": "kursi"
+  },
+  "طَاوِلَة": {
+   "text": "تَرَابِيزَة",
+   "transliteration": "tarabēza"
+  },
+  "ثَلَّاجَة": {
+   "text": "تَلَّاجَة",
+   "transliteration": "tallāga"
+  },
+  "مُكَيِّف": {
+   "text": "تَكْيِيف",
+   "transliteration": "takyīf"
+  },
+  "ضَوْء": {
+   "text": "نُور",
+   "transliteration": "nūr"
+  },
+  "تِلْفَاز": {
+   "text": "تِلِفِزْيُون",
+   "transliteration": "tilifizyōn"
+  },
+  "هَاتِف": {
+   "text": "تِلِيفُون",
+   "transliteration": "tilifōn"
+  },
+  "جَوَّال": {
+   "text": "مُوبَايِل",
+   "transliteration": "mobāyl"
+  },
+  "حَاسُوب": {
+   "text": "كُمْبْيُوتَر",
+   "transliteration": "kombyūtar"
+  },
+  "بِنَايَة": {
+   "text": "عِمَارَة",
+   "transliteration": "ʿimāra"
+  },
+  "حَدِيقَة": {
+   "text": "جِنِينَة",
+   "transliteration": "genēna"
+  },
+  "جِدَار": {
+   "text": "حِيطَة",
+   "transliteration": "ḥēṭa"
+  },
+  "مَلَابِس": {
+   "text": "هْدُوم",
+   "transliteration": "hdūm"
+  },
+  "حِذَاء": {
+   "text": "جَزْمَة",
+   "transliteration": "gazma"
+  },
+  "حَقِيبَة": {
+   "text": "شَنْطَة",
+   "transliteration": "shanṭa"
+  },
+  "حَلِيب": {
+   "text": "لَبَن",
+   "transliteration": "laban"
+  },
+  "أَرُزّ": {
+   "text": "رُزّ",
+   "transliteration": "ruzz"
+  },
+  "دَجَاج": {
+   "text": "فِرَاخ",
+   "transliteration": "firākh"
+  },
+  "بَيْض": {
+   "text": "بِيض",
+   "transliteration": "bēḍ"
+  },
+  "جُبْن": {
+   "text": "جِبْنَة",
+   "transliteration": "gibna"
+  },
+  "فَاكِهَة": {
+   "text": "فَاكْهَة",
+   "transliteration": "fakha"
+  },
+  "مَوْز": {
+   "text": "مُوز",
+   "transliteration": "mōz"
+  },
+  "حَلْوَى": {
+   "text": "حَلَوِيَّات",
+   "transliteration": "ḥalawiyyāt"
+  },
+  "فُطُور": {
+   "text": "فِطَار",
+   "transliteration": "fiṭār"
+  },
+  "غَدَاء": {
+   "text": "غَدَا",
+   "transliteration": "ghada"
+  },
+  "عَشَاء": {
+   "text": "عَشَا",
+   "transliteration": "ʿasha"
+  },
+  "كُوب": {
+   "text": "كُبَّايَة",
+   "transliteration": "kubbāya"
+  },
+  "صَحْن": {
+   "text": "طَبَق",
+   "transliteration": "ṭabaʾ"
+  },
+  "مِلْعَقَة": {
+   "text": "مَعْلَقَة",
+   "transliteration": "maʿlaʾa"
+  },
+  "سِكِّين": {
+   "text": "سِكِّينَة",
+   "transliteration": "sikkīna"
+  },
+  "شَوْكَة": {
+   "text": "شُوكَة",
+   "transliteration": "shōka"
+  },
+  "طَازَج": {
+   "text": "طَازَة",
+   "transliteration": "ṭāza"
+  },
+  "مَتْجَر": {
+   "text": "مَحَلّ",
+   "transliteration": "maḥall"
+  },
+  "مَرْكَز تِجَارِيّ": {
+   "text": "مُول",
+   "transliteration": "mōl"
+  },
+  "مَقْهًى": {
+   "text": "كَافِيه",
+   "transliteration": "kafē"
+  },
+  "شَاطِئ": {
+   "text": "شَطّ",
+   "transliteration": "shaṭṭ"
+  },
+  "صَحْرَاء": {
+   "text": "صَحْرَا",
+   "transliteration": "ṣaḥra"
+  },
+  "وَسَط الْمَدِينَة": {
+   "text": "وِسْط الْبَلَد",
+   "transliteration": "wisṭ il-balad"
+  },
+  "دَوَّار": {
+   "text": "مِيدَان",
+   "transliteration": "midān"
+  },
+  "جِسْر": {
+   "text": "كُوبْرِي",
+   "transliteration": "kubri"
+  },
+  "طَائِرَة": {
+   "text": "طَيَّارَة",
+   "transliteration": "ṭayyāra"
+  },
+  "حَافِلَة": {
+   "text": "أُتُوبِيس",
+   "transliteration": "utubīs"
+  },
+  "سَيَّارَة أُجْرَة": {
+   "text": "تَاكْسِي",
+   "transliteration": "taksi"
+  },
+  "تَذْكِرَة": {
+   "text": "تَذْكَرَة",
+   "transliteration": "tazkara"
+  },
+  "جَوَاز سَفَر": {
+   "text": "بَاسْبُور",
+   "transliteration": "basbōr"
+  },
+  "حَقِيبَة سَفَر": {
+   "text": "شَنْطِة سَفَر",
+   "transliteration": "shanṭit safar"
+  },
+  "مَوْقِف": {
+   "text": "مَوْقَف",
+   "transliteration": "mawʾaf"
+  },
+  "أُسَافِرُ": {
+   "text": "بَسَافِر",
+   "transliteration": "basāfir"
+  },
+  "أَصِلُ": {
+   "text": "بَوْصَل",
+   "transliteration": "bawṣal"
+  },
+  "أَرْكَبُ": {
+   "text": "بَرْكَب",
+   "transliteration": "barkab"
+  },
+  "أَنْزِلُ": {
+   "text": "بَنْزِل",
+   "transliteration": "banzil"
+  },
+  "أَمْشِي": {
+   "text": "بَمْشِي",
+   "transliteration": "bamshi"
+  },
+  "أَرْجِعُ": {
+   "text": "بَرْجَع",
+   "transliteration": "bargaʿ"
+  },
+  "رَخِيص": {
+   "text": "رِخِيص",
+   "transliteration": "rikhīṣ"
+  },
+  "غَالٍ": {
+   "text": "غَالِي",
+   "transliteration": "ghāli"
+  },
+  "تَخْفِيض": {
+   "text": "خَصْم",
+   "transliteration": "khaṣm"
+  },
+  "بِطَاقَة": {
+   "text": "كَارْت",
+   "transliteration": "kārt"
+  },
+  "نَقْدًا": {
+   "text": "كَاش",
+   "transliteration": "kāsh"
+  },
+  "لَوْن": {
+   "text": "لُون",
+   "transliteration": "lōn"
+  },
+  "أَدْفَعُ": {
+   "text": "بَدْفَع",
+   "transliteration": "badfaʿ"
+  },
+  "أَبِيعُ": {
+   "text": "بَبِيع",
+   "transliteration": "babīʿ"
+  },
+  "أَخْتَارُ": {
+   "text": "بَخْتَار",
+   "transliteration": "bakhtār"
+  },
+  "أُجَرِّبُ": {
+   "text": "بَجَرَّب",
+   "transliteration": "bagarrab"
+  },
+  "ثَانِيَة": {
+   "text": "ثَانْيَة",
+   "transliteration": "sanya"
+  },
+  "نِصْف": {
+   "text": "نُصّ",
+   "transliteration": "nuṣṣ"
+  },
+  "ظُهْر": {
+   "text": "الضُّهْر",
+   "transliteration": "iḍ-ḍuhr"
+  },
+  "عَصْر": {
+   "text": "الْعَصْر",
+   "transliteration": "il-ʿaṣr"
+  },
+  "لَيْل": {
+   "text": "لِيل",
+   "transliteration": "lēl"
+  },
+  "مُبَكِّرًا": {
+   "text": "بَدْرِي",
+   "transliteration": "badri"
+  },
+  "مُتَأَخِّرًا": {
+   "text": "مِتْأَخَّر",
+   "transliteration": "mitʾakhkhar"
+  },
+  "دَائِمًا": {
+   "text": "دَايْمًا",
+   "transliteration": "dayman"
+  },
+  "أَبَدًا": {
+   "text": "خَالِص",
+   "transliteration": "khāliṣ"
+  },
+  "قَبْلَ": {
+   "text": "قَبْل",
+   "transliteration": "ʾabl"
+  },
+  "بَعْدَ": {
+   "text": "بَعْد",
+   "transliteration": "baʿd"
+  },
+  "قَرِيبًا": {
+   "text": "قُرَيِّب",
+   "transliteration": "ʾurayyib"
+  },
+  "يَوْم الْأَحَد": {
+   "text": "يُوم الْحَدّ",
+   "transliteration": "yōm il-ḥadd"
+  },
+  "يَوْم الِاثْنَيْن": {
+   "text": "يُوم الِاتْنِين",
+   "transliteration": "yōm il-itnēn"
+  },
+  "يَوْم الثُّلَاثَاء": {
+   "text": "يُوم التَّلَات",
+   "transliteration": "yōm it-talāt"
+  },
+  "يَوْم الْأَرْبِعَاء": {
+   "text": "يُوم الْأَرْبَع",
+   "transliteration": "yōm il-arbaʿ"
+  },
+  "يَوْم الْخَمِيس": {
+   "text": "يُوم الْخَمِيس",
+   "transliteration": "yōm il-khamīs"
+  },
+  "يَوْم الْجُمُعَة": {
+   "text": "يُوم الْجُمْعَة",
+   "transliteration": "yōm il-gumʿa"
+  },
+  "يَوْم السَّبْت": {
+   "text": "يُوم السَّبْت",
+   "transliteration": "yōm is-sabt"
+  },
+  "عُطْلَة": {
+   "text": "أَجَازَة",
+   "transliteration": "agāza"
+  },
+  "طَقْس": {
+   "text": "الْجَوّ",
+   "transliteration": "ig-gaww"
+  },
+  "سَمَاء": {
+   "text": "سَمَا",
+   "transliteration": "sama"
+  },
+  "رِيح": {
+   "text": "هَوَا",
+   "transliteration": "hawa"
+  },
+  "غُبَار": {
+   "text": "تُرَاب",
+   "transliteration": "turāb"
+  },
+  "صَيْف": {
+   "text": "صِيف",
+   "transliteration": "ṣēf"
+  },
+  "شِتَاء": {
+   "text": "شِتَا",
+   "transliteration": "shita"
+  },
+  "قِطّ": {
+   "text": "قُطَّة",
+   "transliteration": "ʾuṭṭa"
+  },
+  "حِصَان": {
+   "text": "حُصَان",
+   "transliteration": "ḥuṣān"
+  },
+  "طَائِر": {
+   "text": "عَصْفُورَة",
+   "transliteration": "ʿaṣfūra"
+  },
+  "بُنِّيّ": {
+   "text": "بُنِّي",
+   "transliteration": "bunni"
+  },
+  "رَمَادِيّ": {
+   "text": "رَمَادِي",
+   "transliteration": "ramādi"
+  },
+  "ذَهَبِيّ": {
+   "text": "دَهَبِي",
+   "transliteration": "dahabi"
+  },
+  "آتِي": {
+   "text": "بَاجِي",
+   "transliteration": "bāgi"
+  },
+  "أَفْتَحُ": {
+   "text": "بَفْتَح",
+   "transliteration": "baftaḥ"
+  },
+  "أُغْلِقُ": {
+   "text": "بَقْفِل",
+   "transliteration": "baʾfil"
+  },
+  "أَكْتُبُ": {
+   "text": "بَكْتِب",
+   "transliteration": "baktib"
+  },
+  "أَقْرَأُ": {
+   "text": "بَقْرَا",
+   "transliteration": "baʾra"
+  },
+  "أَسْمَعُ": {
+   "text": "بَسْمَع",
+   "transliteration": "basmaʿ"
+  },
+  "أَسْتَمِعُ": {
+   "text": "بَسْمَع",
+   "transliteration": "basmaʿ"
+  },
+  "أَنْظُرُ": {
+   "text": "بَبُصّ",
+   "transliteration": "babuṣṣ"
+  },
+  "أَنْتَظِرُ": {
+   "text": "بَسْتَنَّى",
+   "transliteration": "bastanna"
+  },
+  "أُفَكِّرُ": {
+   "text": "بَفَكَّر",
+   "transliteration": "bafakkar"
+  },
+  "أَتَذَكَّرُ": {
+   "text": "فَاكِر",
+   "transliteration": "fākir"
+  },
+  "أَنْسَى": {
+   "text": "بَنْسَى",
+   "transliteration": "bansa"
+  },
+  "أَتَعَلَّمُ": {
+   "text": "بَتْعَلِّم",
+   "transliteration": "batʿallim"
+  },
+  "أَدْرُسُ": {
+   "text": "بَذَاكِر",
+   "transliteration": "bazākir"
+  },
+  "أُسَاعِدُ": {
+   "text": "بَسَاعِد",
+   "transliteration": "basāʿid"
+  },
+  "أَسْأَلُ": {
+   "text": "بَسْأَل",
+   "transliteration": "basʾal"
+  },
+  "أُجِيبُ": {
+   "text": "بَرُدّ",
+   "transliteration": "barudd"
+  },
+  "أَتَّصِلُ": {
+   "text": "بَتَّصِل",
+   "transliteration": "battiṣil"
+  },
+  "أُرْسِلُ": {
+   "text": "بَبْعَت",
+   "transliteration": "babʿat"
+  },
+  "آخُذُ": {
+   "text": "بَاخُد",
+   "transliteration": "bākhud"
+  },
+  "أُعْطِي": {
+   "text": "بَدِّي",
+   "transliteration": "baddi"
+  },
+  "أُحْضِرُ": {
+   "text": "بَجِيب",
+   "transliteration": "bagīb"
+  },
+  "أَضَعُ": {
+   "text": "بَحُطّ",
+   "transliteration": "baḥuṭṭ"
+  },
+  "أَجِدُ": {
+   "text": "بَلَاقِي",
+   "transliteration": "balāʾi"
+  },
+  "أَبْحَثُ": {
+   "text": "بَدَوَّر",
+   "transliteration": "badawwar"
+  },
+  "أَفْقِدُ": {
+   "text": "بَضَيَّع",
+   "transliteration": "baḍayyaʿ"
+  },
+  "أَبْدَأُ": {
+   "text": "بَبْدَأ",
+   "transliteration": "babdaʾ"
+  },
+  "أُنْهِي": {
+   "text": "بَخَلَّص",
+   "transliteration": "bakhallaṣ"
+  },
+  "أَبْقَى": {
+   "text": "بَفْضَل",
+   "transliteration": "bafḍal"
+  },
+  "أُغَادِرُ": {
+   "text": "بَمْشِي",
+   "transliteration": "bamshi"
+  },
+  "أَدْخُلُ": {
+   "text": "بَدْخُل",
+   "transliteration": "badkhul"
+  },
+  "أَخْرُجُ": {
+   "text": "بَخْرُج",
+   "transliteration": "bakhrug"
+  },
+  "أَقِفُ": {
+   "text": "بَقَف",
+   "transliteration": "baʾaf"
+  },
+  "أَرْكُضُ": {
+   "text": "بَجْرِي",
+   "transliteration": "bagri"
+  },
+  "أَلْعَبُ": {
+   "text": "بَلْعَب",
+   "transliteration": "balʿab"
+  },
+  "أَطْبُخُ": {
+   "text": "بَطْبُخ",
+   "transliteration": "baṭbukh"
+  },
+  "أَغْسِلُ": {
+   "text": "بَغْسِل",
+   "transliteration": "baghsil"
+  },
+  "أُنَظِّفُ": {
+   "text": "بَنَضَّف",
+   "transliteration": "banaḍḍaf"
+  },
+  "أَلْبَسُ": {
+   "text": "بَلْبِس",
+   "transliteration": "balbis"
+  },
+  "أُغَيِّرُ": {
+   "text": "بَغَيَّر",
+   "transliteration": "baghayyar"
+  },
+  "أَسْتَخْدِمُ": {
+   "text": "بَسْتَعْمِل",
+   "transliteration": "bastaʿmil"
+  },
+  "أَحْمِلُ": {
+   "text": "بَشِيل",
+   "transliteration": "bashīl"
+  },
+  "أُقَابِلُ": {
+   "text": "بَقَابِل",
+   "transliteration": "baʾābil"
+  },
+  "أَزُورُ": {
+   "text": "بَزُور",
+   "transliteration": "bazūr"
+  },
+  "أَشْعُرُ": {
+   "text": "بَحِسّ",
+   "transliteration": "baḥiss"
+  },
+  "أَضْحَكُ": {
+   "text": "بَضْحَك",
+   "transliteration": "baḍḥak"
+  },
+  "أَبْكِي": {
+   "text": "بَعَيَّط",
+   "transliteration": "baʿayyaṭ"
+  },
+  "أُغَنِّي": {
+   "text": "بَغَنِّي",
+   "transliteration": "baghanni"
+  },
+  "أَسْبَحُ": {
+   "text": "بَعُوم",
+   "transliteration": "baʿūm"
+  },
+  "أَقُودُ": {
+   "text": "بَسُوق",
+   "transliteration": "basūʾ"
+  },
+  "أَفُوزُ": {
+   "text": "بَكْسَب",
+   "transliteration": "baksab"
+  },
+  "أَخْسَرُ": {
+   "text": "بَخْسَر",
+   "transliteration": "bakhsar"
+  },
+  "أَبْتَسِمُ": {
+   "text": "بَبْتِسِم",
+   "transliteration": "babtisim"
+  },
+  "أُصَلِّي": {
+   "text": "بَصَلِّي",
+   "transliteration": "baṣalli"
+  },
+  "أَصُومُ": {
+   "text": "بَصُوم",
+   "transliteration": "baṣūm"
+  },
+  "أَرْتَاحُ": {
+   "text": "بَرْتَاح",
+   "transliteration": "bartāḥ"
+  },
+  "أَسْتَيْقِظُ": {
+   "text": "بَصْحَى",
+   "transliteration": "baṣḥa"
+  },
+  "أَسْتَحِمُّ": {
+   "text": "بَاخُد دُشّ",
+   "transliteration": "bākhud dushsh"
+  },
+  "أُفَضِّلُ": {
+   "text": "بَفَضَّل",
+   "transliteration": "bafaḍḍal"
+  },
+  "أَظُنُّ": {
+   "text": "بَعْتِقِد",
+   "transliteration": "baʿtiʾid"
+  },
+  "أَتَمَنَّى": {
+   "text": "نِفْسِي",
+   "transliteration": "nifsi"
+  },
+  "أَخَافُ": {
+   "text": "خَايِف",
+   "transliteration": "khāyif"
+  },
+  "أُقَرِّرُ": {
+   "text": "بَقَرَّر",
+   "transliteration": "baʾarrar"
+  },
+  "أُحَاوِلُ": {
+   "text": "بَحَاوِل",
+   "transliteration": "baḥāwil"
+  },
+  "أُوَافِقُ": {
+   "text": "مُوَافِق",
+   "transliteration": "muwāfiʾ"
+  },
+  "أَرْفُضُ": {
+   "text": "بَرْفُض",
+   "transliteration": "barfuḍ"
+  },
+  "أَشْرَحُ": {
+   "text": "بَشْرَح",
+   "transliteration": "bashraḥ"
+  },
+  "أُرِي": {
+   "text": "بَوَرِّي",
+   "transliteration": "bawarri"
+  },
+  "أُتَرْجِمُ": {
+   "text": "بَتَرْجِم",
+   "transliteration": "batargim"
+  },
+  "أُكَرِّرُ": {
+   "text": "بَعِيد",
+   "transliteration": "baʿīd"
+  },
+  "أَعْنِي": {
+   "text": "قَصْدِي",
+   "transliteration": "ʾaṣdi"
+  },
+  "أُصْبِحُ": {
+   "text": "بَبْقَى",
+   "transliteration": "babʾa"
+  },
+  "يَحْدُثُ": {
+   "text": "بِيِحْصَل",
+   "transliteration": "biyiḥṣal"
+  },
+  "أَسْتَعِيرُ": {
+   "text": "بَسْتَلِف",
+   "transliteration": "bastilif"
+  },
+  "أَسْتَأْجِرُ": {
+   "text": "بَأَجَّر",
+   "transliteration": "baʾaggar"
+  },
+  "أَطْلُبُ": {
+   "text": "بَطْلُب",
+   "transliteration": "baṭlub"
+  },
+  "أَحْجِزُ": {
+   "text": "بَحْجِز",
+   "transliteration": "baḥgiz"
+  },
+  "أُلْغِي": {
+   "text": "بَلْغِي",
+   "transliteration": "balghi"
+  },
+  "أُصْلِحُ": {
+   "text": "بَصَلَّح",
+   "transliteration": "baṣallaḥ"
+  },
+  "أَكْسِرُ": {
+   "text": "بَكْسَر",
+   "transliteration": "baksar"
+  },
+  "أَبْنِي": {
+   "text": "بَبْنِي",
+   "transliteration": "babni"
+  },
+  "أَعُدُّ": {
+   "text": "بَعِدّ",
+   "transliteration": "baʿidd"
+  },
+  "أَعِيشُ": {
+   "text": "بَعِيش",
+   "transliteration": "baʿīsh"
+  },
+  "أَفْعَلُ": {
+   "text": "بَعْمِل",
+   "transliteration": "baʿmil"
+  },
+  "أَصْنَعُ": {
+   "text": "بَعْمِل",
+   "transliteration": "baʿmil"
+  },
+  "أَنْتَقِلُ": {
+   "text": "بَعَزِّل",
+   "transliteration": "baʿazzil"
+  },
+  "أَتَحَدَّثُ": {
+   "text": "بَدَرْدِش",
+   "transliteration": "badardish"
+  },
+  "أَمْزَحُ": {
+   "text": "بَهَزَّر",
+   "transliteration": "bahazzar"
+  },
+  "أَهْتَمُّ": {
+   "text": "بَهْتَمّ",
+   "transliteration": "bahtamm"
+  },
+  "أَغْضَبُ": {
+   "text": "بَزْعَل",
+   "transliteration": "bazʿal"
+  },
+  "أَشْتَاقُ": {
+   "text": "وَحَشْنِي",
+   "transliteration": "waḥashni"
+  },
+  "أَعْتَذِرُ": {
+   "text": "بَعْتِذِر",
+   "transliteration": "baʿtizir"
+  },
+  "أَشْكُرُ": {
+   "text": "بَشْكُر",
+   "transliteration": "bashkur"
+  },
+  "أُرَحِّبُ": {
+   "text": "بَرَحَّب",
+   "transliteration": "baraḥḥab"
+  },
+  "أَدْعُو": {
+   "text": "بَعْزِم",
+   "transliteration": "baʿzim"
+  },
+  "أُسَلِّمُ": {
+   "text": "بَسَلِّم",
+   "transliteration": "basallim"
+  },
+  "قَصِير": {
+   "text": "قُصَيَّر",
+   "transliteration": "ʾuṣayyar"
+  },
+  "وَسِخ": {
+   "text": "مِعَفِّن",
+   "transliteration": "miʿaffin"
+  },
+  "مُغْلَق": {
+   "text": "مَقْفُول",
+   "transliteration": "maʾfūl"
+  },
+  "مَمْلُوء": {
+   "text": "مَلْيَان",
+   "transliteration": "malyān"
+  },
+  "فَارِغ": {
+   "text": "فَاضِي",
+   "transliteration": "fāḍi"
+  },
+  "غَنِيّ": {
+   "text": "غَنِي",
+   "transliteration": "ghani"
+  },
+  "قَوِيّ": {
+   "text": "قَوِي",
+   "transliteration": "ʾawi"
+  },
+  "ثَقِيل": {
+   "text": "تْقِيل",
+   "transliteration": "tʾīl"
+  },
+  "هَادِئ": {
+   "text": "هَادِي",
+   "transliteration": "hādi"
+  },
+  "مُزْعِج": {
+   "text": "دَوْشَة",
+   "transliteration": "dawsha"
+  },
+  "صَحِيح": {
+   "text": "صَحّ",
+   "transliteration": "ṣaḥḥ"
+  },
+  "خَطَأ": {
+   "text": "غَلَط",
+   "transliteration": "ghalaṭ"
+  },
+  "ثَانٍ": {
+   "text": "تَانِي",
+   "transliteration": "tāni"
+  },
+  "ثَالِث": {
+   "text": "تَالِت",
+   "transliteration": "tālit"
+  },
+  "آخَر": {
+   "text": "تَانِي",
+   "transliteration": "tāni"
+  },
+  "ذَكِيّ": {
+   "text": "ذَكِي",
+   "transliteration": "zaki"
+  },
+  "مُضْحِك": {
+   "text": "بِيضَحَّك",
+   "transliteration": "biyḍaḥḥak"
+  },
+  "رَائِع": {
+   "text": "تُحْفَة",
+   "transliteration": "tuḥfa"
+  },
+  "مُمْتَاز": {
+   "text": "جَامِد",
+   "transliteration": "gāmid"
+  },
+  "سَيِّئ": {
+   "text": "وِحِش",
+   "transliteration": "wiḥish"
+  },
+  "حَزِين": {
+   "text": "زَعْلَان",
+   "transliteration": "zaʿlān"
+  },
+  "غَاضِب": {
+   "text": "مِتْضَايِق",
+   "transliteration": "mitḍāyiʾ"
+  },
+  "خَائِف": {
+   "text": "خَايِف",
+   "transliteration": "khāyif"
+  },
+  "قَلِق": {
+   "text": "قَلْقَان",
+   "transliteration": "ʾalʾān"
+  },
+  "مُتَعَب": {
+   "text": "هَلْكَان",
+   "transliteration": "halkān"
+  },
+  "مَسْرُور": {
+   "text": "مَبْسُوط",
+   "transliteration": "mabsūṭ"
+  },
+  "مُتَأَكِّد": {
+   "text": "مِتْأَكِّد",
+   "transliteration": "mitʾakkid"
+  },
+  "مَجَّانِيّ": {
+   "text": "بِبَلَاش",
+   "transliteration": "bi-balāsh"
+  },
+  "صَحِّيّ": {
+   "text": "صِحِّي",
+   "transliteration": "ṣiḥḥi"
+  },
+  "عَرَبِيّ": {
+   "text": "عَرَبِي",
+   "transliteration": "ʿarabi"
+  },
+  "إِنْجِلِيزِيّ": {
+   "text": "إِنْجِلِيزِي",
+   "transliteration": "ingilīzi"
+  },
+  "أَحَدَ عَشَرَ": {
+   "text": "حِدَاشَر",
+   "transliteration": "ḥidāshar"
+  },
+  "اِثْنَا عَشَرَ": {
+   "text": "اِتْنَاشَر",
+   "transliteration": "itnāshar"
+  },
+  "ثَلَاثَةَ عَشَرَ": {
+   "text": "تَلَاتْتَاشَر",
+   "transliteration": "talattāshar"
+  },
+  "خَمْسَةَ عَشَرَ": {
+   "text": "خَمَسْتَاشَر",
+   "transliteration": "khamastāshar"
+  },
+  "عِشْرُونَ": {
+   "text": "عِشْرِين",
+   "transliteration": "ʿishrīn"
+  },
+  "ثَلَاثُونَ": {
+   "text": "تَلَاتِين",
+   "transliteration": "talatīn"
+  },
+  "أَرْبَعُونَ": {
+   "text": "أَرْبِعِين",
+   "transliteration": "arbiʿīn"
+  },
+  "خَمْسُونَ": {
+   "text": "خَمْسِين",
+   "transliteration": "khamsīn"
+  },
+  "مِائَة": {
+   "text": "مِيَّة",
+   "transliteration": "miyya"
+  },
+  "مِائَتَان": {
+   "text": "مِيتِين",
+   "transliteration": "mitēn"
+  },
+  "رَقْم": {
+   "text": "رَقَم",
+   "transliteration": "raʾam"
+  },
+  "أَوْ": {
+   "text": "وَلَّا",
+   "transliteration": "walla"
+  },
+  "ثُمَّ": {
+   "text": "بَعْدِين",
+   "transliteration": "baʿdēn"
+  },
+  "إِذَا": {
+   "text": "لَوْ",
+   "transliteration": "law"
+  },
+  "لِأَنَّ": {
+   "text": "عَشَان",
+   "transliteration": "ʿashān"
+  },
+  "لِذَلِكَ": {
+   "text": "عَشَان كِدَه",
+   "transliteration": "ʿashān kida"
+  },
+  "عِنْدَمَا": {
+   "text": "لَمَّا",
+   "transliteration": "lamma"
+  },
+  "مِثْلَ": {
+   "text": "زَيّ",
+   "transliteration": "zayy"
+  },
+  "تَحْتَ": {
+   "text": "تَحْت",
+   "transliteration": "taḥt"
+  },
+  "فَوْقَ": {
+   "text": "فُوق",
+   "transliteration": "fōʾ"
+  },
+  "أَمَامَ": {
+   "text": "قُدَّام",
+   "transliteration": "ʾuddām"
+  },
+  "خَلْفَ": {
+   "text": "وَرَا",
+   "transliteration": "wara"
+  },
+  "بِجَانِبِ": {
+   "text": "جَنْب",
+   "transliteration": "gamb"
+  },
+  "بَيْنَ": {
+   "text": "بِين",
+   "transliteration": "bēn"
+  },
+  "دَاخِلَ": {
+   "text": "جُوَّه",
+   "transliteration": "guwwa"
+  },
+  "خَارِجَ": {
+   "text": "بَرَّه",
+   "transliteration": "barra"
+  },
+  "بِدُونِ": {
+   "text": "مِن غِير",
+   "transliteration": "min ghēr"
+  },
+  "مِنْ أَجْلِ": {
+   "text": "عَشَان",
+   "transliteration": "ʿashān"
+  },
+  "كُلُّ شَيْء": {
+   "text": "كُلّ حَاجَة",
+   "transliteration": "kull ḥāga"
+  },
+  "شَيْء": {
+   "text": "حَاجَة",
+   "transliteration": "ḥāga"
+  },
+  "أَحَد": {
+   "text": "حَدّ",
+   "transliteration": "ḥadd"
+  },
+  "لَا أَحَد": {
+   "text": "مَحَدِّش",
+   "transliteration": "maḥaddish"
+  },
+  "فَقَط": {
+   "text": "بَسّ",
+   "transliteration": "bass"
+  },
+  "مَرَّة أُخْرَى": {
+   "text": "تَانِي",
+   "transliteration": "tāni"
+  },
+  "مَعًا": {
+   "text": "مَعَ بَعْض",
+   "transliteration": "maʿa baʿḍ"
+  },
+  "وَحْدِي": {
+   "text": "لِوَحْدِي",
+   "transliteration": "li-waḥdi"
+  },
+  "بِبُطْء": {
+   "text": "بِالرَّاحَة",
+   "transliteration": "bir-rāḥa"
+  },
+  "هَكَذَا": {
+   "text": "كِدَه",
+   "transliteration": "kida"
+  },
+  "أَيّ": {
+   "text": "أَنْهِي",
+   "transliteration": "anhi"
+  },
+  "كَمِ السِّعْرُ": {
+   "text": "بِكَام",
+   "transliteration": "bi-kām"
+  },
+  "بِالتَّأْكِيد": {
+   "text": "أَكِيد",
+   "transliteration": "akīd"
+  },
+  "لَيْسَ": {
+   "text": "مِش",
+   "transliteration": "mish"
+  },
+  "لَا بَأْسَ": {
+   "text": "مَفِيش مُشْكِلَة",
+   "transliteration": "mafīsh mushkila"
+  },
+  "عَفْوًا": {
+   "text": "الْعَفْو",
+   "transliteration": "il-ʿafw"
+  },
+  "تَفَضَّلْ": {
+   "text": "اِتْفَضَّل",
+   "transliteration": "itfaḍḍal"
+  },
+  "رَاتِب": {
+   "text": "مُرَتَّب",
+   "transliteration": "murattab"
+  },
+  "بَرِيد إِلِكْتُرُونِيّ": {
+   "text": "إِيمِيل",
+   "transliteration": "imēl"
+  },
+  "مَوْعِد": {
+   "text": "مِيعَاد",
+   "transliteration": "miʿād"
+  },
+  "إِجَازَة": {
+   "text": "أَجَازَة",
+   "transliteration": "agāza"
+  },
+  "دَوَام": {
+   "text": "شِيفْت",
+   "transliteration": "shift"
+  },
+  "جَوَاب": {
+   "text": "إِجَابَة",
+   "transliteration": "igāba"
+  },
+  "قِصَّة": {
+   "text": "حِكَايَة",
+   "transliteration": "ḥikāya"
+  },
+  "دَفْتَر": {
+   "text": "كُشْكُول",
+   "transliteration": "kushkūl"
+  },
+  "إِنْتَرْنِت": {
+   "text": "النِّت",
+   "transliteration": "in-nett"
+  },
+  "كَلِمَة السِّرّ": {
+   "text": "الْبَاسْوُورْد",
+   "transliteration": "il-baswōrd"
+  },
+  "أُشَحِّنُ": {
+   "text": "بَشْحِن",
+   "transliteration": "bashḥin"
+  },
+  "أُحَمِّلُ": {
+   "text": "بَنَزِّل",
+   "transliteration": "banazzil"
+  },
+  "أُصَوِّرُ": {
+   "text": "بَصَوَّر",
+   "transliteration": "baṣawwar"
+  },
+  "حُمَّى": {
+   "text": "سُخُونِيَّة",
+   "transliteration": "sukhuniyya"
+  },
+  "زُكَام": {
+   "text": "بَرْد",
+   "transliteration": "bard"
+  },
+  "سُعَال": {
+   "text": "كُحَّة",
+   "transliteration": "kuḥḥa"
+  },
+  "شُرْطَة": {
+   "text": "الْبُولِيس",
+   "transliteration": "il-bulīs"
+  },
+  "تَأْشِيرَة": {
+   "text": "فِيزَا",
+   "transliteration": "vīza"
+  },
+  "عَالَم": {
+   "text": "الدُّنْيَا",
+   "transliteration": "id-dunya"
+  },
+  "عُرْس": {
+   "text": "فَرَح",
+   "transliteration": "faraḥ"
+  },
+  "كُرَة الْقَدَم": {
+   "text": "الْكُورَة",
+   "transliteration": "il-kōra"
+  },
+  "عَبَاءَة": {
+   "text": "عَبَايَة",
+   "transliteration": "ʿabāya"
+  },
+  "قَهْوَة عَرَبِيَّة": {
+   "text": "قَهْوَة عَرَبِي",
+   "transliteration": "ʾahwa ʿarabi"
+  },
+  "هَيْل": {
+   "text": "حَبْهَان",
+   "transliteration": "ḥabhān"
+  },
+  "بِئْر": {
+   "text": "بِير",
+   "transliteration": "bīr"
+  },
+  "ذَهَب": {
+   "text": "دَهَب",
+   "transliteration": "dahab"
+  },
+  "سَفِينَة": {
+   "text": "مَرْكِب",
+   "transliteration": "markib"
+  },
+  "قَارِب": {
+   "text": "فَلُوكَة",
+   "transliteration": "felūka"
+  },
+  "عِيد مُبَارَك": {
+   "text": "كُلّ سَنَة وِإِنْتَ طَيِّب",
+   "transliteration": "kull sana w-inta ṭayyib"
+  },
+  "السُّعُودِيَّة": {
+   "text": "السَّعُودِيَّة",
+   "transliteration": "is-saʿudiyya"
+  },
+  "الْكُوَيْت": {
+   "text": "الْكُوِيت",
+   "transliteration": "il-kuwēt"
+  },
+  "مِصْر": {
+   "text": "مَصْر",
+   "transliteration": "maṣr"
+  },
+  "بِرِيطَانِيَا": {
+   "text": "إِنْجِلْتِرَا",
+   "transliteration": "ingiltira"
+  },
+  "سُعُودِيّ": {
+   "text": "سَعُودِي",
+   "transliteration": "saʿūdi"
+  },
+  "إِمَارَاتِيّ": {
+   "text": "إِمَارَاتِي",
+   "transliteration": "imarāti"
+  },
+  "بِرِيطَانِيّ": {
+   "text": "إِنْجِلِيزِي",
+   "transliteration": "ingilīzi"
+  },
+  "أَجْنَبِيّ": {
+   "text": "أَجْنَبِي",
+   "transliteration": "agnabi"
+  },
+  "خَلِيجِيّ": {
+   "text": "خَلِيجِي",
+   "transliteration": "khalīgi"
+  },
+  "خُبْز عَرَبِيّ": {
+   "text": "عِيش بَلَدِي",
+   "transliteration": "ʿēsh baladi"
+  },
+  "زَيْت": {
+   "text": "زِيت",
+   "transliteration": "zēt"
+  },
+  "لَبَن": {
+   "text": "رَايِب",
+   "transliteration": "rāyib"
+  },
+  "مَشْوِيّ": {
+   "text": "مَشْوِي",
+   "transliteration": "mashwi"
+  },
+  "مَقْلِيّ": {
+   "text": "مَقْلِي",
+   "transliteration": "maʾli"
+  },
+  "لَيْمُون": {
+   "text": "لَمُون",
+   "transliteration": "lamūn"
+  },
+  "قَائِمَة الطَّعَام": {
+   "text": "الْمِنْيُو",
+   "transliteration": "il-menyu"
+  },
+  "وِسَادَة": {
+   "text": "مَخَدَّة",
+   "transliteration": "makhadda"
+  },
+  "مِرْآة": {
+   "text": "مْرَايَة",
+   "transliteration": "mrāya"
+  },
+  "مِنْشَفَة": {
+   "text": "فُوطَة",
+   "transliteration": "fōṭa"
+  },
+  "فُرْشَاة أَسْنَان": {
+   "text": "فُرْشَة سِنَان",
+   "transliteration": "fursha snān"
+  },
+  "قُمَامَة": {
+   "text": "زِبَالَة",
+   "transliteration": "zibāla"
+  },
+  "دَرَج": {
+   "text": "سِلِّم",
+   "transliteration": "sillim"
+  },
+  "مِصْعَد": {
+   "text": "أَسَانْسِير",
+   "transliteration": "asansēr"
+  },
+  "نَادِي": {
+   "text": "جِيم",
+   "transliteration": "gym"
+  },
+  "مَسْبَح": {
+   "text": "حَمَّام سِبَاحَة",
+   "transliteration": "ḥammām sibāḥa"
+  },
+  "نُزْهَة": {
+   "text": "فُسْحَة",
+   "transliteration": "fusḥa"
+  },
+  "مَا اسْمُكَ": {
+   "text": "اِسْمَك إِيه",
+   "transliteration": "ismak ēh"
+  },
+  "مِنْ أَيْنَ أَنْتَ": {
+   "text": "إِنْتَ مِنِين",
+   "transliteration": "inta minēn"
+  },
+  "كَيْفَ حَالُكِ": {
+   "text": "إِزَّيِّك",
+   "transliteration": "izzayyik"
+  },
+  "مَا الْأَخْبَار": {
+   "text": "إِيه الْأَخْبَار",
+   "transliteration": "ēh il-akhbār"
+  },
+  "لَا أَفْهَمُ": {
+   "text": "مِش فَاهِم",
+   "transliteration": "mish fāhim"
+  },
+  "تَكَلَّمْ بِبُطْء": {
+   "text": "اِتْكَلِّم بِالرَّاحَة",
+   "transliteration": "itkallim bir-rāḥa"
+  },
+  "أَعِدْ مِنْ فَضْلِكَ": {
+   "text": "قُولْهَا تَانِي لَوْ سَمَحْت",
+   "transliteration": "ʾulha tāni law samaḥt"
+  },
+  "مَاذَا تَعْنِي": {
+   "text": "قَصْدَك إِيه",
+   "transliteration": "ʾaṣdak ēh"
+  },
+  "كَمْ السَّاعَة": {
+   "text": "السَّاعَة كَام",
+   "transliteration": "is-sāʿa kām"
+  },
+  "أَيْنَ الْحَمَّام": {
+   "text": "فِين الْحَمَّام",
+   "transliteration": "fēn il-ḥammām"
+  },
+  "لَا مُشْكِلَة": {
+   "text": "مَفِيش مُشْكِلَة",
+   "transliteration": "mafīsh mushkila"
+  },
+  "لَا يَهُمّ": {
+   "text": "مِش مُهِمّ",
+   "transliteration": "mish muhimm"
+  },
+  "بِالْعَافِيَة": {
+   "text": "بِالْهَنَا وِالشِّفَا",
+   "transliteration": "bil-hana wish-shifa"
+  },
+  "سَلَامَتَك": {
+   "text": "سَلَامْتَك",
+   "transliteration": "salāmtak"
+  },
+  "اللّٰهُ يُعْطِيكَ الْعَافِيَة": {
+   "text": "اللّٰه يِدِّيك الْعَافْيَة",
+   "transliteration": "allāh yiddīk il-ʿafya"
+  },
+  "تُصْبِحُ عَلَى خَيْر": {
+   "text": "تِصْبَح عَلَى خِير",
+   "transliteration": "tiṣbaḥ ʿala khēr"
+  },
+  "نَوْمًا هَنِيئًا": {
+   "text": "نُوم الْهَنَا",
+   "transliteration": "nōm il-hana"
+  },
+  "يَا اللّٰه": {
+   "text": "يَلَّا",
+   "transliteration": "yalla"
+  },
+  "الْحَمْدُ لِلّٰهِ عَلَى السَّلَامَة": {
+   "text": "حَمْدِ اللّٰه عَلَى السَّلَامَة",
+   "transliteration": "ḥamdilla ʿas-salāma"
+  },
+  "لَا عَلَيْكَ": {
+   "text": "وَلَا يِهِمَّك",
+   "transliteration": "wala yhimmak"
+  },
+  "طَبْعًا لَا": {
+   "text": "طَبْعًا لَأ",
+   "transliteration": "ṭabʿan laʾ"
+  },
+  "ذَهَبْتُ": {
+   "text": "رُحْت",
+   "transliteration": "ruḥt"
+  },
+  "جِئْتُ": {
+   "text": "جِيت",
+   "transliteration": "gīt"
+  },
+  "أَكَلْتُ": {
+   "text": "كَلْت",
+   "transliteration": "kalt"
+  },
+  "شَرِبْتُ": {
+   "text": "شِرِبْت",
+   "transliteration": "shiribt"
+  },
+  "نِمْتُ": {
+   "text": "نِمْت",
+   "transliteration": "nimt"
+  },
+  "رَأَيْتُ": {
+   "text": "شُفْت",
+   "transliteration": "shuft"
+  },
+  "قُلْتُ": {
+   "text": "قُلْت",
+   "transliteration": "ʾult"
+  },
+  "فَعَلْتُ": {
+   "text": "عَمَلْت",
+   "transliteration": "ʿamalt"
+  },
+  "اِشْتَرَيْتُ": {
+   "text": "اِشْتَرِيت",
+   "transliteration": "ishtarēt"
+  },
+  "عَمِلْتُ": {
+   "text": "اِشْتَغَلْت",
+   "transliteration": "ishtaghalt"
+  },
+  "دَرَسْتُ": {
+   "text": "ذَاكِرْت",
+   "transliteration": "zākirt"
+  },
+  "كَتَبْتُ": {
+   "text": "كَتَبْت",
+   "transliteration": "katabt"
+  },
+  "قَرَأْتُ": {
+   "text": "قَرِيت",
+   "transliteration": "ʾarēt"
+  },
+  "سَمِعْتُ": {
+   "text": "سِمِعْت",
+   "transliteration": "simiʿt"
+  },
+  "فَهِمْتُ": {
+   "text": "فِهِمْت",
+   "transliteration": "fihimt"
+  },
+  "نَسِيتُ": {
+   "text": "نِسِيت",
+   "transliteration": "nisīt"
+  },
+  "وَصَلْتُ": {
+   "text": "وِصِلْت",
+   "transliteration": "wiṣilt"
+  },
+  "رَجَعْتُ": {
+   "text": "رِجِعْت",
+   "transliteration": "rigiʿt"
+  },
+  "خَرَجْتُ": {
+   "text": "خَرَجْت",
+   "transliteration": "kharagt"
+  },
+  "دَخَلْتُ": {
+   "text": "دَخَلْت",
+   "transliteration": "dakhalt"
+  },
+  "سَافَرْتُ": {
+   "text": "سَافِرْت",
+   "transliteration": "sāfirt"
+  },
+  "كُنْتُ": {
+   "text": "كُنْت",
+   "transliteration": "kunt"
+  },
+  "تُرِيدُ": {
+   "text": "عَايِز",
+   "transliteration": "ʿāyiz"
+  },
+  "تُرِيدِينَ": {
+   "text": "عَايْزَة",
+   "transliteration": "ʿayza"
+  },
+  "تَعْرِفُ": {
+   "text": "تِعْرَف",
+   "transliteration": "tiʿraf"
+  },
+  "تَفْهَمُ": {
+   "text": "فَاهِم",
+   "transliteration": "fāhim"
+  },
+  "تَتَكَلَّمُ": {
+   "text": "بِتِتْكَلِّم",
+   "transliteration": "bititkallim"
+  },
+  "تَسْكُنُ": {
+   "text": "سَاكِن",
+   "transliteration": "sākin"
+  },
+  "تَعْمَلُ": {
+   "text": "بِتِشْتَغَل",
+   "transliteration": "bitishtaghal"
+  },
+  "نَذْهَبُ": {
+   "text": "يَلَّا نِرُوح",
+   "transliteration": "yalla nrūḥ"
+  },
+  "نُرِيدُ": {
+   "text": "عَايْزِين",
+   "transliteration": "ʿayzīn"
+  },
+  "صَبَاحًا": {
+   "text": "الصُّبْح",
+   "transliteration": "iṣ-ṣubḥ"
+  },
+  "مَسَاءً": {
+   "text": "بِاللِّيل",
+   "transliteration": "bil-lēl"
+  },
+  "اللَّيْلَة": {
+   "text": "اللِّيلَادِي",
+   "transliteration": "il-lilādi"
+  },
+  "هَذَا الْأُسْبُوع": {
+   "text": "الْأُسْبُوع دَه",
+   "transliteration": "il-usbūʿ da"
+  },
+  "الْأُسْبُوع الْقَادِم": {
+   "text": "الْأُسْبُوع الْجَاي",
+   "transliteration": "il-usbūʿ ig-gāy"
+  },
+  "الْعَام الْمَاضِي": {
+   "text": "السَّنَة اللِّي فَاتِت",
+   "transliteration": "is-sana illi fātit"
+  },
+  "أَوَّلَ أَمْسِ": {
+   "text": "أَوِّل إِمْبَارِح",
+   "transliteration": "awwil imbāriḥ"
+  },
+  "بَعْدَ غَدٍ": {
+   "text": "بَعْد بُكْرَه",
+   "transliteration": "baʿd bukra"
+  },
+  "كَثِير": {
+   "text": "كِتِير",
+   "transliteration": "kitīr"
+  },
+  "قَلِيل": {
+   "text": "شْوَيَّة",
+   "transliteration": "shwayya"
+  },
+  "أَكْثَر": {
+   "text": "أَكْتَر",
+   "transliteration": "aktar"
+  },
+  "أَفْضَل": {
+   "text": "أَحْسَن",
+   "transliteration": "aḥsan"
+  },
+  "أَسْوَأ": {
+   "text": "أَوْحَش",
+   "transliteration": "awḥash"
+  },
+  "الْيَمِين": {
+   "text": "عَلَى الْيِمِين",
+   "transliteration": "ʿala l-yimīn"
+  },
+  "الْيَسَار": {
+   "text": "عَلَى الشِّمَال",
+   "transliteration": "ʿala sh-shimāl"
+  },
+  "إِلَى الْأَمَام": {
+   "text": "عَلَى طُول",
+   "transliteration": "ʿala ṭūl"
+  },
+  "كَبِير السِّنّ": {
+   "text": "عَجُوز",
+   "transliteration": "ʿagūz"
+  },
+  "أَصْدِقَاء": {
+   "text": "أَصْحَاب",
+   "transliteration": "aṣḥāb"
+  },
+  "إِخْوَة": {
+   "text": "إِخْوَات",
+   "transliteration": "ikhwāt"
+  },
+  "مِينَاء": {
+   "text": "مِينَا",
+   "transliteration": "mīna"
+  },
+  "غَيْم": {
+   "text": "سَحَاب",
+   "transliteration": "saḥāb"
+  },
+  "أَتَأَخَّرُ": {
+   "text": "بَتْأَخَّر",
+   "transliteration": "batʾakhkhar"
+  },
+  "أَسْتَعْجِلُ": {
+   "text": "بَسْتَعْجِل",
+   "transliteration": "bastaʿgil"
+  },
+  "أَنْتَبِهُ": {
+   "text": "بَاخُد بَالِي",
+   "transliteration": "bākhud bāli"
+  },
+  "أَمْلَأُ": {
+   "text": "بَمْلَا",
+   "transliteration": "bamla"
+  },
+  "أُفْرِغُ": {
+   "text": "بَفَضِّي",
+   "transliteration": "bafaḍḍi"
+  },
+  "أُشْعِلُ": {
+   "text": "بَوَلَّع",
+   "transliteration": "bawallaʿ"
+  },
+  "أُطْفِئُ": {
+   "text": "بَطَفِّي",
+   "transliteration": "baṭaffi"
+  },
+  "أَرْمِي": {
+   "text": "بَرْمِي",
+   "transliteration": "barmi"
+  },
+  "أُمْسِكُ": {
+   "text": "بَمْسِك",
+   "transliteration": "bamsik"
+  },
+  "أَسْحَبُ": {
+   "text": "بَشِدّ",
+   "transliteration": "bashidd"
+  },
+  "أَقْطَعُ": {
+   "text": "بَقْطَع",
+   "transliteration": "baʾṭaʿ"
+  },
+  "أَرْسُمُ": {
+   "text": "بَرْسِم",
+   "transliteration": "barsim"
+  },
+  "أَخِيطُ": {
+   "text": "بَخَيَّط",
+   "transliteration": "bakhayyaṭ"
+  },
+  "أَزْرَعُ": {
+   "text": "بَزْرَع",
+   "transliteration": "bazraʿ"
+  },
+  "أَصْعَدُ": {
+   "text": "بَطْلَع",
+   "transliteration": "baṭlaʿ"
+  },
+  "أَسْقُطُ": {
+   "text": "بَقَع",
+   "transliteration": "baʾaʿ"
+  },
+  "أَحْلُمُ": {
+   "text": "بَحْلَم",
+   "transliteration": "baḥlam"
+  },
+  "أُصَدِّقُ": {
+   "text": "بَصَدَّق",
+   "transliteration": "baṣaddaʾ"
+  },
+  "أَكْذِبُ": {
+   "text": "بَكْدِب",
+   "transliteration": "bakdib"
+  },
+  "أُخْبِرُ": {
+   "text": "بَقُول لُه",
+   "transliteration": "baʾullu"
+  },
+  "أَتَمَشَّى": {
+   "text": "بَتْمَشَّى",
+   "transliteration": "batmashsha"
+  },
+  "أَتَسَوَّقُ": {
+   "text": "بَتْسَوَّق",
+   "transliteration": "batsawwaʾ"
+  },
+  "أَتَدَرَّبُ": {
+   "text": "بَتْمَرَّن",
+   "transliteration": "batmarran"
+  },
+  "أَتَعَرَّفُ عَلَى": {
+   "text": "بَتْعَرَّف عَلَى",
+   "transliteration": "batʿarraf ʿala"
+  },
+  "أُحِسُّ بِالْبَرْد": {
+   "text": "بَرْدَان",
+   "transliteration": "bardān"
+  },
+  "أَعْطَشُ": {
+   "text": "بَعْطَش",
+   "transliteration": "baʿṭash"
+  },
+  "أَجُوعُ": {
+   "text": "بَجُوع",
+   "transliteration": "bagūʿ"
+  },
+  "أَسْكُتُ": {
+   "text": "بَسْكُت",
+   "transliteration": "baskut"
+  },
+  "أَصْرُخُ": {
+   "text": "بَزَعَّق",
+   "transliteration": "bazaʿʿaʾ"
+  },
+  "مِظَلَّة": {
+   "text": "شَمْسِيَّة",
+   "transliteration": "shamsiyya"
+  },
+  "قُبَّعَة": {
+   "text": "كَاب",
+   "transliteration": "kāb"
+  },
+  "بِنْطَال": {
+   "text": "بَنْطَلُون",
+   "transliteration": "banṭalōn"
+  },
+  "جَوَارِب": {
+   "text": "شُرَاب",
+   "transliteration": "shurāb"
+  },
+  "خَاتَم": {
+   "text": "خَاتِم",
+   "transliteration": "khātim"
+  },
+  "مِحْفَظَة": {
+   "text": "مَحْفَظَة",
+   "transliteration": "maḥfaẓa"
+  },
+  "قَلَم رَصَاص": {
+   "text": "قَلَم رُصَاص",
+   "transliteration": "ʾalam ruṣāṣ"
+  },
+  "مِقَصّ": {
+   "text": "مَقَصّ",
+   "transliteration": "maʾaṣṣ"
+  },
+  "زُجَاجَة": {
+   "text": "إِزَازَة",
+   "transliteration": "izāza"
+  },
+  "كَهْرَبَاء": {
+   "text": "الْكَهْرَبَا",
+   "transliteration": "il-kahraba"
+  },
+  "مَاكِينَة": {
+   "text": "مَكَنَة",
+   "transliteration": "makana"
+  },
+  "فَاتُورَة الْكَهْرَبَاء": {
+   "text": "فَاتُورَة الْكَهْرَبَا",
+   "transliteration": "fatūrit il-kahraba"
+  },
+  "مِرْوَحَة": {
+   "text": "مَرْوَحَة",
+   "transliteration": "marwaḥa"
+  },
+  "سَجَّادَة": {
+   "text": "سِجَّادَة",
+   "transliteration": "siggāda"
+  },
+  "مَصْبَاح": {
+   "text": "لَمْبَة",
+   "transliteration": "lamba"
+  },
+  "ضَحِكَة": {
+   "text": "ضِحْكَة",
+   "transliteration": "ḍiḥka"
+  },
+  "خَوْف": {
+   "text": "خُوف",
+   "transliteration": "khōf"
+  },
+  "غَضَب": {
+   "text": "زَعَل",
+   "transliteration": "zaʿal"
+  },
+  "نَوْم": {
+   "text": "نُوم",
+   "transliteration": "nōm"
+  },
+  "دَافِئ": {
+   "text": "دَافِي",
+   "transliteration": "dāfi"
+  },
+  "مُمْتِع": {
+   "text": "مُسَلِّي",
+   "transliteration": "musalli"
+  },
+  "عَادِيّ": {
+   "text": "عَادِي",
+   "transliteration": "ʿādi"
+  },
+  "مَحَلِّيّ": {
+   "text": "مَحَلِّي",
+   "transliteration": "maḥalli"
+  },
+  "دُوَلِيّ": {
+   "text": "دُوَلِي",
+   "transliteration": "duwali"
+  },
+  "مُؤَدَّب": {
+   "text": "مُحْتَرَم",
+   "transliteration": "muḥtaram"
+  }
+ },
+ "sentences": {
+  "مَرْحَبًا، كَيْفَ حَالُكَ؟": {
+   "text": "أَهْلًا، إِزَّيَّك؟",
+   "transliteration": "ahlan, izzayyak?"
+  },
+  "أُرِيدُ قَهْوَةً مِنْ فَضْلِكَ.": {
+   "text": "عَايِز قَهْوَة لَوْ سَمَحْت.",
+   "transliteration": "ʿāyiz ʾahwa law samaḥt."
+  },
+  "أَيْنَ السُّوقُ؟": {
+   "text": "السُّوق فِين؟",
+   "transliteration": "is-sūʾ fēn?"
+  },
+  "مَاذَا تُرِيدُ؟": {
+   "text": "عَايِز إِيه؟",
+   "transliteration": "ʿāyiz ēh?"
+  },
+  "لَا أَعْرِفُ.": {
+   "text": "مِش عَارِف.",
+   "transliteration": "mish ʿārif."
+  },
+  "أَنَا مَشْغُولٌ الْآنَ.": {
+   "text": "أَنَا مَشْغُول دِلْوَقْتِي.",
+   "transliteration": "ana mashghūl dilwaʾti."
+  },
+  "أَرَاكَ غَدًا.": {
+   "text": "أَشُوفَك بُكْرَه.",
+   "transliteration": "ashūfak bukra."
+  },
+  "هَذَا جَيِّدٌ جِدًّا.": {
+   "text": "دَه كْوَيِّس أَوِي.",
+   "transliteration": "da kwayyis ʾawi."
+  },
+  "أُرِيدُ مَاءً بَارِدًا.": {
+   "text": "عَايِز مَيَّه سَاقْعَة.",
+   "transliteration": "ʿāyiz mayya saʾʿa."
+  },
+  "كَيْفَ أَذْهَبُ إِلَى الْمَطْعَمِ؟": {
+   "text": "أَرُوح الْمَطْعَم إِزَّاي؟",
+   "transliteration": "arūḥ il-maṭʿam izzāy?"
+  },
+  "لِمَاذَا أَنْتَ تَعْبَانُ؟": {
+   "text": "إِنْتَ تَعْبَان لِيه؟",
+   "transliteration": "inta taʿbān lēh?"
+  },
+  "أَفْهَمُ قَلِيلًا.": {
+   "text": "فَاهِم شْوَيَّة.",
+   "transliteration": "fāhim shwayya."
+  },
+  "أَتَكَلَّمُ الْعَرَبِيَّةَ قَلِيلًا.": {
+   "text": "بَتْكَلِّم عَرَبِي شْوَيَّة.",
+   "transliteration": "batkallim ʿarabi shwayya."
+  },
+  "بَيْتِي قَرِيبٌ مِنْ هُنَا.": {
+   "text": "بِيتِي قُرَيِّب مِن هِنَا.",
+   "transliteration": "bēti ʾurayyib min hina."
+  },
+  "لَيْسَ عِنْدِي نُقُودٌ.": {
+   "text": "مَعَيِش فُلُوس.",
+   "transliteration": "maʿīsh filūs."
+  },
+  "هَلْ أَسْتَطِيعُ أَنْ أَجْلِسَ هُنَا؟": {
+   "text": "مُمْكِن أَقْعُد هِنَا؟",
+   "transliteration": "mumkin aʾʿud hina?"
+  },
+  "هَذَا صَدِيقِي.": {
+   "text": "دَه صَاحْبِي.",
+   "transliteration": "da ṣaḥbi."
+  },
+  "أَنَا جَائِعٌ جِدًّا.": {
+   "text": "أَنَا جَعَان أَوِي.",
+   "transliteration": "ana gaʿān ʾawi."
+  },
+  "رُبَّمَا غَدًا.": {
+   "text": "يِمْكِن بُكْرَه.",
+   "transliteration": "yimkin bukra."
+  },
+  "اِنْتَظِرْ قَلِيلًا مِنْ فَضْلِكَ.": {
+   "text": "اِسْتَنَّى شْوَيَّة لَوْ سَمَحْت.",
+   "transliteration": "istanna shwayya law samaḥt."
+  },
+  "أَذْهَبُ إِلَى الْعَمَلِ صَبَاحًا.": {
+   "text": "بَرُوح الشُّغْل الصُّبْح.",
+   "transliteration": "barūḥ ish-shughl iṣ-ṣubḥ."
+  },
+  "لَا أَرَى شَيْئًا.": {
+   "text": "مِش شَايِف حَاجَة.",
+   "transliteration": "mish shāyif ḥāga."
+  },
+  "شُكْرًا كَثِيرًا.": {
+   "text": "شُكْرًا أَوِي.",
+   "transliteration": "shukran ʾawi."
+  },
+  "أُحِبُّ الْقَهْوَةَ لَكِنْ لَا أُحِبُّ الشَّايَ.": {
+   "text": "بَحِبّ الْقَهْوَة بَسّ مَبَحِبِّش الشَّاي.",
+   "transliteration": "baḥibb il-ʾahwa bass mabaḥibbish ish-shāy."
+  },
+  "وَأَنَا أَيْضًا.": {
+   "text": "وَأَنَا كَمَان.",
+   "transliteration": "w-ana kamān."
+  },
+  "مَنْ هَذَا؟": {
+   "text": "مِين دَه؟",
+   "transliteration": "mīn da?"
+  },
+  "الْجَوُّ حَارٌّ الْيَوْمَ.": {
+   "text": "الْجَوّ حَرّ النَّهَارْدَه.",
+   "transliteration": "ig-gaww ḥarr innahārda."
+  },
+  "الْمَدِينَةُ جَمِيلَةٌ.": {
+   "text": "الْمَدِينَة حِلْوَة.",
+   "transliteration": "il-madīna ḥilwa."
+  },
+  "تَعَالَ هُنَا.": {
+   "text": "تَعَالَى هِنَا.",
+   "transliteration": "taʿāla hina."
+  },
+  "أَحْتَاجُ مُسَاعَدَةً.": {
+   "text": "مِحْتَاج مُسَاعْدَة.",
+   "transliteration": "miḥtāg musaʿda."
+  },
+  "هَذَا كِتَابٌ جَدِيدٌ.": {
+   "text": "دَه كِتَاب جْدِيد.",
+   "transliteration": "da kitāb gdīd."
+  },
+  "عِنْدِي قَلَمٌ أَزْرَقُ.": {
+   "text": "عَنْدِي قَلَم أَزْرَق.",
+   "transliteration": "ʿandi ʾalam azraʾ."
+  },
+  "افْتَحِ الْبَابَ مِنْ فَضْلِكَ.": {
+   "text": "اِفْتَح الْبَاب لَوْ سَمَحْت.",
+   "transliteration": "iftaḥ il-bāb law samaḥt."
+  },
+  "سَيَّارَتِي بَيْضَاءُ.": {
+   "text": "عَرَبِيِّتِي بِيضَا.",
+   "transliteration": "ʿarabiyyiti bēḍa."
+  },
+  "الرِّيَاضُ مَدِينَةٌ كَبِيرَةٌ.": {
+   "text": "الرِّيَاض مَدِينَة كْبِيرَة.",
+   "transliteration": "ir-riyāḍ madīna kbīra."
+  },
+  "أَذْهَبُ إِلَى السُّوقِ يَوْمَ الْجُمُعَةِ.": {
+   "text": "بَرُوح السُّوق يُوم الْجُمْعَة.",
+   "transliteration": "barūḥ is-sūʾ yōm ig-gumʿa."
+  },
+  "الْمَدْرَسَةُ قَرِيبَةٌ مِنَ الْبَيْتِ.": {
+   "text": "الْمَدْرَسَة قُرَيِّبَة مِن الْبِيت.",
+   "transliteration": "il-madrasa ʾurayyiba min il-bēt."
+  },
+  "أَبِي يَعْمَلُ فِي بَنْكٍ.": {
+   "text": "بَابَا بِيِشْتَغَل فِي بَنْك.",
+   "transliteration": "bāba biyishtaghal fi bank."
+  },
+  "أُمِّي تَطْبُخُ طَعَامًا لَذِيذًا.": {
+   "text": "مَامَا بِتِطْبُخ أَكْل حِلْو.",
+   "transliteration": "māma bitiṭbukh akl ḥilw."
+  },
+  "أَخِي طَالِبٌ فِي الْجَامِعَةِ.": {
+   "text": "أَخُويَا طَالِب فِي الْجَامْعَة.",
+   "transliteration": "akhūya ṭālib fil-gamʿa."
+  },
+  "أُخْتِي تُحِبُّ الْقِرَاءَةَ.": {
+   "text": "أُخْتِي بِتْحِبّ الْقِرَايَة.",
+   "transliteration": "ukhti bitḥibb il-ʾirāya."
+  },
+  "الْوَلَدُ يَلْعَبُ فِي الْحَدِيقَةِ.": {
+   "text": "الْوَلَد بِيِلْعَب فِي الْجِنِينَة.",
+   "transliteration": "il-walad biyilʿab fil-genēna."
+  },
+  "الْبِنْتُ تَكْتُبُ دَرْسَهَا.": {
+   "text": "الْبِنْت بِتِكْتِب دَرْسَهَا.",
+   "transliteration": "il-bint bitiktib darsaha."
+  },
+  "الطِّفْلُ نَائِمٌ الْآنَ.": {
+   "text": "الْعَيِّل نَايِم دِلْوَقْتِي.",
+   "transliteration": "il-ʿayyil nāyim dilwaʾti."
+  },
+  "الْيَوْمُ يَوْمٌ جَمِيلٌ.": {
+   "text": "النَّهَارْدَه يُوم حِلْو.",
+   "transliteration": "innahārda yōm ḥilw."
+  },
+  "سَهِرْنَا لَيْلَةً كَامِلَةً.": {
+   "text": "سِهِرْنَا اللِّيل كُلُّه.",
+   "transliteration": "sihirna il-lēl kullu."
+  },
+  "أَشْرَبُ الْقَهْوَةَ كُلَّ صَبَاحٍ.": {
+   "text": "بَشْرَب الْقَهْوَة كُلّ يُوم الصُّبْح.",
+   "transliteration": "bashrab il-ʾahwa kull yōm iṣ-ṣubḥ."
+  },
+  "الدَّرْسُ سَاعَةٌ وَاحِدَةٌ.": {
+   "text": "الدَّرْس سَاعَة وَاحْدَة.",
+   "transliteration": "id-dars sāʿa waḥda."
+  },
+  "لَيْسَ عِنْدِي وَقْتٌ الْيَوْمَ.": {
+   "text": "مَعَنْدِيش وَقْت النَّهَارْدَه.",
+   "transliteration": "maʿandīsh waʾt innahārda."
+  },
+  "أُسَافِرُ بَعْدَ أُسْبُوعٍ.": {
+   "text": "هَسَافِر بَعْد أُسْبُوع.",
+   "transliteration": "hasāfir baʿd usbūʿ."
+  },
+  "أَعِيشُ هُنَا مُنْذُ شَهْرٍ.": {
+   "text": "عَايِش هِنَا بَقَالِي شَهْر.",
+   "transliteration": "ʿāyish hina baʾāli shahr."
+  },
+  "الْبَيْتُ كَبِيرٌ جِدًّا.": {
+   "text": "الْبِيت كْبِير أَوِي.",
+   "transliteration": "il-bēt kbīr ʾawi."
+  },
+  "عِنْدِي سُؤَالٌ صَغِيرٌ.": {
+   "text": "عَنْدِي سُؤَال صُغَيَّر.",
+   "transliteration": "ʿandi suʾāl ṣughayyar."
+  },
+  "هَلْ هَذَا الْهَاتِفُ جَدِيدٌ؟": {
+   "text": "التِّلِيفُون دَه جْدِيد؟",
+   "transliteration": "it-tilifōn da gdīd?"
+  },
+  "هَذَا مَسْجِدٌ قَدِيمٌ.": {
+   "text": "دَه جَامِع قَدِيم.",
+   "transliteration": "da gāmiʿ ʾadīm."
+  },
+  "الْمَاءُ بَارِدٌ.": {
+   "text": "الْمَيَّه سَاقْعَة.",
+   "transliteration": "il-mayya saʾʿa."
+  },
+  "أَنَا سَعِيدٌ الْيَوْمَ.": {
+   "text": "أَنَا مَبْسُوط النَّهَارْدَه.",
+   "transliteration": "ana mabsūṭ innahārda."
+  },
+  "أَنَا تَعْبَانُ قَلِيلًا.": {
+   "text": "أَنَا تَعْبَان شْوَيَّة.",
+   "transliteration": "ana taʿbān shwayya."
+  },
+  "هَلْ أَنْتَ عَطْشَانُ؟": {
+   "text": "إِنْتَ عَطْشَان؟",
+   "transliteration": "inta ʿaṭshān?"
+  },
+  "أَبِي مَشْغُولٌ الْيَوْمَ.": {
+   "text": "بَابَا مَشْغُول النَّهَارْدَه.",
+   "transliteration": "bāba mashghūl innahārda."
+  },
+  "هَذَا الْمَطْعَمُ مُمْتَازٌ.": {
+   "text": "الْمَطْعَم دَه جَامِد.",
+   "transliteration": "il-maṭʿam da gāmid."
+  },
+  "أَيْنَ الْمُسْتَشْفَى؟": {
+   "text": "الْمُسْتَشْفَى فِين؟",
+   "transliteration": "il-mustashfa fēn?"
+  },
+  "الْمَسْجِدُ بِجَانِبِ الْبَيْتِ.": {
+   "text": "الْجَامِع جَنْب الْبِيت.",
+   "transliteration": "ig-gāmiʿ gamb il-bēt."
+  },
+  "مَا اسْمُ هَذَا الشَّارِعِ؟": {
+   "text": "الشَّارِع دَه اسْمُه إِيه؟",
+   "transliteration": "ish-shāriʿ da ismu ēh?"
+  },
+  "الْعَرَبِيَّةُ لُغَةٌ جَمِيلَةٌ.": {
+   "text": "الْعَرَبِي لُغَة حِلْوَة.",
+   "transliteration": "il-ʿarabi lugha ḥilwa."
+  },
+  "الْمَطَارُ بَعِيدٌ.": {
+   "text": "الْمَطَار بِعِيد.",
+   "transliteration": "il-maṭār biʿīd."
+  },
+  "أُرِيدُ خُبْزًا طَازَجًا.": {
+   "text": "عَايِز عِيش طَازَة.",
+   "transliteration": "ʿāyiz ʿēsh ṭāza."
+  },
+  "الْقَهْوَةُ حَارَّةٌ.": {
+   "text": "الْقَهْوَة سُخْنَة.",
+   "transliteration": "il-ʾahwa sukhna."
+  },
+  "شَايٌ بِالْحَلِيبِ مِنْ فَضْلِكَ.": {
+   "text": "شَاي بِلَبَن لَوْ سَمَحْت.",
+   "transliteration": "shāy bi-laban law samaḥt."
+  },
+  "الطَّعَامُ جَاهِزٌ.": {
+   "text": "الْأَكْل جَاهِز.",
+   "transliteration": "il-akl gāhiz."
+  },
+  "عَائِلَتِي كَبِيرَةٌ.": {
+   "text": "عِيلْتِي كْبِيرَة.",
+   "transliteration": "ʿēlti kbīra."
+  },
+  "جَارِي رَجُلٌ لَطِيفٌ.": {
+   "text": "جَارِي رَاجِل طَيِّب.",
+   "transliteration": "gāri rāgil ṭayyib."
+  },
+  "عِنْدَنَا ضَيْفٌ اللَّيْلَةَ.": {
+   "text": "عَنْدِنَا ضِيف اللِّيلَادِي.",
+   "transliteration": "ʿandina ḍēf il-lilādi."
+  },
+  "أَنَا طَالِبٌ فِي هَذِهِ الْمَدْرَسَةِ.": {
+   "text": "أَنَا طَالِب فِي الْمَدْرَسَة دِي.",
+   "transliteration": "ana ṭālib fil-madrasa di."
+  },
+  "الْمُعَلِّمُ يَشْرَحُ الدَّرْسَ.": {
+   "text": "الْمُدَرِّس بِيِشْرَح الدَّرْس.",
+   "transliteration": "il-mudarris biyishraḥ id-dars."
+  },
+  "أَحْتَاجُ طَبِيبًا.": {
+   "text": "مِحْتَاج دُكْتُور.",
+   "transliteration": "miḥtāg duktūr."
+  },
+  "السَّائِقُ يَنْتَظِرُ.": {
+   "text": "السَّوَّاق مِسْتَنِّي.",
+   "transliteration": "is-sawwāʾ mistanni."
+  },
+  "اغْسِلْ وَجْهَكَ.": {
+   "text": "اِغْسِل وِشَّك.",
+   "transliteration": "ighsil wishshak."
+  },
+  "عَيْنِي تُؤْلِمُنِي.": {
+   "text": "عِينِي بِتُوجَعْنِي.",
+   "transliteration": "ʿēni bitwagaʿni."
+  },
+  "شَعْرُهَا طَوِيلٌ.": {
+   "text": "شَعْرَهَا طَوِيل.",
+   "transliteration": "shaʿraha ṭawīl."
+  },
+  "يَدِي بَارِدَةٌ.": {
+   "text": "إِيدِي سَاقْعَة.",
+   "transliteration": "īdi saʾʿa."
+  },
+  "ظَهْرِي يُؤْلِمُنِي.": {
+   "text": "ضَهْرِي بِيُوجَعْنِي.",
+   "transliteration": "ḍahri biywagaʿni."
+  },
+  "قَلْبُهُ طَيِّبٌ.": {
+   "text": "قَلْبُه طَيِّب.",
+   "transliteration": "ʾalbu ṭayyib."
+  },
+  "صَوْتُهَا جَمِيلٌ.": {
+   "text": "صُوتْهَا حِلْو.",
+   "transliteration": "ṣōtha ḥilw."
+  },
+  "أَنَا مَرِيضٌ الْيَوْمَ.": {
+   "text": "أَنَا عَيَّان النَّهَارْدَه.",
+   "transliteration": "ana ʿayyān innahārda."
+  },
+  "خُذِ الدَّوَاءَ بَعْدَ الْأَكْلِ.": {
+   "text": "خُد الدَّوَا بَعْد الْأَكْل.",
+   "transliteration": "khud id-dawa baʿd il-akl."
+  },
+  "غُرْفَتِي فِي الطَّابِقِ الثَّانِي.": {
+   "text": "أُوضْتِي فِي الدُّور التَّانِي.",
+   "transliteration": "ōḍti fid-dōr it-tāni."
+  },
+  "الْمَطْبَخُ نَظِيفٌ.": {
+   "text": "الْمَطْبَخ نَضِيف.",
+   "transliteration": "il-maṭbakh naḍīf."
+  },
+  "السَّرِيرُ مُرِيحٌ.": {
+   "text": "السِّرِير مُرِيح.",
+   "transliteration": "is-sirīr murīḥ."
+  },
+  "اجْلِسْ عَلَى الْكُرْسِيِّ.": {
+   "text": "اُقْعُد عَلَى الْكُرْسِي.",
+   "transliteration": "uʾʿud ʿal-kursi."
+  },
+  "الْكِتَابُ عَلَى الطَّاوِلَةِ.": {
+   "text": "الْكِتَاب عَلَى التَّرَابِيزَة.",
+   "transliteration": "il-kitāb ʿat-tarabēza."
+  },
+  "أَيْنَ الْمِفْتَاحُ؟": {
+   "text": "الْمُفْتَاح فِين؟",
+   "transliteration": "il-muftāḥ fēn?"
+  },
+  "الْحَلِيبُ فِي الثَّلَّاجَةِ.": {
+   "text": "اللَّبَن فِي التَّلَّاجَة.",
+   "transliteration": "il-laban fit-tallāga."
+  },
+  "الْمُكَيِّفُ لَا يَعْمَلُ.": {
+   "text": "التَّكْيِيف بَايِظ.",
+   "transliteration": "it-takyīf bāyiẓ."
+  },
+  "هَاتِفِي جَدِيدٌ.": {
+   "text": "تِلِيفُونِي جْدِيد.",
+   "transliteration": "tilifōni gdīd."
+  },
+  "نَمْشِي فِي الْحَدِيقَةِ مَسَاءً.": {
+   "text": "بِنِتْمَشَّى فِي الْجِنِينَة بِاللِّيل.",
+   "transliteration": "binitmashsha fil-genēna bil-lēl."
+  },
+  "هَذَا الْقَمِيصُ جَمِيلٌ.": {
+   "text": "الْقَمِيص دَه حِلْو.",
+   "transliteration": "il-ʾamīṣ da ḥilw."
+  },
+  "حَقِيبَتِي ثَقِيلَةٌ.": {
+   "text": "شَنْطِتِي تْقِيلَة.",
+   "transliteration": "shanṭiti tʾīla."
+  },
+  "أَشْرَبُ الْحَلِيبَ كُلَّ يَوْمٍ.": {
+   "text": "بَشْرَب لَبَن كُلّ يُوم.",
+   "transliteration": "bashrab laban kull yōm."
+  },
+  "أُرِيدُ عَصِيرَ بُرْتُقَالٍ.": {
+   "text": "عَايِز عَصِير بُرْتُقَان.",
+   "transliteration": "ʿāyiz ʿaṣīr burtuʾān."
+  },
+  "بِدُونِ سُكَّرٍ مِنْ فَضْلِكَ.": {
+   "text": "مِن غِير سُكَّر لَوْ سَمَحْت.",
+   "transliteration": "min ghēr sukkar law samaḥt."
+  },
+  "الطَّعَامُ يَحْتَاجُ مِلْحًا.": {
+   "text": "الْأَكْل عَايِز مِلْح.",
+   "transliteration": "il-akl ʿāyiz malḥ."
+  },
+  "نَأْكُلُ الْأَرُزَّ مَعَ الدَّجَاجِ.": {
+   "text": "بِنَاكُل رُزّ بِالْفِرَاخ.",
+   "transliteration": "binākul ruzz bil-firākh."
+  },
+  "الدَّجَاجُ مَشْوِيٌّ.": {
+   "text": "الْفِرَاخ مَشْوِيَّة.",
+   "transliteration": "il-firākh mashwiyya."
+  },
+  "لَا آكُلُ اللَّحْمَ كَثِيرًا.": {
+   "text": "مَبَاكُلْش لَحْمَة كِتِير.",
+   "transliteration": "mabakulsh laḥma kitīr."
+  },
+  "السَّمَكُ طَازَجٌ الْيَوْمَ.": {
+   "text": "السَّمَك طَازَة النَّهَارْدَه.",
+   "transliteration": "is-samak ṭāza innahārda."
+  },
+  "أَطْبُخُ الْبَيْضَ لِلْفُطُورِ.": {
+   "text": "بَعْمِل بِيض لِلْفِطَار.",
+   "transliteration": "baʿmil bēḍ lil-fiṭār."
+  },
+  "هَلْ عِنْدَكُمْ جُبْنٌ؟": {
+   "text": "عَنْدُكُم جِبْنَة؟",
+   "transliteration": "ʿandukum gibna?"
+  },
+  "التَّمْرُ حُلْوٌ جِدًّا.": {
+   "text": "الْبَلَح مِسَكَّر أَوِي.",
+   "transliteration": "il-balaḥ misakkar ʾawi."
+  },
+  "أُحِبُّ الْفَاكِهَةَ.": {
+   "text": "بَحِبّ الْفَاكْهَة.",
+   "transliteration": "baḥibb il-fakha."
+  },
+  "الْخُضَارُ رَخِيصَةٌ هُنَا.": {
+   "text": "الْخُضَار رِخِيصَة هِنَا.",
+   "transliteration": "il-khuḍār rikhīṣa hina."
+  },
+  "أَشْتَرِي الْمَوْزَ مِنَ السُّوقِ.": {
+   "text": "بَشْتِرِي الْمُوز مِن السُّوق.",
+   "transliteration": "bashtiri il-mōz min is-sūʾ."
+  },
+  "لَا أُحِبُّ الْبَصَلَ.": {
+   "text": "مَبَحِبِّش الْبَصَل.",
+   "transliteration": "mabaḥibbish il-baṣal."
+  },
+  "مَاذَا عِنْدَكُمْ مِنَ الْحَلْوَى؟": {
+   "text": "عَنْدُكُم حَلَوِيَّات إِيه؟",
+   "transliteration": "ʿandukum ḥalawiyyāt ēh?"
+  },
+  "الْفُطُورُ جَاهِزٌ.": {
+   "text": "الْفِطَار جَاهِز.",
+   "transliteration": "il-fiṭār gāhiz."
+  },
+  "نَتَغَدَّى فِي الْمَطْعَمِ.": {
+   "text": "هَنِتْغَدَّى فِي الْمَطْعَم.",
+   "transliteration": "hanitghadda fil-maṭʿam."
+  },
+  "الْعَشَاءُ السَّاعَةَ ثَمَانٍ.": {
+   "text": "الْعَشَا السَّاعَة تَمَانْيَة.",
+   "transliteration": "il-ʿasha is-sāʿa tamanya."
+  },
+  "الصَّحْنُ عَلَى الطَّاوِلَةِ.": {
+   "text": "الطَّبَق عَلَى التَّرَابِيزَة.",
+   "transliteration": "iṭ-ṭabaʾ ʿat-tarabēza."
+  },
+  "الْفَاتُورَةُ مِنْ فَضْلِكَ.": {
+   "text": "الْحِسَاب لَوْ سَمَحْت.",
+   "transliteration": "il-ḥisāb law samaḥt."
+  },
+  "هَذَا الطَّعَامُ لَذِيذٌ.": {
+   "text": "الْأَكْل دَه تُحْفَة.",
+   "transliteration": "il-akl da tuḥfa."
+  },
+  "بَيْتِي فِي هَذَا الشَّارِعِ.": {
+   "text": "بِيتِي فِي الشَّارِع دَه.",
+   "transliteration": "bēti fish-shāriʿ da."
+  },
+  "الطَّرِيقُ طَوِيلٌ.": {
+   "text": "الطَّرِيق طَوِيل.",
+   "transliteration": "iṭ-ṭarīʾ ṭawīl."
+  },
+  "هَلْ هُنَاكَ صَيْدَلِيَّةٌ قَرِيبَةٌ؟": {
+   "text": "فِيه صَيْدَلِيَّة قُرَيِّبَة؟",
+   "transliteration": "fī ṣaydaliyya ʾurayyiba?"
+  },
+  "الْبَنْكُ مُغْلَقٌ الْيَوْمَ.": {
+   "text": "الْبَنْك قَافِل النَّهَارْدَه.",
+   "transliteration": "il-bank ʾāfil innahārda."
+  },
+  "أَعْمَلُ فِي مَكْتَبٍ.": {
+   "text": "بَشْتَغَل فِي مَكْتَب.",
+   "transliteration": "bashtaghal fi maktab."
+  },
+  "الْفُنْدُقُ قَرِيبٌ مِنَ الْبَحْرِ.": {
+   "text": "الْفُنْدُق قُرَيِّب مِن الْبَحْر.",
+   "transliteration": "il-funduʾ ʾurayyib min il-baḥr."
+  },
+  "أَذْهَبُ إِلَى الْمَطَارِ غَدًا.": {
+   "text": "رَايِح الْمَطَار بُكْرَه.",
+   "transliteration": "rāyiḥ il-maṭār bukra."
+  },
+  "أَيْنَ الْمَحَطَّةُ؟": {
+   "text": "الْمَحَطَّة فِين؟",
+   "transliteration": "il-maḥaṭṭa fēn?"
+  },
+  "أَدْرُسُ فِي الْجَامِعَةِ.": {
+   "text": "بَدْرِس فِي الْجَامْعَة.",
+   "transliteration": "badris fil-gamʿa."
+  },
+  "الْمَكْتَبَةُ هَادِئَةٌ.": {
+   "text": "الْمَكْتَبَة هَادْيَة.",
+   "transliteration": "il-maktaba hadya."
+  },
+  "الْبَحْرُ جَمِيلٌ الْيَوْمَ.": {
+   "text": "الْبَحْر حِلْو النَّهَارْدَه.",
+   "transliteration": "il-baḥr ḥilw innahārda."
+  },
+  "نَذْهَبُ إِلَى الصَّحْرَاءِ فِي الشِّتَاءِ.": {
+   "text": "بِنْرُوح الصَّحْرَا فِي الشِّتَا.",
+   "transliteration": "binrūḥ iṣ-ṣaḥra fish-shita."
+  },
+  "الْجَبَلُ عَالٍ جِدًّا.": {
+   "text": "الْجَبَل عَالِي أَوِي.",
+   "transliteration": "ig-gabal ʿāli ʾawi."
+  },
+  "جَدِّي يَعِيشُ فِي قَرْيَةٍ.": {
+   "text": "جِدِّي عَايِش فِي الْبَلَد.",
+   "transliteration": "giddi ʿāyish fil-balad."
+  },
+  "نَمْشِي عَلَى الْجِسْرِ.": {
+   "text": "بِنِمْشِي عَلَى الْكُوبْرِي.",
+   "transliteration": "binimshi ʿal-kubri."
+  },
+  "كَانَتِ الرِّحْلَةُ طَوِيلَةً.": {
+   "text": "الرِّحْلَة كَانِت طَوِيلَة.",
+   "transliteration": "ir-riḥla kānit ṭawīla."
+  },
+  "الطَّائِرَةُ تَصِلُ السَّاعَةَ خَمْسٍ.": {
+   "text": "الطَّيَّارَة بِتُوصَل السَّاعَة خَمْسَة.",
+   "transliteration": "iṭ-ṭayyāra bitūṣal is-sāʿa khamsa."
+  },
+  "أَرْكَبُ الْحَافِلَةَ إِلَى الْعَمَلِ.": {
+   "text": "بَرْكَب الْأُتُوبِيس لِلشُّغْل.",
+   "transliteration": "barkab il-utubīs lish-shughl."
+  },
+  "الْقِطَارُ سَرِيعٌ.": {
+   "text": "الْقَطْر سَرِيع.",
+   "transliteration": "il-ʾaṭr sarīʿ."
+  },
+  "أُرِيدُ تَذْكِرَةً وَاحِدَةً.": {
+   "text": "عَايِز تَذْكَرَة وَاحْدَة.",
+   "transliteration": "ʿāyiz tazkara waḥda."
+  },
+  "هَلْ عِنْدَكَ خَرِيطَةٌ؟": {
+   "text": "مَعَاك خَرِيطَة؟",
+   "transliteration": "maʿāk kharīṭa?"
+  },
+  "الزَّحْمَةُ شَدِيدَةٌ الْيَوْمَ.": {
+   "text": "الزَّحْمَة فَظِيعَة النَّهَارْدَه.",
+   "transliteration": "iz-zaḥma faẓīʿa innahārda."
+  },
+  "السَّيَّارَةُ تَحْتَاجُ بَنْزِينًا.": {
+   "text": "الْعَرَبِيَّة عَايْزَة بَنْزِين.",
+   "transliteration": "il-ʿarabiyya ʿayza banzīn."
+  },
+  "مَا سِعْرُ هَذَا؟": {
+   "text": "دَه بِكَام؟",
+   "transliteration": "da bi-kām?"
+  },
+  "هَذَا رَخِيصٌ جِدًّا.": {
+   "text": "دَه رِخِيص أَوِي.",
+   "transliteration": "da rikhīṣ ʾawi."
+  },
+  "هَلْ أَدْفَعُ بِالْبِطَاقَةِ؟": {
+   "text": "مُمْكِن أَدْفَع بِالْكَارْت؟",
+   "transliteration": "mumkin adfaʿ bil-kārt?"
+  },
+  "مَا لَوْنُكَ الْمُفَضَّلُ؟": {
+   "text": "إِيه لُونَك الْمُفَضَّل؟",
+   "transliteration": "ēh lōnak il-mufaḍḍal?"
+  },
+  "انْتَظِرْ دَقِيقَةً.": {
+   "text": "اِسْتَنَّى دَقِيقَة.",
+   "transliteration": "istanna diʾīʾa."
+  },
+  "أَتَعَلَّمُ الْعَرَبِيَّةَ مُنْذُ سَنَةٍ.": {
+   "text": "بَتْعَلِّم عَرَبِي بَقَالِي سَنَة.",
+   "transliteration": "batʿallim ʿarabi baʾāli sana."
+  },
+  "غَدًا عُطْلَةٌ.": {
+   "text": "بُكْرَه أَجَازَة.",
+   "transliteration": "bukra agāza."
+  },
+  "عِيدٌ سَعِيدٌ!": {
+   "text": "كُلّ سَنَة وِإِنْتُو طَيِّبِين!",
+   "transliteration": "kull sana w-intu ṭayyibīn!"
+  },
+  "الشَّمْسُ قَوِيَّةٌ الْيَوْمَ.": {
+   "text": "الشَّمْس جَامْدَة النَّهَارْدَه.",
+   "transliteration": "ish-shams gamda innahārda."
+  },
+  "الْقَمَرُ جَمِيلٌ اللَّيْلَةَ.": {
+   "text": "الْقَمَر حِلْو اللِّيلَادِي.",
+   "transliteration": "il-ʾamar ḥilw il-lilādi."
+  },
+  "الْيَوْمَ مَطَرٌ.": {
+   "text": "الدُّنْيَا بِتْمَطَّر النَّهَارْدَه.",
+   "transliteration": "id-dunya bitmaṭṭar innahārda."
+  },
+  "فِي الْجَوِّ غُبَارٌ.": {
+   "text": "الْجَوّ فِيه تُرَاب.",
+   "transliteration": "ig-gaww fī turāb."
+  },
+  "الصَّيْفُ حَارٌّ جِدًّا هُنَا.": {
+   "text": "الصِّيف حَرّ أَوِي هِنَا.",
+   "transliteration": "iṣ-ṣēf ḥarr ʾawi hina."
+  },
+  "الشِّتَاءُ جَمِيلٌ فِي الْخَلِيجِ.": {
+   "text": "الشِّتَا حِلْو فِي الْخَلِيج.",
+   "transliteration": "ish-shita ḥilw fil-khalīg."
+  },
+  "فِي الْبَيْتِ نَخْلَةٌ كَبِيرَةٌ.": {
+   "text": "فِيه نَخْلَة كْبِيرَة فِي الْبِيت.",
+   "transliteration": "fī nakhla kbīra fil-bēt."
+  },
+  "الْجَمَلُ فِي الصَّحْرَاءِ.": {
+   "text": "الْجَمَل فِي الصَّحْرَا.",
+   "transliteration": "ig-gamal fiṣ-ṣaḥra."
+  },
+  "الصَّقْرُ طَائِرٌ سَرِيعٌ.": {
+   "text": "الصَّقْر طِير سَرِيع.",
+   "transliteration": "iṣ-ṣaʾr ṭēr sarīʿ."
+  },
+  "الْبَيْتُ أَبْيَضُ.": {
+   "text": "الْبِيت أَبْيَض.",
+   "transliteration": "il-bēt abyaḍ."
+  },
+  "قَهْوَةٌ سَوْدَاءُ مِنْ فَضْلِكَ.": {
+   "text": "قَهْوَة سَادَة لَوْ سَمَحْت.",
+   "transliteration": "ʾahwa sāda law samaḥt."
+  },
+  "السَّيَّارَةُ الْحَمْرَاءُ لِي.": {
+   "text": "الْعَرَبِيَّة الْحَمْرَا بِتَاعْتِي.",
+   "transliteration": "il-ʿarabiyya il-ḥamra bitaʿti."
+  },
+  "السَّمَاءُ زَرْقَاءُ.": {
+   "text": "السَّمَا زَرْقَا.",
+   "transliteration": "is-sama zarʾa."
+  },
+  "الشَّايُ الْأَخْضَرُ لَذِيذٌ.": {
+   "text": "الشَّاي الْأَخْضَر حِلْو.",
+   "transliteration": "ish-shāy il-akhḍar ḥilw."
+  },
+  "أَذْهَبُ إِلَى الْبَيْتِ الْآنَ.": {
+   "text": "أَنَا رَايِح الْبِيت دِلْوَقْتِي.",
+   "transliteration": "ana rāyiḥ il-bēt dilwaʾti."
+  },
+  "أُحِبُّ هَذِهِ الْمَدِينَةَ.": {
+   "text": "بَحِبّ الْمَدِينَة دِي.",
+   "transliteration": "baḥibb il-madīna di."
+  },
+  "أَسْكُنُ فِي لَنْدَن.": {
+   "text": "أَنَا سَاكِن فِي لَنْدَن.",
+   "transliteration": "ana sākin fi landan."
+  },
+  "أَشْرَبُ الْمَاءَ كَثِيرًا.": {
+   "text": "بَشْرَب مَيَّه كِتِير.",
+   "transliteration": "bashrab mayya kitīr."
+  },
+  "آكُلُ الْفُطُورَ فِي الْبَيْتِ.": {
+   "text": "بَفْطَر فِي الْبِيت.",
+   "transliteration": "bafṭar fil-bēt."
+  },
+  "أَنَامُ مُبَكِّرًا.": {
+   "text": "بَنَام بَدْرِي.",
+   "transliteration": "banām badri."
+  },
+  "أَعْمَلُ كُلَّ يَوْمٍ.": {
+   "text": "بَشْتَغَل كُلّ يُوم.",
+   "transliteration": "bashtaghal kull yōm."
+  },
+  "أَشْتَرِي الْخُبْزَ كُلَّ صَبَاحٍ.": {
+   "text": "بَشْتِرِي عِيش كُلّ يُوم الصُّبْح.",
+   "transliteration": "bashtiri ʿēsh kull yōm iṣ-ṣubḥ."
+  },
+  "مَاذَا أَقُولُ؟": {
+   "text": "أَقُول إِيه؟",
+   "transliteration": "aʾūl ēh?"
+  },
+  "أَجْلِسُ هُنَا.": {
+   "text": "هَقْعُد هِنَا.",
+   "transliteration": "haʾʿud hina."
+  },
+  "آتِي غَدًا.": {
+   "text": "جَايّ بُكْرَه.",
+   "transliteration": "gayy bukra."
+  },
+  "أَفْتَحُ الشُّبَّاكَ.": {
+   "text": "هَفْتَح الشِّبَّاك.",
+   "transliteration": "haftaḥ ish-shibbāk."
+  },
+  "أُغْلِقُ الْبَابَ.": {
+   "text": "بَقْفِل الْبَاب.",
+   "transliteration": "baʾfil il-bāb."
+  },
+  "أَكْتُبُ رِسَالَةً.": {
+   "text": "بَكْتِب رِسَالَة.",
+   "transliteration": "baktib risāla."
+  },
+  "أَقْرَأُ كِتَابًا كُلَّ لَيْلَةٍ.": {
+   "text": "بَقْرَا كِتَاب كُلّ لِيلَة.",
+   "transliteration": "baʾra kitāb kull lēla."
+  },
+  "لَا أَسْمَعُ جَيِّدًا.": {
+   "text": "مِش سَامِع كْوَيِّس.",
+   "transliteration": "mish sāmiʿ kwayyis."
+  },
+  "أَنْتَظِرُ صَدِيقِي.": {
+   "text": "مِسْتَنِّي صَاحْبِي.",
+   "transliteration": "mistanni ṣaḥbi."
+  },
+  "أُفَكِّرُ فِي الْأَمْرِ.": {
+   "text": "بَفَكَّر فِيهَا.",
+   "transliteration": "bafakkar fīha."
+  },
+  "لَا أَتَذَكَّرُ اسْمَهُ.": {
+   "text": "مِش فَاكِر اسْمُه.",
+   "transliteration": "mish fākir ismu."
+  },
+  "أَنْسَى كَثِيرًا.": {
+   "text": "بَنْسَى كِتِير.",
+   "transliteration": "bansa kitīr."
+  },
+  "أَتَعَلَّمُ الْعَرَبِيَّةَ.": {
+   "text": "بَتْعَلِّم عَرَبِي.",
+   "transliteration": "batʿallim ʿarabi."
+  },
+  "أَدْرُسُ فِي الْمَسَاءِ.": {
+   "text": "بَذَاكِر بِاللِّيل.",
+   "transliteration": "bazākir bil-lēl."
+  },
+  "أُسَاعِدُ أُمِّي فِي الْمَطْبَخِ.": {
+   "text": "بَسَاعِد مَامَا فِي الْمَطْبَخ.",
+   "transliteration": "basāʿid māma fil-maṭbakh."
+  },
+  "أَسْأَلُ الْمُعَلِّمَ.": {
+   "text": "بَسْأَل الْمُدَرِّس.",
+   "transliteration": "basʾal il-mudarris."
+  },
+  "أَتَّصِلُ بِكَ غَدًا.": {
+   "text": "هَكَلِّمَك بُكْرَه.",
+   "transliteration": "hakallimak bukra."
+  },
+  "آخُذُ هَذَا.": {
+   "text": "هَاخُد دَه.",
+   "transliteration": "hākhud da."
+  },
+  "أُعْطِيكَ الْكِتَابَ.": {
+   "text": "هَدِّيك الْكِتَاب.",
+   "transliteration": "haddīk il-kitāb."
+  },
+  "أَضَعُ الْمِفْتَاحَ هُنَا.": {
+   "text": "بَحُطّ الْمُفْتَاح هِنَا.",
+   "transliteration": "baḥuṭṭ il-muftāḥ hina."
+  },
+  "لَا أَجِدُ هَاتِفِي.": {
+   "text": "مِش لَاقِي تِلِيفُونِي.",
+   "transliteration": "mish lāʾi tilifōni."
+  },
+  "أَبْحَثُ عَنْ عَمَلٍ.": {
+   "text": "بَدَوَّر عَلَى شُغْل.",
+   "transliteration": "badawwar ʿala shughl."
+  },
+  "أَبْدَأُ الْعَمَلَ السَّاعَةَ ثَمَانٍ.": {
+   "text": "بَبْدَأ الشُّغْل السَّاعَة تَمَانْيَة.",
+   "transliteration": "babdaʾ ish-shughl is-sāʿa tamanya."
+  },
+  "أُنْهِي الْعَمَلَ مُتَأَخِّرًا.": {
+   "text": "بَخَلَّص الشُّغْل مِتْأَخَّر.",
+   "transliteration": "bakhallaṣ ish-shughl mitʾakhkhar."
+  },
+  "أَبْقَى فِي الْبَيْتِ الْيَوْمَ.": {
+   "text": "هَفْضَل فِي الْبِيت النَّهَارْدَه.",
+   "transliteration": "hafḍal fil-bēt innahārda."
+  },
+  "هَلْ أَدْخُلُ؟": {
+   "text": "أَدْخُل؟",
+   "transliteration": "adkhul?"
+  },
+  "أَخْرُجُ مَعَ أَصْدِقَائِي.": {
+   "text": "خَارِج مَعَ أَصْحَابِي.",
+   "transliteration": "khārig maʿa aṣḥābi."
+  },
+  "أَلْعَبُ كُرَةَ الْقَدَمِ.": {
+   "text": "بَلْعَب كُورَة.",
+   "transliteration": "balʿab kōra."
+  },
+  "أَطْبُخُ الْعَشَاءَ.": {
+   "text": "بَطْبُخ الْعَشَا.",
+   "transliteration": "baṭbukh il-ʿasha."
+  },
+  "أَغْسِلُ يَدَيَّ.": {
+   "text": "بَغْسِل إِيدَيَّا.",
+   "transliteration": "baghsil idayya."
+  },
+  "أَلْبَسُ الْقَمِيصَ الْأَبْيَضَ.": {
+   "text": "لَابِس الْقَمِيص الْأَبْيَض.",
+   "transliteration": "lābis il-ʾamīṣ il-abyaḍ."
+  },
+  "أَحْمِلُ الْحَقِيبَةَ.": {
+   "text": "شَايِل الشَّنْطَة.",
+   "transliteration": "shāyil ish-shanṭa."
+  },
+  "أَزُورُ جَدَّتِي يَوْمَ الْجُمُعَةِ.": {
+   "text": "بَزُور تِيتَة يُوم الْجُمْعَة.",
+   "transliteration": "bazūr tēta yōm ig-gumʿa."
+  },
+  "أَشْعُرُ بِالْبَرْدِ.": {
+   "text": "حَاسِس بِالْبَرْد.",
+   "transliteration": "ḥāsis bil-bard."
+  },
+  "أَضْحَكُ كَثِيرًا مَعَهُ.": {
+   "text": "بَضْحَك مَعَاه كِتِير.",
+   "transliteration": "baḍḥak maʿāh kitīr."
+  },
+  "أَسْبَحُ فِي الْبَحْرِ.": {
+   "text": "بَعُوم فِي الْبَحْر.",
+   "transliteration": "baʿūm fil-baḥr."
+  },
+  "أَقُودُ السَّيَّارَةَ إِلَى الْعَمَلِ.": {
+   "text": "بَسُوق الْعَرَبِيَّة لِلشُّغْل.",
+   "transliteration": "basūʾ il-ʿarabiyya lish-shughl."
+  },
+  "أُصَلِّي فِي الْمَسْجِدِ.": {
+   "text": "بَصَلِّي فِي الْجَامِع.",
+   "transliteration": "baṣalli fig-gāmiʿ."
+  },
+  "أَصُومُ فِي رَمَضَانَ.": {
+   "text": "بَصُوم فِي رَمَضَان.",
+   "transliteration": "baṣūm fi ramaḍān."
+  },
+  "أَرْتَاحُ بَعْدَ الْعَمَلِ.": {
+   "text": "بَرْتَاح بَعْد الشُّغْل.",
+   "transliteration": "bartāḥ baʿd ish-shughl."
+  },
+  "أَسْتَيْقِظُ السَّاعَةَ سِتٍّ.": {
+   "text": "بَصْحَى السَّاعَة سِتَّة.",
+   "transliteration": "baṣḥa is-sāʿa sitta."
+  },
+  "أُفَضِّلُ الشَّايَ.": {
+   "text": "بَفَضَّل الشَّاي.",
+   "transliteration": "bafaḍḍal ish-shāy."
+  },
+  "أَظُنُّ أَنَّهُ فِي الْبَيْتِ.": {
+   "text": "أَعْتِقِد إِنُّه فِي الْبِيت.",
+   "transliteration": "aʿtiʾid innu fil-bēt."
+  },
+  "أَتَمَنَّى لَكَ يَوْمًا جَمِيلًا.": {
+   "text": "أَتْمَنَّى لَك يُوم حِلْو.",
+   "transliteration": "atmanna lak yōm ḥilw."
+  },
+  "أَخَافُ مِنَ الْكِلَابِ.": {
+   "text": "بَخَاف مِن الْكِلَاب.",
+   "transliteration": "bakhāf min il-kilāb."
+  },
+  "أُحَاوِلُ أَنْ أَتَكَلَّمَ.": {
+   "text": "بَحَاوِل أَتْكَلِّم.",
+   "transliteration": "baḥāwil atkallim."
+  },
+  "أُوَافِقُ مَعَكَ.": {
+   "text": "أَنَا مُوَافِق مَعَاك.",
+   "transliteration": "ana muwāfiʾ maʿāk."
+  },
+  "أَشْرَحُ لَكَ الدَّرْسَ.": {
+   "text": "هَشْرَح لَك الدَّرْس.",
+   "transliteration": "hashraḥ lak id-dars."
+  },
+  "أُكَرِّرُ الْكَلِمَةَ.": {
+   "text": "بَعِيد الْكِلْمَة.",
+   "transliteration": "baʿīd il-kilma."
+  },
+  "أَطْلُبُ الطَّعَامَ.": {
+   "text": "بَطْلُب أَكْل.",
+   "transliteration": "baṭlub akl."
+  },
+  "أَحْجِزُ طَاوِلَةً لِشَخْصَيْنِ.": {
+   "text": "بَحْجِز تَرَابِيزَة لِاتْنِين.",
+   "transliteration": "baḥgiz tarabēza l-itnēn."
+  },
+  "أُصْلِحُ السَّيَّارَةَ.": {
+   "text": "بَصَلَّح الْعَرَبِيَّة.",
+   "transliteration": "baṣallaḥ il-ʿarabiyya."
+  },
+  "أَعِيشُ مَعَ عَائِلَتِي.": {
+   "text": "عَايِش مَعَ عِيلْتِي.",
+   "transliteration": "ʿāyish maʿa ʿēlti."
+  },
+  "مَاذَا أَفْعَلُ؟": {
+   "text": "أَعْمِل إِيه؟",
+   "transliteration": "aʿmil ēh?"
+  },
+  "أَتَحَدَّثُ مَعَ جَارِي.": {
+   "text": "بَدَرْدِش مَعَ جَارِي.",
+   "transliteration": "badardish maʿa gāri."
+  },
+  "أَشْتَاقُ إِلَى عَائِلَتِي.": {
+   "text": "عِيلْتِي وَحْشَانِي.",
+   "transliteration": "ʿēlti waḥshāni."
+  },
+  "أَشْكُرُكَ كَثِيرًا.": {
+   "text": "مُتْشَكِّر أَوِي.",
+   "transliteration": "mutshakkir ʾawi."
+  },
+  "أَدْعُوكَ إِلَى الْعَشَاءِ.": {
+   "text": "عَازْمَك عَلَى الْعَشَا.",
+   "transliteration": "ʿazmak ʿal-ʿasha."
+  },
+  "أُسَافِرُ إِلَى دُبَي.": {
+   "text": "مُسَافِر دُبَي.",
+   "transliteration": "musāfir dubay."
+  },
+  "أَصِلُ بَعْدَ سَاعَةٍ.": {
+   "text": "هَوْصَل بَعْد سَاعَة.",
+   "transliteration": "hawṣal baʿd sāʿa."
+  },
+  "أَمْشِي إِلَى الْعَمَلِ.": {
+   "text": "بَرُوح الشُّغْل مَشْي.",
+   "transliteration": "barūḥ ish-shughl mashy."
+  },
+  "أَرْجِعُ إِلَى الْبَيْتِ مَسَاءً.": {
+   "text": "بَرْجَع الْبِيت بِاللِّيل.",
+   "transliteration": "bargaʿ il-bēt bil-lēl."
+  },
+  "أَدْفَعُ الْحِسَابَ.": {
+   "text": "أَنَا هَدْفَع الْحِسَاب.",
+   "transliteration": "ana hadfaʿ il-ḥisāb."
+  },
+  "أَخْتَارُ هَذَا اللَّوْنَ.": {
+   "text": "هَخْتَار اللُّون دَه.",
+   "transliteration": "hakhtār il-lōn da."
+  },
+  "أَخِي طَوِيلٌ.": {
+   "text": "أَخُويَا طَوِيل.",
+   "transliteration": "akhūya ṭawīl."
+  },
+  "الدَّرْسُ قَصِيرٌ الْيَوْمَ.": {
+   "text": "الدَّرْس قُصَيَّر النَّهَارْدَه.",
+   "transliteration": "id-dars ʾuṣayyar innahārda."
+  },
+  "الْإِنْتَرْنِتُ سَرِيعٌ هُنَا.": {
+   "text": "النِّت سَرِيع هِنَا.",
+   "transliteration": "in-nett sarīʿ hina."
+  },
+  "هَذَا السُّؤَالُ سَهْلٌ.": {
+   "text": "السُّؤَال دَه سَهْل.",
+   "transliteration": "is-suʾāl da sahl."
+  },
+  "الْعَرَبِيَّةُ لَيْسَتْ صَعْبَةً.": {
+   "text": "الْعَرَبِي مِش صَعْب.",
+   "transliteration": "il-ʿarabi mish ṣaʿb."
+  },
+  "الْبَيْتُ نَظِيفٌ.": {
+   "text": "الْبِيت نَضِيف.",
+   "transliteration": "il-bēt naḍīf."
+  },
+  "الْمَحَلُّ مَفْتُوحٌ.": {
+   "text": "الْمَحَلّ فَاتِح.",
+   "transliteration": "il-maḥall fātiḥ."
+  },
+  "الْمَطْعَمُ مُغْلَقٌ يَوْمَ الْأَحَدِ.": {
+   "text": "الْمَطْعَم بِيِقْفِل يُوم الْحَدّ.",
+   "transliteration": "il-maṭʿam biyiʾfil yōm il-ḥadd."
+  },
+  "هُوَ رَجُلٌ غَنِيٌّ.": {
+   "text": "هُوَّ رَاجِل غَنِي.",
+   "transliteration": "huwwa rāgil ghani."
+  },
+  "الْقَهْوَةُ قَوِيَّةٌ.": {
+   "text": "الْقَهْوَة تْقِيلَة.",
+   "transliteration": "il-ʾahwa tʾīla."
+  },
+  "الصُّنْدُوقُ ثَقِيلٌ.": {
+   "text": "الصُّنْدُوق تْقِيل.",
+   "transliteration": "iṣ-ṣundūʾ tʾīl."
+  },
+  "الْحَيُّ هَادِئٌ.": {
+   "text": "الْمَنْطِقَة هَادْيَة.",
+   "transliteration": "il-manṭiʾa hadya."
+  },
+  "هَذَا مُهِمٌّ جِدًّا.": {
+   "text": "دَه مُهِمّ أَوِي.",
+   "transliteration": "da muhimm ʾawi."
+  },
+  "هَذَا صَحِيحٌ.": {
+   "text": "دَه صَحّ.",
+   "transliteration": "da ṣaḥḥ."
+  },
+  "هَذَا خَطَأٌ.": {
+   "text": "دَه غَلَط.",
+   "transliteration": "da ghalaṭ."
+  },
+  "هَذَا الْمَطْعَمُ مَشْهُورٌ.": {
+   "text": "الْمَطْعَم دَه مَشْهُور.",
+   "transliteration": "il-maṭʿam da mashhūr."
+  },
+  "جَارِي لَطِيفٌ جِدًّا.": {
+   "text": "جَارِي ذُوق أَوِي.",
+   "transliteration": "gāri zōʾ ʾawi."
+  },
+  "هِيَ طَالِبَةٌ ذَكِيَّةٌ.": {
+   "text": "هِيَّ طَالْبَة شَاطْرَة.",
+   "transliteration": "hiyya ṭalba shaṭra."
+  },
+  "هَذَا شَيْءٌ غَرِيبٌ.": {
+   "text": "دِي حَاجَة غَرِيبَة.",
+   "transliteration": "di ḥāga gharība."
+  },
+  "الْمَنْظَرُ رَائِعٌ.": {
+   "text": "الْمَنْظَر تُحْفَة.",
+   "transliteration": "il-manẓar tuḥfa."
+  },
+  "عَمَلُكَ مُمْتَازٌ.": {
+   "text": "شُغْلَك مُمْتَاز.",
+   "transliteration": "shughlak mumtāz."
+  },
+  "لِمَاذَا أَنْتَ حَزِينٌ؟": {
+   "text": "إِنْتَ زَعْلَان لِيه؟",
+   "transliteration": "inta zaʿlān lēh?"
+  },
+  "أَنَا جَاهِزٌ.": {
+   "text": "أَنَا جَاهِز.",
+   "transliteration": "ana gāhiz."
+  },
+  "السُّؤَالُ بَسِيطٌ.": {
+   "text": "السُّؤَال بَسِيط.",
+   "transliteration": "is-suʾāl basīṭ."
+  },
+  "أَتَعَلَّمُ الْخَطَّ الْعَرَبِيَّ.": {
+   "text": "بَتْعَلِّم الْخَطّ الْعَرَبِي.",
+   "transliteration": "batʿallim il-khaṭṭ il-ʿarabi."
+  },
+  "السِّعْرُ أَلْفُ رِيَالٍ.": {
+   "text": "السِّعْر أَلْف رِيَال.",
+   "transliteration": "is-siʿr alf riyāl."
+  },
+  "مَا رَقْمُ هَاتِفِكَ؟": {
+   "text": "رَقَم تِلِيفُونَك كَام؟",
+   "transliteration": "raʾam tilifōnak kām?"
+  },
+  "أَعْمَلُ فِي شَرِكَةٍ كَبِيرَةٍ.": {
+   "text": "بَشْتَغَل فِي شِرْكَة كْبِيرَة.",
+   "transliteration": "bashtaghal fi shirka kbīra."
+  },
+  "عِنْدِي اجْتِمَاعٌ السَّاعَةَ عَشْرٍ.": {
+   "text": "عَنْدِي اجْتِمَاع السَّاعَة عَشَرَة.",
+   "transliteration": "ʿandi igtimāʿ is-sāʿa ʿashara."
+  },
+  "الْمَشْرُوعُ جَدِيدٌ.": {
+   "text": "الْمَشْرُوع جْدِيد.",
+   "transliteration": "il-mashrūʿ gdīd."
+  },
+  "زَمِيلِي مِنْ مِصْرَ.": {
+   "text": "زَمِيلِي مِن مَصْر.",
+   "transliteration": "zamīli min maṣr."
+  },
+  "وَصَلَتْنِي رِسَالَةٌ.": {
+   "text": "جَاتْلِي رِسَالَة.",
+   "transliteration": "gātli risāla."
+  },
+  "عِنْدِي مَوْعِدٌ مَعَ الطَّبِيبِ.": {
+   "text": "عَنْدِي مِيعَاد مَعَ الدُّكْتُور.",
+   "transliteration": "ʿandi miʿād maʿa d-duktūr."
+  },
+  "مَا الْمُشْكِلَةُ؟": {
+   "text": "إِيه الْمُشْكِلَة؟",
+   "transliteration": "ēh il-mushkila?"
+  },
+  "هَذِهِ فِكْرَةٌ جَيِّدَةٌ.": {
+   "text": "دِي فِكْرَة حِلْوَة.",
+   "transliteration": "di fikra ḥilwa."
+  },
+  "مَا خُطَّتُكَ الْيَوْمَ؟": {
+   "text": "إِيه خُطِّتَك النَّهَارْدَه؟",
+   "transliteration": "ēh khuṭṭitak innahārda?"
+  },
+  "الدَّرْسُ الْأَوَّلُ سَهْلٌ.": {
+   "text": "الدَّرْس الْأَوِّلَانِي سَهْل.",
+   "transliteration": "id-dars il-awwalāni sahl."
+  },
+  "عِنْدِي امْتِحَانٌ غَدًا.": {
+   "text": "عَنْدِي امْتِحَان بُكْرَه.",
+   "transliteration": "ʿandi imtiḥān bukra."
+  },
+  "عِنْدِي سُؤَالٌ.": {
+   "text": "عَنْدِي سُؤَال.",
+   "transliteration": "ʿandi suʾāl."
+  },
+  "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟": {
+   "text": "الْكِلْمَة دِي مَعْنَاهَا إِيه؟",
+   "transliteration": "il-kilma di maʿnāha ēh?"
+  },
+  "هَذِهِ قِصَّةٌ جَمِيلَةٌ.": {
+   "text": "دِي حِكَايَة حِلْوَة.",
+   "transliteration": "di ḥikāya ḥilwa."
+  },
+  "اكْتُبْ فِي الدَّفْتَرِ.": {
+   "text": "اُكْتُب فِي الْكُشْكُول.",
+   "transliteration": "uktub fil-kushkūl."
+  },
+  "أُحِبُّ اللَّهْجَةَ الْخَلِيجِيَّةَ.": {
+   "text": "بَحِبّ اللَّهْجَة الْخَلِيجِي.",
+   "transliteration": "baḥibb il-lahga il-khalīgi."
+  },
+  "هَلْ عِنْدَكَ شَاحِنٌ؟": {
+   "text": "مَعَاك شَاحِن؟",
+   "transliteration": "maʿāk shāḥin?"
+  },
+  "هَذَا التَّطْبِيقُ مُفِيدٌ.": {
+   "text": "الْأَبْلِكِيشَن دَه مُفِيد.",
+   "transliteration": "il-ablikēshan da mufīd."
+  },
+  "هَذِهِ صُورَةُ عَائِلَتِي.": {
+   "text": "دِي صُورَة عِيلْتِي.",
+   "transliteration": "di ṣūrit ʿēlti."
+  },
+  "الْعِيَادَةُ مَفْتُوحَةٌ صَبَاحًا.": {
+   "text": "الْعِيَادَة فَاتْحَة الصُّبْح.",
+   "transliteration": "il-ʿiyāda fatḥa iṣ-ṣubḥ."
+  },
+  "عِنْدِي صُدَاعٌ.": {
+   "text": "عَنْدِي صُدَاع.",
+   "transliteration": "ʿandi ṣudāʿ."
+  },
+  "وَقَعَ حَادِثٌ فِي الطَّرِيقِ.": {
+   "text": "حَصَلِت حَادْثَة فِي الطَّرِيق.",
+   "transliteration": "ḥaṣalit ḥadsa fiṭ-ṭarīʾ."
+  },
+  "مَا عُنْوَانُكَ؟": {
+   "text": "عُنْوَانَك إِيه؟",
+   "transliteration": "ʿunwānak ēh?"
+  },
+  "الْحَيَاةُ جَمِيلَةٌ.": {
+   "text": "الدُّنْيَا حِلْوَة.",
+   "transliteration": "id-dunya ḥilwa."
+  },
+  "مَا الْأَخْبَارُ الْيَوْمَ؟": {
+   "text": "إِيه الْأَخْبَار النَّهَارْدَه؟",
+   "transliteration": "ēh il-akhbār innahārda?"
+  },
+  "هَذِهِ فُرْصَةٌ جَيِّدَةٌ.": {
+   "text": "دِي فُرْصَة كْوَيِّسَة.",
+   "transliteration": "di furṣa kwayyisa."
+  },
+  "هَذِهِ هَدِيَّةٌ لَكَ.": {
+   "text": "دِي هَدِيَّة لِيك.",
+   "transliteration": "di hadiyya līk."
+  },
+  "الْحَفْلَةُ اللَّيْلَةَ.": {
+   "text": "الْحَفْلَة اللِّيلَادِي.",
+   "transliteration": "il-ḥafla il-lilādi."
+  },
+  "أُحِبُّ هَذِهِ الْأُغْنِيَةَ.": {
+   "text": "بَحِبّ الْأُغْنِيَّة دِي.",
+   "transliteration": "baḥibb il-ughniyya di."
+  },
+  "أُحِبُّ الرِّيَاضَةَ.": {
+   "text": "بَحِبّ الرِّيَاضَة.",
+   "transliteration": "baḥibb ir-riyāḍa."
+  },
+  "حَظًّا سَعِيدًا!": {
+   "text": "رَبِّنَا يُوَفَّقَك!",
+   "transliteration": "rabbina ywaffaʾak!"
+  },
+  "الضُّيُوفُ فِي الْمَجْلِسِ.": {
+   "text": "الضُّيُوف فِي الصَّالُون.",
+   "transliteration": "iḍ-ḍuyūf fiṣ-ṣalōn."
+  },
+  "هَذَا الْعِطْرُ جَمِيلٌ.": {
+   "text": "الْبَرْفَان دَه حِلْو.",
+   "transliteration": "il-barfān da ḥilw."
+  },
+  "رَائِحَةُ الْبُخُورِ جَمِيلَةٌ.": {
+   "text": "رِيحِة الْبُخُور حِلْوَة.",
+   "transliteration": "rīḥit il-bukhūr ḥilwa."
+  },
+  "نَنَامُ فِي خَيْمَةٍ.": {
+   "text": "بِنْنَام فِي خِيمَة.",
+   "transliteration": "binnām fi khēma."
+  },
+  "هَذَا الْخَاتَمُ مِنْ ذَهَبٍ.": {
+   "text": "الْخَاتِم دَه دَهَب.",
+   "transliteration": "il-khātim da dahab."
+  },
+  "وَقْتُ الصَّلَاةِ الْآنَ.": {
+   "text": "دَه وَقْت الصَّلَاة دِلْوَقْتِي.",
+   "transliteration": "da waʾt iṣ-ṣalā dilwaʾti."
+  },
+  "الزَّيْتُ فِي الْمَطْبَخِ.": {
+   "text": "الزِّيت فِي الْمَطْبَخ.",
+   "transliteration": "iz-zēt fil-maṭbakh."
+  },
+  "أَضَعُ الْعَسَلَ فِي الشَّايِ.": {
+   "text": "بَحُطّ عَسَل فِي الشَّاي.",
+   "transliteration": "baḥuṭṭ ʿasal fish-shāy."
+  },
+  "سَلَطَةٌ مِنْ فَضْلِكَ.": {
+   "text": "سَلَطَة لَوْ سَمَحْت.",
+   "transliteration": "salaṭa law samaḥt."
+  },
+  "عَصِيرُ لَيْمُونٍ بِالنَّعْنَاعِ.": {
+   "text": "عَصِير لَمُون بِالنِّعْنَاع.",
+   "transliteration": "ʿaṣīr lamūn bin-niʿnāʿ."
+  },
+  "الْمِرْآةُ فِي الْحَمَّامِ.": {
+   "text": "الْمْرَايَة فِي الْحَمَّام.",
+   "transliteration": "il-mrāya fil-ḥammām."
+  },
+  "أَيْنَ الصَّابُونُ؟": {
+   "text": "الصَّابُون فِين؟",
+   "transliteration": "iṣ-ṣābūn fēn?"
+  },
+  "أَقْرَأُ الْجَرِيدَةَ صَبَاحًا.": {
+   "text": "بَقْرَا الْجُرْنَال الصُّبْح.",
+   "transliteration": "baʾra ig-gurnāl iṣ-ṣubḥ."
+  },
+  "أَذْهَبُ إِلَى النَّادِي مَسَاءً.": {
+   "text": "بَرُوح الْجِيم بِاللِّيل.",
+   "transliteration": "barūḥ ig-gym bil-lēl."
+  },
+  "الْمَتْحَفُ مَفْتُوحٌ الْيَوْمَ.": {
+   "text": "الْمَتْحَف فَاتِح النَّهَارْدَه.",
+   "transliteration": "il-matḥaf fātiḥ innahārda."
+  },
+  "الْبُرْجُ عَالٍ جِدًّا.": {
+   "text": "الْبُرْج عَالِي أَوِي.",
+   "transliteration": "il-burg ʿāli ʾawi."
+  },
+  "نَذْهَبُ إِلَى الْجَزِيرَةِ بِالْقَارِبِ.": {
+   "text": "بِنْرُوح الْجَزِيرَة بِالْمَرْكِب.",
+   "transliteration": "binrūḥ ig-gazīra bil-markib."
+  },
+  "الْحَرَارَةُ أَرْبَعُونَ دَرَجَةً.": {
+   "text": "الْحَرَارَة أَرْبِعِين دَرَجَة.",
+   "transliteration": "il-ḥarāra arbiʿīn daraga."
+  },
+  "خُذْ مِظَلَّةً، الْجَوُّ مُمْطِرٌ.": {
+   "text": "خُد شَمْسِيَّة، الدُّنْيَا بِتْمَطَّر.",
+   "transliteration": "khud shamsiyya, id-dunya bitmaṭṭar."
+  },
+  "زُجَاجَةُ مَاءٍ مِنْ فَضْلِكَ.": {
+   "text": "إِزَازِة مَيَّه لَوْ سَمَحْت.",
+   "transliteration": "izāzit mayya law samaḥt."
+  },
+  "انْقَطَعَتِ الْكَهْرَبَاءُ.": {
+   "text": "النُّور قَطَع.",
+   "transliteration": "in-nūr ʾaṭaʿ."
+  },
+  "كَمْ عُمْرُكَ؟": {
+   "text": "عَنْدَك كَام سَنَة؟",
+   "transliteration": "ʿandak kām sana?"
+  },
+  "الْفِيلْمُ مُمِلٌّ.": {
+   "text": "الْفِيلْم مُمِلّ.",
+   "transliteration": "il-film mumill."
+  },
+  "كَانَ الْيَوْمُ مُمْتِعًا.": {
+   "text": "الْيُوم كَان حِلْو أَوِي.",
+   "transliteration": "il-yōm kān ḥilw ʾawi."
+  },
+  "أَهْلُ الْخَلِيجِ كُرَمَاءُ.": {
+   "text": "أَهْل الْخَلِيج كُرَمَا.",
+   "transliteration": "ahl il-khalīg kurama."
+  }
+ },
+ "lines": {
+  "مَرْحَبًا، أَنَا نُورَة.": {
+   "text": "أَهْلًا، أَنَا نُورَة.",
+   "transliteration": "ahlan, ana nūra."
+  },
+  "أَهْلًا نُورَة، أَنَا فَهْد.": {
+   "text": "أَهْلًا يَا نُورَة، أَنَا فَهْد.",
+   "transliteration": "ahlan ya nūra, ana fahd."
+  },
+  "كَيْفَ حَالُكَ يَا فَهْد؟": {
+   "text": "إِزَّيَّك يَا فَهْد؟",
+   "transliteration": "izzayyak ya fahd?"
+  },
+  "بِخَيْرٍ، الْحَمْدُ لِلّٰهِ. وَأَنْتِ؟": {
+   "text": "كْوَيِّس، الْحَمْدُ لِلّٰه. وِإِنْتِي؟",
+   "transliteration": "kwayyis, il-ḥamdu lillāh. w-inti?"
+  },
+  "أَنَا بِخَيْرٍ، شُكْرًا.": {
+   "text": "أَنَا كْوَيِّسَة، مِرْسِي.",
+   "transliteration": "ana kwayyisa, mersi."
+  },
+  "أَهْلًا، مَاذَا تُرِيدِينَ؟": {
+   "text": "أَهْلًا، تُحْبِّي تِشْرَبِي إِيه؟",
+   "transliteration": "ahlan, tiḥibbi tishrabi ēh?"
+  },
+  "أُرِيدُ قَهْوَةً مِنْ فَضْلِكَ.": {
+   "text": "عَايْزَة قَهْوَة لَوْ سَمَحْت.",
+   "transliteration": "ʿayza ʾahwa law samaḥt."
+  },
+  "قَهْوَةٌ عَرَبِيَّةٌ؟": {
+   "text": "قَهْوَة عَرَبِي؟",
+   "transliteration": "ʾahwa ʿarabi?"
+  },
+  "نَعَمْ، وَمَاءً أَيْضًا.": {
+   "text": "أَيْوَه، وَمَيَّه كَمَان.",
+   "transliteration": "aywa, w-mayya kamān."
+  },
+  "حَسَنًا، دَقِيقَةً وَاحِدَةً.": {
+   "text": "مَاشِي، دَقِيقَة وَاحْدَة.",
+   "transliteration": "māshi, diʾīʾa waḥda."
+  },
+  "مِنْ فَضْلِكِ، أَيْنَ السُّوقُ؟": {
+   "text": "لَوْ سَمَحْتِي، السُّوق فِين؟",
+   "transliteration": "law samaḥti, is-sūʾ fēn?"
+  },
+  "السُّوقُ قَرِيبٌ، هُنَاكَ عَلَى الْيَمِينِ.": {
+   "text": "السُّوق قُرَيِّب، هِنَاك عَلَى الْيِمِين.",
+   "transliteration": "is-sūʾ ʾurayyib, hināk ʿala l-yimīn."
+  },
+  "شُكْرًا كَثِيرًا.": {
+   "text": "شُكْرًا أَوِي.",
+   "transliteration": "shukran ʾawi."
+  },
+  "عَفْوًا.": {
+   "text": "الْعَفْو.",
+   "transliteration": "il-ʿafw."
+  },
+  "كَمْ سِعْرُ هَذَا؟": {
+   "text": "دَه بِكَام؟",
+   "transliteration": "da bi-kām?"
+  },
+  "خَمْسَةُ رِيَالَاتٍ.": {
+   "text": "خَمْسَة رِيَال.",
+   "transliteration": "khamsa riyāl."
+  },
+  "وَهَذَا؟": {
+   "text": "وِدَه؟",
+   "transliteration": "w-da?"
+  },
+  "عَشَرَةُ رِيَالَاتٍ.": {
+   "text": "عَشَرَة رِيَال.",
+   "transliteration": "ʿashara riyāl."
+  },
+  "حَسَنًا، أُرِيدُ الِاثْنَيْنِ.": {
+   "text": "مَاشِي، عَايِز الِاتْنِين.",
+   "transliteration": "māshi, ʿāyiz il-itnēn."
+  },
+  "صَبَاحُ الْخَيْرِ يَا أَحْمَد، أَنْتَ مُتَأَخِّرٌ الْيَوْمَ.": {
+   "text": "صَبَاح الْخِير يَا أَحْمَد، إِنْتَ مِتْأَخَّر النَّهَارْدَه.",
+   "transliteration": "ṣabāḥ il-khēr ya aḥmad, inta mitʾakhkhar innahārda."
+  },
+  "نَعَمْ، كَانَ الطَّرِيقُ مُزْدَحِمًا جِدًّا.": {
+   "text": "أَيْوَه، الطَّرِيق كَان زَحْمَة أَوِي.",
+   "transliteration": "aywa, iṭ-ṭarīʾ kān zaḥma ʾawi."
+  },
+  "هَلْ تُرِيدُ قَهْوَةً؟": {
+   "text": "تِشْرَب قَهْوَة؟",
+   "transliteration": "tishrab ʾahwa?"
+  },
+  "نَعَمْ، أَحْتَاجُ قَهْوَةً الْآنَ!": {
+   "text": "أَيْوَه، مِحْتَاج قَهْوَة دِلْوَقْتِي!",
+   "transliteration": "aywa, miḥtāg ʾahwa dilwaʾti!"
+  },
+  "عِنْدَنَا اجْتِمَاعٌ بَعْدَ سَاعَةٍ.": {
+   "text": "عَنْدِنَا اجْتِمَاع بَعْد سَاعَة.",
+   "transliteration": "ʿandina igtimāʿ baʿd sāʿa."
+  },
+  "مَاذَا فَعَلْتِ فِي الْعُطْلَةِ؟": {
+   "text": "عَمَلْتِي إِيه فِي الْأَجَازَة؟",
+   "transliteration": "ʿamalti ēh fil-agāza?"
+  },
+  "ذَهَبْتُ إِلَى الْبَحْرِ مَعَ أُخْتِي.": {
+   "text": "رُحْت الْبَحْر مَعَ أُخْتِي.",
+   "transliteration": "ruḥt il-baḥr maʿa ukhti."
+  },
+  "جَمِيلٌ! هَلْ كَانَ الْجَوُّ حَارًّا؟": {
+   "text": "حِلْو! الْجَوّ كَان حَرّ؟",
+   "transliteration": "ḥilw! ig-gaww kān ḥarr?"
+  },
+  "لَا، كَانَ جَمِيلًا. وَأَنْتَ؟": {
+   "text": "لَأْ، كَان حِلْو. وِإِنْتَ؟",
+   "transliteration": "laʾ, kān ḥilw. w-inta?"
+  },
+  "بَقِيتُ فِي الْبَيْتِ وَنِمْتُ كَثِيرًا.": {
+   "text": "قَعَدْت فِي الْبِيت وِنِمْت كِتِير.",
+   "transliteration": "ʾaʿadt fil-bēt w-nimt kitīr."
+  },
+  "مَا الْمُشْكِلَةُ؟": {
+   "text": "مَالِك؟",
+   "transliteration": "mālik?"
+  },
+  "رَأْسِي يُؤْلِمُنِي مُنْذُ يَوْمَيْنِ.": {
+   "text": "رَاسِي بِتْوَجَعْنِي بَقَالْهَا يُومِين.",
+   "transliteration": "rāsi bitwagaʿni baʾalha yomēn."
+  },
+  "هَلْ تَنَامِينَ جَيِّدًا؟": {
+   "text": "بِتْنَامِي كْوَيِّس؟",
+   "transliteration": "bitnāmi kwayyis?"
+  },
+  "لَا، أَنَامُ قَلِيلًا.": {
+   "text": "لَأْ، بَنَام شْوَيَّة.",
+   "transliteration": "laʾ, banām shwayya."
+  },
+  "اِشْرَبِي مَاءً كَثِيرًا وَنَامِي جَيِّدًا.": {
+   "text": "اِشْرَبِي مَيَّه كِتِير وِنَامِي كْوَيِّس.",
+   "transliteration": "ishrabi mayya kitīr w-nāmi kwayyis."
+  },
+  "سَمِعْتُ أَنَّكَ سَتُسَافِرُ الشَّهْرَ الْقَادِمَ.": {
+   "text": "سِمِعْت إِنَّك هَتْسَافِر الشَّهْر الْجَاي.",
+   "transliteration": "simiʿt innak hatsāfir ish-shahr ig-gāy."
+  },
+  "نَعَمْ، سَأَذْهَبُ إِلَى دُبَيّ لِلْعَمَلِ ثُمَّ إِلَى الرِّيَاضِ لِزِيَارَةِ عَائِلَتِي.": {
+   "text": "أَيْوَه، هَرُوح دُبَي لِلشُّغْل وِبَعْدِين الرِّيَاض أَزُور عِيلْتِي.",
+   "transliteration": "aywa, harūḥ dubay lish-shughl wi baʿdēn ir-riyāḍ azūr ʿēlti."
+  },
+  "كَمْ يَوْمًا سَتَبْقَى هُنَاكَ؟": {
+   "text": "هَتْقْعُد هِنَاك كَام يُوم؟",
+   "transliteration": "hatuʾʿud hināk kām yōm?"
+  },
+  "أُسْبُوعًا فِي دُبَيّ وَأُسْبُوعَيْنِ فِي الرِّيَاضِ.": {
+   "text": "أُسْبُوع فِي دُبَي وِأُسْبُوعِين فِي الرِّيَاض.",
+   "transliteration": "usbūʿ fi dubay w-usbuʿēn fir-riyāḍ."
+  },
+  "رِحْلَةٌ سَعِيدَةٌ! لَا تَنْسَ أَنْ تُرْسِلَ لِي صُوَرًا.": {
+   "text": "رِحْلَة سَعِيدَة! مَتِنْسَاش تِبْعَتْلِي صُوَر.",
+   "transliteration": "riḥla saʿīda! matinsāsh tibʿatli ṣuwar."
+  },
+  "أَبْحَثُ عَنْ شَقَّةٍ صَغِيرَةٍ قَرِيبَةٍ مِنَ الْمَدِينَةِ.": {
+   "text": "بَدَوَّر عَلَى شَقَّة صُغَيَّرَة قُرَيِّبَة مِن الْمَدِينَة.",
+   "transliteration": "badawwar ʿala shaʾʾa ṣughayyara ʾurayyiba min il-madīna."
+  },
+  "عِنْدِي شَقَّةٌ بِغُرْفَتَيْنِ، الْإِيجَارُ أَلْفَا رِيَالٍ فِي الشَّهْرِ.": {
+   "text": "عَنْدِي شَقَّة أُوضْتِين، الْإِيجَار أَلْفِين رِيَال فِي الشَّهْر.",
+   "transliteration": "ʿandi shaʾʾa ōḍtēn, il-īgār alfēn riyāl fish-shahr."
+  },
+  "هَذَا غَالٍ قَلِيلًا. هَلْ فِيهَا مَوْقِفُ سَيَّارَةٍ؟": {
+   "text": "دِي غَالْيَة شْوَيَّة. فِيهَا جَرَاج؟",
+   "transliteration": "di ghalya shwayya. fīha garāzh?"
+  },
+  "نَعَمْ، وَالْمَاءُ وَالْكَهْرَبَاءُ مَعَ الْإِيجَارِ.": {
+   "text": "أَيْوَه، وِالْمَيَّه وِالْكَهْرَبَا مَعَ الْإِيجَار.",
+   "transliteration": "aywa, wil-mayya wil-kahraba maʿa l-īgār."
+  },
+  "مُمْتَازٌ، مَتَى أَسْتَطِيعُ أَنْ أَرَاهَا؟": {
+   "text": "هَايِل، أَقْدَر أَشُوفْهَا إِمْتَى؟",
+   "transliteration": "hāyil, aʾdar ashufha imta?"
+  }
+ }
+}

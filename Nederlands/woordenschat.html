@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<script>/*nl-theme*/(function(){var r=document.documentElement;function s(t){t?r.setAttribute("data-theme",t):r.removeAttribute("data-theme")}try{s(localStorage.getItem("nl.theme"))}catch(e){}addEventListener("message",function(e){if(e.data&&"nlTheme"in e.data)s(e.data.nlTheme)});addEventListener("storage",function(e){if(e.key==="nl.theme")s(e.newValue)})})()</script><script src="nlsync.js"></script><script src="nlsay.js" defer></script></head><body>
+<title>Woordenschat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* Layout: one column. Summary bar of four bands, then the word list weakest-first, then an add form. */
+:root {
+  --bg: #f3f5f9; --surface: #ffffff; --fg: #18202e; --muted: #5b6577;
+  --line: #d9dfea; --accent: #1f4fa3; --accent-ink: #ffffff;
+  --strong: #15803d; --ok: #1f4fa3; --fading: #c2410c; --lost: #b91c1c; --track: #e3e8f1;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f141d; --surface: #171e2b; --fg: #e7ecf5; --muted: #9aa5b8; --line: #2a3446;
+  --accent: #7fa6ef; --accent-ink: #0f141d;
+  --strong: #4ade80; --ok: #7fa6ef; --fading: #fb9a5c; --lost: #f87171; --track: #243045; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f141d; --surface: #171e2b; --fg: #e7ecf5; --muted: #9aa5b8; --line: #2a3446;
+  --accent: #7fa6ef; --accent-ink: #0f141d;
+  --strong: #4ade80; --ok: #7fa6ef; --fading: #fb9a5c; --lost: #f87171; --track: #243045; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 16px/1.5 var(--body); }
+main { max-width: 680px; margin: 0 auto; padding-inline: 16px; padding-block: 28px 48px; display: grid; gap: 18px; }
+h1 { font: 800 2rem/1.1 var(--display); margin: 0; letter-spacing: -0.01em; }
+h2 { font: 600 1.1rem var(--display); margin: 0; }
+.sub { color: var(--muted); margin: 4px 0 0; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 10px; }
+.bands { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+@media (max-width: 420px) { .bands { grid-template-columns: repeat(2, 1fr); } }
+.band { display: grid; gap: 2px; padding: 8px 10px; border-radius: 8px; background: var(--bg); border-left: 4px solid var(--c); }
+.band b { font: 800 1.5rem var(--display); font-variant-numeric: tabular-nums; color: var(--c); }
+.band span { font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.rule { color: var(--muted); font-size: .9rem; margin: 0; }
+.filters { display: flex; flex-wrap: wrap; gap: 6px; }
+.filters button { background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; font: 14px var(--body); cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+ul.words { list-style: none; margin: 0; padding: 0; display: grid; }
+ul.words li { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; padding: 10px 0; border-top: 1px solid var(--line); align-items: center; }
+.w { min-width: 0; display: grid; gap: 4px; }
+.nl { font: 700 1.1rem var(--body); }
+.en { color: var(--muted); font-size: .9rem; }
+.meter { display: flex; align-items: center; gap: 8px; }
+.bar { flex: 1; height: 6px; background: var(--track); border-radius: 3px; overflow: hidden; max-width: 260px; }
+.bar i { display: block; height: 100%; background: var(--c); }
+.pct { font-variant-numeric: tabular-nums; font-size: .85rem; color: var(--c); font-weight: 700; min-width: 3ch; }
+.meta { font-size: .78rem; color: var(--muted); }
+.acts { display: flex; gap: 6px; }
+.acts button { width: 38px; height: 38px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--surface); cursor: pointer; font: 700 16px var(--body); }
+.acts .yes { color: var(--strong); } .acts .no { color: var(--lost); }
+.acts button:disabled { opacity: .4; cursor: default; }
+button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+form { display: flex; flex-wrap: wrap; gap: 8px; }
+form input { flex: 1 1 160px; min-width: 0; padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); font: 15px var(--body); }
+form button { background: var(--accent); color: var(--accent-ink); border: 0; border-radius: 999px; padding: 9px 18px; font: 700 15px var(--body); cursor: pointer; }
+.today { border-color: var(--accent); }
+.th { display: flex; justify-content: space-between; align-items: baseline; }
+.prog { color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; }
+.pbar { height: 6px; background: var(--track); border-radius: 3px; overflow: hidden; }
+.pbar i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .3s; }
+.card { display: grid; gap: 14px; justify-items: center; text-align: center; padding: 18px 8px 6px; }
+.card .tag { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.card .big { font: 800 2.2rem/1.1 var(--display); overflow-wrap: anywhere; }
+.card .mean { font-size: 1.2rem; }
+.card .row2 { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.btn { border-radius: 999px; padding: 10px 20px; font: 700 15px var(--body); cursor: pointer; border: 1.5px solid var(--accent); background: transparent; color: var(--accent); }
+.btn.solid { background: var(--accent); color: var(--accent-ink); }
+.btn.yes { border-color: var(--strong); color: var(--strong); }
+.btn.no { border-color: var(--lost); color: var(--lost); }
+.btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+details.panel > summary { cursor: pointer; list-style: none; }
+details.panel > summary::-webkit-details-marker { display: none; }
+details.panel > summary::before { content: "▸ "; color: var(--muted); }
+details.panel[open] > summary::before { content: "▾ "; }
+.note { color: var(--muted); font-size: .9rem; }
+#dq { width: 100%; box-sizing: border-box; padding: 10px 12px; font: 1.05rem var(--body); border: 1.5px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--fg); }
+.dhint { border-radius: 8px; padding: 10px 12px; font-size: .95rem; background: var(--bg); border-left: 4px solid var(--c); }
+ul.dlist { list-style: none; margin: 0; padding: 0; }
+ul.dlist li { display: grid; grid-template-columns: 4.6rem 1fr auto; gap: 4px 12px; align-items: center; padding: 8px 0; border-top: 1px solid var(--line); }
+.badge { justify-self: start; font: 700 .9rem var(--body); padding: 2px 10px; border-radius: 999px; background: var(--bg); border: 1.5px solid var(--c); color: var(--c); }
+.badge.pl { font-weight: 400; font-size: .76rem; }
+.dplay { width: 36px; height: 36px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--surface); color: var(--accent); cursor: pointer; }
+.art { font-weight: 700; margin-right: .3em; }
+.modes { display: flex; flex-wrap: wrap; gap: 6px; }
+.modes button { background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; font: 14px var(--body); cursor: pointer; }
+.modes button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+#vInput { width: min(320px, 100%); box-sizing: border-box; text-align: center; padding: 10px 12px; font: 700 1.4rem var(--body); border: 2px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--fg); }
+#vInput:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.verdict { font: 700 1.05rem var(--body); }
+.verdict.ok { color: var(--strong); } .verdict.no { color: var(--lost); }
+.diff span.x { color: var(--lost); text-decoration: underline; }
+.yours { color: var(--muted); font-size: .95rem; }
+.empty, .status { color: var(--muted); font-size: .92rem; margin: 0; }
+</style>
+
+<nav style="max-width:680px;margin:0 auto;padding:12px 16px 0;display:flex;gap:14px;flex-wrap:wrap;font:14px system-ui,sans-serif"><a style="color:var(--accent);font-weight:700;text-decoration:none" href="uitspraak.html">Uitspraak</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="woordenschat.html">Woordenschat</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="luisteren.html">Luisteren</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="kruiswoord.html">Kruiswoord</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="woordzoeker.html">Woordzoeker</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="oefenen.html">Oefenen</a></nav><script>if(self!==top)document.currentScript.previousElementSibling.style.display="none"</script>
+<style>
+/* wide layout: two columns when there is room */
+.cols, .col { display: contents; }
+@media (min-width: 980px) {
+  main { max-width: 1180px !important; }
+  body > nav { max-width: 1180px !important; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
+  .col { display: grid; gap: 20px; min-width: 0; align-content: start; }
+}
+</style>
+<main>
+  <header>
+    <h1>Woordenschat</h1>
+    <p class="sub">Ten words a day. Unused words fade 15% every 24 hours, so the weak ones come back to you.</p>
+  </header>
+  <!--wide-layout-->
+  <div class="cols">
+    <div class="col">
+<section class="panel today" aria-label="Today's practice">
+    <div class="th"><h2>Vandaag</h2><span class="prog" id="vProg"></span></div>
+    <div class="modes" role="group" aria-label="Practice mode">
+      <button type="button" id="mRead" aria-pressed="true">Read: Dutch → English</button>
+      <button type="button" id="mType" aria-pressed="false">Type: English → Dutch</button>
+    </div>
+    <div class="pbar"><i id="vBar"></i></div>
+    <div id="vCard" class="card"></div>
+  </section>
+<section class="panel" aria-label="Summary">
+    <div class="bands">
+      <div class="band" style="--c: var(--strong)"><b id="nStrong">0</b><span>Strong 75+</span></div>
+      <div class="band" style="--c: var(--ok)"><b id="nOk">0</b><span>OK 50–74</span></div>
+      <div class="band" style="--c: var(--fading)"><b id="nFading">0</b><span>Fading 25–49</span></div>
+      <div class="band" style="--c: var(--lost)"><b id="nLost">0</b><span>Lost &lt;25</span></div>
+    </div>
+    <p class="rule">✓ used correctly: +20 and the clock resets. ✗ got it wrong: −15 and the clock resets. Not used: loses 15% of its score per day.</p>
+  </section>
+<section class="panel" aria-label="Add a word">
+    <h2>Add a word</h2>
+    <form id="add">
+      <input id="addNl" placeholder="Dutch, e.g. de fiets" required aria-label="Dutch word">
+      <input id="addEn" placeholder="English, e.g. bike" aria-label="English meaning">
+      <button type="submit">Add</button>
+    </form>
+  </section>
+    </div>
+    <div class="col">
+<section class="panel" aria-label="Dictionary">
+    <h2>Woordenboek</h2>
+    <input id="dq" type="search" placeholder="Search: huis, house, kookboek…" aria-label="Search the dictionary" autocomplete="off">
+    <div class="filters" id="dchips">
+      <button type="button" data-f="nouns" aria-pressed="true">Nouns</button>
+      <button type="button" data-f="de" aria-pressed="false">de</button>
+      <button type="button" data-f="het" aria-pressed="false">het</button>
+      <button type="button" data-f="pl" aria-pressed="false">Plurals</button>
+      <button type="button" data-f="all" aria-pressed="false">All words</button>
+    </div>
+    <div id="dguess" class="dhint" hidden></div>
+    <p class="note" id="dcount"></p>
+    <ul class="dlist" id="dlist"></ul>
+    <button class="btn" id="dmore" type="button" hidden style="justify-self:start">Show more</button>
+    <p class="note">More than one → <b>de</b>. Ends in -je → <b>het</b>. Glued word → last part decides (het boek → het kookboek). No idea → <b>de</b>.</p>
+  </section>
+<details class="panel" aria-label="Words">
+    <summary><h2 style="display:inline">All tracked words</h2> <span class="note" id="allCount"></span></summary>
+    <div class="filters" id="filters">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="lost" aria-pressed="false">Lost</button>
+      <button type="button" data-f="fading" aria-pressed="false">Fading</button>
+      <button type="button" data-f="ok" aria-pressed="false">OK</button>
+      <button type="button" data-f="strong" aria-pressed="false">Strong</button>
+    </div>
+    <p class="status" id="status">Loading your words…</p>
+    <ul class="words" id="list"></ul>
+  </details>
+    </div>
+  </div>
+
+</main>
+
+<script src="words.js"></script>
+<script src="wordbank.js"></script>
+<script src="audio/index.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const DAY = 864e5, DECAY = 0.85;
+let words = [], filter = "all", db = null, busy = new Set();
+
+function current(w) {
+  const days = Math.max(0, (Date.now() - Date.parse(w.lastUsed)) / DAY);
+  return Math.max(0, Math.min(100, (w.score || 0) * Math.pow(DECAY, days)));
+}
+function band(s) { return s >= 75 ? "strong" : s >= 50 ? "ok" : s >= 25 ? "fading" : "lost"; }
+const colorOf = { strong: "var(--strong)", ok: "var(--ok)", fading: "var(--fading)", lost: "var(--lost)" };
+function ago(iso) {
+  const d = (Date.now() - Date.parse(iso)) / DAY;
+  if (d < 1) return "used today";
+  const n = Math.floor(d);
+  return "unused " + n + (n === 1 ? " day" : " days");
+}
+function esc(s) { return String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
+
+function render() {
+  const rows = words.map(w => ({ ...w, now: current(w) })).sort((a, b) => a.now - b.now);
+  const counts = { strong: 0, ok: 0, fading: 0, lost: 0 };
+  rows.forEach(r => counts[band(r.now)]++);
+  if ($("allCount")) $("allCount").textContent = "(" + rows.length + ")";
+  $("nStrong").textContent = counts.strong; $("nOk").textContent = counts.ok;
+  $("nFading").textContent = counts.fading; $("nLost").textContent = counts.lost;
+  const shown = rows.filter(r => filter === "all" || band(r.now) === filter);
+  $("list").innerHTML = shown.map(r => {
+    const b = band(r.now), pct = Math.round(r.now);
+    return `<li style="--c:${colorOf[b]}"><div class="w">
+      <div><span class="nl" lang="nl-NL">${esc(r.nl)}</span> <span class="en">${esc(r.en)}</span></div>
+      <div class="meter"><div class="bar"><i style="width:${pct}%"></i></div><span class="pct">${pct}</span></div>
+      <div class="meta">${ago(r.lastUsed)} · ✓ ${r.uses || 0} · ✗ ${r.misses || 0}${r.note ? " · " + esc(r.note) : ""}</div></div>
+      <div class="acts"><button class="yes" type="button" data-id="${esc(r.id)}" data-a="yes" aria-label="Used ${esc(r.nl)} correctly" ${db ? "" : "disabled"}>✓</button>
+      <button class="no" type="button" data-id="${esc(r.id)}" data-a="no" aria-label="Got ${esc(r.nl)} wrong" ${db ? "" : "disabled"}>✗</button></div></li>`;
+  }).join("");
+  if (!words.length) $("status").textContent = db ? "No words yet. Add one below." : $("status").textContent;
+  else $("status").textContent = shown.length ? "" : "No words in this band.";
+  $("status").hidden = !$("status").textContent;
+}
+
+$("filters").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  filter = b.dataset.f;
+  [...$("filters").children].forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
+  render();
+});
+
+const LS = "woordenschat.local";
+function loadLocal() { try { return JSON.parse(localStorage.getItem(LS) || "{}"); } catch (e) { return {}; } }
+function saveLocal(o) { try { localStorage.setItem(LS, JSON.stringify(o)); } catch (e) {} }
+function merge() {
+  const local = loadLocal();
+  const base = (window.WORDS || []).map(w => {
+    const l = local[w.id];
+    return l && Date.parse(l.lastUsed) > Date.parse(w.lastUsed) ? { ...w, ...l } : { ...w };
+  });
+  Object.keys(local).forEach(id => { if (!base.find(w => w.id === id) && local[id].nl) base.push({ id, ...local[id] }); });
+  words = base;
+}
+$("list").addEventListener("click", e => {
+  const b = e.target.closest(".acts button"); if (!b) return;
+  const w = words.find(x => x.id === b.dataset.id); if (!w) return;
+  const now = current(w), yes = b.dataset.a === "yes";
+  const local = loadLocal();
+  local[w.id] = { ...(local[w.id] || {}), nl: w.nl, en: w.en,
+    score: Math.round(Math.max(0, Math.min(100, yes ? now + 20 : now - 15))),
+    lastUsed: new Date().toISOString(),
+    uses: (w.uses || 0) + (yes ? 1 : 0), misses: (w.misses || 0) + (yes ? 0 : 1) };
+  saveLocal(local); merge(); render();
+});
+function slug(s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60) || "w" + Date.now(); }
+$("add").addEventListener("submit", e => {
+  e.preventDefault();
+  const nl = $("addNl").value.trim(), en = $("addEn").value.trim(); if (!nl) return;
+  const local = loadLocal();
+  local[slug(nl)] = { nl, en, score: 30, lastUsed: new Date().toISOString(), uses: 0, misses: 0 };
+  saveLocal(local); $("addNl").value = ""; $("addEn").value = ""; merge(); render();
+});
+db = true;
+merge(); render();
+// ---------- Vandaag: daily practice ----------
+const STOP = new Set("de van het een en in is op ik dat voor je te met niet zijn die als er maar om aan hij ook ze door naar uit bij dan dit was we wat heeft of over nog deze hebben kan al geen mijn wel tot wordt heb worden nu haar ben kunnen me moet hoe na ons werd zich zou mij had hun zal jij moeten wij daar toch mee zij ga waren hem jullie af toe ten ter der men hen uw elk ieder iedere welke welk dus want".split(" "));
+const DAYKEY = "vandaag." + new Date().toISOString().slice(0, 10);
+function bare(nl) { return nl.toLowerCase().replace(/\(.*\)/, "").replace(/^(de|het|een) /, "").trim(); }
+function loadDay() { try { return JSON.parse(localStorage.getItem(DAYKEY) || "null"); } catch (e) { return null; } }
+function saveDay(d) { try { localStorage.setItem(DAYKEY, JSON.stringify(d)); } catch (e) {} }
+function buildDay() {
+  const due = words.map(w => ({ id: w.id, now: current(w) })).sort((a, b) => a.now - b.now).slice(0, 7).map(x => ({ kind: "due", id: x.id }));
+  const known = new Set(words.map(w => bare(w.nl)));
+  const fresh = [];
+  for (const [nl, en] of (window.WORDBANK || [])) {
+    const b = nl.toLowerCase();
+    if (STOP.has(b) || known.has(b) || nl.length < 3) continue;
+    fresh.push({ kind: "new", nl, en, a: (window.WORDBANK.find(x => x[0] === nl) || [])[2] || "" });
+    if (fresh.length === 10 - due.length) break;
+  }
+  // interleave so new words are spread out
+  const cards = [...due];
+  fresh.forEach((f, i) => cards.splice(Math.min(cards.length, 2 + i * 3), 0, f));
+  return { cards, i: 0, right: 0, revealed: false };
+}
+let day = null;
+function cardWord(c) {
+  if (c.kind === "new") {
+    if (c.a === undefined) c.a = (((window.WORDBANK || []).find(x => x[0] === c.nl)) || [])[2] || "";
+    const art = c.a === "de" || c.a === "het" ? c.a : c.a === "pl" ? "de" : "";
+    return { nl: art ? art + " " + c.nl : c.nl, en: c.en };
+  }
+  const w = words.find(x => x.id === c.id) || { nl: "?", en: "" };
+  return { nl: w.nl, en: w.en };
+}
+function speakNl(text) {
+  const t = text.replace(/\(.*\)/, "").trim();
+  const A = window.AUDIO || {};
+  const f = A["nl-f|" + t] || A["nl-f|" + t.toLowerCase()];
+  if (f) { const a = new Audio("audio/" + f); a.play().catch(() => {}); return; }
+  const S = window.speechSynthesis; if (!S) return;
+  const v = S.getVoices().filter(v => v.lang.replace("_", "-").toLowerCase() === "nl-nl").sort((a, b) => /natural|online/i.test(b.name) - /natural|online/i.test(a.name))[0];
+  S.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = "nl-NL"; if (v) u.voice = v; u.rate = 0.85; S.speak(u);
+}
+function renderDay() {
+  const n = day.cards.length, done = Math.min(day.i, n);
+  $("vProg").textContent = done < n ? `${done + 1} / ${n}` : `${n} / ${n}`;
+  $("vBar").style.width = (done / n * 100) + "%";
+  if (done >= n) {
+    $("vCard").innerHTML = `<div class="tag">Klaar voor vandaag</div><div class="big">${day.right} / ${n}</div>
+      <div class="note">Come back tomorrow for a fresh set. Words you missed will come back sooner.</div>
+      <div class="row2"><button class="btn" type="button" id="vAgain">Do another round</button></div>`;
+    $("vAgain").onclick = () => { day = buildDay(); saveDay(day); renderDay(); };
+    return;
+  }
+  const c = day.cards[day.i], w = cardWord(c);
+  if (vMode === "type") { renderType(c, w); return; }
+  $("vCard").innerHTML = `<div class="tag">${c.kind === "new" ? "New word" : "Review"}</div>
+    <div class="big" lang="nl-NL">${esc(w.nl)}</div>
+    <div class="row2"><button class="btn" type="button" id="vPlay">▶ Hear it</button></div>
+    ${day.revealed
+      ? `<div class="mean">${esc(w.en)}</div>
+         <div class="row2"><button class="btn yes" type="button" id="vYes">✓ I knew it</button><button class="btn no" type="button" id="vNo">✗ Didn't</button></div>`
+      : `<div class="row2"><button class="btn solid" type="button" id="vShow">Show meaning</button></div>`}`;
+  $("vPlay").onclick = () => speakNl(w.nl);
+  if (!day.revealed) { $("vShow").onclick = () => { day.revealed = true; saveDay(day); renderDay(); }; }
+  else { $("vYes").onclick = () => answer(true); $("vNo").onclick = () => answer(false); }
+}
+function answer(yes) {
+  const c = day.cards[day.i], local = loadLocal(), nowIso = new Date().toISOString();
+  if (c.kind === "new") {
+    const id = slug(c.nl);
+    local[id] = { nl: c.nl, en: c.en, score: yes ? 50 : 15, lastUsed: nowIso, uses: yes ? 1 : 0, misses: yes ? 0 : 1 };
+  } else {
+    const w = words.find(x => x.id === c.id);
+    if (w) {
+      const now = current(w);
+      local[w.id] = { ...(local[w.id] || {}), nl: w.nl, en: w.en,
+        score: Math.round(Math.max(0, Math.min(100, yes ? now + 20 : now - 15))), lastUsed: nowIso,
+        uses: (w.uses || 0) + (yes ? 1 : 0), misses: (w.misses || 0) + (yes ? 0 : 1) };
+    }
+  }
+  saveLocal(local);
+  if (yes) day.right++;
+  day.i++; day.revealed = false; saveDay(day);
+  merge(); render(); renderDay();
+}
+
+// ---------- Type mode: see the English, type the Dutch ----------
+let vMode = "read";
+try { vMode = localStorage.getItem("vandaag.mode") || "read"; } catch (e) {}
+function setMode(m) {
+  vMode = m; try { localStorage.setItem("vandaag.mode", m); } catch (e) {}
+  $("mRead").setAttribute("aria-pressed", m === "read"); $("mType").setAttribute("aria-pressed", m === "type");
+  day.revealed = false; day.typed = null; saveDay(day); renderDay();
+}
+$("mRead").onclick = () => setMode("read"); $("mType").onclick = () => setMode("type");
+function splitWord(nl) {
+  // "het jaar" -> { art: "het", word: "jaar" }; "werken (werk / werkt)" -> { art: "", word: "werken" }
+  const base = nl.replace(/\(.*\)/, "").trim().toLowerCase();
+  const m = base.match(/^(de|het) (.+)$/);
+  return m ? { art: m[1], word: m[2] } : { art: "", word: base };
+}
+function diffHtml(want, got) {
+  let h = ""; for (let i = 0; i < want.length; i++) h += want[i] === got[i] ? esc(want[i]) : `<span class="x">${esc(want[i])}</span>`; return h;
+}
+function grade(c, w, typed) {
+  const t = typed.trim().toLowerCase().replace(/\s+/g, " ");
+  const want = splitWord(w.nl);
+  const tm = t.match(/^(de|het) (.+)$/);
+  const gotArt = tm ? tm[1] : "", gotWord = tm ? tm[2] : t;
+  if (gotWord !== want.word) return { ok: false, why: "word", gotWord, want };
+  if (want.art && gotArt && gotArt !== want.art) return { ok: false, why: "art", gotWord, want };
+  return { ok: true, why: want.art && !gotArt ? "noart" : "", gotWord, want };
+}
+function renderType(c, w) {
+  const want = splitWord(w.nl);
+  if (day.typed == null) {
+    $("vCard").innerHTML = `<div class="tag">${c.kind === "new" ? "New word" : "Review"} · type the Dutch</div>
+      <div class="big">${esc(w.en)}</div>
+      <div class="note">${want.word.length} letters${want.art ? " · it's a noun, add de or het if you know it" : ""}</div>
+      <input id="vInput" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" lang="nl-NL" aria-label="Type the Dutch word">
+      <div class="row2"><button class="btn solid" type="button" id="vCheck">Check</button><button class="btn" type="button" id="vDunno">I don't know</button></div>`;
+    const inp = $("vInput"); setTimeout(() => inp.focus(), 0);
+    const go = give => { day.typed = give ? "" : inp.value; if (!give && !inp.value.trim()) { inp.focus(); return; } saveDay(day); renderType(c, w); };
+    $("vCheck").onclick = () => go(false); $("vDunno").onclick = () => go(true);
+    inp.addEventListener("keydown", e => { if (e.key === "Enter") go(false); });
+    return;
+  }
+  const g = grade(c, w, day.typed), full = (want.art ? want.art + " " : "") + want.word;
+  let verdict;
+  if (g.ok) verdict = `<div class="verdict ok">Goed!${g.why === "noart" ? ` It's <b>${want.art}</b> ${esc(want.word)}.` : ""}</div>`;
+  else if (g.why === "art") verdict = `<div class="verdict no">Right word, wrong article. It's <b>${want.art}</b>.</div>`;
+  else if (!day.typed) verdict = `<div class="verdict no">Here it is:</div>`;
+  else verdict = `<div class="verdict no">Not quite.</div><div class="yours">You typed: ${esc(day.typed)}</div>`;
+  const shown = g.why === "word" && day.typed && g.gotWord.length === want.word.length ? (want.art ? want.art + " " : "") + diffHtml(want.word, g.gotWord) : esc(full);
+  $("vCard").innerHTML = `<div class="tag">${esc(w.en)}</div>${verdict}
+    <div class="big diff" lang="nl-NL">${shown}</div>
+    <div class="row2"><button class="btn" type="button" id="vPlay">▶ Hear it</button></div>
+    <div class="row2"><button class="btn solid" type="button" id="vNext">Next →</button></div>`;
+  speakNl(full);
+  $("vPlay").onclick = () => speakNl(full);
+  $("vNext").onclick = () => { day.typed = null; saveDay(day); answer(g.ok); };
+  setTimeout(() => $("vNext").focus(), 0);
+}
+$("mRead").setAttribute("aria-pressed", vMode === "read"); $("mType").setAttribute("aria-pressed", vMode === "type");
+day = loadDay();
+if (!day || !day.cards || !day.cards.length) { day = buildDay(); saveDay(day); }
+renderDay();
+
+// ---------- Woordenboek (dictionary) ----------
+const DICT = (window.WORDBANK || []).map((w, i) => ({ rank: i + 1, nl: w[0], en: w[1], a: w[2] || "" }));
+const ACOL = { de: "var(--ok)", het: "var(--fading)", pl: "var(--muted)" };
+let dFilter = "nouns", dLimit = 40;
+function dSpoken(w) { return w.a === "de" || w.a === "het" ? w.a + " " + w.nl : w.a === "pl" ? "de " + w.nl : w.nl; }
+function dGuess(q) {
+  const m = DICT.filter(w => (w.a === "de" || w.a === "het") && w.nl.length >= 3 && q.length > w.nl.length && q.endsWith(w.nl.toLowerCase()));
+  m.sort((a, b) => b.nl.length - a.nl.length); return m[0] || null;
+}
+function renderDict() {
+  const q = $("dq").value.trim().toLowerCase();
+  const q0 = $("dq").value.trim();
+  const f = q0 && dFilter === "nouns" ? "all" : dFilter;   // searching looks at every word
+  let rows = DICT.filter(w => f === "all" || (f === "nouns" ? !!w.a : w.a === f));
+  if (q) {
+    const sc = w => { const n = w.nl.toLowerCase(), e = w.en.toLowerCase();
+      if (n === q) return 0; if (n.startsWith(q)) return 1; if (e.split(/[ /(),]+/).includes(q)) return 2; if (n.includes(q)) return 3; if (e.includes(q)) return 4; return 9; };
+    rows = rows.map(w => [sc(w), w]).filter(x => x[0] < 9).sort((a, b) => a[0] - b[0] || a[1].rank - b[1].rank).map(x => x[1]);
+  }
+  const exact = q && DICT.some(w => w.nl.toLowerCase() === q);
+  const c = q && !exact && /^[a-zà-ÿ]+$/.test(q) ? dGuess(q) : null;
+  if (c) { $("dguess").hidden = false; $("dguess").style.setProperty("--c", ACOL[c.a]);
+    $("dguess").innerHTML = `<b>${esc(q)}</b> isn't in the list, but it ends in <b>${esc(c.nl)}</b> (${c.a} ${esc(c.nl)}), so it's most likely <b>${c.a} ${esc(q)}</b>.`; }
+  else $("dguess").hidden = true;
+  const shown = rows.slice(0, dLimit);
+  $("dcount").textContent = q ? `${rows.length} match${rows.length === 1 ? "" : "es"}` : `${rows.length} words, most common first`;
+  $("dlist").innerHTML = shown.map(w => {
+    const b = w.a === "de" || w.a === "het" ? `<span class="badge" style="--c:${ACOL[w.a]}">${w.a}</span>`
+      : w.a === "pl" ? `<span class="badge pl" style="--c:${ACOL.pl}">de · plural</span>` : `<span></span>`;
+    return `<li>${b}<div style="min-width:0"><div class="nl" lang="nl-NL">${esc(w.nl)}</div><div class="en">${esc(w.en)}</div></div>
+      <button class="dplay" type="button" data-t="${esc(dSpoken(w))}" aria-label="Hear ${esc(dSpoken(w))}">▶</button></li>`;
+  }).join("");
+  $("dmore").hidden = shown.length >= rows.length;
+}
+$("dq").addEventListener("input", () => { dLimit = 40; renderDict(); });
+$("dchips").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  dFilter = b.dataset.f; dLimit = 40;
+  [...$("dchips").children].forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
+  renderDict();
+});
+$("dlist").addEventListener("click", e => { const b = e.target.closest(".dplay"); if (b) speakNl(b.dataset.t); });
+$("dmore").onclick = () => { dLimit += 100; renderDict(); };
+renderDict();
+setInterval(render, 60000);
+</script>
+
+</body></html>

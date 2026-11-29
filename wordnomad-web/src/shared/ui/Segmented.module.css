@@ -1,0 +1,45 @@
+.group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 4px;
+  border-radius: var(--radius-pill);
+  background: var(--raised);
+  box-shadow: inset 0 0 0 1px var(--border);
+}
+
+.block {
+  display: grid;
+  grid-auto-flow: column;
+  /* each option as wide as its label needs, the rest of the row shared out, so a long label isn't cut off */
+  grid-auto-columns: auto;
+}
+
+.block .option {
+  /* tight, so three options (Khaleeji, Egyptian, MSA) fit the popover; spare width is shared out anyway */
+  padding: 0 6px;
+  white-space: nowrap;
+}
+
+.option {
+  min-height: 32px;
+  padding: 0 var(--space-3);
+  border: none;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--muted);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.15s var(--ease), color 0.15s var(--ease);
+}
+
+.option:hover:not(.checked) {
+  color: var(--text);
+}
+
+.checked {
+  background: var(--active);
+  color: var(--text);
+}

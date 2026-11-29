@@ -1,0 +1,97 @@
+{
+  "scenes": [
+    {
+      "id": "cafe",
+      "label": "Café",
+      "partner": "Sanne",
+      "partnerVoice": "FEMALE",
+      "place": "Café De Kade, Delft",
+      "goal": "Order a drink and something to eat, then ask for the bill.",
+      "role": "Sanne, a friendly waiter at a café in Delft. Take the order, ask one follow-up (size, milk, something to eat), then bring the bill and say goodbye.",
+      "openingLine": "Goedemiddag! Welkom bij De Kade. Wat wilt u drinken?",
+      "openingTranslation": "Good afternoon! Welcome to De Kade. What would you like to drink?"
+    },
+    {
+      "id": "intro",
+      "label": "Jezelf voorstellen",
+      "partner": "Jeroen",
+      "partnerVoice": "MALE",
+      "place": "New neighbour, Rotterdam",
+      "goal": "Say your name, where you were born, where you live and what work you do.",
+      "role": "Jeroen, a new neighbour in Rotterdam getting to know the learner: name, where they were born, where they live, their work, then a friendly goodbye.",
+      "openingLine": "Hoi! Ik ben Jeroen, je nieuwe buurman. Hoe heet jij?",
+      "openingTranslation": "Hi! I'm Jeroen, your new neighbour. What's your name?"
+    },
+    {
+      "id": "werk",
+      "label": "Op het werk",
+      "partner": "Femke",
+      "partnerVoice": "FEMALE",
+      "place": "Coffee machine at work",
+      "goal": "Explain what you do, who's in your team, and make a plan for lunch.",
+      "role": "Femke, a colleague at a tech company in Veldhoven, chatting at the coffee machine: what the learner does as a software engineer, their team, then agreeing on lunch together.",
+      "openingLine": "Hé, goedemorgen! Jij bent nieuw hier, toch? Wat doe je precies?",
+      "openingTranslation": "Hey, good morning! You're new here, right? What exactly do you do?"
+    },
+    {
+      "id": "dokter",
+      "label": "Bij de huisarts",
+      "partner": "Dokter Visser",
+      "partnerVoice": "MALE",
+      "place": "GP practice",
+      "goal": "Explain what hurts, since when, and understand the advice.",
+      "role": "Dokter Visser, a calm GP. Ask what the problem is, where it hurts and since when, give simple advice, then end the appointment.",
+      "openingLine": "Goedemorgen, gaat u zitten. Wat kan ik voor u doen?",
+      "openingTranslation": "Good morning, have a seat. What can I do for you?"
+    },
+    {
+      "id": "weekend",
+      "label": "Het weekend",
+      "partner": "Lotte",
+      "partnerVoice": "FEMALE",
+      "place": "Friend, on the phone",
+      "goal": "Say what you did last weekend and agree a plan for this weekend.",
+      "role": "Lotte, a friend on the phone asking about the learner's last weekend, then agreeing a day, time and place to meet this weekend.",
+      "openingLine": "Hoi! Hoe was je weekend? Wat heb je gedaan?",
+      "openingTranslation": "Hi! How was your weekend? What did you do?"
+    },
+    {
+      "id": "vrij",
+      "label": "Vrij gesprek",
+      "partner": "Daan",
+      "partnerVoice": "MALE",
+      "place": "Language buddy",
+      "goal": "Keep a conversation going for 8 messages about anything.",
+      "role": "Daan, a patient language buddy. Follow the learner's lead and keep asking one easy question.",
+      "openingLine": "Hallo! Waar wil je vandaag over praten?",
+      "openingTranslation": "Hello! What do you want to talk about today?"
+    }
+  ],
+  "styles": [
+    {
+      "id": "clear",
+      "label": "Textbook",
+      "note": "Clear, careful Dutch. Best when a topic is new.",
+      "rule": "Speak clear, standard, careful Dutch, like a friendly teacher playing the role.",
+      "naturalVersion": "",
+      "asksEveryTurn": true
+    },
+    {
+      "id": "natural",
+      "label": "Natural",
+      "note": "How people really talk: little words like nou, hè, toch, and not always a question.",
+      "rule": "Speak like a real person from the Netherlands in everyday conversation: use common spoken particles (nou, hè, toch, even, hoor, wel, gewoon) where natural, short reactions (O, leuk! Echt? Ja, klopt.), and do NOT end every reply with a question; about half the time just react or add something about yourself. Vary sentence shape. Keep it at the learner's level.",
+      "naturalVersion": ", in relaxed everyday spoken style",
+      "asksEveryTurn": false
+    },
+    {
+      "id": "local",
+      "label": "Like a local",
+      "note": "Casual, modern Randstad Dutch with everyday slang. Hardest to follow.",
+      "rule": "Speak like a relaxed local in their twenties or thirties from the Randstad, today: informal je/jij, everyday expressions and modern slang that people really use (top, lekker, gezellig, prima, boeit niet, ff (even), sowieso, zeker weten, chill, doei, tot zo), spoken short forms ('s ochtends, da's, 'n), English loanwords Dutch people really use (oké, nice, sorry), and reactions without questions. Stay friendly and understandable for the learner's level: still short sentences, and never obscure regional dialect.",
+      "naturalVersion": ", the way a casual young local would say it (informal, modern, real slang if it fits)",
+      "asksEveryTurn": false
+    }
+  ],
+  "learnerFocus": "verb-second word order (inversion after time/place words: \"Toen ik vier was, verhuisde ik\"), heb/hebt/heeft and other verb endings, ie vs ei spelling, single vs double vowels (jar → jaar), past participles (geboren), capitals on names and places, English words slipping in (do, he, dog), de vs het"
+}

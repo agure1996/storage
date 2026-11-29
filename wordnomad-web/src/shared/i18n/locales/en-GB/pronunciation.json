@@ -1,0 +1,77 @@
+{
+  "title": "Pronunciation",
+  "subtitle": "Type anything and hear it in a native voice. Then say it yourself and see how close you were.",
+  "loading": "Loading…",
+  "hear": "Hear {{text}}",
+  "speak": {
+    "label": "Hear it",
+    "textLabel": "Text in {{language}}",
+    "play": "Play",
+    "slow": "Slow",
+    "repeat": "Repeat ×3",
+    "stop": "Stop",
+    "save": "Save",
+    "shortcut": "Ctrl + Enter plays it too.",
+    "tapWord": "Tap a single word to hear it alone:",
+    "sayIt": "Say it",
+    "sayItLabel": "Say the text and check",
+    "noMic": "This browser can't listen to your voice. Use Microsoft Edge or Chrome to check your pronunciation.",
+    "google": "Check the meaning and hear Google's voice"
+  },
+  "voice": {
+    "title": "Voice",
+    "label": "Voice",
+    "female": "Woman",
+    "colette": "Woman 2",
+    "male": "Man",
+    "speed": "Speed",
+    "times": "{{rate}}×",
+    "note": "Recorded voices play where there is a recording; anything else uses your browser's own {{language}} voice. Microsoft Edge has the most natural ones.",
+    "dialect": "{{dialect}} woman",
+    "dialectMale": "{{dialect}} man"
+  },
+  "phrases": {
+    "title": "From your lessons"
+  },
+  "saved": {
+    "title": "Saved",
+    "empty": "Nothing saved yet. Type a phrase and press Save to keep it here on this device.",
+    "remove": "Remove",
+    "removeLabel": "Remove {{phrase}}"
+  },
+  "verbs": {
+    "title": "Werkwoorden:",
+    "tense": "Tense",
+    "PRESENT": "Present",
+    "PAST": "Past",
+    "who": "Who"
+  },
+  "vowels": {
+    "title": "Klinkers: every vowel sound",
+    "note": "Tap the example to hear the sound in a real word. A letter on its own gets read as its alphabet name, so each sound comes with a word.",
+    "spelling": "Spelling",
+    "soundsLike": "Sounds like",
+    "example": "Example",
+    "meaning": "Meaning"
+  },
+  "check": {
+    "label": "Check",
+    "playAndCheck": "Play and check",
+    "model": "Checked by",
+    "hint": "▶ in the box plays your text and has Claude check it. A new sentence costs a fraction of a cent; the same one again is free.",
+    "short": "Checks need two words or more. Single words are in the dictionary.",
+    "checking": "Checking…",
+    "retry": "Try again",
+    "better": "Better",
+    "hearBetter": "Hear the corrected text",
+    "looksRight": "✓ Looks right.",
+    "showTranslation": "Show translation",
+    "hideTranslation": "Hide translation",
+    "words": "Words in it",
+    "add": "+ Add",
+    "addWord": "Add {{word}} to my words",
+    "added": "Added ✓",
+    "cost": "This check cost ${{cost}}.",
+    "sayCorrected": "Say the corrected text"
+  }
+}

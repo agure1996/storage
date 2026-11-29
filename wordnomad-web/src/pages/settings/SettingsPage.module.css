@@ -1,0 +1,101 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding-block-start: var(--space-6);
+}
+
+/* The menu, then the chosen section. */
+.layout {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: var(--gap);
+  align-items: start;
+}
+
+.index {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-2);
+}
+
+.entry {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-3) var(--space-4);
+  border: 0;
+  border-radius: var(--radius-row);
+  background: transparent;
+  color: var(--text);
+  text-align: start;
+  cursor: pointer;
+  transition: background-color 150ms var(--ease);
+}
+
+.entry:hover {
+  background: var(--hover);
+}
+
+.entry[aria-current='page'] {
+  background: var(--active);
+  outline: 1px solid var(--active-edge);
+  outline-offset: -1px;
+}
+
+.entryName {
+  font-weight: 500;
+}
+
+.entryHint {
+  font-size: var(--text-sm);
+  color: var(--muted);
+}
+
+/* The section: as tall as the window allows; taller content scrolls inside it, with a thin bar. */
+.panel {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-radius: var(--radius-lg);
+  scrollbar-width: thin;
+}
+
+@container app (max-width: 900px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* On a phone the menu is a row of pills, and the page scrolls as usual. */
+  .index {
+    flex-direction: row;
+    overflow-x: auto;
+    border-radius: var(--radius-pill);
+    padding: 4px;
+  }
+
+  .entry {
+    flex: none;
+    padding: 6px 14px;
+    border-radius: var(--radius-pill);
+  }
+
+  .entryHint {
+    display: none;
+  }
+
+}
+
+/* With the tab bar at the bottom (tablet, phone, or a large Size), the page scrolls as usual instead of the panel. */
+@container app (max-width: 1100px) {
+  .panel {
+    max-height: none !important;
+    overflow: visible;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .entry {
+    transition: none;
+  }
+}

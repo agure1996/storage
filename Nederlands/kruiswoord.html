@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kruiswoord</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* Layout: toolbar, then the grid, then Across/Down clues, then the hidden answer key. */
+:root {
+  --bg: #f3f5f9; --surface: #ffffff; --fg: #18202e; --muted: #5b6577; --line: #c9d1df;
+  --accent: #1f4fa3; --accent-ink: #ffffff; --sel: #ffe9a8; --word: #e6eefc; --bad: #fde2e2; --badfg: #b91c1c; --good: #15803d; --block: #1d2533;
+  --de: #1f4fa3; --het: #c2410c;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif; color-scheme: light;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f141d; --surface: #171e2b; --fg: #e7ecf5; --muted: #9aa5b8; --line: #34405a;
+  --accent: #7fa6ef; --accent-ink: #0f141d; --sel: #5a4a14; --word: #1f2c45; --bad: #4a1d1d; --badfg: #f87171; --good: #4ade80; --block: #0a0e15;
+  --de: #7fa6ef; --het: #fb9a5c; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f141d; --surface: #171e2b; --fg: #e7ecf5; --muted: #9aa5b8; --line: #34405a;
+  --accent: #7fa6ef; --accent-ink: #0f141d; --sel: #5a4a14; --word: #1f2c45; --bad: #4a1d1d; --badfg: #f87171; --good: #4ade80; --block: #0a0e15;
+  --de: #7fa6ef; --het: #fb9a5c; color-scheme: dark }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 var(--body); }
+main { max-width: 720px; margin: 0 auto; padding-inline: 16px; padding-block: 20px 48px; display: grid; gap: 16px; }
+h1 { font: 800 2rem/1.1 var(--display); margin: 0; letter-spacing: -0.01em; }
+h2 { font: 600 1.05rem var(--display); margin: 0 0 6px; }
+.sub { color: var(--muted); margin: 4px 0 0; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 10px; }
+.bar { display: flex; flex-wrap: wrap; gap: 8px; }
+.btn { border-radius: 999px; padding: 8px 14px; font: 700 14px var(--body); cursor: pointer; border: 1.5px solid var(--accent); background: transparent; color: var(--accent); }
+.btn.solid { background: var(--accent); color: var(--accent-ink); }
+.btn:focus-visible, .cell input:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }
+.gridwrap { overflow-x: auto; padding: 4px 0; }
+.grid { width: max-content; margin: 0 auto; display: grid; gap: 0; border: 2px solid var(--block); background: var(--block); }
+.cell { position: relative; width: var(--cs); height: var(--cs); background: var(--surface); outline: 1px solid var(--line); }
+.cell.blk { background: var(--block); outline: none; }
+.cell input { width: 100%; height: 100%; border: 0; padding: 0; margin: 0; text-align: center; text-transform: lowercase; font: 700 calc(var(--cs) * .5) var(--body); background: transparent; color: var(--fg); caret-color: transparent; }
+.cell.inword { background: var(--word); } .cell.cur { background: var(--sel); }
+.cell.bad input { color: var(--badfg); } .cell.bad { background: var(--bad); }
+.cell.ok input { color: var(--good); }
+.cell.locked { background: color-mix(in srgb, var(--good) 14%, var(--surface)); }
+.cell.locked input { color: var(--good); cursor: default; }
+.cell.locked.cur { background: var(--sel); }
+.cell.locked.hinted { background: color-mix(in srgb, var(--het) 22%, var(--surface)); }
+.cell.locked.hinted input { color: var(--het); }
+.clues li.done.hinted { color: var(--het); }
+.hintTag { font: 700 .72rem var(--body); color: var(--het); border: 1.5px solid var(--het); border-radius: 999px; padding: 0 7px; margin-left: 6px; vertical-align: 2px; }
+.num { position: absolute; top: 1px; left: 3px; font-size: calc(var(--cs) * .26); color: var(--muted); pointer-events: none; line-height: 1; }
+.clues { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 520px) { .clues { grid-template-columns: 1fr; } }
+.clues ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.clues li { padding: 5px 8px; border-radius: 6px; cursor: pointer; display: flex; gap: 8px; }
+.clues li b { min-width: 1.6em; font-variant-numeric: tabular-nums; }
+.clues li.on { background: var(--word); }
+.clues li.done { color: var(--muted); text-decoration: line-through; }
+.cur-clue { font-size: 1.05rem; min-height: 1.6em; }
+.cur-clue .art { font-weight: 700; }
+.status { color: var(--muted); font-size: .92rem; min-height: 1.4em; }
+ul.solved { list-style: none; margin: 0; padding: 0; display: grid; }
+ul.solved li { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; padding: 10px 0; border-top: 1px solid var(--line); align-items: center; }
+.sp { width: 34px; height: 34px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--surface); color: var(--accent); cursor: pointer; font-size: 13px; }
+.sw { font: 700 1.1rem var(--body); } .sw .m { font: 400 .9rem var(--body); color: var(--muted); margin-left: 6px; }
+.ss { font-size: 1rem; } .se { grid-column: 2; color: var(--muted); font-size: .9rem; }
+details > summary { cursor: pointer; font: 600 1.05rem var(--display); }
+.key { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; }
+.key li { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+.key .w { font-weight: 700; } .key .m { color: var(--muted); }
+.tag { font-weight: 700; } .tag.de { color: var(--de); } .tag.het { color: var(--het); }
+</style>
+<script>/*nl-theme*/(function(){var r=document.documentElement;function s(t){t?r.setAttribute("data-theme",t):r.removeAttribute("data-theme")}try{s(localStorage.getItem("nl.theme"))}catch(e){}addEventListener("message",function(e){if(e.data&&"nlTheme"in e.data)s(e.data.nlTheme)});addEventListener("storage",function(e){if(e.key==="nl.theme")s(e.newValue)})})()</script><script src="nlsync.js"></script><script src="nlsay.js" defer></script></head><body>
+<nav style="max-width:680px;margin:0 auto;padding:12px 16px 0;display:flex;gap:14px;flex-wrap:wrap;font:14px system-ui,sans-serif"><a style="color:var(--accent);font-weight:700;text-decoration:none" href="uitspraak.html">Uitspraak</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="woordenschat.html">Woordenschat</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="luisteren.html">Luisteren</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="kruiswoord.html">Kruiswoord</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="woordzoeker.html">Woordzoeker</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="oefenen.html">Oefenen</a></nav><script>if(self!==top)document.currentScript.previousElementSibling.style.display="none"</script>
+<style>
+/* wide layout: two columns when there is room */
+.cols, .col { display: contents; }
+@media (min-width: 980px) {
+  main { max-width: 1180px !important; }
+  body > nav { max-width: 1180px !important; }
+  .cols { display: grid; grid-template-columns: minmax(0,1.25fr) minmax(0,1fr); gap: 20px; align-items: start; }
+  .col { display: grid; gap: 20px; min-width: 0; align-content: start; }
+}
+</style>
+<main>
+  <header>
+    <h1>Kruiswoord</h1>
+    <p class="sub">Fill in the Dutch word for each English clue. A new puzzle every time you press New.</p>
+  </header>
+  <!--wide-layout-->
+  <div class="cols">
+    <div class="col">
+<section class="panel">
+    <div class="bar">
+      <button class="btn solid" id="newBtn" type="button">New puzzle</button>
+      <button class="btn" id="hintArt" type="button">Hint: de/het</button>
+      <button class="btn" id="hintLetter" type="button">Hint: letter</button>
+      <button class="btn" id="hintHear" type="button">Hint: hear it</button>
+      <button class="btn" id="checkBtn" type="button">Check</button>
+    </div>
+    <div class="cur-clue" id="curClue"></div>
+    <div class="gridwrap"><div class="grid" id="grid"></div></div>
+    <div class="status" id="status"></div>
+  </section>
+<section class="panel">
+    <details id="keyBox">
+      <summary>Show answers and meanings</summary>
+      <ul class="key" id="key"></ul>
+    </details>
+  </section>
+    </div>
+    <div class="col">
+<section class="panel clues">
+    <div><h2>Horizontaal (across)</h2><ol id="across"></ol></div>
+    <div><h2>Verticaal (down)</h2><ol id="down"></ol></div>
+  </section>
+<section class="panel">
+    <h2>Opgelost (solved)</h2>
+    <p class="note" id="solvedEmpty" style="color:var(--muted);margin:0">Complete a word and it appears here with an example sentence. It's also added to your Woordenschat practice.</p>
+    <ul class="solved" id="solved"></ul>
+  </section>
+    </div>
+  </div>
+
+</main>
+<script src="wordbank.js"></script>
+<script src="words.js"></script>
+<script src="sentences.js"></script>
+<script src="audio/index.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const STOP = new Set("de van het een en in is op ik dat voor je te met niet zijn die als er maar om aan hij ook ze door naar uit bij dan dit was we wat heeft of over nog deze hebben kan al geen mijn wel tot wordt heb worden nu haar ben kunnen me moet hoe na ons werd zich zou mij had hun zal jij moeten wij daar toch mee zij ga waren hem jullie af toe ten ter der men hen uw elk ieder iedere welke welk dus want".split(" "));
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
+
+// ---------- word pool ----------
+const BANK = (window.WORDBANK || []).map((w, i) => ({ nl: w[0], en: w[1], a: w[2] || "", rank: i }));
+function poolWords() {
+  const same = w => { const e = w.en.toLowerCase().replace(/^to /, ""); return e === w.nl || e.startsWith(w.nl + " ") || e.startsWith(w.nl + "/"); };
+  const ok = w => /^[a-z]{3,9}$/.test(w.nl) && !STOP.has(w.nl) && !same(w) && (w.a === "de" || w.a === "het" || /^to /.test(w.en) || w.rank < 400);
+  const SENT = window.SENTENCES || {};
+  const bank = BANK.filter(w => ok(w) && SENT[w.nl]);
+  // words you've practised get a better chance of appearing
+  const mine = new Set((window.WORDS || []).map(w => w.nl.toLowerCase().replace(/\(.*\)/, "").replace(/^(de|het|een) /, "").trim()));
+  return { bank, mine };
+}
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+// ---------- generator ----------
+const N = 15;
+function generate(target = 10) {
+  const { bank, mine } = poolWords();
+  const fav = shuffle(bank.filter(w => mine.has(w.nl)));
+  const common = shuffle(bank.filter(w => !mine.has(w.nl)));
+  const cand = [...fav.slice(0, 5), ...common].filter((w, i, arr) => arr.findIndex(x => x.nl === w.nl) === i);
+  let best = null;
+  for (let attempt = 0; attempt < 30; attempt++) {
+    const g = Array.from({ length: N }, () => Array(N).fill(null));
+    g.used = { a: new Set(), d: new Set() }; // which squares already belong to an across / down word
+    const placed = [];
+    const list = attempt ? shuffle(cand.slice(0, 80)) : cand.slice(0, 80);
+    const first = list.find(w => w.nl.length >= 5) || list[0];
+    const r0 = Math.floor(N / 2), c0 = Math.floor((N - first.nl.length) / 2);
+    put(g, first, r0, c0, "a"); placed.push({ ...first, r: r0, c: c0, d: "a" });
+    for (const w of list) {
+      if (placed.length >= target) break;
+      if (placed.some(p => p.nl === w.nl)) continue;
+      const spot = findSpot(g, w.nl);
+      if (spot) { put(g, w, spot.r, spot.c, spot.d); placed.push({ ...w, ...spot }); }
+    }
+    if (!best || placed.length > best.placed.length) best = { g, placed };
+    if (placed.length >= target) break;
+  }
+  return best;
+}
+function put(g, w, r, c, d) { for (let i = 0; i < w.nl.length; i++) { const rr = d === "d" ? r + i : r, cc = d === "a" ? c + i : c; g[rr][cc] = w.nl[i]; g.used[d].add(rr + "," + cc); } }
+function cellAt(g, r, c) { return r >= 0 && c >= 0 && r < N && c < N ? g[r][c] : null; }
+function canPlace(g, s, r, c, d) {
+  const L = s.length, dr = d === "d" ? 1 : 0, dc = d === "a" ? 1 : 0;
+  const er = r + dr * (L - 1), ec = c + dc * (L - 1);
+  if (r < 0 || c < 0 || er >= N || ec >= N) return 0;
+  if (cellAt(g, r - dr, c - dc) || cellAt(g, er + dr, ec + dc)) return 0;
+  let cross = 0;
+  for (let i = 0; i < L; i++) {
+    const rr = r + dr * i, cc = c + dc * i, cur = g[rr][cc];
+    if (cur) { if (cur !== s[i] || g.used[d].has(rr + "," + cc)) return 0; cross++; } // may only cross, never run along another word
+    else {
+      // no side-by-side neighbours for new letters
+      if (d === "a" && (cellAt(g, rr - 1, cc) || cellAt(g, rr + 1, cc))) return 0;
+      if (d === "d" && (cellAt(g, rr, cc - 1) || cellAt(g, rr, cc + 1))) return 0;
+    }
+  }
+  return cross;
+}
+function findSpot(g, s) {
+  const opts = [];
+  for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) {
+    if (!g[r][c]) continue;
+    for (let i = 0; i < s.length; i++) {
+      if (s[i] !== g[r][c]) continue;
+      for (const d of ["a", "d"]) {
+        const rr = d === "d" ? r - i : r, cc = d === "a" ? c - i : c;
+        const x = canPlace(g, s, rr, cc, d);
+        if (x > 0) opts.push({ r: rr, c: cc, d, x });
+      }
+    }
+  }
+  if (!opts.length) return null;
+  opts.sort((a, b) => b.x - a.x || Math.random() - .5);
+  return opts[0];
+}
+
+// ---------- puzzle state ----------
+let P = null, sel = null; // sel = { r, c, d }
+function build() {
+  const { g, placed } = generate(10);
+  let minR = N, minC = N, maxR = 0, maxC = 0;
+  for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) if (g[r][c]) { minR = Math.min(minR, r); maxR = Math.max(maxR, r); minC = Math.min(minC, c); maxC = Math.max(maxC, c); }
+  const R = maxR - minR + 1, C = maxC - minC + 1;
+  const sol = Array.from({ length: R }, (_, r) => Array.from({ length: C }, (_, c) => g[r + minR][c + minC]));
+  const words = placed.map(p => ({ ...p, r: p.r - minR, c: p.c - minC }));
+  // numbering
+  const starts = {}; let n = 0;
+  const key = (r, c) => r + "," + c;
+  words.sort((a, b) => a.r - b.r || a.c - b.c);
+  for (const w of words) { const k = key(w.r, w.c); if (!starts[k]) starts[k] = ++n; w.num = starts[k]; }
+  P = { R, C, sol, words, starts, revealedArt: new Set(), hinted: new Set() };
+  sel = null;
+  render();
+  const first = words.find(w => w.d === "a") || words[0];
+  select(first.r, first.c, first.d);
+  $("status").textContent = `${words.length} words. Click a square or a clue to start.`;
+  $("keyBox").open = false;
+}
+function wordsAt(r, c) { return P.words.filter(w => w.d === "a" ? (w.r === r && c >= w.c && c < w.c + w.nl.length) : (w.c === c && r >= w.r && r < w.r + w.nl.length)); }
+function curWord() { if (!sel) return null; return wordsAt(sel.r, sel.c).find(w => w.d === sel.d) || wordsAt(sel.r, sel.c)[0]; }
+function inp(r, c) { return document.querySelector(`.cell[data-r="${r}"][data-c="${c}"] input`); }
+function render() {
+  const cs = Math.max(26, Math.min(44, Math.floor((Math.min(window.innerWidth, 720) - 64) / P.C)));
+  const grid = $("grid");
+  grid.style.setProperty("--cs", cs + "px");
+  grid.style.gridTemplateColumns = `repeat(${P.C}, ${cs}px)`;
+  let h = "";
+  for (let r = 0; r < P.R; r++) for (let c = 0; c < P.C; c++) {
+    if (!P.sol[r][c]) { h += `<div class="cell blk"></div>`; continue; }
+    const num = P.starts[r + "," + c];
+    h += `<div class="cell" data-r="${r}" data-c="${c}">${num ? `<span class="num">${num}</span>` : ""}<input maxlength="1" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="row ${r + 1} column ${c + 1}"></div>`;
+  }
+  grid.innerHTML = h;
+  const li = w => `<li data-n="${w.num}" data-d="${w.d}"><b>${w.num}</b><span>${esc(w.en)} <span class="m" style="color:var(--muted)">(${w.nl.length})</span></span></li>`;
+  $("across").innerHTML = P.words.filter(w => w.d === "a").sort((a, b) => a.num - b.num).map(li).join("");
+  $("down").innerHTML = P.words.filter(w => w.d === "d").sort((a, b) => a.num - b.num).map(li).join("");
+  $("key").innerHTML = [...P.words].sort((a, b) => a.num - b.num || (a.d > b.d ? 1 : -1)).map(w =>
+    `<li><span>${w.num}${w.d === "a" ? "→" : "↓"}</span><span class="w" lang="nl-NL">${w.a === "de" || w.a === "het" ? `<span class="tag ${w.a}">${w.a}</span> ` : ""}${esc(w.nl)}</span><span class="m">${esc(w.en)}</span></li>`).join("");
+}
+function highlight() {
+  document.querySelectorAll(".cell.inword,.cell.cur").forEach(e => e.classList.remove("inword", "cur"));
+  document.querySelectorAll(".clues li.on").forEach(e => e.classList.remove("on"));
+  const w = curWord(); if (!w) return;
+  for (let i = 0; i < w.nl.length; i++) {
+    const r = w.d === "d" ? w.r + i : w.r, c = w.d === "a" ? w.c + i : w.c;
+    document.querySelector(`.cell[data-r="${r}"][data-c="${c}"]`).classList.add("inword");
+  }
+  document.querySelector(`.cell[data-r="${sel.r}"][data-c="${sel.c}"]`).classList.add("cur");
+  const li = document.querySelector(`.clues li[data-n="${w.num}"][data-d="${w.d}"]`); if (li) li.classList.add("on");
+  const art = P.revealedArt.has(w.d + w.num) && (w.a === "de" || w.a === "het") ? `<span class="art tag ${w.a}">${w.a} …</span> ` : "";
+  $("curClue").innerHTML = `<b>${w.num} ${w.d === "a" ? "across" : "down"}:</b> ${art}${esc(w.en)} <span style="color:var(--muted)">(${w.nl.length} letters)</span>`;
+}
+function select(r, c, d) {
+  const ws = wordsAt(r, c); if (!ws.length) return;
+  if (!d || !ws.some(w => w.d === d)) d = ws[0].d;
+  sel = { r, c, d };
+  highlight();
+  const i = inp(r, c); if (i && document.activeElement !== i) i.focus();
+}
+function step(delta) {
+  const w = curWord(); if (!w) return;
+  const idx = (w.d === "a" ? sel.c - w.c : sel.r - w.r) + delta;
+  if (idx < 0 || idx >= w.nl.length) return;
+  const r = w.d === "d" ? w.r + idx : w.r, c = w.d === "a" ? w.c + idx : w.c;
+  select(r, c, w.d);
+}
+$("grid").addEventListener("mousedown", e => {
+  const cell = e.target.closest(".cell"); if (!cell || cell.classList.contains("blk")) return;
+  const r = +cell.dataset.r, c = +cell.dataset.c;
+  if (sel && sel.r === r && sel.c === c && wordsAt(r, c).length > 1) { e.preventDefault(); select(r, c, sel.d === "a" ? "d" : "a"); return; }
+  select(r, c, sel && wordsAt(r, c).some(w => w.d === sel.d) ? sel.d : null);
+});
+$("grid").addEventListener("focusin", e => { const cell = e.target.closest(".cell"); if (cell && (!sel || sel.r !== +cell.dataset.r || sel.c !== +cell.dataset.c)) select(+cell.dataset.r, +cell.dataset.c, sel && sel.d); });
+$("grid").addEventListener("keydown", e => {
+  if (!sel) return;
+  const i = inp(sel.r, sel.c);
+  if (e.key === "Backspace") { e.preventDefault();
+    if (i.value && !isLocked(i)) { i.value = ""; i.parentElement.classList.remove("bad", "ok"); return; }
+    // move back to the nearest editable square in this word and clear it
+    const w = curWord(); let idx = w.d === "a" ? sel.c - w.c : sel.r - w.r;
+    while (--idx >= 0) { const r = w.d === "d" ? w.r + idx : w.r, c = w.d === "a" ? w.c + idx : w.c, j = inp(r, c);
+      if (!isLocked(j)) { select(r, c, w.d); j.value = ""; j.parentElement.classList.remove("bad", "ok"); return; } }
+    return; }
+  const arrows = { ArrowRight: [0, 1, "a"], ArrowLeft: [0, -1, "a"], ArrowDown: [1, 0, "d"], ArrowUp: [-1, 0, "d"] };
+  if (arrows[e.key]) { e.preventDefault(); const [dr, dc, d] = arrows[e.key];
+    if (sel.d !== d && wordsAt(sel.r, sel.c).some(w => w.d === d)) { select(sel.r, sel.c, d); return; }
+    let r = sel.r + dr, c = sel.c + dc; while (r >= 0 && c >= 0 && r < P.R && c < P.C && !P.sol[r][c]) { r += dr; c += dc; }
+    if (r >= 0 && c >= 0 && r < P.R && c < P.C) select(r, c, d); return; }
+  if (e.key === "Tab") { e.preventDefault(); nextWord(e.shiftKey ? -1 : 1); return; }
+  if (/^[a-zA-Z]$/.test(e.key)) { e.preventDefault();
+    const t = firstFree(); if (!t) return;
+    t.value = e.key.toLowerCase(); t.parentElement.classList.remove("bad", "ok"); step(1); skipLocked(); afterType(); }
+});
+$("grid").addEventListener("input", e => { // mobile keyboards
+  const t = e.target; if (isLocked(t)) return; const v = (t.value || "").slice(-1).toLowerCase(); t.value = /[a-z]/.test(v) ? v : "";
+  if (t.value) { t.parentElement.classList.remove("bad", "ok"); step(1); afterType(); }
+});
+function isLocked(i) { return i && i.parentElement.classList.contains("locked"); }
+function firstFree() {
+  // the current square, or the next editable one in this word if it's locked
+  const w = curWord(); if (!w) return null; let idx = w.d === "a" ? sel.c - w.c : sel.r - w.r;
+  for (; idx < w.nl.length; idx++) { const r = w.d === "d" ? w.r + idx : w.r, c = w.d === "a" ? w.c + idx : w.c, j = inp(r, c);
+    if (!isLocked(j)) { if (idx !== (w.d === "a" ? sel.c - w.c : sel.r - w.r)) select(r, c, w.d); return j; } }
+  return null;
+}
+function skipLocked() {
+  const w = curWord(); if (!w) return; let idx = w.d === "a" ? sel.c - w.c : sel.r - w.r;
+  for (; idx < w.nl.length; idx++) { const r = w.d === "d" ? w.r + idx : w.r, c = w.d === "a" ? w.c + idx : w.c;
+    if (!isLocked(inp(r, c))) { select(r, c, w.d); return; } }
+}
+function lockWord(w) {
+  for (let k = 0; k < w.nl.length; k++) { const r = w.d === "d" ? w.r + k : w.r, c = w.d === "a" ? w.c + k : w.c, j = inp(r, c);
+    j.readOnly = true; j.parentElement.classList.add("locked"); j.parentElement.classList.remove("bad");
+    if (P.hinted.has(w.d + w.num)) j.parentElement.classList.add("hinted"); }
+}
+function markHint(w) { if (wordFilled(w) !== w.nl) P.hinted.add(w.d + w.num); }
+function nextWord(dir) {
+  const order = [...P.words].sort((a, b) => (a.d === b.d ? a.num - b.num : a.d === "a" ? -1 : 1));
+  const w = curWord(); let k = order.indexOf(w) + dir; if (k < 0) k = order.length - 1; if (k >= order.length) k = 0;
+  select(order[k].r, order[k].c, order[k].d);
+}
+function wordFilled(w) { let s = ""; for (let i = 0; i < w.nl.length; i++) { const r = w.d === "d" ? w.r + i : w.r, c = w.d === "a" ? w.c + i : w.c; s += inp(r, c).value || "_"; } return s; }
+function afterType() {
+  let done = 0;
+  for (const w of P.words) {
+    const ok = wordFilled(w) === w.nl;
+    const li = document.querySelector(`.clues li[data-n="${w.num}"][data-d="${w.d}"]`); if (li) { li.classList.toggle("done", ok); li.classList.toggle("hinted", ok && P.hinted.has(w.d + w.num)); }
+    if (ok) { done++; addSolved(w); lockWord(w); }
+  }
+  if (done === P.words.length) { const h = P.words.filter(w => P.hinted.has(w.d + w.num)).length;
+    $("status").innerHTML = `Klaar! <b style="color:var(--good)">${P.words.length - h} on your own</b>, <b style="color:var(--het)">${h} with hints</b>. The orange ones will come back sooner in Vandaag.`; }
+  else $("status").textContent = `${done} of ${P.words.length} words done.`;
+}
+document.querySelector(".clues").addEventListener("click", e => {
+  const li = e.target.closest("li"); if (!li) return;
+  const w = P.words.find(x => x.num === +li.dataset.n && x.d === li.dataset.d); if (w) select(w.r, w.c, w.d);
+});
+$("checkBtn").onclick = () => {
+  let wrong = 0;
+  for (let r = 0; r < P.R; r++) for (let c = 0; c < P.C; c++) if (P.sol[r][c]) {
+    const i = inp(r, c); const cell = i.parentElement;
+    if (isLocked(i)) continue;
+    cell.classList.remove("bad", "ok");
+    if (i.value) { if (i.value === P.sol[r][c]) cell.classList.add("ok"); else { cell.classList.add("bad"); wrong++; } }
+  }
+  $("status").textContent = wrong ? `${wrong} wrong letter${wrong > 1 ? "s" : ""} (in red).` : "No wrong letters so far.";
+};
+$("hintLetter").onclick = () => {
+  const w = curWord(); if (!w) return; markHint(w);
+  for (let k = 0; k < w.nl.length; k++) {
+    const r = w.d === "d" ? w.r + k : w.r, c = w.d === "a" ? w.c + k : w.c, i = inp(r, c);
+    if (i.value !== w.nl[k]) { i.value = w.nl[k]; i.parentElement.classList.remove("bad"); select(r, c, w.d); afterType(); return; }
+  }
+};
+$("hintArt").onclick = () => {
+  const w = curWord(); if (!w) return; markHint(w);
+  if (w.a === "de" || w.a === "het") { P.revealedArt.add(w.d + w.num); highlight(); $("status").textContent = `It's a ${w.a}-word.`; }
+  else $("status").textContent = w.a === "pl" ? "It's a plural, so de." : "Not a noun, so no de/het. Try another hint.";
+};
+$("hintHear").onclick = () => {
+  const w = curWord(); if (!w) return; markHint(w);
+  const A = window.AUDIO || {}, f = A["nl-f|" + w.nl];
+  if (f) { new Audio("audio/" + f).play().catch(() => {}); return; }
+  const S = window.speechSynthesis; if (!S) return;
+  const v = S.getVoices().filter(v => v.lang.replace("_", "-").toLowerCase() === "nl-nl").sort((a, b) => /natural|online/i.test(b.name) - /natural|online/i.test(a.name))[0];
+  S.cancel(); const u = new SpeechSynthesisUtterance(w.nl); u.lang = "nl-NL"; if (v) u.voice = v; u.rate = 0.8; S.speak(u);
+};
+
+// ---------- solved words: sentence + audio + tracker ----------
+const solvedSet = new Set();
+function speak(text) {
+  const A = window.AUDIO || {}, f = A["nl-f|" + text];
+  if (f) { new Audio("audio/" + f).play().catch(() => {}); return; }
+  const S = window.speechSynthesis; if (!S) return;
+  const v = S.getVoices().filter(v => v.lang.replace("_", "-").toLowerCase() === "nl-nl").sort((a, b) => /natural|online/i.test(b.name) - /natural|online/i.test(a.name))[0];
+  S.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = "nl-NL"; if (v) u.voice = v; u.rate = 0.85; S.speak(u);
+}
+function artWord(w) { return w.a === "de" || w.a === "het" ? w.a + " " + w.nl : w.nl; }
+function addSolved(w) {
+  if (solvedSet.has(w.nl)) return; solvedSet.add(w.nl);
+  const sent = (window.SENTENCES || {})[w.nl] || ["", ""];
+  $("solvedEmpty").hidden = true;
+  const li = document.createElement("li");
+  li.innerHTML = `<button class="sp" type="button" data-t="${esc(artWord(w))}" aria-label="Hear ${esc(artWord(w))}">▶</button>
+    <div class="sw" lang="nl-NL">${w.a === "de" || w.a === "het" ? `<span class="tag ${w.a}">${w.a}</span> ` : ""}${esc(w.nl)}<span class="m">${esc(w.en)}</span>${P.hinted.has(w.d + w.num) ? `<span class="hintTag">with hint</span>` : ""}</div>
+    ${sent[0] ? `<button class="sp" type="button" data-t="${esc(sent[0])}" aria-label="Hear the sentence">▶</button>
+    <div class="ss" lang="nl-NL">${esc(sent[0])}</div><div class="se">${esc(sent[1])}</div>` : ""}`;
+  $("solved").prepend(li);
+  track(w, P.hinted.has(w.d + w.num));
+}
+$("solved").addEventListener("click", e => { const b = e.target.closest(".sp"); if (b) speak(b.dataset.t); });
+function track(w, hinted) {
+  // feed Woordenschat: same browser storage as the tracker page
+  try {
+    const LS = "woordenschat.local", DAY = 864e5;
+    const local = JSON.parse(localStorage.getItem(LS) || "{}");
+    const bare = s => s.toLowerCase().replace(/\(.*\)/, "").replace(/^(de|het|een) /, "").trim();
+    const base = (window.WORDS || []).map(x => ({ ...x, ...(local[x.id] || {}) }));
+    Object.keys(local).forEach(id => { if (!base.find(x => x.id === id)) base.push({ id, ...local[id] }); });
+    const hit = base.find(x => x.nl && bare(x.nl) === w.nl);
+    const now = new Date().toISOString();
+    if (hit) {
+      const days = Math.max(0, (Date.now() - Date.parse(hit.lastUsed)) / DAY);
+      const cur = (hit.score || 0) * Math.pow(0.85, days);
+      local[hit.id] = { ...(local[hit.id] || {}), nl: hit.nl, en: hit.en, score: Math.round(Math.max(0, Math.min(100, hinted ? cur - 15 : cur + 20))), lastUsed: now,
+        uses: (hit.uses || 0) + (hinted ? 0 : 1), misses: (hit.misses || 0) + (hinted ? 1 : 0) };
+    } else {
+      const nl = artWord(w), id = nl.replace(/ /g, "-");
+      local[id] = { nl, en: w.en, score: hinted ? 15 : 50, lastUsed: now, uses: hinted ? 0 : 1, misses: hinted ? 1 : 0 };
+    }
+    localStorage.setItem(LS, JSON.stringify(local));
+  } catch (e) {}
+}
+$("newBtn").onclick = build;
+window.addEventListener("resize", () => { if (!P) return; const vals = [...document.querySelectorAll(".cell input")].map(i => i.value); const s = sel; render(); document.querySelectorAll(".cell input").forEach((i, k) => i.value = vals[k] || ""); if (s) select(s.r, s.c, s.d); afterType(); });
+build();
+</script>
+</body></html>

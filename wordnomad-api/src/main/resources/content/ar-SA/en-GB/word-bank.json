@@ -1,0 +1,7799 @@
+[
+ {
+  "rank": 1,
+  "text": "مَرْحَبًا",
+  "translation": "hello",
+  "article": "NONE",
+  "transliteration": "marḥaban",
+  "dialect": "هَلَا",
+  "dialectTransliteration": "halā"
+ },
+ {
+  "rank": 2,
+  "text": "شُكْرًا",
+  "translation": "thank you",
+  "article": "NONE",
+  "transliteration": "shukran",
+  "dialect": "مَشْكُور",
+  "dialectTransliteration": "mashkūr"
+ },
+ {
+  "rank": 3,
+  "text": "نَعَمْ",
+  "translation": "yes",
+  "article": "NONE",
+  "transliteration": "naʿam",
+  "dialect": "إِيه",
+  "dialectTransliteration": "ēh"
+ },
+ {
+  "rank": 4,
+  "text": "لَا",
+  "translation": "no",
+  "article": "NONE",
+  "transliteration": "lā"
+ },
+ {
+  "rank": 5,
+  "text": "مِنْ فَضْلِكَ",
+  "translation": "please",
+  "article": "NONE",
+  "transliteration": "min faḍlik",
+  "dialect": "لَوْ سَمَحْت",
+  "dialectTransliteration": "law samaḥt"
+ },
+ {
+  "rank": 6,
+  "text": "أَنَا",
+  "translation": "I",
+  "article": "NONE",
+  "transliteration": "anā"
+ },
+ {
+  "rank": 7,
+  "text": "أَنْتَ",
+  "translation": "you (to a man)",
+  "article": "NONE",
+  "transliteration": "anta",
+  "dialect": "إِنْتَ",
+  "dialectTransliteration": "inta"
+ },
+ {
+  "rank": 8,
+  "text": "أَنْتِ",
+  "translation": "you (to a woman)",
+  "article": "NONE",
+  "transliteration": "anti",
+  "dialect": "إِنْتِي",
+  "dialectTransliteration": "inti"
+ },
+ {
+  "rank": 9,
+  "text": "هُوَ",
+  "translation": "he",
+  "article": "NONE",
+  "transliteration": "huwa",
+  "dialect": "هُو",
+  "dialectTransliteration": "hū"
+ },
+ {
+  "rank": 10,
+  "text": "هِيَ",
+  "translation": "she",
+  "article": "NONE",
+  "transliteration": "hiya",
+  "dialect": "هِي",
+  "dialectTransliteration": "hī"
+ },
+ {
+  "rank": 11,
+  "text": "نَحْنُ",
+  "translation": "we",
+  "article": "NONE",
+  "transliteration": "naḥnu",
+  "dialect": "إِحْنَا",
+  "dialectTransliteration": "iḥna"
+ },
+ {
+  "rank": 12,
+  "text": "هُمْ",
+  "translation": "they",
+  "article": "NONE",
+  "transliteration": "hum"
+ },
+ {
+  "rank": 13,
+  "text": "مَاذَا",
+  "translation": "what",
+  "article": "NONE",
+  "transliteration": "mādhā",
+  "dialect": "وِشْ",
+  "dialectTransliteration": "wish"
+ },
+ {
+  "rank": 14,
+  "text": "أَيْنَ",
+  "translation": "where",
+  "article": "NONE",
+  "transliteration": "ayna",
+  "dialect": "وَيْن",
+  "dialectTransliteration": "wēn"
+ },
+ {
+  "rank": 15,
+  "text": "مَتَى",
+  "translation": "when",
+  "article": "NONE",
+  "transliteration": "matā"
+ },
+ {
+  "rank": 16,
+  "text": "كَيْفَ",
+  "translation": "how",
+  "article": "NONE",
+  "transliteration": "kayfa",
+  "dialect": "شْلُون",
+  "dialectTransliteration": "shlōn"
+ },
+ {
+  "rank": 17,
+  "text": "لِمَاذَا",
+  "translation": "why",
+  "article": "NONE",
+  "transliteration": "limādhā",
+  "dialect": "لِيش",
+  "dialectTransliteration": "lēsh"
+ },
+ {
+  "rank": 18,
+  "text": "مَنْ",
+  "translation": "who",
+  "article": "NONE",
+  "transliteration": "man",
+  "dialect": "مِنُو",
+  "dialectTransliteration": "minū"
+ },
+ {
+  "rank": 19,
+  "text": "كَمْ",
+  "translation": "how many / how much",
+  "article": "NONE",
+  "transliteration": "kam"
+ },
+ {
+  "rank": 20,
+  "text": "الْآنَ",
+  "translation": "now",
+  "article": "NONE",
+  "transliteration": "al-ān",
+  "dialect": "الْحِين",
+  "dialectTransliteration": "il-ḥīn"
+ },
+ {
+  "rank": 21,
+  "text": "الْيَوْمَ",
+  "translation": "today",
+  "article": "NONE",
+  "transliteration": "al-yawm",
+  "dialect": "الْيُوم",
+  "dialectTransliteration": "il-yōm"
+ },
+ {
+  "rank": 22,
+  "text": "غَدًا",
+  "translation": "tomorrow",
+  "article": "NONE",
+  "transliteration": "ghadan",
+  "dialect": "بُكْرَة",
+  "dialectTransliteration": "bukra"
+ },
+ {
+  "rank": 23,
+  "text": "أَمْسِ",
+  "translation": "yesterday",
+  "article": "NONE",
+  "transliteration": "ams"
+ },
+ {
+  "rank": 24,
+  "text": "جَيِّد",
+  "translation": "good",
+  "article": "NONE",
+  "transliteration": "jayyid",
+  "dialect": "زِين",
+  "dialectTransliteration": "zēn"
+ },
+ {
+  "rank": 25,
+  "text": "كَثِيرًا",
+  "translation": "a lot",
+  "article": "NONE",
+  "transliteration": "kathīran",
+  "dialect": "وَايِد",
+  "dialectTransliteration": "wāyid"
+ },
+ {
+  "rank": 26,
+  "text": "جِدًّا",
+  "translation": "very",
+  "article": "NONE",
+  "transliteration": "jiddan",
+  "dialect": "مَرَّة",
+  "dialectTransliteration": "marra"
+ },
+ {
+  "rank": 27,
+  "text": "قَلِيلًا",
+  "translation": "a little",
+  "article": "NONE",
+  "transliteration": "qalīlan",
+  "dialect": "شْوَيّ",
+  "dialectTransliteration": "shwayy"
+ },
+ {
+  "rank": 28,
+  "text": "أُرِيدُ",
+  "translation": "I want",
+  "article": "NONE",
+  "transliteration": "urīdu",
+  "dialect": "أَبِي",
+  "dialectTransliteration": "abī"
+ },
+ {
+  "rank": 29,
+  "text": "أَذْهَبُ",
+  "translation": "I go",
+  "article": "NONE",
+  "transliteration": "adhhabu",
+  "dialect": "أَرُوح",
+  "dialectTransliteration": "arūḥ"
+ },
+ {
+  "rank": 30,
+  "text": "أَعْرِفُ",
+  "translation": "I know",
+  "article": "NONE",
+  "transliteration": "aʿrifu",
+  "dialect": "أَدْرِي",
+  "dialectTransliteration": "adrī"
+ },
+ {
+  "rank": 31,
+  "text": "أُحِبُّ",
+  "translation": "I like / I love",
+  "article": "NONE",
+  "transliteration": "uḥibbu",
+  "dialect": "أَحِبّ",
+  "dialectTransliteration": "aḥibb"
+ },
+ {
+  "rank": 32,
+  "text": "أَتَكَلَّمُ",
+  "translation": "I speak",
+  "article": "NONE",
+  "transliteration": "atakallamu",
+  "dialect": "أَتْكَلَّم",
+  "dialectTransliteration": "atkallam"
+ },
+ {
+  "rank": 33,
+  "text": "أَفْهَمُ",
+  "translation": "I understand",
+  "article": "NONE",
+  "transliteration": "afhamu",
+  "dialect": "أَفْهَم",
+  "dialectTransliteration": "afham"
+ },
+ {
+  "rank": 34,
+  "text": "أَسْكُنُ",
+  "translation": "I live (somewhere)",
+  "article": "NONE",
+  "transliteration": "askunu",
+  "dialect": "أَسْكُن",
+  "dialectTransliteration": "askun"
+ },
+ {
+  "rank": 35,
+  "text": "أَشْرَبُ",
+  "translation": "I drink",
+  "article": "NONE",
+  "transliteration": "ashrabu",
+  "dialect": "أَشْرَب",
+  "dialectTransliteration": "ashrab"
+ },
+ {
+  "rank": 36,
+  "text": "آكُلُ",
+  "translation": "I eat",
+  "article": "NONE",
+  "transliteration": "ākulu",
+  "dialect": "آكِل",
+  "dialectTransliteration": "ākil"
+ },
+ {
+  "rank": 37,
+  "text": "أَنَامُ",
+  "translation": "I sleep",
+  "article": "NONE",
+  "transliteration": "anāmu",
+  "dialect": "أَنَام",
+  "dialectTransliteration": "anām"
+ },
+ {
+  "rank": 38,
+  "text": "أَعْمَلُ",
+  "translation": "I work",
+  "article": "NONE",
+  "transliteration": "aʿmalu",
+  "dialect": "أَشْتَغِل",
+  "dialectTransliteration": "ashtaghil"
+ },
+ {
+  "rank": 39,
+  "text": "أَشْتَرِي",
+  "translation": "I buy",
+  "article": "NONE",
+  "transliteration": "ashtarī",
+  "dialect": "أَشْتِرِي",
+  "dialectTransliteration": "ashtirī"
+ },
+ {
+  "rank": 40,
+  "text": "أَرَى",
+  "translation": "I see",
+  "article": "NONE",
+  "transliteration": "arā",
+  "dialect": "أَشُوف",
+  "dialectTransliteration": "ashūf"
+ },
+ {
+  "rank": 41,
+  "text": "أَقُولُ",
+  "translation": "I say",
+  "article": "NONE",
+  "transliteration": "aqūlu",
+  "dialect": "أَقُول",
+  "dialectTransliteration": "agūl"
+ },
+ {
+  "rank": 42,
+  "text": "أَجْلِسُ",
+  "translation": "I sit",
+  "article": "NONE",
+  "transliteration": "ajlisu",
+  "dialect": "أَقْعَد",
+  "dialectTransliteration": "agʿad"
+ },
+ {
+  "rank": 43,
+  "text": "أَسْتَطِيعُ",
+  "translation": "I can",
+  "article": "NONE",
+  "transliteration": "astaṭīʿu",
+  "dialect": "أَقْدَر",
+  "dialectTransliteration": "agdar"
+ },
+ {
+  "rank": 44,
+  "text": "أَحْتَاجُ",
+  "translation": "I need",
+  "article": "NONE",
+  "transliteration": "aḥtāju",
+  "dialect": "أَحْتَاج",
+  "dialectTransliteration": "aḥtāj"
+ },
+ {
+  "rank": 45,
+  "text": "عِنْدِي",
+  "translation": "I have",
+  "article": "NONE",
+  "transliteration": "ʿindī"
+ },
+ {
+  "rank": 46,
+  "text": "بَيْت",
+  "translation": "house, home",
+  "article": "NONE",
+  "transliteration": "bayt",
+  "dialect": "بِيت",
+  "dialectTransliteration": "bēt"
+ },
+ {
+  "rank": 47,
+  "text": "مَاء",
+  "translation": "water",
+  "article": "NONE",
+  "transliteration": "māʾ",
+  "dialect": "مَاي",
+  "dialectTransliteration": "māy"
+ },
+ {
+  "rank": 48,
+  "text": "خُبْز",
+  "translation": "bread",
+  "article": "NONE",
+  "transliteration": "khubz"
+ },
+ {
+  "rank": 49,
+  "text": "قَهْوَة",
+  "translation": "coffee",
+  "article": "NONE",
+  "transliteration": "qahwa"
+ },
+ {
+  "rank": 50,
+  "text": "شَاي",
+  "translation": "tea",
+  "article": "NONE",
+  "transliteration": "shāy"
+ },
+ {
+  "rank": 51,
+  "text": "طَعَام",
+  "translation": "food",
+  "article": "NONE",
+  "transliteration": "ṭaʿām",
+  "dialect": "أَكِل",
+  "dialectTransliteration": "akil"
+ },
+ {
+  "rank": 52,
+  "text": "سَيَّارَة",
+  "translation": "car",
+  "article": "NONE",
+  "transliteration": "sayyāra"
+ },
+ {
+  "rank": 53,
+  "text": "كِتَاب",
+  "translation": "book",
+  "article": "NONE",
+  "transliteration": "kitāb"
+ },
+ {
+  "rank": 54,
+  "text": "قَلَم",
+  "translation": "pen",
+  "article": "NONE",
+  "transliteration": "qalam"
+ },
+ {
+  "rank": 55,
+  "text": "بَاب",
+  "translation": "door",
+  "article": "NONE",
+  "transliteration": "bāb"
+ },
+ {
+  "rank": 56,
+  "text": "مَدِينَة",
+  "translation": "city",
+  "article": "NONE",
+  "transliteration": "madīna"
+ },
+ {
+  "rank": 57,
+  "text": "سُوق",
+  "translation": "market",
+  "article": "NONE",
+  "transliteration": "sūq"
+ },
+ {
+  "rank": 58,
+  "text": "مَدْرَسَة",
+  "translation": "school",
+  "article": "NONE",
+  "transliteration": "madrasa"
+ },
+ {
+  "rank": 59,
+  "text": "عَمَل",
+  "translation": "work, job",
+  "article": "NONE",
+  "transliteration": "ʿamal",
+  "dialect": "شُغُل",
+  "dialectTransliteration": "shughul"
+ },
+ {
+  "rank": 60,
+  "text": "صَدِيق",
+  "translation": "friend",
+  "article": "NONE",
+  "transliteration": "ṣadīq",
+  "dialect": "خَوِي",
+  "dialectTransliteration": "khawī"
+ },
+ {
+  "rank": 61,
+  "text": "أَب",
+  "translation": "father",
+  "article": "NONE",
+  "transliteration": "ab"
+ },
+ {
+  "rank": 62,
+  "text": "أُمّ",
+  "translation": "mother",
+  "article": "NONE",
+  "transliteration": "umm"
+ },
+ {
+  "rank": 63,
+  "text": "أَخ",
+  "translation": "brother",
+  "article": "NONE",
+  "transliteration": "akh"
+ },
+ {
+  "rank": 64,
+  "text": "أُخْت",
+  "translation": "sister",
+  "article": "NONE",
+  "transliteration": "ukht"
+ },
+ {
+  "rank": 65,
+  "text": "وَلَد",
+  "translation": "boy",
+  "article": "NONE",
+  "transliteration": "walad"
+ },
+ {
+  "rank": 66,
+  "text": "بِنْت",
+  "translation": "girl",
+  "article": "NONE",
+  "transliteration": "bint"
+ },
+ {
+  "rank": 67,
+  "text": "رَجُل",
+  "translation": "man",
+  "article": "NONE",
+  "transliteration": "rajul",
+  "dialect": "رِيَّال",
+  "dialectTransliteration": "rayyāl"
+ },
+ {
+  "rank": 68,
+  "text": "امْرَأَة",
+  "translation": "woman",
+  "article": "NONE",
+  "transliteration": "imraʾa",
+  "dialect": "حُرْمَة",
+  "dialectTransliteration": "ḥurma"
+ },
+ {
+  "rank": 69,
+  "text": "طِفْل",
+  "translation": "child",
+  "article": "NONE",
+  "transliteration": "ṭifl"
+ },
+ {
+  "rank": 70,
+  "text": "يَوْم",
+  "translation": "day",
+  "article": "NONE",
+  "transliteration": "yawm"
+ },
+ {
+  "rank": 71,
+  "text": "لَيْلَة",
+  "translation": "night",
+  "article": "NONE",
+  "transliteration": "layla"
+ },
+ {
+  "rank": 72,
+  "text": "صَبَاح",
+  "translation": "morning",
+  "article": "NONE",
+  "transliteration": "ṣabāḥ"
+ },
+ {
+  "rank": 73,
+  "text": "مَسَاء",
+  "translation": "evening",
+  "article": "NONE",
+  "transliteration": "masāʾ"
+ },
+ {
+  "rank": 74,
+  "text": "سَاعَة",
+  "translation": "hour; clock",
+  "article": "NONE",
+  "transliteration": "sāʿa"
+ },
+ {
+  "rank": 75,
+  "text": "وَقْت",
+  "translation": "time",
+  "article": "NONE",
+  "transliteration": "waqt"
+ },
+ {
+  "rank": 76,
+  "text": "أُسْبُوع",
+  "translation": "week",
+  "article": "NONE",
+  "transliteration": "usbūʿ"
+ },
+ {
+  "rank": 77,
+  "text": "شَهْر",
+  "translation": "month",
+  "article": "NONE",
+  "transliteration": "shahr"
+ },
+ {
+  "rank": 78,
+  "text": "كَبِير",
+  "translation": "big",
+  "article": "NONE",
+  "transliteration": "kabīr"
+ },
+ {
+  "rank": 79,
+  "text": "صَغِير",
+  "translation": "small",
+  "article": "NONE",
+  "transliteration": "ṣaghīr"
+ },
+ {
+  "rank": 80,
+  "text": "جَدِيد",
+  "translation": "new",
+  "article": "NONE",
+  "transliteration": "jadīd"
+ },
+ {
+  "rank": 81,
+  "text": "قَدِيم",
+  "translation": "old (a thing)",
+  "article": "NONE",
+  "transliteration": "qadīm"
+ },
+ {
+  "rank": 82,
+  "text": "حَارّ",
+  "translation": "hot",
+  "article": "NONE",
+  "transliteration": "ḥārr",
+  "dialect": "حَرّ",
+  "dialectTransliteration": "ḥarr"
+ },
+ {
+  "rank": 83,
+  "text": "بَارِد",
+  "translation": "cold",
+  "article": "NONE",
+  "transliteration": "bārid"
+ },
+ {
+  "rank": 84,
+  "text": "جَمِيل",
+  "translation": "beautiful, nice",
+  "article": "NONE",
+  "transliteration": "jamīl",
+  "dialect": "حِلْو",
+  "dialectTransliteration": "ḥilu"
+ },
+ {
+  "rank": 85,
+  "text": "سَعِيد",
+  "translation": "happy",
+  "article": "NONE",
+  "transliteration": "saʿīd",
+  "dialect": "مِسْتَانِس",
+  "dialectTransliteration": "mistānis"
+ },
+ {
+  "rank": 86,
+  "text": "تَعْبَان",
+  "translation": "tired",
+  "article": "NONE",
+  "transliteration": "taʿbān"
+ },
+ {
+  "rank": 87,
+  "text": "جَائِع",
+  "translation": "hungry",
+  "article": "NONE",
+  "transliteration": "jāʾiʿ",
+  "dialect": "جُوعَان",
+  "dialectTransliteration": "jōʿān"
+ },
+ {
+  "rank": 88,
+  "text": "عَطْشَان",
+  "translation": "thirsty",
+  "article": "NONE",
+  "transliteration": "ʿaṭshān"
+ },
+ {
+  "rank": 89,
+  "text": "مَشْغُول",
+  "translation": "busy",
+  "article": "NONE",
+  "transliteration": "mashghūl"
+ },
+ {
+  "rank": 90,
+  "text": "وَاحِد",
+  "translation": "one",
+  "article": "NONE",
+  "transliteration": "wāḥid"
+ },
+ {
+  "rank": 91,
+  "text": "اِثْنَان",
+  "translation": "two",
+  "article": "NONE",
+  "transliteration": "ithnān",
+  "dialect": "ثِنِين",
+  "dialectTransliteration": "thnēn"
+ },
+ {
+  "rank": 92,
+  "text": "ثَلَاثَة",
+  "translation": "three",
+  "article": "NONE",
+  "transliteration": "thalātha",
+  "dialect": "ثَلَاث",
+  "dialectTransliteration": "thalāth"
+ },
+ {
+  "rank": 93,
+  "text": "أَرْبَعَة",
+  "translation": "four",
+  "article": "NONE",
+  "transliteration": "arbaʿa",
+  "dialect": "أَرْبَع",
+  "dialectTransliteration": "arbaʿ"
+ },
+ {
+  "rank": 94,
+  "text": "خَمْسَة",
+  "translation": "five",
+  "article": "NONE",
+  "transliteration": "khamsa",
+  "dialect": "خَمْس",
+  "dialectTransliteration": "khams"
+ },
+ {
+  "rank": 95,
+  "text": "سِتَّة",
+  "translation": "six",
+  "article": "NONE",
+  "transliteration": "sitta",
+  "dialect": "سِتّ",
+  "dialectTransliteration": "sitt"
+ },
+ {
+  "rank": 96,
+  "text": "سَبْعَة",
+  "translation": "seven",
+  "article": "NONE",
+  "transliteration": "sabʿa",
+  "dialect": "سَبْع",
+  "dialectTransliteration": "sabʿ"
+ },
+ {
+  "rank": 97,
+  "text": "ثَمَانِيَة",
+  "translation": "eight",
+  "article": "NONE",
+  "transliteration": "thamāniya",
+  "dialect": "ثَمَان",
+  "dialectTransliteration": "thamān"
+ },
+ {
+  "rank": 98,
+  "text": "تِسْعَة",
+  "translation": "nine",
+  "article": "NONE",
+  "transliteration": "tisʿa",
+  "dialect": "تِسْع",
+  "dialectTransliteration": "tisʿ"
+ },
+ {
+  "rank": 99,
+  "text": "عَشَرَة",
+  "translation": "ten",
+  "article": "NONE",
+  "transliteration": "ʿashara",
+  "dialect": "عَشْر",
+  "dialectTransliteration": "ʿashr"
+ },
+ {
+  "rank": 100,
+  "text": "هُنَا",
+  "translation": "here",
+  "article": "NONE",
+  "transliteration": "hunā",
+  "dialect": "هِنَا",
+  "dialectTransliteration": "hina"
+ },
+ {
+  "rank": 101,
+  "text": "هُنَاكَ",
+  "translation": "there",
+  "article": "NONE",
+  "transliteration": "hunāka",
+  "dialect": "هِنَاك",
+  "dialectTransliteration": "hnāk"
+ },
+ {
+  "rank": 102,
+  "text": "هَذَا",
+  "translation": "this",
+  "article": "NONE",
+  "transliteration": "hādhā"
+ },
+ {
+  "rank": 103,
+  "text": "ذَلِكَ",
+  "translation": "that",
+  "article": "NONE",
+  "transliteration": "dhālika",
+  "dialect": "ذَاك",
+  "dialectTransliteration": "dhāk"
+ },
+ {
+  "rank": 104,
+  "text": "يَمِين",
+  "translation": "right (side)",
+  "article": "NONE",
+  "transliteration": "yamīn"
+ },
+ {
+  "rank": 105,
+  "text": "يَسَار",
+  "translation": "left (side)",
+  "article": "NONE",
+  "transliteration": "yasār"
+ },
+ {
+  "rank": 106,
+  "text": "مَطْعَم",
+  "translation": "restaurant",
+  "article": "NONE",
+  "transliteration": "maṭʿam"
+ },
+ {
+  "rank": 107,
+  "text": "مُسْتَشْفَى",
+  "translation": "hospital",
+  "article": "NONE",
+  "transliteration": "mustashfā"
+ },
+ {
+  "rank": 108,
+  "text": "مَسْجِد",
+  "translation": "mosque",
+  "article": "NONE",
+  "transliteration": "masjid"
+ },
+ {
+  "rank": 109,
+  "text": "نُقُود",
+  "translation": "money",
+  "article": "NONE",
+  "transliteration": "nuqūd",
+  "dialect": "فُلُوس",
+  "dialectTransliteration": "flūs"
+ },
+ {
+  "rank": 110,
+  "text": "أَيْضًا",
+  "translation": "also, too",
+  "article": "NONE",
+  "transliteration": "ayḍan",
+  "dialect": "بَعَد",
+  "dialectTransliteration": "baʿad"
+ },
+ {
+  "rank": 111,
+  "text": "لَكِنْ",
+  "translation": "but",
+  "article": "NONE",
+  "transliteration": "lākin",
+  "dialect": "بَسّ",
+  "dialectTransliteration": "bass"
+ },
+ {
+  "rank": 112,
+  "text": "مَعَ",
+  "translation": "with",
+  "article": "NONE",
+  "transliteration": "maʿa"
+ },
+ {
+  "rank": 113,
+  "text": "فِي",
+  "translation": "in",
+  "article": "NONE",
+  "transliteration": "fī"
+ },
+ {
+  "rank": 114,
+  "text": "مِنْ",
+  "translation": "from",
+  "article": "NONE",
+  "transliteration": "min"
+ },
+ {
+  "rank": 115,
+  "text": "إِلَى",
+  "translation": "to",
+  "article": "NONE",
+  "transliteration": "ilā"
+ },
+ {
+  "rank": 116,
+  "text": "تَعَالَ",
+  "translation": "come! (to a man)",
+  "article": "NONE",
+  "transliteration": "taʿāla",
+  "dialect": "تَعَال",
+  "dialectTransliteration": "taʿāl"
+ },
+ {
+  "rank": 117,
+  "text": "اِذْهَبْ",
+  "translation": "go! (to a man)",
+  "article": "NONE",
+  "transliteration": "idhhab",
+  "dialect": "رُوح",
+  "dialectTransliteration": "rūḥ"
+ },
+ {
+  "rank": 118,
+  "text": "اِنْتَظِرْ",
+  "translation": "wait! (to a man)",
+  "article": "NONE",
+  "transliteration": "intaẓir",
+  "dialect": "اِصْبِر",
+  "dialectTransliteration": "iṣbir"
+ },
+ {
+  "rank": 119,
+  "text": "حَسَنًا",
+  "translation": "okay",
+  "article": "NONE",
+  "transliteration": "ḥasanan",
+  "dialect": "طَيِّب",
+  "dialectTransliteration": "ṭayyib"
+ },
+ {
+  "rank": 120,
+  "text": "آسِف",
+  "translation": "sorry",
+  "article": "NONE",
+  "transliteration": "āsif",
+  "dialect": "السَّمُوحَة",
+  "dialectTransliteration": "is-samūḥa"
+ },
+ {
+  "rank": 121,
+  "text": "مَعَ السَّلَامَة",
+  "translation": "goodbye",
+  "article": "NONE",
+  "transliteration": "maʿa as-salāma"
+ },
+ {
+  "rank": 122,
+  "text": "أَهْلًا",
+  "translation": "welcome; hi",
+  "article": "NONE",
+  "transliteration": "ahlan",
+  "dialect": "هَلَا وَالله",
+  "dialectTransliteration": "halā wallāh"
+ },
+ {
+  "rank": 123,
+  "text": "صَبَاحُ الْخَيْر",
+  "translation": "good morning",
+  "article": "NONE",
+  "transliteration": "ṣabāḥ al-khayr"
+ },
+ {
+  "rank": 124,
+  "text": "مَسَاءُ الْخَيْر",
+  "translation": "good evening",
+  "article": "NONE",
+  "transliteration": "masāʾ al-khayr"
+ },
+ {
+  "rank": 125,
+  "text": "كَيْفَ حَالُكَ",
+  "translation": "how are you? (to a man)",
+  "article": "NONE",
+  "transliteration": "kayfa ḥāluk",
+  "dialect": "شْلُونَك",
+  "dialectTransliteration": "shlōnak"
+ },
+ {
+  "rank": 126,
+  "text": "بِخَيْر",
+  "translation": "fine, well",
+  "article": "NONE",
+  "transliteration": "bikhayr",
+  "dialect": "بْخِير",
+  "dialectTransliteration": "bkhēr"
+ },
+ {
+  "rank": 127,
+  "text": "اِسْم",
+  "translation": "name",
+  "article": "NONE",
+  "transliteration": "ism"
+ },
+ {
+  "rank": 128,
+  "text": "بَلَد",
+  "translation": "country",
+  "article": "NONE",
+  "transliteration": "balad"
+ },
+ {
+  "rank": 129,
+  "text": "لُغَة",
+  "translation": "language",
+  "article": "NONE",
+  "transliteration": "lugha"
+ },
+ {
+  "rank": 130,
+  "text": "قَرِيب",
+  "translation": "near",
+  "article": "NONE",
+  "transliteration": "qarīb",
+  "dialect": "قْرِيب",
+  "dialectTransliteration": "grīb"
+ },
+ {
+  "rank": 131,
+  "text": "بَعِيد",
+  "translation": "far",
+  "article": "NONE",
+  "transliteration": "baʿīd"
+ },
+ {
+  "rank": 132,
+  "text": "لَا شَيْء",
+  "translation": "nothing",
+  "article": "NONE",
+  "transliteration": "lā shayʾ",
+  "dialect": "وَلَا شَي",
+  "dialectTransliteration": "wala shay"
+ },
+ {
+  "rank": 133,
+  "text": "رُبَّمَا",
+  "translation": "maybe",
+  "article": "NONE",
+  "transliteration": "rubbamā",
+  "dialect": "يِمْكِن",
+  "dialectTransliteration": "yimkin"
+ },
+ {
+  "rank": 134,
+  "text": "طَبْعًا",
+  "translation": "of course",
+  "article": "NONE",
+  "transliteration": "ṭabʿan"
+ },
+ {
+  "rank": 135,
+  "text": "إِنْ شَاءَ اللّٰه",
+  "translation": "God willing",
+  "article": "NONE",
+  "transliteration": "in shāʾ allāh"
+ },
+ {
+  "rank": 136,
+  "text": "الْحَمْدُ لِلّٰه",
+  "translation": "thank God (praise be to God)",
+  "article": "NONE",
+  "transliteration": "al-ḥamdu lillāh"
+ },
+ {
+  "rank": 137,
+  "text": "جَدّ",
+  "translation": "grandfather",
+  "article": "NONE",
+  "transliteration": "jadd"
+ },
+ {
+  "rank": 138,
+  "text": "جَدَّة",
+  "translation": "grandmother",
+  "article": "NONE",
+  "transliteration": "jadda"
+ },
+ {
+  "rank": 139,
+  "text": "عَمّ",
+  "translation": "uncle (father's brother)",
+  "article": "NONE",
+  "transliteration": "ʿamm"
+ },
+ {
+  "rank": 140,
+  "text": "عَمَّة",
+  "translation": "aunt (father's sister)",
+  "article": "NONE",
+  "transliteration": "ʿamma"
+ },
+ {
+  "rank": 141,
+  "text": "خَال",
+  "translation": "uncle (mother's brother)",
+  "article": "NONE",
+  "transliteration": "khāl"
+ },
+ {
+  "rank": 142,
+  "text": "خَالَة",
+  "translation": "aunt (mother's sister)",
+  "article": "NONE",
+  "transliteration": "khāla"
+ },
+ {
+  "rank": 143,
+  "text": "اِبْن",
+  "translation": "son",
+  "article": "NONE",
+  "transliteration": "ibn",
+  "dialect": "وَلَد",
+  "dialectTransliteration": "walad"
+ },
+ {
+  "rank": 144,
+  "text": "اِبْنَة",
+  "translation": "daughter",
+  "article": "NONE",
+  "transliteration": "ibna",
+  "dialect": "بِنْت",
+  "dialectTransliteration": "bint"
+ },
+ {
+  "rank": 145,
+  "text": "زَوْج",
+  "translation": "husband",
+  "article": "NONE",
+  "transliteration": "zawj"
+ },
+ {
+  "rank": 146,
+  "text": "زَوْجَة",
+  "translation": "wife",
+  "article": "NONE",
+  "transliteration": "zawja",
+  "dialect": "مَرَة",
+  "dialectTransliteration": "mara"
+ },
+ {
+  "rank": 147,
+  "text": "عَائِلَة",
+  "translation": "family",
+  "article": "NONE",
+  "transliteration": "ʿāʾila",
+  "dialect": "أَهَل",
+  "dialectTransliteration": "ahal"
+ },
+ {
+  "rank": 148,
+  "text": "أَطْفَال",
+  "translation": "children",
+  "article": "NONE",
+  "transliteration": "aṭfāl",
+  "dialect": "عْيَال",
+  "dialectTransliteration": "ʿyāl"
+ },
+ {
+  "rank": 149,
+  "text": "نَاس",
+  "translation": "people",
+  "article": "NONE",
+  "transliteration": "nās"
+ },
+ {
+  "rank": 150,
+  "text": "جَار",
+  "translation": "neighbour",
+  "article": "NONE",
+  "transliteration": "jār"
+ },
+ {
+  "rank": 151,
+  "text": "ضَيْف",
+  "translation": "guest",
+  "article": "NONE",
+  "transliteration": "ḍayf"
+ },
+ {
+  "rank": 152,
+  "text": "شَخْص",
+  "translation": "person",
+  "article": "NONE",
+  "transliteration": "shakhṣ"
+ },
+ {
+  "rank": 153,
+  "text": "شَابّ",
+  "translation": "young man",
+  "article": "NONE",
+  "transliteration": "shābb"
+ },
+ {
+  "rank": 154,
+  "text": "طَالِب",
+  "translation": "student",
+  "article": "NONE",
+  "transliteration": "ṭālib"
+ },
+ {
+  "rank": 155,
+  "text": "مُعَلِّم",
+  "translation": "teacher",
+  "article": "NONE",
+  "transliteration": "muʿallim",
+  "dialect": "مُدَرِّس",
+  "dialectTransliteration": "mudarris"
+ },
+ {
+  "rank": 156,
+  "text": "طَبِيب",
+  "translation": "doctor",
+  "article": "NONE",
+  "transliteration": "ṭabīb",
+  "dialect": "دَكْتُور",
+  "dialectTransliteration": "daktōr"
+ },
+ {
+  "rank": 157,
+  "text": "مُهَنْدِس",
+  "translation": "engineer",
+  "article": "NONE",
+  "transliteration": "muhandis"
+ },
+ {
+  "rank": 158,
+  "text": "مُدِير",
+  "translation": "manager",
+  "article": "NONE",
+  "transliteration": "mudīr"
+ },
+ {
+  "rank": 159,
+  "text": "مُوَظَّف",
+  "translation": "employee",
+  "article": "NONE",
+  "transliteration": "muwaẓẓaf"
+ },
+ {
+  "rank": 160,
+  "text": "سَائِق",
+  "translation": "driver",
+  "article": "NONE",
+  "transliteration": "sāʾiq",
+  "dialect": "دْرَيْوِل",
+  "dialectTransliteration": "drēwil"
+ },
+ {
+  "rank": 161,
+  "text": "شُرْطِيّ",
+  "translation": "police officer",
+  "article": "NONE",
+  "transliteration": "shurṭiyy",
+  "dialect": "شُرْطِي",
+  "dialectTransliteration": "shurṭi"
+ },
+ {
+  "rank": 162,
+  "text": "بَائِع",
+  "translation": "seller, shop assistant",
+  "article": "NONE",
+  "transliteration": "bāʾiʿ"
+ },
+ {
+  "rank": 163,
+  "text": "رَأْس",
+  "translation": "head",
+  "article": "NONE",
+  "transliteration": "raʾs",
+  "dialect": "رَاس",
+  "dialectTransliteration": "rās"
+ },
+ {
+  "rank": 164,
+  "text": "وَجْه",
+  "translation": "face",
+  "article": "NONE",
+  "transliteration": "wajh"
+ },
+ {
+  "rank": 165,
+  "text": "عَيْن",
+  "translation": "eye",
+  "article": "NONE",
+  "transliteration": "ʿayn"
+ },
+ {
+  "rank": 166,
+  "text": "أُذُن",
+  "translation": "ear",
+  "article": "NONE",
+  "transliteration": "udhun",
+  "dialect": "إِذْن",
+  "dialectTransliteration": "idhn"
+ },
+ {
+  "rank": 167,
+  "text": "أَنْف",
+  "translation": "nose",
+  "article": "NONE",
+  "transliteration": "anf",
+  "dialect": "خَشْم",
+  "dialectTransliteration": "khashm"
+ },
+ {
+  "rank": 168,
+  "text": "فَم",
+  "translation": "mouth",
+  "article": "NONE",
+  "transliteration": "fam"
+ },
+ {
+  "rank": 169,
+  "text": "سِنّ",
+  "translation": "tooth",
+  "article": "NONE",
+  "transliteration": "sinn"
+ },
+ {
+  "rank": 170,
+  "text": "شَعْر",
+  "translation": "hair",
+  "article": "NONE",
+  "transliteration": "shaʿr"
+ },
+ {
+  "rank": 171,
+  "text": "يَد",
+  "translation": "hand",
+  "article": "NONE",
+  "transliteration": "yad",
+  "dialect": "إِيد",
+  "dialectTransliteration": "īd"
+ },
+ {
+  "rank": 172,
+  "text": "رِجْل",
+  "translation": "leg, foot",
+  "article": "NONE",
+  "transliteration": "rijl"
+ },
+ {
+  "rank": 173,
+  "text": "ظَهْر",
+  "translation": "back",
+  "article": "NONE",
+  "transliteration": "ẓahr"
+ },
+ {
+  "rank": 174,
+  "text": "بَطْن",
+  "translation": "stomach, belly",
+  "article": "NONE",
+  "transliteration": "baṭn"
+ },
+ {
+  "rank": 175,
+  "text": "قَلْب",
+  "translation": "heart",
+  "article": "NONE",
+  "transliteration": "qalb"
+ },
+ {
+  "rank": 176,
+  "text": "قَدَم",
+  "translation": "foot",
+  "article": "NONE",
+  "transliteration": "qadam"
+ },
+ {
+  "rank": 177,
+  "text": "إِصْبَع",
+  "translation": "finger",
+  "article": "NONE",
+  "transliteration": "iṣbaʿ"
+ },
+ {
+  "rank": 178,
+  "text": "صَوْت",
+  "translation": "voice",
+  "article": "NONE",
+  "transliteration": "ṣawt",
+  "dialect": "صُوت",
+  "dialectTransliteration": "ṣōt"
+ },
+ {
+  "rank": 179,
+  "text": "مَرِيض",
+  "translation": "ill, sick",
+  "article": "NONE",
+  "transliteration": "marīḍ",
+  "dialect": "تَعْبَان",
+  "dialectTransliteration": "taʿbān"
+ },
+ {
+  "rank": 180,
+  "text": "أَلَم",
+  "translation": "pain",
+  "article": "NONE",
+  "transliteration": "alam",
+  "dialect": "وَجَع",
+  "dialectTransliteration": "wajaʿ"
+ },
+ {
+  "rank": 181,
+  "text": "دَوَاء",
+  "translation": "medicine",
+  "article": "NONE",
+  "transliteration": "dawāʾ",
+  "dialect": "دَوَا",
+  "dialectTransliteration": "dawa"
+ },
+ {
+  "rank": 182,
+  "text": "غُرْفَة",
+  "translation": "room",
+  "article": "NONE",
+  "transliteration": "ghurfa"
+ },
+ {
+  "rank": 183,
+  "text": "مَطْبَخ",
+  "translation": "kitchen",
+  "article": "NONE",
+  "transliteration": "maṭbakh"
+ },
+ {
+  "rank": 184,
+  "text": "حَمَّام",
+  "translation": "bathroom",
+  "article": "NONE",
+  "transliteration": "ḥammām"
+ },
+ {
+  "rank": 185,
+  "text": "شُبَّاك",
+  "translation": "window",
+  "article": "NONE",
+  "transliteration": "shubbāk",
+  "dialect": "دَرِيشَة",
+  "dialectTransliteration": "darīsha"
+ },
+ {
+  "rank": 186,
+  "text": "سَرِير",
+  "translation": "bed",
+  "article": "NONE",
+  "transliteration": "sarīr"
+ },
+ {
+  "rank": 187,
+  "text": "كُرْسِيّ",
+  "translation": "chair",
+  "article": "NONE",
+  "transliteration": "kursiyy",
+  "dialect": "كُرْسِي",
+  "dialectTransliteration": "kursi"
+ },
+ {
+  "rank": 188,
+  "text": "طَاوِلَة",
+  "translation": "table",
+  "article": "NONE",
+  "transliteration": "ṭāwila"
+ },
+ {
+  "rank": 189,
+  "text": "مِفْتَاح",
+  "translation": "key",
+  "article": "NONE",
+  "transliteration": "miftāḥ"
+ },
+ {
+  "rank": 190,
+  "text": "ثَلَّاجَة",
+  "translation": "fridge",
+  "article": "NONE",
+  "transliteration": "thallāja"
+ },
+ {
+  "rank": 191,
+  "text": "مُكَيِّف",
+  "translation": "air conditioner",
+  "article": "NONE",
+  "transliteration": "mukayyif"
+ },
+ {
+  "rank": 192,
+  "text": "ضَوْء",
+  "translation": "light",
+  "article": "NONE",
+  "transliteration": "ḍawʾ",
+  "dialect": "لَيْت",
+  "dialectTransliteration": "lēt"
+ },
+ {
+  "rank": 193,
+  "text": "تِلْفَاز",
+  "translation": "television",
+  "article": "NONE",
+  "transliteration": "tilfāz",
+  "dialect": "تِلِفِزْيُون",
+  "dialectTransliteration": "tilifizyōn"
+ },
+ {
+  "rank": 194,
+  "text": "هَاتِف",
+  "translation": "phone",
+  "article": "NONE",
+  "transliteration": "hātif",
+  "dialect": "تِلِفُون",
+  "dialectTransliteration": "tilifōn"
+ },
+ {
+  "rank": 195,
+  "text": "جَوَّال",
+  "translation": "mobile phone",
+  "article": "NONE",
+  "transliteration": "jawwāl"
+ },
+ {
+  "rank": 196,
+  "text": "حَاسُوب",
+  "translation": "computer",
+  "article": "NONE",
+  "transliteration": "ḥāsūb",
+  "dialect": "كُمْبْيُوتَر",
+  "dialectTransliteration": "kumbyūtar"
+ },
+ {
+  "rank": 197,
+  "text": "شَقَّة",
+  "translation": "flat, apartment",
+  "article": "NONE",
+  "transliteration": "shaqqa"
+ },
+ {
+  "rank": 198,
+  "text": "بِنَايَة",
+  "translation": "building",
+  "article": "NONE",
+  "transliteration": "bināya",
+  "dialect": "عِمَارَة",
+  "dialectTransliteration": "ʿimāra"
+ },
+ {
+  "rank": 199,
+  "text": "حَدِيقَة",
+  "translation": "garden, park",
+  "article": "NONE",
+  "transliteration": "ḥadīqa"
+ },
+ {
+  "rank": 200,
+  "text": "سَقْف",
+  "translation": "ceiling, roof",
+  "article": "NONE",
+  "transliteration": "saqf"
+ },
+ {
+  "rank": 201,
+  "text": "أَرْض",
+  "translation": "ground, floor; land",
+  "article": "NONE",
+  "transliteration": "arḍ"
+ },
+ {
+  "rank": 202,
+  "text": "جِدَار",
+  "translation": "wall",
+  "article": "NONE",
+  "transliteration": "jidār"
+ },
+ {
+  "rank": 203,
+  "text": "مَلَابِس",
+  "translation": "clothes",
+  "article": "NONE",
+  "transliteration": "malābis",
+  "dialect": "هْدُوم",
+  "dialectTransliteration": "hdūm"
+ },
+ {
+  "rank": 204,
+  "text": "قَمِيص",
+  "translation": "shirt",
+  "article": "NONE",
+  "transliteration": "qamīṣ"
+ },
+ {
+  "rank": 205,
+  "text": "حِذَاء",
+  "translation": "shoe",
+  "article": "NONE",
+  "transliteration": "ḥidhāʾ"
+ },
+ {
+  "rank": 206,
+  "text": "حَقِيبَة",
+  "translation": "bag",
+  "article": "NONE",
+  "transliteration": "ḥaqība",
+  "dialect": "شَنْطَة",
+  "dialectTransliteration": "shanṭa"
+ },
+ {
+  "rank": 207,
+  "text": "نَظَّارَة",
+  "translation": "glasses",
+  "article": "NONE",
+  "transliteration": "naẓẓāra"
+ },
+ {
+  "rank": 208,
+  "text": "سَاعَة يَد",
+  "translation": "wristwatch",
+  "article": "NONE",
+  "transliteration": "sāʿat yad"
+ },
+ {
+  "rank": 209,
+  "text": "حَلِيب",
+  "translation": "milk",
+  "article": "NONE",
+  "transliteration": "ḥalīb"
+ },
+ {
+  "rank": 210,
+  "text": "عَصِير",
+  "translation": "juice",
+  "article": "NONE",
+  "transliteration": "ʿaṣīr"
+ },
+ {
+  "rank": 211,
+  "text": "سُكَّر",
+  "translation": "sugar",
+  "article": "NONE",
+  "transliteration": "sukkar"
+ },
+ {
+  "rank": 212,
+  "text": "مِلْح",
+  "translation": "salt",
+  "article": "NONE",
+  "transliteration": "milḥ"
+ },
+ {
+  "rank": 213,
+  "text": "أَرُزّ",
+  "translation": "rice",
+  "article": "NONE",
+  "transliteration": "aruzz",
+  "dialect": "عَيْش",
+  "dialectTransliteration": "ʿēsh"
+ },
+ {
+  "rank": 214,
+  "text": "دَجَاج",
+  "translation": "chicken",
+  "article": "NONE",
+  "transliteration": "dajāj"
+ },
+ {
+  "rank": 215,
+  "text": "لَحْم",
+  "translation": "meat",
+  "article": "NONE",
+  "transliteration": "laḥm"
+ },
+ {
+  "rank": 216,
+  "text": "سَمَك",
+  "translation": "fish",
+  "article": "NONE",
+  "transliteration": "samak"
+ },
+ {
+  "rank": 217,
+  "text": "بَيْض",
+  "translation": "eggs",
+  "article": "NONE",
+  "transliteration": "bayḍ",
+  "dialect": "بِيض",
+  "dialectTransliteration": "bēḍ"
+ },
+ {
+  "rank": 218,
+  "text": "جُبْن",
+  "translation": "cheese",
+  "article": "NONE",
+  "transliteration": "jubn",
+  "dialect": "جِبْن",
+  "dialectTransliteration": "jibn"
+ },
+ {
+  "rank": 219,
+  "text": "تَمْر",
+  "translation": "dates",
+  "article": "NONE",
+  "transliteration": "tamr"
+ },
+ {
+  "rank": 220,
+  "text": "فَاكِهَة",
+  "translation": "fruit",
+  "article": "NONE",
+  "transliteration": "fākiha",
+  "dialect": "فَوَاكِه",
+  "dialectTransliteration": "fawākih"
+ },
+ {
+  "rank": 221,
+  "text": "خُضَار",
+  "translation": "vegetables",
+  "article": "NONE",
+  "transliteration": "khuḍār"
+ },
+ {
+  "rank": 222,
+  "text": "تُفَّاح",
+  "translation": "apples",
+  "article": "NONE",
+  "transliteration": "tuffāḥ"
+ },
+ {
+  "rank": 223,
+  "text": "بُرْتُقَال",
+  "translation": "oranges",
+  "article": "NONE",
+  "transliteration": "burtuqāl"
+ },
+ {
+  "rank": 224,
+  "text": "مَوْز",
+  "translation": "bananas",
+  "article": "NONE",
+  "transliteration": "mawz",
+  "dialect": "مُوز",
+  "dialectTransliteration": "mōz"
+ },
+ {
+  "rank": 225,
+  "text": "طَمَاطِم",
+  "translation": "tomatoes",
+  "article": "NONE",
+  "transliteration": "ṭamāṭim"
+ },
+ {
+  "rank": 226,
+  "text": "بَصَل",
+  "translation": "onions",
+  "article": "NONE",
+  "transliteration": "baṣal"
+ },
+ {
+  "rank": 227,
+  "text": "بَطَاطَس",
+  "translation": "potatoes",
+  "article": "NONE",
+  "transliteration": "baṭāṭas"
+ },
+ {
+  "rank": 228,
+  "text": "حَلْوَى",
+  "translation": "sweets, dessert",
+  "article": "NONE",
+  "transliteration": "ḥalwā",
+  "dialect": "حَلَا",
+  "dialectTransliteration": "ḥala"
+ },
+ {
+  "rank": 229,
+  "text": "كَعْكَة",
+  "translation": "cake",
+  "article": "NONE",
+  "transliteration": "kaʿka"
+ },
+ {
+  "rank": 230,
+  "text": "فُطُور",
+  "translation": "breakfast",
+  "article": "NONE",
+  "transliteration": "fuṭūr"
+ },
+ {
+  "rank": 231,
+  "text": "غَدَاء",
+  "translation": "lunch",
+  "article": "NONE",
+  "transliteration": "ghadāʾ",
+  "dialect": "غَدَا",
+  "dialectTransliteration": "ghada"
+ },
+ {
+  "rank": 232,
+  "text": "عَشَاء",
+  "translation": "dinner",
+  "article": "NONE",
+  "transliteration": "ʿashāʾ",
+  "dialect": "عَشَا",
+  "dialectTransliteration": "ʿasha"
+ },
+ {
+  "rank": 233,
+  "text": "وَجْبَة",
+  "translation": "meal",
+  "article": "NONE",
+  "transliteration": "wajba"
+ },
+ {
+  "rank": 234,
+  "text": "كُوب",
+  "translation": "cup, glass",
+  "article": "NONE",
+  "transliteration": "kūb"
+ },
+ {
+  "rank": 235,
+  "text": "فِنْجَان",
+  "translation": "small cup (for coffee)",
+  "article": "NONE",
+  "transliteration": "finjān"
+ },
+ {
+  "rank": 236,
+  "text": "صَحْن",
+  "translation": "plate",
+  "article": "NONE",
+  "transliteration": "ṣaḥn"
+ },
+ {
+  "rank": 237,
+  "text": "مِلْعَقَة",
+  "translation": "spoon",
+  "article": "NONE",
+  "transliteration": "milʿaqa"
+ },
+ {
+  "rank": 238,
+  "text": "سِكِّين",
+  "translation": "knife",
+  "article": "NONE",
+  "transliteration": "sikkīn"
+ },
+ {
+  "rank": 239,
+  "text": "شَوْكَة",
+  "translation": "fork",
+  "article": "NONE",
+  "transliteration": "shawka",
+  "dialect": "شُوكَة",
+  "dialectTransliteration": "shōka"
+ },
+ {
+  "rank": 240,
+  "text": "فَاتُورَة",
+  "translation": "bill",
+  "article": "NONE",
+  "transliteration": "fātūra"
+ },
+ {
+  "rank": 241,
+  "text": "حِسَاب",
+  "translation": "the bill (in a shop or café)",
+  "article": "NONE",
+  "transliteration": "ḥisāb"
+ },
+ {
+  "rank": 242,
+  "text": "لَذِيذ",
+  "translation": "delicious",
+  "article": "NONE",
+  "transliteration": "ladhīdh"
+ },
+ {
+  "rank": 243,
+  "text": "حُلْو",
+  "translation": "sweet",
+  "article": "NONE",
+  "transliteration": "ḥulw"
+ },
+ {
+  "rank": 244,
+  "text": "مَالِح",
+  "translation": "salty",
+  "article": "NONE",
+  "transliteration": "māliḥ"
+ },
+ {
+  "rank": 245,
+  "text": "طَازَج",
+  "translation": "fresh",
+  "article": "NONE",
+  "transliteration": "ṭāzaj"
+ },
+ {
+  "rank": 246,
+  "text": "شَارِع",
+  "translation": "street",
+  "article": "NONE",
+  "transliteration": "shāriʿ"
+ },
+ {
+  "rank": 247,
+  "text": "طَرِيق",
+  "translation": "road, way",
+  "article": "NONE",
+  "transliteration": "ṭarīq"
+ },
+ {
+  "rank": 248,
+  "text": "دُكَّان",
+  "translation": "small shop",
+  "article": "NONE",
+  "transliteration": "dukkān"
+ },
+ {
+  "rank": 249,
+  "text": "مَتْجَر",
+  "translation": "shop, store",
+  "article": "NONE",
+  "transliteration": "matjar",
+  "dialect": "مَحَلّ",
+  "dialectTransliteration": "maḥall"
+ },
+ {
+  "rank": 250,
+  "text": "مَرْكَز تِجَارِيّ",
+  "translation": "shopping centre",
+  "article": "NONE",
+  "transliteration": "markaz tijāriyy",
+  "dialect": "مُول",
+  "dialectTransliteration": "mōl"
+ },
+ {
+  "rank": 251,
+  "text": "صَيْدَلِيَّة",
+  "translation": "pharmacy",
+  "article": "NONE",
+  "transliteration": "ṣaydaliyya"
+ },
+ {
+  "rank": 252,
+  "text": "بَنْك",
+  "translation": "bank",
+  "article": "NONE",
+  "transliteration": "bank"
+ },
+ {
+  "rank": 253,
+  "text": "مَكْتَب",
+  "translation": "office; desk",
+  "article": "NONE",
+  "transliteration": "maktab"
+ },
+ {
+  "rank": 254,
+  "text": "فُنْدُق",
+  "translation": "hotel",
+  "article": "NONE",
+  "transliteration": "funduq"
+ },
+ {
+  "rank": 255,
+  "text": "مَطَار",
+  "translation": "airport",
+  "article": "NONE",
+  "transliteration": "maṭār"
+ },
+ {
+  "rank": 256,
+  "text": "مَحَطَّة",
+  "translation": "station",
+  "article": "NONE",
+  "transliteration": "maḥaṭṭa"
+ },
+ {
+  "rank": 257,
+  "text": "مَقْهًى",
+  "translation": "café",
+  "article": "NONE",
+  "transliteration": "maqhā",
+  "dialect": "كُوفِي",
+  "dialectTransliteration": "kōfi"
+ },
+ {
+  "rank": 258,
+  "text": "جَامِعَة",
+  "translation": "university",
+  "article": "NONE",
+  "transliteration": "jāmiʿa"
+ },
+ {
+  "rank": 259,
+  "text": "مَكْتَبَة",
+  "translation": "library; bookshop",
+  "article": "NONE",
+  "transliteration": "maktaba"
+ },
+ {
+  "rank": 260,
+  "text": "مَلْعَب",
+  "translation": "stadium, pitch",
+  "article": "NONE",
+  "transliteration": "malʿab"
+ },
+ {
+  "rank": 261,
+  "text": "شَاطِئ",
+  "translation": "beach",
+  "article": "NONE",
+  "transliteration": "shāṭiʾ",
+  "dialect": "بَحَر",
+  "dialectTransliteration": "baḥar"
+ },
+ {
+  "rank": 262,
+  "text": "بَحْر",
+  "translation": "sea",
+  "article": "NONE",
+  "transliteration": "baḥr",
+  "dialect": "بَحَر",
+  "dialectTransliteration": "baḥar"
+ },
+ {
+  "rank": 263,
+  "text": "صَحْرَاء",
+  "translation": "desert",
+  "article": "NONE",
+  "transliteration": "ṣaḥrāʾ",
+  "dialect": "بَر",
+  "dialectTransliteration": "barr"
+ },
+ {
+  "rank": 264,
+  "text": "جَبَل",
+  "translation": "mountain",
+  "article": "NONE",
+  "transliteration": "jabal"
+ },
+ {
+  "rank": 265,
+  "text": "قَرْيَة",
+  "translation": "village",
+  "article": "NONE",
+  "transliteration": "qarya"
+ },
+ {
+  "rank": 266,
+  "text": "عَاصِمَة",
+  "translation": "capital city",
+  "article": "NONE",
+  "transliteration": "ʿāṣima"
+ },
+ {
+  "rank": 267,
+  "text": "وَسَط الْمَدِينَة",
+  "translation": "city centre",
+  "article": "NONE",
+  "transliteration": "wasaṭ al-madīna"
+ },
+ {
+  "rank": 268,
+  "text": "مَدْخَل",
+  "translation": "entrance",
+  "article": "NONE",
+  "transliteration": "madkhal"
+ },
+ {
+  "rank": 269,
+  "text": "مَخْرَج",
+  "translation": "exit",
+  "article": "NONE",
+  "transliteration": "makhraj"
+ },
+ {
+  "rank": 270,
+  "text": "زَاوِيَة",
+  "translation": "corner",
+  "article": "NONE",
+  "transliteration": "zāwiya"
+ },
+ {
+  "rank": 271,
+  "text": "إِشَارَة",
+  "translation": "traffic light; sign",
+  "article": "NONE",
+  "transliteration": "ishāra"
+ },
+ {
+  "rank": 272,
+  "text": "دَوَّار",
+  "translation": "roundabout",
+  "article": "NONE",
+  "transliteration": "dawwār"
+ },
+ {
+  "rank": 273,
+  "text": "جِسْر",
+  "translation": "bridge",
+  "article": "NONE",
+  "transliteration": "jisr"
+ },
+ {
+  "rank": 274,
+  "text": "سَفَر",
+  "translation": "travel",
+  "article": "NONE",
+  "transliteration": "safar"
+ },
+ {
+  "rank": 275,
+  "text": "رِحْلَة",
+  "translation": "trip, journey; flight",
+  "article": "NONE",
+  "transliteration": "riḥla"
+ },
+ {
+  "rank": 276,
+  "text": "طَائِرَة",
+  "translation": "plane",
+  "article": "NONE",
+  "transliteration": "ṭāʾira",
+  "dialect": "طَيَّارَة",
+  "dialectTransliteration": "ṭayyāra"
+ },
+ {
+  "rank": 277,
+  "text": "حَافِلَة",
+  "translation": "bus",
+  "article": "NONE",
+  "transliteration": "ḥāfila",
+  "dialect": "بَاص",
+  "dialectTransliteration": "bāṣ"
+ },
+ {
+  "rank": 278,
+  "text": "قِطَار",
+  "translation": "train",
+  "article": "NONE",
+  "transliteration": "qiṭār"
+ },
+ {
+  "rank": 279,
+  "text": "سَيَّارَة أُجْرَة",
+  "translation": "taxi",
+  "article": "NONE",
+  "transliteration": "sayyārat ujra",
+  "dialect": "تَاكْسِي",
+  "dialectTransliteration": "tāksi"
+ },
+ {
+  "rank": 280,
+  "text": "تَذْكِرَة",
+  "translation": "ticket",
+  "article": "NONE",
+  "transliteration": "tadhkira",
+  "dialect": "تِكِت",
+  "dialectTransliteration": "tikit"
+ },
+ {
+  "rank": 281,
+  "text": "جَوَاز سَفَر",
+  "translation": "passport",
+  "article": "NONE",
+  "transliteration": "jawāz safar",
+  "dialect": "جَوَاز",
+  "dialectTransliteration": "jawāz"
+ },
+ {
+  "rank": 282,
+  "text": "حَقِيبَة سَفَر",
+  "translation": "suitcase",
+  "article": "NONE",
+  "transliteration": "ḥaqībat safar",
+  "dialect": "شَنْطَة",
+  "dialectTransliteration": "shanṭa"
+ },
+ {
+  "rank": 283,
+  "text": "خَرِيطَة",
+  "translation": "map",
+  "article": "NONE",
+  "transliteration": "kharīṭa"
+ },
+ {
+  "rank": 284,
+  "text": "زَحْمَة",
+  "translation": "traffic jam, crowd",
+  "article": "NONE",
+  "transliteration": "zaḥma"
+ },
+ {
+  "rank": 285,
+  "text": "مَوْقِف",
+  "translation": "car park; bus stop",
+  "article": "NONE",
+  "transliteration": "mawqif",
+  "dialect": "بَارْكِنْق",
+  "dialectTransliteration": "bārking"
+ },
+ {
+  "rank": 286,
+  "text": "بَنْزِين",
+  "translation": "petrol",
+  "article": "NONE",
+  "transliteration": "banzīn"
+ },
+ {
+  "rank": 287,
+  "text": "وُصُول",
+  "translation": "arrival",
+  "article": "NONE",
+  "transliteration": "wuṣūl"
+ },
+ {
+  "rank": 288,
+  "text": "مُغَادَرَة",
+  "translation": "departure",
+  "article": "NONE",
+  "transliteration": "mughādara"
+ },
+ {
+  "rank": 289,
+  "text": "أُسَافِرُ",
+  "translation": "I travel",
+  "article": "NONE",
+  "transliteration": "usāfiru",
+  "dialect": "أَسَافِر",
+  "dialectTransliteration": "asāfir"
+ },
+ {
+  "rank": 290,
+  "text": "أَصِلُ",
+  "translation": "I arrive",
+  "article": "NONE",
+  "transliteration": "aṣilu",
+  "dialect": "أَوْصَل",
+  "dialectTransliteration": "awṣal"
+ },
+ {
+  "rank": 291,
+  "text": "أَرْكَبُ",
+  "translation": "I ride, I get on",
+  "article": "NONE",
+  "transliteration": "arkabu",
+  "dialect": "أَرْكَب",
+  "dialectTransliteration": "arkab"
+ },
+ {
+  "rank": 292,
+  "text": "أَنْزِلُ",
+  "translation": "I get off, I go down",
+  "article": "NONE",
+  "transliteration": "anzilu",
+  "dialect": "أَنْزِل",
+  "dialectTransliteration": "anzil"
+ },
+ {
+  "rank": 293,
+  "text": "أَمْشِي",
+  "translation": "I walk",
+  "article": "NONE",
+  "transliteration": "amshī"
+ },
+ {
+  "rank": 294,
+  "text": "أَرْجِعُ",
+  "translation": "I come back",
+  "article": "NONE",
+  "transliteration": "arjiʿu",
+  "dialect": "أَرْجَع",
+  "dialectTransliteration": "arjaʿ"
+ },
+ {
+  "rank": 295,
+  "text": "سِعْر",
+  "translation": "price",
+  "article": "NONE",
+  "transliteration": "siʿr"
+ },
+ {
+  "rank": 296,
+  "text": "رِيَال",
+  "translation": "riyal",
+  "article": "NONE",
+  "transliteration": "riyāl"
+ },
+ {
+  "rank": 297,
+  "text": "دِرْهَم",
+  "translation": "dirham",
+  "article": "NONE",
+  "transliteration": "dirham"
+ },
+ {
+  "rank": 298,
+  "text": "رَخِيص",
+  "translation": "cheap",
+  "article": "NONE",
+  "transliteration": "rakhīṣ"
+ },
+ {
+  "rank": 299,
+  "text": "غَالٍ",
+  "translation": "expensive",
+  "article": "NONE",
+  "transliteration": "ghālin",
+  "dialect": "غَالِي",
+  "dialectTransliteration": "ghāli"
+ },
+ {
+  "rank": 300,
+  "text": "تَخْفِيض",
+  "translation": "discount, sale",
+  "article": "NONE",
+  "transliteration": "takhfīḍ",
+  "dialect": "خَصْم",
+  "dialectTransliteration": "khaṣm"
+ },
+ {
+  "rank": 301,
+  "text": "بِطَاقَة",
+  "translation": "card",
+  "article": "NONE",
+  "transliteration": "biṭāqa",
+  "dialect": "كَرْت",
+  "dialectTransliteration": "kart"
+ },
+ {
+  "rank": 302,
+  "text": "نَقْدًا",
+  "translation": "in cash",
+  "article": "NONE",
+  "transliteration": "naqdan",
+  "dialect": "كَاش",
+  "dialectTransliteration": "kāsh"
+ },
+ {
+  "rank": 303,
+  "text": "مَقَاس",
+  "translation": "size",
+  "article": "NONE",
+  "transliteration": "maqās"
+ },
+ {
+  "rank": 304,
+  "text": "لَوْن",
+  "translation": "colour",
+  "article": "NONE",
+  "transliteration": "lawn",
+  "dialect": "لُون",
+  "dialectTransliteration": "lōn"
+ },
+ {
+  "rank": 305,
+  "text": "كِيس",
+  "translation": "bag (plastic)",
+  "article": "NONE",
+  "transliteration": "kīs"
+ },
+ {
+  "rank": 306,
+  "text": "أَدْفَعُ",
+  "translation": "I pay",
+  "article": "NONE",
+  "transliteration": "adfaʿu",
+  "dialect": "أَدْفَع",
+  "dialectTransliteration": "adfaʿ"
+ },
+ {
+  "rank": 307,
+  "text": "أَبِيعُ",
+  "translation": "I sell",
+  "article": "NONE",
+  "transliteration": "abīʿu",
+  "dialect": "أَبِيع",
+  "dialectTransliteration": "abīʿ"
+ },
+ {
+  "rank": 308,
+  "text": "أَخْتَارُ",
+  "translation": "I choose",
+  "article": "NONE",
+  "transliteration": "akhtāru",
+  "dialect": "أَخْتَار",
+  "dialectTransliteration": "akhtār"
+ },
+ {
+  "rank": 309,
+  "text": "أُجَرِّبُ",
+  "translation": "I try (on)",
+  "article": "NONE",
+  "transliteration": "ujarribu",
+  "dialect": "أَجَرِّب",
+  "dialectTransliteration": "ajarrib"
+ },
+ {
+  "rank": 310,
+  "text": "دَقِيقَة",
+  "translation": "minute",
+  "article": "NONE",
+  "transliteration": "daqīqa"
+ },
+ {
+  "rank": 311,
+  "text": "ثَانِيَة",
+  "translation": "second (time)",
+  "article": "NONE",
+  "transliteration": "thāniya"
+ },
+ {
+  "rank": 312,
+  "text": "نِصْف",
+  "translation": "half",
+  "article": "NONE",
+  "transliteration": "niṣf",
+  "dialect": "نُصّ",
+  "dialectTransliteration": "nuṣṣ"
+ },
+ {
+  "rank": 313,
+  "text": "رُبْع",
+  "translation": "quarter",
+  "article": "NONE",
+  "transliteration": "rubʿ"
+ },
+ {
+  "rank": 314,
+  "text": "سَنَة",
+  "translation": "year",
+  "article": "NONE",
+  "transliteration": "sana"
+ },
+ {
+  "rank": 315,
+  "text": "ظُهْر",
+  "translation": "noon",
+  "article": "NONE",
+  "transliteration": "ẓuhr"
+ },
+ {
+  "rank": 316,
+  "text": "عَصْر",
+  "translation": "afternoon",
+  "article": "NONE",
+  "transliteration": "ʿaṣr"
+ },
+ {
+  "rank": 317,
+  "text": "لَيْل",
+  "translation": "night (time)",
+  "article": "NONE",
+  "transliteration": "layl"
+ },
+ {
+  "rank": 318,
+  "text": "مُبَكِّرًا",
+  "translation": "early",
+  "article": "NONE",
+  "transliteration": "mubakkiran",
+  "dialect": "بَدْرِي",
+  "dialectTransliteration": "badri"
+ },
+ {
+  "rank": 319,
+  "text": "مُتَأَخِّرًا",
+  "translation": "late",
+  "article": "NONE",
+  "transliteration": "mutaʾakhkhiran",
+  "dialect": "مِتْأَخِّر",
+  "dialectTransliteration": "mitʾakhkhir"
+ },
+ {
+  "rank": 320,
+  "text": "دَائِمًا",
+  "translation": "always",
+  "article": "NONE",
+  "transliteration": "dāʾiman"
+ },
+ {
+  "rank": 321,
+  "text": "أَحْيَانًا",
+  "translation": "sometimes",
+  "article": "NONE",
+  "transliteration": "aḥyānan"
+ },
+ {
+  "rank": 322,
+  "text": "أَبَدًا",
+  "translation": "never",
+  "article": "NONE",
+  "transliteration": "abadan"
+ },
+ {
+  "rank": 323,
+  "text": "قَبْلَ",
+  "translation": "before",
+  "article": "NONE",
+  "transliteration": "qabla",
+  "dialect": "قَبِل",
+  "dialectTransliteration": "gabil"
+ },
+ {
+  "rank": 324,
+  "text": "بَعْدَ",
+  "translation": "after",
+  "article": "NONE",
+  "transliteration": "baʿda",
+  "dialect": "بَعَد",
+  "dialectTransliteration": "baʿad"
+ },
+ {
+  "rank": 325,
+  "text": "قَرِيبًا",
+  "translation": "soon",
+  "article": "NONE",
+  "transliteration": "qarīban"
+ },
+ {
+  "rank": 326,
+  "text": "يَوْم الْأَحَد",
+  "translation": "Sunday",
+  "article": "NONE",
+  "transliteration": "yawm al-aḥad",
+  "dialect": "الْأَحَد",
+  "dialectTransliteration": "il-aḥad"
+ },
+ {
+  "rank": 327,
+  "text": "يَوْم الِاثْنَيْن",
+  "translation": "Monday",
+  "article": "NONE",
+  "transliteration": "yawm al-ithnayn",
+  "dialect": "الِاثْنَيْن",
+  "dialectTransliteration": "il-ithnēn"
+ },
+ {
+  "rank": 328,
+  "text": "يَوْم الثُّلَاثَاء",
+  "translation": "Tuesday",
+  "article": "NONE",
+  "transliteration": "yawm ath-thulāthāʾ",
+  "dialect": "الثُّلَاثَاء",
+  "dialectTransliteration": "ith-thalātha"
+ },
+ {
+  "rank": 329,
+  "text": "يَوْم الْأَرْبِعَاء",
+  "translation": "Wednesday",
+  "article": "NONE",
+  "transliteration": "yawm al-arbiʿāʾ",
+  "dialect": "الْأَرْبِعَاء",
+  "dialectTransliteration": "il-arbiʿa"
+ },
+ {
+  "rank": 330,
+  "text": "يَوْم الْخَمِيس",
+  "translation": "Thursday",
+  "article": "NONE",
+  "transliteration": "yawm al-khamīs",
+  "dialect": "الْخَمِيس",
+  "dialectTransliteration": "il-khamīs"
+ },
+ {
+  "rank": 331,
+  "text": "يَوْم الْجُمُعَة",
+  "translation": "Friday",
+  "article": "NONE",
+  "transliteration": "yawm al-jumuʿa",
+  "dialect": "الْجُمْعَة",
+  "dialectTransliteration": "il-jumʿa"
+ },
+ {
+  "rank": 332,
+  "text": "يَوْم السَّبْت",
+  "translation": "Saturday",
+  "article": "NONE",
+  "transliteration": "yawm as-sabt",
+  "dialect": "السَّبْت",
+  "dialectTransliteration": "is-sabt"
+ },
+ {
+  "rank": 333,
+  "text": "عُطْلَة",
+  "translation": "holiday, day off",
+  "article": "NONE",
+  "transliteration": "ʿuṭla",
+  "dialect": "إِجَازَة",
+  "dialectTransliteration": "ijāza"
+ },
+ {
+  "rank": 334,
+  "text": "نِهَايَة الْأُسْبُوع",
+  "translation": "weekend",
+  "article": "NONE",
+  "transliteration": "nihāyat al-usbūʿ",
+  "dialect": "وِيكِنْد",
+  "dialectTransliteration": "wīkend"
+ },
+ {
+  "rank": 335,
+  "text": "عِيد",
+  "translation": "Eid, festival",
+  "article": "NONE",
+  "transliteration": "ʿīd"
+ },
+ {
+  "rank": 336,
+  "text": "رَمَضَان",
+  "translation": "Ramadan",
+  "article": "NONE",
+  "transliteration": "ramaḍān"
+ },
+ {
+  "rank": 337,
+  "text": "طَقْس",
+  "translation": "weather",
+  "article": "NONE",
+  "transliteration": "ṭaqs",
+  "dialect": "جَوّ",
+  "dialectTransliteration": "jaww"
+ },
+ {
+  "rank": 338,
+  "text": "شَمْس",
+  "translation": "sun",
+  "article": "NONE",
+  "transliteration": "shams"
+ },
+ {
+  "rank": 339,
+  "text": "قَمَر",
+  "translation": "moon",
+  "article": "NONE",
+  "transliteration": "qamar"
+ },
+ {
+  "rank": 340,
+  "text": "نَجْم",
+  "translation": "star",
+  "article": "NONE",
+  "transliteration": "najm"
+ },
+ {
+  "rank": 341,
+  "text": "سَمَاء",
+  "translation": "sky",
+  "article": "NONE",
+  "transliteration": "samāʾ"
+ },
+ {
+  "rank": 342,
+  "text": "مَطَر",
+  "translation": "rain",
+  "article": "NONE",
+  "transliteration": "maṭar"
+ },
+ {
+  "rank": 343,
+  "text": "رِيح",
+  "translation": "wind",
+  "article": "NONE",
+  "transliteration": "rīḥ",
+  "dialect": "هَوَا",
+  "dialectTransliteration": "hawa"
+ },
+ {
+  "rank": 344,
+  "text": "غُبَار",
+  "translation": "dust, sandstorm",
+  "article": "NONE",
+  "transliteration": "ghubār"
+ },
+ {
+  "rank": 345,
+  "text": "رُطُوبَة",
+  "translation": "humidity",
+  "article": "NONE",
+  "transliteration": "ruṭūba"
+ },
+ {
+  "rank": 346,
+  "text": "صَيْف",
+  "translation": "summer",
+  "article": "NONE",
+  "transliteration": "ṣayf",
+  "dialect": "قَيْظ",
+  "dialectTransliteration": "gēḍ"
+ },
+ {
+  "rank": 347,
+  "text": "شِتَاء",
+  "translation": "winter",
+  "article": "NONE",
+  "transliteration": "shitāʾ"
+ },
+ {
+  "rank": 348,
+  "text": "شَجَرَة",
+  "translation": "tree",
+  "article": "NONE",
+  "transliteration": "shajara"
+ },
+ {
+  "rank": 349,
+  "text": "نَخْلَة",
+  "translation": "palm tree",
+  "article": "NONE",
+  "transliteration": "nakhla"
+ },
+ {
+  "rank": 350,
+  "text": "وَرْدَة",
+  "translation": "flower, rose",
+  "article": "NONE",
+  "transliteration": "warda"
+ },
+ {
+  "rank": 351,
+  "text": "رَمْل",
+  "translation": "sand",
+  "article": "NONE",
+  "transliteration": "raml"
+ },
+ {
+  "rank": 352,
+  "text": "حَيَوَان",
+  "translation": "animal",
+  "article": "NONE",
+  "transliteration": "ḥayawān"
+ },
+ {
+  "rank": 353,
+  "text": "قِطّ",
+  "translation": "cat",
+  "article": "NONE",
+  "transliteration": "qiṭṭ"
+ },
+ {
+  "rank": 354,
+  "text": "كَلْب",
+  "translation": "dog",
+  "article": "NONE",
+  "transliteration": "kalb"
+ },
+ {
+  "rank": 355,
+  "text": "جَمَل",
+  "translation": "camel",
+  "article": "NONE",
+  "transliteration": "jamal"
+ },
+ {
+  "rank": 356,
+  "text": "حِصَان",
+  "translation": "horse",
+  "article": "NONE",
+  "transliteration": "ḥiṣān"
+ },
+ {
+  "rank": 357,
+  "text": "طَائِر",
+  "translation": "bird",
+  "article": "NONE",
+  "transliteration": "ṭāʾir",
+  "dialect": "طَيْر",
+  "dialectTransliteration": "ṭēr"
+ },
+ {
+  "rank": 358,
+  "text": "صَقْر",
+  "translation": "falcon",
+  "article": "NONE",
+  "transliteration": "ṣaqr"
+ },
+ {
+  "rank": 359,
+  "text": "أَبْيَض",
+  "translation": "white",
+  "article": "NONE",
+  "transliteration": "abyaḍ"
+ },
+ {
+  "rank": 360,
+  "text": "أَسْوَد",
+  "translation": "black",
+  "article": "NONE",
+  "transliteration": "aswad"
+ },
+ {
+  "rank": 361,
+  "text": "أَحْمَر",
+  "translation": "red",
+  "article": "NONE",
+  "transliteration": "aḥmar"
+ },
+ {
+  "rank": 362,
+  "text": "أَزْرَق",
+  "translation": "blue",
+  "article": "NONE",
+  "transliteration": "azraq"
+ },
+ {
+  "rank": 363,
+  "text": "أَخْضَر",
+  "translation": "green",
+  "article": "NONE",
+  "transliteration": "akhḍar"
+ },
+ {
+  "rank": 364,
+  "text": "أَصْفَر",
+  "translation": "yellow",
+  "article": "NONE",
+  "transliteration": "aṣfar"
+ },
+ {
+  "rank": 365,
+  "text": "بُنِّيّ",
+  "translation": "brown",
+  "article": "NONE",
+  "transliteration": "bunniyy",
+  "dialect": "بُنِّي",
+  "dialectTransliteration": "bunni"
+ },
+ {
+  "rank": 366,
+  "text": "رَمَادِيّ",
+  "translation": "grey",
+  "article": "NONE",
+  "transliteration": "ramādiyy",
+  "dialect": "رَمَادِي",
+  "dialectTransliteration": "ramādi"
+ },
+ {
+  "rank": 367,
+  "text": "ذَهَبِيّ",
+  "translation": "gold (colour)",
+  "article": "NONE",
+  "transliteration": "dhahabiyy",
+  "dialect": "ذَهَبِي",
+  "dialectTransliteration": "dhahabi"
+ },
+ {
+  "rank": 368,
+  "text": "آتِي",
+  "translation": "I come",
+  "article": "NONE",
+  "transliteration": "ātī",
+  "dialect": "أَجِي",
+  "dialectTransliteration": "aji"
+ },
+ {
+  "rank": 369,
+  "text": "أَفْتَحُ",
+  "translation": "I open",
+  "article": "NONE",
+  "transliteration": "aftaḥu",
+  "dialect": "أَفْتَح",
+  "dialectTransliteration": "aftaḥ"
+ },
+ {
+  "rank": 370,
+  "text": "أُغْلِقُ",
+  "translation": "I close",
+  "article": "NONE",
+  "transliteration": "ughliqu",
+  "dialect": "أَسَكِّر",
+  "dialectTransliteration": "asakkir"
+ },
+ {
+  "rank": 371,
+  "text": "أَكْتُبُ",
+  "translation": "I write",
+  "article": "NONE",
+  "transliteration": "aktubu",
+  "dialect": "أَكْتِب",
+  "dialectTransliteration": "aktib"
+ },
+ {
+  "rank": 372,
+  "text": "أَقْرَأُ",
+  "translation": "I read",
+  "article": "NONE",
+  "transliteration": "aqraʾu",
+  "dialect": "أَقْرَا",
+  "dialectTransliteration": "agra"
+ },
+ {
+  "rank": 373,
+  "text": "أَسْمَعُ",
+  "translation": "I hear",
+  "article": "NONE",
+  "transliteration": "asmaʿu",
+  "dialect": "أَسْمَع",
+  "dialectTransliteration": "asmaʿ"
+ },
+ {
+  "rank": 374,
+  "text": "أَسْتَمِعُ",
+  "translation": "I listen",
+  "article": "NONE",
+  "transliteration": "astamiʿu"
+ },
+ {
+  "rank": 375,
+  "text": "أَنْظُرُ",
+  "translation": "I look",
+  "article": "NONE",
+  "transliteration": "anẓuru",
+  "dialect": "أَطَالِع",
+  "dialectTransliteration": "aṭāliʿ"
+ },
+ {
+  "rank": 376,
+  "text": "أَنْتَظِرُ",
+  "translation": "I wait",
+  "article": "NONE",
+  "transliteration": "antaẓiru",
+  "dialect": "أَنْطِر",
+  "dialectTransliteration": "anṭir"
+ },
+ {
+  "rank": 377,
+  "text": "أُفَكِّرُ",
+  "translation": "I think",
+  "article": "NONE",
+  "transliteration": "ufakkiru",
+  "dialect": "أَفَكِّر",
+  "dialectTransliteration": "afakkir"
+ },
+ {
+  "rank": 378,
+  "text": "أَتَذَكَّرُ",
+  "translation": "I remember",
+  "article": "NONE",
+  "transliteration": "atadhakkaru",
+  "dialect": "أَتْذَكَّر",
+  "dialectTransliteration": "atdhakkar"
+ },
+ {
+  "rank": 379,
+  "text": "أَنْسَى",
+  "translation": "I forget",
+  "article": "NONE",
+  "transliteration": "ansā"
+ },
+ {
+  "rank": 380,
+  "text": "أَتَعَلَّمُ",
+  "translation": "I learn",
+  "article": "NONE",
+  "transliteration": "ataʿallamu",
+  "dialect": "أَتْعَلَّم",
+  "dialectTransliteration": "atʿallam"
+ },
+ {
+  "rank": 381,
+  "text": "أَدْرُسُ",
+  "translation": "I study",
+  "article": "NONE",
+  "transliteration": "adrusu",
+  "dialect": "أَدْرِس",
+  "dialectTransliteration": "adris"
+ },
+ {
+  "rank": 382,
+  "text": "أُسَاعِدُ",
+  "translation": "I help",
+  "article": "NONE",
+  "transliteration": "usāʿidu",
+  "dialect": "أَسَاعِد",
+  "dialectTransliteration": "asāʿid"
+ },
+ {
+  "rank": 383,
+  "text": "أَسْأَلُ",
+  "translation": "I ask",
+  "article": "NONE",
+  "transliteration": "asʾalu"
+ },
+ {
+  "rank": 384,
+  "text": "أُجِيبُ",
+  "translation": "I answer",
+  "article": "NONE",
+  "transliteration": "ujību",
+  "dialect": "أَرُدّ",
+  "dialectTransliteration": "arudd"
+ },
+ {
+  "rank": 385,
+  "text": "أَتَّصِلُ",
+  "translation": "I call (on the phone)",
+  "article": "NONE",
+  "transliteration": "attaṣilu",
+  "dialect": "أَدِقّ",
+  "dialectTransliteration": "adigg"
+ },
+ {
+  "rank": 386,
+  "text": "أُرْسِلُ",
+  "translation": "I send",
+  "article": "NONE",
+  "transliteration": "ursilu",
+  "dialect": "أَرْسِل",
+  "dialectTransliteration": "arsil"
+ },
+ {
+  "rank": 387,
+  "text": "آخُذُ",
+  "translation": "I take",
+  "article": "NONE",
+  "transliteration": "ākhudhu",
+  "dialect": "آخِذ",
+  "dialectTransliteration": "ākhidh"
+ },
+ {
+  "rank": 388,
+  "text": "أُعْطِي",
+  "translation": "I give",
+  "article": "NONE",
+  "transliteration": "uʿṭī",
+  "dialect": "أَعْطِي",
+  "dialectTransliteration": "aʿṭi"
+ },
+ {
+  "rank": 389,
+  "text": "أُحْضِرُ",
+  "translation": "I bring",
+  "article": "NONE",
+  "transliteration": "uḥḍiru",
+  "dialect": "أَجِيب",
+  "dialectTransliteration": "ajīb"
+ },
+ {
+  "rank": 390,
+  "text": "أَضَعُ",
+  "translation": "I put",
+  "article": "NONE",
+  "transliteration": "aḍaʿu",
+  "dialect": "أَحُطّ",
+  "dialectTransliteration": "aḥuṭṭ"
+ },
+ {
+  "rank": 391,
+  "text": "أَجِدُ",
+  "translation": "I find",
+  "article": "NONE",
+  "transliteration": "ajidu",
+  "dialect": "أَلْقَى",
+  "dialectTransliteration": "algā"
+ },
+ {
+  "rank": 392,
+  "text": "أَبْحَثُ",
+  "translation": "I look for",
+  "article": "NONE",
+  "transliteration": "abḥathu",
+  "dialect": "أَدَوِّر",
+  "dialectTransliteration": "adawwir"
+ },
+ {
+  "rank": 393,
+  "text": "أَفْقِدُ",
+  "translation": "I lose (something)",
+  "article": "NONE",
+  "transliteration": "afqidu",
+  "dialect": "أَضَيِّع",
+  "dialectTransliteration": "aḍayyiʿ"
+ },
+ {
+  "rank": 394,
+  "text": "أَبْدَأُ",
+  "translation": "I start",
+  "article": "NONE",
+  "transliteration": "abdaʾu",
+  "dialect": "أَبْدَا",
+  "dialectTransliteration": "abda"
+ },
+ {
+  "rank": 395,
+  "text": "أُنْهِي",
+  "translation": "I finish",
+  "article": "NONE",
+  "transliteration": "unhī",
+  "dialect": "أَخَلِّص",
+  "dialectTransliteration": "akhalliṣ"
+ },
+ {
+  "rank": 396,
+  "text": "أَبْقَى",
+  "translation": "I stay",
+  "article": "NONE",
+  "transliteration": "abqā",
+  "dialect": "أَقْعَد",
+  "dialectTransliteration": "agʿad"
+ },
+ {
+  "rank": 397,
+  "text": "أُغَادِرُ",
+  "translation": "I leave",
+  "article": "NONE",
+  "transliteration": "ughādiru",
+  "dialect": "أَطْلَع",
+  "dialectTransliteration": "aṭlaʿ"
+ },
+ {
+  "rank": 398,
+  "text": "أَدْخُلُ",
+  "translation": "I go in",
+  "article": "NONE",
+  "transliteration": "adkhulu",
+  "dialect": "أَدْخِل",
+  "dialectTransliteration": "adkhil"
+ },
+ {
+  "rank": 399,
+  "text": "أَخْرُجُ",
+  "translation": "I go out",
+  "article": "NONE",
+  "transliteration": "akhruju",
+  "dialect": "أَطْلَع",
+  "dialectTransliteration": "aṭlaʿ"
+ },
+ {
+  "rank": 400,
+  "text": "أَقِفُ",
+  "translation": "I stand",
+  "article": "NONE",
+  "transliteration": "aqifu",
+  "dialect": "أَوْقَف",
+  "dialectTransliteration": "awgaf"
+ },
+ {
+  "rank": 401,
+  "text": "أَرْكُضُ",
+  "translation": "I run",
+  "article": "NONE",
+  "transliteration": "arkuḍu",
+  "dialect": "أَرْكُض",
+  "dialectTransliteration": "arkuḍ"
+ },
+ {
+  "rank": 402,
+  "text": "أَلْعَبُ",
+  "translation": "I play",
+  "article": "NONE",
+  "transliteration": "alʿabu",
+  "dialect": "أَلْعَب",
+  "dialectTransliteration": "alʿab"
+ },
+ {
+  "rank": 403,
+  "text": "أَطْبُخُ",
+  "translation": "I cook",
+  "article": "NONE",
+  "transliteration": "aṭbukhu",
+  "dialect": "أَطْبُخ",
+  "dialectTransliteration": "aṭbukh"
+ },
+ {
+  "rank": 404,
+  "text": "أَغْسِلُ",
+  "translation": "I wash",
+  "article": "NONE",
+  "transliteration": "aghsilu",
+  "dialect": "أَغْسِل",
+  "dialectTransliteration": "aghsil"
+ },
+ {
+  "rank": 405,
+  "text": "أُنَظِّفُ",
+  "translation": "I clean",
+  "article": "NONE",
+  "transliteration": "unaẓẓifu",
+  "dialect": "أَنَظِّف",
+  "dialectTransliteration": "anaẓẓif"
+ },
+ {
+  "rank": 406,
+  "text": "أَلْبَسُ",
+  "translation": "I wear, I get dressed",
+  "article": "NONE",
+  "transliteration": "albasu",
+  "dialect": "أَلْبَس",
+  "dialectTransliteration": "albas"
+ },
+ {
+  "rank": 407,
+  "text": "أُغَيِّرُ",
+  "translation": "I change",
+  "article": "NONE",
+  "transliteration": "ughayyiru",
+  "dialect": "أَغَيِّر",
+  "dialectTransliteration": "aghayyir"
+ },
+ {
+  "rank": 408,
+  "text": "أَسْتَخْدِمُ",
+  "translation": "I use",
+  "article": "NONE",
+  "transliteration": "astakhdimu",
+  "dialect": "أَسْتَعْمِل",
+  "dialectTransliteration": "astaʿmil"
+ },
+ {
+  "rank": 409,
+  "text": "أَحْمِلُ",
+  "translation": "I carry",
+  "article": "NONE",
+  "transliteration": "aḥmilu",
+  "dialect": "أَشِيل",
+  "dialectTransliteration": "ashīl"
+ },
+ {
+  "rank": 410,
+  "text": "أُقَابِلُ",
+  "translation": "I meet",
+  "article": "NONE",
+  "transliteration": "uqābilu",
+  "dialect": "أَشُوف",
+  "dialectTransliteration": "ashūf"
+ },
+ {
+  "rank": 411,
+  "text": "أَزُورُ",
+  "translation": "I visit",
+  "article": "NONE",
+  "transliteration": "azūru",
+  "dialect": "أَزُور",
+  "dialectTransliteration": "azūr"
+ },
+ {
+  "rank": 412,
+  "text": "أَشْعُرُ",
+  "translation": "I feel",
+  "article": "NONE",
+  "transliteration": "ashʿuru",
+  "dialect": "أَحِسّ",
+  "dialectTransliteration": "aḥiss"
+ },
+ {
+  "rank": 413,
+  "text": "أَضْحَكُ",
+  "translation": "I laugh",
+  "article": "NONE",
+  "transliteration": "aḍḥaku",
+  "dialect": "أَضْحَك",
+  "dialectTransliteration": "aḍḥak"
+ },
+ {
+  "rank": 414,
+  "text": "أَبْكِي",
+  "translation": "I cry",
+  "article": "NONE",
+  "transliteration": "abkī",
+  "dialect": "أَصِيح",
+  "dialectTransliteration": "aṣīḥ"
+ },
+ {
+  "rank": 415,
+  "text": "أُغَنِّي",
+  "translation": "I sing",
+  "article": "NONE",
+  "transliteration": "ughannī",
+  "dialect": "أَغَنِّي",
+  "dialectTransliteration": "aghanni"
+ },
+ {
+  "rank": 416,
+  "text": "أَسْبَحُ",
+  "translation": "I swim",
+  "article": "NONE",
+  "transliteration": "asbaḥu",
+  "dialect": "أَسْبَح",
+  "dialectTransliteration": "asbaḥ"
+ },
+ {
+  "rank": 417,
+  "text": "أَقُودُ",
+  "translation": "I drive",
+  "article": "NONE",
+  "transliteration": "aqūdu",
+  "dialect": "أَسُوق",
+  "dialectTransliteration": "asūg"
+ },
+ {
+  "rank": 418,
+  "text": "أَفُوزُ",
+  "translation": "I win",
+  "article": "NONE",
+  "transliteration": "afūzu",
+  "dialect": "أَفُوز",
+  "dialectTransliteration": "afūz"
+ },
+ {
+  "rank": 419,
+  "text": "أَخْسَرُ",
+  "translation": "I lose (a game)",
+  "article": "NONE",
+  "transliteration": "akhsaru",
+  "dialect": "أَخْسَر",
+  "dialectTransliteration": "akhsar"
+ },
+ {
+  "rank": 420,
+  "text": "أَبْتَسِمُ",
+  "translation": "I smile",
+  "article": "NONE",
+  "transliteration": "abtasimu",
+  "dialect": "أَبْتِسِم",
+  "dialectTransliteration": "abtisim"
+ },
+ {
+  "rank": 421,
+  "text": "أُصَلِّي",
+  "translation": "I pray",
+  "article": "NONE",
+  "transliteration": "uṣallī",
+  "dialect": "أَصَلِّي",
+  "dialectTransliteration": "aṣalli"
+ },
+ {
+  "rank": 422,
+  "text": "أَصُومُ",
+  "translation": "I fast",
+  "article": "NONE",
+  "transliteration": "aṣūmu",
+  "dialect": "أَصُوم",
+  "dialectTransliteration": "aṣūm"
+ },
+ {
+  "rank": 423,
+  "text": "أَرْتَاحُ",
+  "translation": "I rest",
+  "article": "NONE",
+  "transliteration": "artāḥu",
+  "dialect": "أَرْتَاح",
+  "dialectTransliteration": "artāḥ"
+ },
+ {
+  "rank": 424,
+  "text": "أَسْتَيْقِظُ",
+  "translation": "I wake up",
+  "article": "NONE",
+  "transliteration": "astayqiẓu",
+  "dialect": "أَقُوم",
+  "dialectTransliteration": "agūm"
+ },
+ {
+  "rank": 425,
+  "text": "أَسْتَحِمُّ",
+  "translation": "I shower",
+  "article": "NONE",
+  "transliteration": "astaḥimmu",
+  "dialect": "أَتْسَبَّح",
+  "dialectTransliteration": "atsabbaḥ"
+ },
+ {
+  "rank": 426,
+  "text": "أُفَضِّلُ",
+  "translation": "I prefer",
+  "article": "NONE",
+  "transliteration": "ufaḍḍilu",
+  "dialect": "أَفَضِّل",
+  "dialectTransliteration": "afaḍḍil"
+ },
+ {
+  "rank": 427,
+  "text": "أَظُنُّ",
+  "translation": "I think (that), I suppose",
+  "article": "NONE",
+  "transliteration": "aẓunnu",
+  "dialect": "أَتْوَقَّع",
+  "dialectTransliteration": "atwaggaʿ"
+ },
+ {
+  "rank": 428,
+  "text": "أَتَمَنَّى",
+  "translation": "I hope, I wish",
+  "article": "NONE",
+  "transliteration": "atamannā",
+  "dialect": "أَتْمَنَّى",
+  "dialectTransliteration": "atmanna"
+ },
+ {
+  "rank": 429,
+  "text": "أَخَافُ",
+  "translation": "I'm afraid",
+  "article": "NONE",
+  "transliteration": "akhāfu",
+  "dialect": "أَخَاف",
+  "dialectTransliteration": "akhāf"
+ },
+ {
+  "rank": 430,
+  "text": "أُقَرِّرُ",
+  "translation": "I decide",
+  "article": "NONE",
+  "transliteration": "uqarriru",
+  "dialect": "أَقَرِّر",
+  "dialectTransliteration": "agarrir"
+ },
+ {
+  "rank": 431,
+  "text": "أُحَاوِلُ",
+  "translation": "I try",
+  "article": "NONE",
+  "transliteration": "uḥāwilu",
+  "dialect": "أَحَاوِل",
+  "dialectTransliteration": "aḥāwil"
+ },
+ {
+  "rank": 432,
+  "text": "أُوَافِقُ",
+  "translation": "I agree",
+  "article": "NONE",
+  "transliteration": "uwāfiqu",
+  "dialect": "أَوَافِق",
+  "dialectTransliteration": "awāfig"
+ },
+ {
+  "rank": 433,
+  "text": "أَرْفُضُ",
+  "translation": "I refuse",
+  "article": "NONE",
+  "transliteration": "arfuḍu",
+  "dialect": "أَرْفُض",
+  "dialectTransliteration": "arfuḍ"
+ },
+ {
+  "rank": 434,
+  "text": "أَشْرَحُ",
+  "translation": "I explain",
+  "article": "NONE",
+  "transliteration": "ashraḥu",
+  "dialect": "أَشْرَح",
+  "dialectTransliteration": "ashraḥ"
+ },
+ {
+  "rank": 435,
+  "text": "أُرِي",
+  "translation": "I show",
+  "article": "NONE",
+  "transliteration": "urī",
+  "dialect": "أَوَرِّي",
+  "dialectTransliteration": "awarri"
+ },
+ {
+  "rank": 436,
+  "text": "أُتَرْجِمُ",
+  "translation": "I translate",
+  "article": "NONE",
+  "transliteration": "utarjimu",
+  "dialect": "أَتَرْجِم",
+  "dialectTransliteration": "atarjim"
+ },
+ {
+  "rank": 437,
+  "text": "أُكَرِّرُ",
+  "translation": "I repeat",
+  "article": "NONE",
+  "transliteration": "ukarriru",
+  "dialect": "أَعِيد",
+  "dialectTransliteration": "aʿīd"
+ },
+ {
+  "rank": 438,
+  "text": "أَعْنِي",
+  "translation": "I mean",
+  "article": "NONE",
+  "transliteration": "aʿnī",
+  "dialect": "أَقْصِد",
+  "dialectTransliteration": "agṣid"
+ },
+ {
+  "rank": 439,
+  "text": "أُصْبِحُ",
+  "translation": "I become",
+  "article": "NONE",
+  "transliteration": "uṣbiḥu",
+  "dialect": "أَصِير",
+  "dialectTransliteration": "aṣīr"
+ },
+ {
+  "rank": 440,
+  "text": "يَحْدُثُ",
+  "translation": "it happens",
+  "article": "NONE",
+  "transliteration": "yaḥduthu",
+  "dialect": "يَصِير",
+  "dialectTransliteration": "yṣīr"
+ },
+ {
+  "rank": 441,
+  "text": "أَسْتَعِيرُ",
+  "translation": "I borrow",
+  "article": "NONE",
+  "transliteration": "astaʿīru",
+  "dialect": "أَسْتَلِف",
+  "dialectTransliteration": "astalif"
+ },
+ {
+  "rank": 442,
+  "text": "أَسْتَأْجِرُ",
+  "translation": "I rent",
+  "article": "NONE",
+  "transliteration": "astaʾjiru"
+ },
+ {
+  "rank": 443,
+  "text": "أَطْلُبُ",
+  "translation": "I order, I ask for",
+  "article": "NONE",
+  "transliteration": "aṭlubu",
+  "dialect": "أَطْلُب",
+  "dialectTransliteration": "aṭlub"
+ },
+ {
+  "rank": 444,
+  "text": "أَحْجِزُ",
+  "translation": "I book, I reserve",
+  "article": "NONE",
+  "transliteration": "aḥjizu",
+  "dialect": "أَحْجِز",
+  "dialectTransliteration": "aḥjiz"
+ },
+ {
+  "rank": 445,
+  "text": "أُلْغِي",
+  "translation": "I cancel",
+  "article": "NONE",
+  "transliteration": "ulghī",
+  "dialect": "أَلْغِي",
+  "dialectTransliteration": "alghi"
+ },
+ {
+  "rank": 446,
+  "text": "أُصْلِحُ",
+  "translation": "I fix, I repair",
+  "article": "NONE",
+  "transliteration": "uṣliḥu",
+  "dialect": "أَصَلِّح",
+  "dialectTransliteration": "aṣalliḥ"
+ },
+ {
+  "rank": 447,
+  "text": "أَكْسِرُ",
+  "translation": "I break",
+  "article": "NONE",
+  "transliteration": "aksiru",
+  "dialect": "أَكْسِر",
+  "dialectTransliteration": "aksir"
+ },
+ {
+  "rank": 448,
+  "text": "أَبْنِي",
+  "translation": "I build",
+  "article": "NONE",
+  "transliteration": "abnī"
+ },
+ {
+  "rank": 449,
+  "text": "أَعُدُّ",
+  "translation": "I count",
+  "article": "NONE",
+  "transliteration": "aʿuddu",
+  "dialect": "أَعِدّ",
+  "dialectTransliteration": "aʿidd"
+ },
+ {
+  "rank": 450,
+  "text": "أَعِيشُ",
+  "translation": "I live (my life)",
+  "article": "NONE",
+  "transliteration": "aʿīshu",
+  "dialect": "أَعِيش",
+  "dialectTransliteration": "aʿīsh"
+ },
+ {
+  "rank": 451,
+  "text": "أَفْعَلُ",
+  "translation": "I do",
+  "article": "NONE",
+  "transliteration": "afʿalu",
+  "dialect": "أَسَوِّي",
+  "dialectTransliteration": "asawwi"
+ },
+ {
+  "rank": 452,
+  "text": "أَصْنَعُ",
+  "translation": "I make",
+  "article": "NONE",
+  "transliteration": "aṣnaʿu",
+  "dialect": "أَسَوِّي",
+  "dialectTransliteration": "asawwi"
+ },
+ {
+  "rank": 453,
+  "text": "أَنْتَقِلُ",
+  "translation": "I move (house)",
+  "article": "NONE",
+  "transliteration": "antaqilu",
+  "dialect": "أَنْقِل",
+  "dialectTransliteration": "angil"
+ },
+ {
+  "rank": 454,
+  "text": "أَتَحَدَّثُ",
+  "translation": "I talk, I chat",
+  "article": "NONE",
+  "transliteration": "ataḥaddathu",
+  "dialect": "أَسُولِف",
+  "dialectTransliteration": "asōlif"
+ },
+ {
+  "rank": 455,
+  "text": "أَمْزَحُ",
+  "translation": "I joke",
+  "article": "NONE",
+  "transliteration": "amzaḥu",
+  "dialect": "أَمْزَح",
+  "dialectTransliteration": "amzaḥ"
+ },
+ {
+  "rank": 456,
+  "text": "أَهْتَمُّ",
+  "translation": "I care (about)",
+  "article": "NONE",
+  "transliteration": "ahtammu"
+ },
+ {
+  "rank": 457,
+  "text": "أَغْضَبُ",
+  "translation": "I get angry",
+  "article": "NONE",
+  "transliteration": "aghḍabu",
+  "dialect": "أَزْعَل",
+  "dialectTransliteration": "azʿal"
+ },
+ {
+  "rank": 458,
+  "text": "أَشْتَاقُ",
+  "translation": "I miss (someone)",
+  "article": "NONE",
+  "transliteration": "ashtāqu",
+  "dialect": "أَشْتَاق",
+  "dialectTransliteration": "ashtāg"
+ },
+ {
+  "rank": 459,
+  "text": "أَعْتَذِرُ",
+  "translation": "I apologise",
+  "article": "NONE",
+  "transliteration": "aʿtadhiru",
+  "dialect": "أَعْتِذِر",
+  "dialectTransliteration": "aʿtidhir"
+ },
+ {
+  "rank": 460,
+  "text": "أَشْكُرُ",
+  "translation": "I thank",
+  "article": "NONE",
+  "transliteration": "ashkuru",
+  "dialect": "أَشْكُر",
+  "dialectTransliteration": "ashkur"
+ },
+ {
+  "rank": 461,
+  "text": "أُرَحِّبُ",
+  "translation": "I welcome",
+  "article": "NONE",
+  "transliteration": "uraḥḥibu",
+  "dialect": "أَرَحِّب",
+  "dialectTransliteration": "araḥḥib"
+ },
+ {
+  "rank": 462,
+  "text": "أَدْعُو",
+  "translation": "I invite",
+  "article": "NONE",
+  "transliteration": "adʿū",
+  "dialect": "أَعْزِم",
+  "dialectTransliteration": "aʿzim"
+ },
+ {
+  "rank": 463,
+  "text": "أُسَلِّمُ",
+  "translation": "I greet (say salam)",
+  "article": "NONE",
+  "transliteration": "usallimu",
+  "dialect": "أَسَلِّم",
+  "dialectTransliteration": "asallim"
+ },
+ {
+  "rank": 464,
+  "text": "طَوِيل",
+  "translation": "tall, long",
+  "article": "NONE",
+  "transliteration": "ṭawīl"
+ },
+ {
+  "rank": 465,
+  "text": "قَصِير",
+  "translation": "short",
+  "article": "NONE",
+  "transliteration": "qaṣīr",
+  "dialect": "قْصِير",
+  "dialectTransliteration": "gṣīr"
+ },
+ {
+  "rank": 466,
+  "text": "سَرِيع",
+  "translation": "fast",
+  "article": "NONE",
+  "transliteration": "sarīʿ"
+ },
+ {
+  "rank": 467,
+  "text": "بَطِيء",
+  "translation": "slow",
+  "article": "NONE",
+  "transliteration": "baṭīʾ",
+  "dialect": "بَطِي",
+  "dialectTransliteration": "baṭi"
+ },
+ {
+  "rank": 468,
+  "text": "سَهْل",
+  "translation": "easy",
+  "article": "NONE",
+  "transliteration": "sahl"
+ },
+ {
+  "rank": 469,
+  "text": "صَعْب",
+  "translation": "difficult",
+  "article": "NONE",
+  "transliteration": "ṣaʿb"
+ },
+ {
+  "rank": 470,
+  "text": "نَظِيف",
+  "translation": "clean",
+  "article": "NONE",
+  "transliteration": "naẓīf"
+ },
+ {
+  "rank": 471,
+  "text": "وَسِخ",
+  "translation": "dirty",
+  "article": "NONE",
+  "transliteration": "wasikh"
+ },
+ {
+  "rank": 472,
+  "text": "مَفْتُوح",
+  "translation": "open",
+  "article": "NONE",
+  "transliteration": "maftūḥ"
+ },
+ {
+  "rank": 473,
+  "text": "مُغْلَق",
+  "translation": "closed",
+  "article": "NONE",
+  "transliteration": "mughlaq",
+  "dialect": "مْسَكَّر",
+  "dialectTransliteration": "msakkar"
+ },
+ {
+  "rank": 474,
+  "text": "مَمْلُوء",
+  "translation": "full",
+  "article": "NONE",
+  "transliteration": "mamlūʾ",
+  "dialect": "مَلْيَان",
+  "dialectTransliteration": "malyān"
+ },
+ {
+  "rank": 475,
+  "text": "فَارِغ",
+  "translation": "empty",
+  "article": "NONE",
+  "transliteration": "fārigh",
+  "dialect": "فَاضِي",
+  "dialectTransliteration": "fāḍi"
+ },
+ {
+  "rank": 476,
+  "text": "غَنِيّ",
+  "translation": "rich",
+  "article": "NONE",
+  "transliteration": "ghaniyy",
+  "dialect": "غَنِي",
+  "dialectTransliteration": "ghani"
+ },
+ {
+  "rank": 477,
+  "text": "فَقِير",
+  "translation": "poor",
+  "article": "NONE",
+  "transliteration": "faqīr"
+ },
+ {
+  "rank": 478,
+  "text": "قَوِيّ",
+  "translation": "strong",
+  "article": "NONE",
+  "transliteration": "qawiyy",
+  "dialect": "قَوِي",
+  "dialectTransliteration": "gawi"
+ },
+ {
+  "rank": 479,
+  "text": "ضَعِيف",
+  "translation": "weak",
+  "article": "NONE",
+  "transliteration": "ḍaʿīf"
+ },
+ {
+  "rank": 480,
+  "text": "ثَقِيل",
+  "translation": "heavy",
+  "article": "NONE",
+  "transliteration": "thaqīl"
+ },
+ {
+  "rank": 481,
+  "text": "خَفِيف",
+  "translation": "light (weight)",
+  "article": "NONE",
+  "transliteration": "khafīf"
+ },
+ {
+  "rank": 482,
+  "text": "وَاسِع",
+  "translation": "wide, roomy",
+  "article": "NONE",
+  "transliteration": "wāsiʿ"
+ },
+ {
+  "rank": 483,
+  "text": "ضَيِّق",
+  "translation": "narrow, tight",
+  "article": "NONE",
+  "transliteration": "ḍayyiq"
+ },
+ {
+  "rank": 484,
+  "text": "هَادِئ",
+  "translation": "quiet, calm",
+  "article": "NONE",
+  "transliteration": "hādiʾ",
+  "dialect": "هَادِي",
+  "dialectTransliteration": "hādi"
+ },
+ {
+  "rank": 485,
+  "text": "مُزْعِج",
+  "translation": "noisy, annoying",
+  "article": "NONE",
+  "transliteration": "muzʿij"
+ },
+ {
+  "rank": 486,
+  "text": "مُهِمّ",
+  "translation": "important",
+  "article": "NONE",
+  "transliteration": "muhimm"
+ },
+ {
+  "rank": 487,
+  "text": "مُمْكِن",
+  "translation": "possible",
+  "article": "NONE",
+  "transliteration": "mumkin"
+ },
+ {
+  "rank": 488,
+  "text": "مُسْتَحِيل",
+  "translation": "impossible",
+  "article": "NONE",
+  "transliteration": "mustaḥīl"
+ },
+ {
+  "rank": 489,
+  "text": "صَحِيح",
+  "translation": "correct, true",
+  "article": "NONE",
+  "transliteration": "ṣaḥīḥ"
+ },
+ {
+  "rank": 490,
+  "text": "خَطَأ",
+  "translation": "wrong; a mistake",
+  "article": "NONE",
+  "transliteration": "khaṭaʾ",
+  "dialect": "غَلَط",
+  "dialectTransliteration": "ghalaṭ"
+ },
+ {
+  "rank": 491,
+  "text": "أَوَّل",
+  "translation": "first",
+  "article": "NONE",
+  "transliteration": "awwal"
+ },
+ {
+  "rank": 492,
+  "text": "آخِر",
+  "translation": "last",
+  "article": "NONE",
+  "transliteration": "ākhir"
+ },
+ {
+  "rank": 493,
+  "text": "ثَانٍ",
+  "translation": "second",
+  "article": "NONE",
+  "transliteration": "thānin",
+  "dialect": "ثَانِي",
+  "dialectTransliteration": "thāni"
+ },
+ {
+  "rank": 494,
+  "text": "ثَالِث",
+  "translation": "third",
+  "article": "NONE",
+  "transliteration": "thālith"
+ },
+ {
+  "rank": 495,
+  "text": "كُلّ",
+  "translation": "every, all",
+  "article": "NONE",
+  "transliteration": "kull"
+ },
+ {
+  "rank": 496,
+  "text": "بَعْض",
+  "translation": "some",
+  "article": "NONE",
+  "transliteration": "baʿḍ"
+ },
+ {
+  "rank": 497,
+  "text": "آخَر",
+  "translation": "other, another",
+  "article": "NONE",
+  "transliteration": "ākhar",
+  "dialect": "ثَانِي",
+  "dialectTransliteration": "thāni"
+ },
+ {
+  "rank": 498,
+  "text": "نَفْس",
+  "translation": "same",
+  "article": "NONE",
+  "transliteration": "nafs"
+ },
+ {
+  "rank": 499,
+  "text": "مُخْتَلِف",
+  "translation": "different",
+  "article": "NONE",
+  "transliteration": "mukhtalif"
+ },
+ {
+  "rank": 500,
+  "text": "مَشْهُور",
+  "translation": "famous",
+  "article": "NONE",
+  "transliteration": "mashhūr"
+ },
+ {
+  "rank": 501,
+  "text": "لَطِيف",
+  "translation": "kind, nice",
+  "article": "NONE",
+  "transliteration": "laṭīf"
+ },
+ {
+  "rank": 502,
+  "text": "ذَكِيّ",
+  "translation": "clever",
+  "article": "NONE",
+  "transliteration": "dhakiyy",
+  "dialect": "ذَكِي",
+  "dialectTransliteration": "dhaki"
+ },
+ {
+  "rank": 503,
+  "text": "مُضْحِك",
+  "translation": "funny",
+  "article": "NONE",
+  "transliteration": "muḍḥik",
+  "dialect": "يِضَحِّك",
+  "dialectTransliteration": "yiḍaḥḥik"
+ },
+ {
+  "rank": 504,
+  "text": "غَرِيب",
+  "translation": "strange",
+  "article": "NONE",
+  "transliteration": "gharīb"
+ },
+ {
+  "rank": 505,
+  "text": "رَائِع",
+  "translation": "wonderful",
+  "article": "NONE",
+  "transliteration": "rāʾiʿ",
+  "dialect": "رَهِيب",
+  "dialectTransliteration": "rahīb"
+ },
+ {
+  "rank": 506,
+  "text": "مُمْتَاز",
+  "translation": "excellent",
+  "article": "NONE",
+  "transliteration": "mumtāz"
+ },
+ {
+  "rank": 507,
+  "text": "سَيِّئ",
+  "translation": "bad",
+  "article": "NONE",
+  "transliteration": "sayyiʾ",
+  "dialect": "مُو زِين",
+  "dialectTransliteration": "mū zēn"
+ },
+ {
+  "rank": 508,
+  "text": "حَزِين",
+  "translation": "sad",
+  "article": "NONE",
+  "transliteration": "ḥazīn",
+  "dialect": "زَعْلَان",
+  "dialectTransliteration": "zaʿlān"
+ },
+ {
+  "rank": 509,
+  "text": "غَاضِب",
+  "translation": "angry",
+  "article": "NONE",
+  "transliteration": "ghāḍib",
+  "dialect": "زَعْلَان",
+  "dialectTransliteration": "zaʿlān"
+ },
+ {
+  "rank": 510,
+  "text": "خَائِف",
+  "translation": "scared",
+  "article": "NONE",
+  "transliteration": "khāʾif",
+  "dialect": "خَايِف",
+  "dialectTransliteration": "khāyif"
+ },
+ {
+  "rank": 511,
+  "text": "قَلِق",
+  "translation": "worried",
+  "article": "NONE",
+  "transliteration": "qaliq"
+ },
+ {
+  "rank": 512,
+  "text": "مُتَعَب",
+  "translation": "exhausted",
+  "article": "NONE",
+  "transliteration": "mutʿab",
+  "dialect": "هَلْكَان",
+  "dialectTransliteration": "halkān"
+ },
+ {
+  "rank": 513,
+  "text": "مَسْرُور",
+  "translation": "pleased",
+  "article": "NONE",
+  "transliteration": "masrūr"
+ },
+ {
+  "rank": 514,
+  "text": "مُتَأَكِّد",
+  "translation": "sure",
+  "article": "NONE",
+  "transliteration": "mutaʾakkid"
+ },
+ {
+  "rank": 515,
+  "text": "جَاهِز",
+  "translation": "ready",
+  "article": "NONE",
+  "transliteration": "jāhiz"
+ },
+ {
+  "rank": 516,
+  "text": "حُرّ",
+  "translation": "free (not busy, not caught)",
+  "article": "NONE",
+  "transliteration": "ḥurr"
+ },
+ {
+  "rank": 517,
+  "text": "مَجَّانِيّ",
+  "translation": "free (no charge)",
+  "article": "NONE",
+  "transliteration": "majjāniyy",
+  "dialect": "بِبَلَاش",
+  "dialectTransliteration": "bibalāsh"
+ },
+ {
+  "rank": 518,
+  "text": "بَسِيط",
+  "translation": "simple",
+  "article": "NONE",
+  "transliteration": "basīṭ"
+ },
+ {
+  "rank": 519,
+  "text": "كَامِل",
+  "translation": "complete, whole",
+  "article": "NONE",
+  "transliteration": "kāmil"
+ },
+ {
+  "rank": 520,
+  "text": "صَحِّيّ",
+  "translation": "healthy",
+  "article": "NONE",
+  "transliteration": "ṣiḥḥiyy"
+ },
+ {
+  "rank": 521,
+  "text": "عَرَبِيّ",
+  "translation": "Arabic, Arab",
+  "article": "NONE",
+  "transliteration": "ʿarabiyy",
+  "dialect": "عَرَبِي",
+  "dialectTransliteration": "ʿarabi"
+ },
+ {
+  "rank": 522,
+  "text": "إِنْجِلِيزِيّ",
+  "translation": "English",
+  "article": "NONE",
+  "transliteration": "injilīziyy",
+  "dialect": "إِنْجِلِيزِي",
+  "dialectTransliteration": "ingilīzi"
+ },
+ {
+  "rank": 523,
+  "text": "أَحَدَ عَشَرَ",
+  "translation": "eleven",
+  "article": "NONE",
+  "transliteration": "aḥada ʿashara",
+  "dialect": "إِحْدَعْش",
+  "dialectTransliteration": "iḥdaʿsh"
+ },
+ {
+  "rank": 524,
+  "text": "اِثْنَا عَشَرَ",
+  "translation": "twelve",
+  "article": "NONE",
+  "transliteration": "ithnā ʿashara",
+  "dialect": "اِثْنَعْش",
+  "dialectTransliteration": "ithnaʿsh"
+ },
+ {
+  "rank": 525,
+  "text": "ثَلَاثَةَ عَشَرَ",
+  "translation": "thirteen",
+  "article": "NONE",
+  "transliteration": "thalāthata ʿashara",
+  "dialect": "ثَلَاثْطَعْش",
+  "dialectTransliteration": "thalāthṭaʿsh"
+ },
+ {
+  "rank": 526,
+  "text": "خَمْسَةَ عَشَرَ",
+  "translation": "fifteen",
+  "article": "NONE",
+  "transliteration": "khamsata ʿashara",
+  "dialect": "خَمْسْطَعْش",
+  "dialectTransliteration": "khamsṭaʿsh"
+ },
+ {
+  "rank": 527,
+  "text": "عِشْرُونَ",
+  "translation": "twenty",
+  "article": "NONE",
+  "transliteration": "ʿishrūn",
+  "dialect": "عِشْرِين",
+  "dialectTransliteration": "ʿishrīn"
+ },
+ {
+  "rank": 528,
+  "text": "ثَلَاثُونَ",
+  "translation": "thirty",
+  "article": "NONE",
+  "transliteration": "thalāthūn",
+  "dialect": "ثَلَاثِين",
+  "dialectTransliteration": "thalāthīn"
+ },
+ {
+  "rank": 529,
+  "text": "أَرْبَعُونَ",
+  "translation": "forty",
+  "article": "NONE",
+  "transliteration": "arbaʿūn",
+  "dialect": "أَرْبَعِين",
+  "dialectTransliteration": "arbaʿīn"
+ },
+ {
+  "rank": 530,
+  "text": "خَمْسُونَ",
+  "translation": "fifty",
+  "article": "NONE",
+  "transliteration": "khamsūn",
+  "dialect": "خَمْسِين",
+  "dialectTransliteration": "khamsīn"
+ },
+ {
+  "rank": 531,
+  "text": "مِائَة",
+  "translation": "a hundred",
+  "article": "NONE",
+  "transliteration": "miʾa",
+  "dialect": "مِيَّة",
+  "dialectTransliteration": "miyya"
+ },
+ {
+  "rank": 532,
+  "text": "مِائَتَان",
+  "translation": "two hundred",
+  "article": "NONE",
+  "transliteration": "miʾatān",
+  "dialect": "مِيتِين",
+  "dialectTransliteration": "mītēn"
+ },
+ {
+  "rank": 533,
+  "text": "أَلْف",
+  "translation": "a thousand",
+  "article": "NONE",
+  "transliteration": "alf"
+ },
+ {
+  "rank": 534,
+  "text": "مِلْيُون",
+  "translation": "a million",
+  "article": "NONE",
+  "transliteration": "milyūn"
+ },
+ {
+  "rank": 535,
+  "text": "صِفْر",
+  "translation": "zero",
+  "article": "NONE",
+  "transliteration": "ṣifr"
+ },
+ {
+  "rank": 536,
+  "text": "رَقْم",
+  "translation": "number",
+  "article": "NONE",
+  "transliteration": "raqm",
+  "dialect": "رَقَم",
+  "dialectTransliteration": "ragam"
+ },
+ {
+  "rank": 537,
+  "text": "وَ",
+  "translation": "and",
+  "article": "NONE",
+  "transliteration": "wa"
+ },
+ {
+  "rank": 538,
+  "text": "أَوْ",
+  "translation": "or",
+  "article": "NONE",
+  "transliteration": "aw",
+  "dialect": "وَلَّا",
+  "dialectTransliteration": "walla"
+ },
+ {
+  "rank": 539,
+  "text": "ثُمَّ",
+  "translation": "then, after that",
+  "article": "NONE",
+  "transliteration": "thumma",
+  "dialect": "بَعْدِين",
+  "dialectTransliteration": "baʿdēn"
+ },
+ {
+  "rank": 540,
+  "text": "إِذَا",
+  "translation": "if",
+  "article": "NONE",
+  "transliteration": "idhā"
+ },
+ {
+  "rank": 541,
+  "text": "لِأَنَّ",
+  "translation": "because",
+  "article": "NONE",
+  "transliteration": "li-anna",
+  "dialect": "لِأَنّ",
+  "dialectTransliteration": "li-ann"
+ },
+ {
+  "rank": 542,
+  "text": "لِذَلِكَ",
+  "translation": "so, that's why",
+  "article": "NONE",
+  "transliteration": "li-dhālika",
+  "dialect": "عَشَان كِذَا",
+  "dialectTransliteration": "ʿashān kidha"
+ },
+ {
+  "rank": 543,
+  "text": "حَتَّى",
+  "translation": "until; even",
+  "article": "NONE",
+  "transliteration": "ḥattā"
+ },
+ {
+  "rank": 544,
+  "text": "عِنْدَمَا",
+  "translation": "when (in a sentence)",
+  "article": "NONE",
+  "transliteration": "ʿindamā",
+  "dialect": "لَمَّا",
+  "dialectTransliteration": "lamma"
+ },
+ {
+  "rank": 545,
+  "text": "بَيْنَمَا",
+  "translation": "while",
+  "article": "NONE",
+  "transliteration": "baynamā"
+ },
+ {
+  "rank": 546,
+  "text": "مِثْلَ",
+  "translation": "like, as",
+  "article": "NONE",
+  "transliteration": "mithla",
+  "dialect": "مِثِل",
+  "dialectTransliteration": "mithil"
+ },
+ {
+  "rank": 547,
+  "text": "عَنْ",
+  "translation": "about",
+  "article": "NONE",
+  "transliteration": "ʿan"
+ },
+ {
+  "rank": 548,
+  "text": "عَلَى",
+  "translation": "on",
+  "article": "NONE",
+  "transliteration": "ʿalā"
+ },
+ {
+  "rank": 549,
+  "text": "تَحْتَ",
+  "translation": "under",
+  "article": "NONE",
+  "transliteration": "taḥta",
+  "dialect": "تَحِت",
+  "dialectTransliteration": "taḥit"
+ },
+ {
+  "rank": 550,
+  "text": "فَوْقَ",
+  "translation": "above, upstairs",
+  "article": "NONE",
+  "transliteration": "fawqa",
+  "dialect": "فُوق",
+  "dialectTransliteration": "fōg"
+ },
+ {
+  "rank": 551,
+  "text": "أَمَامَ",
+  "translation": "in front of",
+  "article": "NONE",
+  "transliteration": "amāma",
+  "dialect": "قِدَّام",
+  "dialectTransliteration": "giddām"
+ },
+ {
+  "rank": 552,
+  "text": "خَلْفَ",
+  "translation": "behind",
+  "article": "NONE",
+  "transliteration": "khalfa",
+  "dialect": "وَرَا",
+  "dialectTransliteration": "wara"
+ },
+ {
+  "rank": 553,
+  "text": "بِجَانِبِ",
+  "translation": "next to",
+  "article": "NONE",
+  "transliteration": "bi-jānibi",
+  "dialect": "جَنْب",
+  "dialectTransliteration": "janb"
+ },
+ {
+  "rank": 554,
+  "text": "بَيْنَ",
+  "translation": "between",
+  "article": "NONE",
+  "transliteration": "bayna",
+  "dialect": "بِين",
+  "dialectTransliteration": "bēn"
+ },
+ {
+  "rank": 555,
+  "text": "دَاخِلَ",
+  "translation": "inside",
+  "article": "NONE",
+  "transliteration": "dākhila",
+  "dialect": "دَاخِل",
+  "dialectTransliteration": "dākhil"
+ },
+ {
+  "rank": 556,
+  "text": "خَارِجَ",
+  "translation": "outside",
+  "article": "NONE",
+  "transliteration": "khārija",
+  "dialect": "بَرَّا",
+  "dialectTransliteration": "barra"
+ },
+ {
+  "rank": 557,
+  "text": "بِدُونِ",
+  "translation": "without",
+  "article": "NONE",
+  "transliteration": "bi-dūni",
+  "dialect": "بِدُون",
+  "dialectTransliteration": "bidūn"
+ },
+ {
+  "rank": 558,
+  "text": "مِنْ أَجْلِ",
+  "translation": "for (the sake of)",
+  "article": "NONE",
+  "transliteration": "min ajli",
+  "dialect": "عَشَان",
+  "dialectTransliteration": "ʿashān"
+ },
+ {
+  "rank": 559,
+  "text": "كُلُّ شَيْء",
+  "translation": "everything",
+  "article": "NONE",
+  "transliteration": "kullu shayʾ",
+  "dialect": "كِل شَي",
+  "dialectTransliteration": "kil shay"
+ },
+ {
+  "rank": 560,
+  "text": "شَيْء",
+  "translation": "something, thing",
+  "article": "NONE",
+  "transliteration": "shayʾ",
+  "dialect": "شَي",
+  "dialectTransliteration": "shay"
+ },
+ {
+  "rank": 561,
+  "text": "أَحَد",
+  "translation": "someone, anyone",
+  "article": "NONE",
+  "transliteration": "aḥad"
+ },
+ {
+  "rank": 562,
+  "text": "لَا أَحَد",
+  "translation": "nobody",
+  "article": "NONE",
+  "transliteration": "lā aḥad",
+  "dialect": "مَحَد",
+  "dialectTransliteration": "maḥad"
+ },
+ {
+  "rank": 563,
+  "text": "فَقَط",
+  "translation": "only, just",
+  "article": "NONE",
+  "transliteration": "faqaṭ",
+  "dialect": "بَسّ",
+  "dialectTransliteration": "bass"
+ },
+ {
+  "rank": 564,
+  "text": "تَقْرِيبًا",
+  "translation": "about, nearly",
+  "article": "NONE",
+  "transliteration": "taqrīban"
+ },
+ {
+  "rank": 565,
+  "text": "مَرَّة",
+  "translation": "once; a time",
+  "article": "NONE",
+  "transliteration": "marra"
+ },
+ {
+  "rank": 566,
+  "text": "مَرَّة أُخْرَى",
+  "translation": "again",
+  "article": "NONE",
+  "transliteration": "marra ukhrā",
+  "dialect": "مَرَّة ثَانْيَة",
+  "dialectTransliteration": "marra thānya"
+ },
+ {
+  "rank": 567,
+  "text": "مَعًا",
+  "translation": "together",
+  "article": "NONE",
+  "transliteration": "maʿan",
+  "dialect": "سَوَا",
+  "dialectTransliteration": "sawa"
+ },
+ {
+  "rank": 568,
+  "text": "وَحْدِي",
+  "translation": "alone, by myself",
+  "article": "NONE",
+  "transliteration": "waḥdī",
+  "dialect": "بُرُوحِي",
+  "dialectTransliteration": "brūḥi"
+ },
+ {
+  "rank": 569,
+  "text": "بِسُرْعَة",
+  "translation": "quickly",
+  "article": "NONE",
+  "transliteration": "bi-surʿa"
+ },
+ {
+  "rank": 570,
+  "text": "بِبُطْء",
+  "translation": "slowly",
+  "article": "NONE",
+  "transliteration": "bi-buṭʾ",
+  "dialect": "شْوَيّ شْوَيّ",
+  "dialectTransliteration": "shwayy shwayy"
+ },
+ {
+  "rank": 571,
+  "text": "هَكَذَا",
+  "translation": "like this",
+  "article": "NONE",
+  "transliteration": "hākadhā",
+  "dialect": "كِذَا",
+  "dialectTransliteration": "kidha"
+ },
+ {
+  "rank": 572,
+  "text": "أَيّ",
+  "translation": "which",
+  "article": "NONE",
+  "transliteration": "ayy",
+  "dialect": "أَيّ وَاحِد",
+  "dialectTransliteration": "ayy wāḥid"
+ },
+ {
+  "rank": 573,
+  "text": "كَمِ السِّعْرُ",
+  "translation": "how much is it?",
+  "article": "NONE",
+  "transliteration": "kami s-siʿr",
+  "dialect": "بِكَم",
+  "dialectTransliteration": "bikam"
+ },
+ {
+  "rank": 574,
+  "text": "هَلْ",
+  "translation": "(question word: do/is…?)",
+  "article": "NONE",
+  "transliteration": "hal"
+ },
+ {
+  "rank": 575,
+  "text": "بِالتَّأْكِيد",
+  "translation": "definitely, for sure",
+  "article": "NONE",
+  "transliteration": "bit-taʾkīd",
+  "dialect": "أَكِيد",
+  "dialectTransliteration": "akīd"
+ },
+ {
+  "rank": 576,
+  "text": "لَيْسَ",
+  "translation": "is not",
+  "article": "NONE",
+  "transliteration": "laysa",
+  "dialect": "مُو",
+  "dialectTransliteration": "mū"
+ },
+ {
+  "rank": 577,
+  "text": "لَا بَأْسَ",
+  "translation": "no problem, it's fine",
+  "article": "NONE",
+  "transliteration": "lā baʾs",
+  "dialect": "مَا عَلَيْه",
+  "dialectTransliteration": "mā ʿalēh"
+ },
+ {
+  "rank": 578,
+  "text": "عَفْوًا",
+  "translation": "you're welcome; excuse me",
+  "article": "NONE",
+  "transliteration": "ʿafwan",
+  "dialect": "الْعَفُو",
+  "dialectTransliteration": "il-ʿafu"
+ },
+ {
+  "rank": 579,
+  "text": "تَفَضَّلْ",
+  "translation": "please, go ahead (to a man)",
+  "article": "NONE",
+  "transliteration": "tafaḍḍal"
+ },
+ {
+  "rank": 580,
+  "text": "مَبْرُوك",
+  "translation": "congratulations",
+  "article": "NONE",
+  "transliteration": "mabrūk"
+ },
+ {
+  "rank": 581,
+  "text": "يَا",
+  "translation": "(calling someone: O…)",
+  "article": "NONE",
+  "transliteration": "yā"
+ },
+ {
+  "rank": 582,
+  "text": "وَظِيفَة",
+  "translation": "job, position",
+  "article": "NONE",
+  "transliteration": "waẓīfa"
+ },
+ {
+  "rank": 583,
+  "text": "شَرِكَة",
+  "translation": "company",
+  "article": "NONE",
+  "transliteration": "sharika"
+ },
+ {
+  "rank": 584,
+  "text": "اِجْتِمَاع",
+  "translation": "meeting",
+  "article": "NONE",
+  "transliteration": "ijtimāʿ"
+ },
+ {
+  "rank": 585,
+  "text": "مَشْرُوع",
+  "translation": "project",
+  "article": "NONE",
+  "transliteration": "mashrūʿ"
+ },
+ {
+  "rank": 586,
+  "text": "رَاتِب",
+  "translation": "salary",
+  "article": "NONE",
+  "transliteration": "rātib",
+  "dialect": "مَعَاش",
+  "dialectTransliteration": "maʿāsh"
+ },
+ {
+  "rank": 587,
+  "text": "زَمِيل",
+  "translation": "colleague",
+  "article": "NONE",
+  "transliteration": "zamīl"
+ },
+ {
+  "rank": 588,
+  "text": "عَمِيل",
+  "translation": "client, customer",
+  "article": "NONE",
+  "transliteration": "ʿamīl"
+ },
+ {
+  "rank": 589,
+  "text": "فَرِيق",
+  "translation": "team",
+  "article": "NONE",
+  "transliteration": "farīq"
+ },
+ {
+  "rank": 590,
+  "text": "بَرِيد إِلِكْتُرُونِيّ",
+  "translation": "email",
+  "article": "NONE",
+  "transliteration": "barīd iliktrūniyy",
+  "dialect": "إِيمِيل",
+  "dialectTransliteration": "īmēl"
+ },
+ {
+  "rank": 591,
+  "text": "رِسَالَة",
+  "translation": "message, letter",
+  "article": "NONE",
+  "transliteration": "risāla"
+ },
+ {
+  "rank": 592,
+  "text": "مَوْعِد",
+  "translation": "appointment",
+  "article": "NONE",
+  "transliteration": "mawʿid"
+ },
+ {
+  "rank": 593,
+  "text": "إِجَازَة",
+  "translation": "leave, vacation",
+  "article": "NONE",
+  "transliteration": "ijāza"
+ },
+ {
+  "rank": 594,
+  "text": "دَوَام",
+  "translation": "working hours, shift",
+  "article": "NONE",
+  "transliteration": "dawām"
+ },
+ {
+  "rank": 595,
+  "text": "خِبْرَة",
+  "translation": "experience",
+  "article": "NONE",
+  "transliteration": "khibra"
+ },
+ {
+  "rank": 596,
+  "text": "مَهَارَة",
+  "translation": "skill",
+  "article": "NONE",
+  "transliteration": "mahāra"
+ },
+ {
+  "rank": 597,
+  "text": "مُقَابَلَة",
+  "translation": "interview",
+  "article": "NONE",
+  "transliteration": "muqābala"
+ },
+ {
+  "rank": 598,
+  "text": "عَقْد",
+  "translation": "contract",
+  "article": "NONE",
+  "transliteration": "ʿaqd"
+ },
+ {
+  "rank": 599,
+  "text": "مُشْكِلَة",
+  "translation": "problem",
+  "article": "NONE",
+  "transliteration": "mushkila"
+ },
+ {
+  "rank": 600,
+  "text": "حَلّ",
+  "translation": "solution",
+  "article": "NONE",
+  "transliteration": "ḥall"
+ },
+ {
+  "rank": 601,
+  "text": "فِكْرَة",
+  "translation": "idea",
+  "article": "NONE",
+  "transliteration": "fikra"
+ },
+ {
+  "rank": 602,
+  "text": "خُطَّة",
+  "translation": "plan",
+  "article": "NONE",
+  "transliteration": "khuṭṭa"
+ },
+ {
+  "rank": 603,
+  "text": "هَدَف",
+  "translation": "goal, aim",
+  "article": "NONE",
+  "transliteration": "hadaf"
+ },
+ {
+  "rank": 604,
+  "text": "نَتِيجَة",
+  "translation": "result",
+  "article": "NONE",
+  "transliteration": "natīja"
+ },
+ {
+  "rank": 605,
+  "text": "نَجَاح",
+  "translation": "success",
+  "article": "NONE",
+  "transliteration": "najāḥ"
+ },
+ {
+  "rank": 606,
+  "text": "دَرْس",
+  "translation": "lesson",
+  "article": "NONE",
+  "transliteration": "dars"
+ },
+ {
+  "rank": 607,
+  "text": "صَفّ",
+  "translation": "class, classroom",
+  "article": "NONE",
+  "transliteration": "ṣaff"
+ },
+ {
+  "rank": 608,
+  "text": "اِمْتِحَان",
+  "translation": "exam",
+  "article": "NONE",
+  "transliteration": "imtiḥān"
+ },
+ {
+  "rank": 609,
+  "text": "سُؤَال",
+  "translation": "question",
+  "article": "NONE",
+  "transliteration": "suʾāl"
+ },
+ {
+  "rank": 610,
+  "text": "جَوَاب",
+  "translation": "answer",
+  "article": "NONE",
+  "transliteration": "jawāb"
+ },
+ {
+  "rank": 611,
+  "text": "كَلِمَة",
+  "translation": "word",
+  "article": "NONE",
+  "transliteration": "kalima"
+ },
+ {
+  "rank": 612,
+  "text": "جُمْلَة",
+  "translation": "sentence",
+  "article": "NONE",
+  "transliteration": "jumla"
+ },
+ {
+  "rank": 613,
+  "text": "حَرْف",
+  "translation": "letter (of the alphabet)",
+  "article": "NONE",
+  "transliteration": "ḥarf"
+ },
+ {
+  "rank": 614,
+  "text": "قِصَّة",
+  "translation": "story",
+  "article": "NONE",
+  "transliteration": "qiṣṣa",
+  "dialect": "سَالْفَة",
+  "dialectTransliteration": "sālfa"
+ },
+ {
+  "rank": 615,
+  "text": "دَفْتَر",
+  "translation": "notebook",
+  "article": "NONE",
+  "transliteration": "daftar"
+ },
+ {
+  "rank": 616,
+  "text": "وَرَقَة",
+  "translation": "sheet of paper",
+  "article": "NONE",
+  "transliteration": "waraqa"
+ },
+ {
+  "rank": 617,
+  "text": "مِثَال",
+  "translation": "example",
+  "article": "NONE",
+  "transliteration": "mithāl"
+ },
+ {
+  "rank": 618,
+  "text": "مَعْنَى",
+  "translation": "meaning",
+  "article": "NONE",
+  "transliteration": "maʿnā"
+ },
+ {
+  "rank": 619,
+  "text": "قَوَاعِد",
+  "translation": "grammar; rules",
+  "article": "NONE",
+  "transliteration": "qawāʿid"
+ },
+ {
+  "rank": 620,
+  "text": "تَرْجَمَة",
+  "translation": "translation",
+  "article": "NONE",
+  "transliteration": "tarjama"
+ },
+ {
+  "rank": 621,
+  "text": "لَهْجَة",
+  "translation": "dialect, accent",
+  "article": "NONE",
+  "transliteration": "lahja"
+ },
+ {
+  "rank": 622,
+  "text": "الْفُصْحَى",
+  "translation": "Modern Standard Arabic",
+  "article": "NONE",
+  "transliteration": "al-fuṣḥā"
+ },
+ {
+  "rank": 623,
+  "text": "إِنْتَرْنِت",
+  "translation": "internet",
+  "article": "NONE",
+  "transliteration": "intarnit",
+  "dialect": "نِت",
+  "dialectTransliteration": "net"
+ },
+ {
+  "rank": 624,
+  "text": "شَاحِن",
+  "translation": "charger",
+  "article": "NONE",
+  "transliteration": "shāḥin"
+ },
+ {
+  "rank": 625,
+  "text": "بَطَّارِيَّة",
+  "translation": "battery",
+  "article": "NONE",
+  "transliteration": "baṭṭāriyya"
+ },
+ {
+  "rank": 626,
+  "text": "تَطْبِيق",
+  "translation": "app",
+  "article": "NONE",
+  "transliteration": "taṭbīq"
+ },
+ {
+  "rank": 627,
+  "text": "كَلِمَة السِّرّ",
+  "translation": "password",
+  "article": "NONE",
+  "transliteration": "kalimat as-sirr",
+  "dialect": "بَاسْوُورْد",
+  "dialectTransliteration": "bāswōrd"
+ },
+ {
+  "rank": 628,
+  "text": "صُورَة",
+  "translation": "picture, photo",
+  "article": "NONE",
+  "transliteration": "ṣūra"
+ },
+ {
+  "rank": 629,
+  "text": "فِيدْيُو",
+  "translation": "video",
+  "article": "NONE",
+  "transliteration": "vīdyū"
+ },
+ {
+  "rank": 630,
+  "text": "شَاشَة",
+  "translation": "screen",
+  "article": "NONE",
+  "transliteration": "shāsha"
+ },
+ {
+  "rank": 631,
+  "text": "أُشَحِّنُ",
+  "translation": "I charge (a phone)",
+  "article": "NONE",
+  "transliteration": "ushaḥḥinu",
+  "dialect": "أَشْحَن",
+  "dialectTransliteration": "ashḥan"
+ },
+ {
+  "rank": 632,
+  "text": "أُحَمِّلُ",
+  "translation": "I download",
+  "article": "NONE",
+  "transliteration": "uḥammilu",
+  "dialect": "أَنَزِّل",
+  "dialectTransliteration": "anazzil"
+ },
+ {
+  "rank": 633,
+  "text": "أُصَوِّرُ",
+  "translation": "I take a photo",
+  "article": "NONE",
+  "transliteration": "uṣawwiru",
+  "dialect": "أَصَوِّر",
+  "dialectTransliteration": "aṣawwir"
+ },
+ {
+  "rank": 634,
+  "text": "صِحَّة",
+  "translation": "health",
+  "article": "NONE",
+  "transliteration": "ṣiḥḥa"
+ },
+ {
+  "rank": 635,
+  "text": "عِيَادَة",
+  "translation": "clinic",
+  "article": "NONE",
+  "transliteration": "ʿiyāda"
+ },
+ {
+  "rank": 636,
+  "text": "مُمَرِّض",
+  "translation": "nurse",
+  "article": "NONE",
+  "transliteration": "mumarriḍ"
+ },
+ {
+  "rank": 637,
+  "text": "حُمَّى",
+  "translation": "fever",
+  "article": "NONE",
+  "transliteration": "ḥummā",
+  "dialect": "حَرَارَة",
+  "dialectTransliteration": "ḥarāra"
+ },
+ {
+  "rank": 638,
+  "text": "صُدَاع",
+  "translation": "headache",
+  "article": "NONE",
+  "transliteration": "ṣudāʿ",
+  "dialect": "عَوَار رَاس",
+  "dialectTransliteration": "ʿawār rās"
+ },
+ {
+  "rank": 639,
+  "text": "زُكَام",
+  "translation": "a cold",
+  "article": "NONE",
+  "transliteration": "zukām"
+ },
+ {
+  "rank": 640,
+  "text": "سُعَال",
+  "translation": "cough",
+  "article": "NONE",
+  "transliteration": "suʿāl",
+  "dialect": "كَحَّة",
+  "dialectTransliteration": "kaḥḥa"
+ },
+ {
+  "rank": 641,
+  "text": "حَسَاسِيَّة",
+  "translation": "allergy",
+  "article": "NONE",
+  "transliteration": "ḥasāsiyya"
+ },
+ {
+  "rank": 642,
+  "text": "إِسْعَاف",
+  "translation": "ambulance",
+  "article": "NONE",
+  "transliteration": "isʿāf"
+ },
+ {
+  "rank": 643,
+  "text": "طَوَارِئ",
+  "translation": "emergency",
+  "article": "NONE",
+  "transliteration": "ṭawāriʾ"
+ },
+ {
+  "rank": 644,
+  "text": "حَادِث",
+  "translation": "accident",
+  "article": "NONE",
+  "transliteration": "ḥādith"
+ },
+ {
+  "rank": 645,
+  "text": "خَطَر",
+  "translation": "danger",
+  "article": "NONE",
+  "transliteration": "khaṭar"
+ },
+ {
+  "rank": 646,
+  "text": "شُرْطَة",
+  "translation": "police",
+  "article": "NONE",
+  "transliteration": "shurṭa"
+ },
+ {
+  "rank": 647,
+  "text": "مُسَاعَدَة",
+  "translation": "help",
+  "article": "NONE",
+  "transliteration": "musāʿada"
+ },
+ {
+  "rank": 648,
+  "text": "سَلَامَة",
+  "translation": "safety",
+  "article": "NONE",
+  "transliteration": "salāma"
+ },
+ {
+  "rank": 649,
+  "text": "بَرِيد",
+  "translation": "post, mail",
+  "article": "NONE",
+  "transliteration": "barīd"
+ },
+ {
+  "rank": 650,
+  "text": "طَرْد",
+  "translation": "parcel",
+  "article": "NONE",
+  "transliteration": "ṭard"
+ },
+ {
+  "rank": 651,
+  "text": "عُنْوَان",
+  "translation": "address",
+  "article": "NONE",
+  "transliteration": "ʿunwān"
+ },
+ {
+  "rank": 652,
+  "text": "وَرَقَة رَسْمِيَّة",
+  "translation": "official form, document",
+  "article": "NONE",
+  "transliteration": "waraqa rasmiyya"
+ },
+ {
+  "rank": 653,
+  "text": "هُوِيَّة",
+  "translation": "ID card",
+  "article": "NONE",
+  "transliteration": "huwiyya"
+ },
+ {
+  "rank": 654,
+  "text": "تَأْشِيرَة",
+  "translation": "visa",
+  "article": "NONE",
+  "transliteration": "taʾshīra",
+  "dialect": "فِيزَا",
+  "dialectTransliteration": "fīza"
+ },
+ {
+  "rank": 655,
+  "text": "حَيَاة",
+  "translation": "life",
+  "article": "NONE",
+  "transliteration": "ḥayāh"
+ },
+ {
+  "rank": 656,
+  "text": "عَالَم",
+  "translation": "world",
+  "article": "NONE",
+  "transliteration": "ʿālam"
+ },
+ {
+  "rank": 657,
+  "text": "حُبّ",
+  "translation": "love",
+  "article": "NONE",
+  "transliteration": "ḥubb"
+ },
+ {
+  "rank": 658,
+  "text": "سَلَام",
+  "translation": "peace; hello",
+  "article": "NONE",
+  "transliteration": "salām"
+ },
+ {
+  "rank": 659,
+  "text": "خَبَر",
+  "translation": "news (one item)",
+  "article": "NONE",
+  "transliteration": "khabar",
+  "dialect": "عِلْم",
+  "dialectTransliteration": "ʿilm"
+ },
+ {
+  "rank": 660,
+  "text": "أَخْبَار",
+  "translation": "news",
+  "article": "NONE",
+  "transliteration": "akhbār"
+ },
+ {
+  "rank": 661,
+  "text": "رَأْي",
+  "translation": "opinion",
+  "article": "NONE",
+  "transliteration": "raʾy"
+ },
+ {
+  "rank": 662,
+  "text": "سَبَب",
+  "translation": "reason",
+  "article": "NONE",
+  "transliteration": "sabab"
+ },
+ {
+  "rank": 663,
+  "text": "فُرْصَة",
+  "translation": "chance, opportunity",
+  "article": "NONE",
+  "transliteration": "furṣa"
+ },
+ {
+  "rank": 664,
+  "text": "ذِكْرَى",
+  "translation": "memory (of something)",
+  "article": "NONE",
+  "transliteration": "dhikrā"
+ },
+ {
+  "rank": 665,
+  "text": "حُلْم",
+  "translation": "dream",
+  "article": "NONE",
+  "transliteration": "ḥulm"
+ },
+ {
+  "rank": 666,
+  "text": "هَدِيَّة",
+  "translation": "present, gift",
+  "article": "NONE",
+  "transliteration": "hadiyya"
+ },
+ {
+  "rank": 667,
+  "text": "حَفْلَة",
+  "translation": "party",
+  "article": "NONE",
+  "transliteration": "ḥafla"
+ },
+ {
+  "rank": 668,
+  "text": "عُرْس",
+  "translation": "wedding",
+  "article": "NONE",
+  "transliteration": "ʿurs"
+ },
+ {
+  "rank": 669,
+  "text": "مُوسِيقَى",
+  "translation": "music",
+  "article": "NONE",
+  "transliteration": "mūsīqā"
+ },
+ {
+  "rank": 670,
+  "text": "أُغْنِيَة",
+  "translation": "song",
+  "article": "NONE",
+  "transliteration": "ughniya"
+ },
+ {
+  "rank": 671,
+  "text": "فِيلْم",
+  "translation": "film",
+  "article": "NONE",
+  "transliteration": "film"
+ },
+ {
+  "rank": 672,
+  "text": "لُعْبَة",
+  "translation": "game",
+  "article": "NONE",
+  "transliteration": "luʿba"
+ },
+ {
+  "rank": 673,
+  "text": "رِيَاضَة",
+  "translation": "sport",
+  "article": "NONE",
+  "transliteration": "riyāḍa"
+ },
+ {
+  "rank": 674,
+  "text": "كُرَة الْقَدَم",
+  "translation": "football",
+  "article": "NONE",
+  "transliteration": "kurat al-qadam",
+  "dialect": "كُورَة",
+  "dialectTransliteration": "kōra"
+ },
+ {
+  "rank": 675,
+  "text": "هِوَايَة",
+  "translation": "hobby",
+  "article": "NONE",
+  "transliteration": "hiwāya"
+ },
+ {
+  "rank": 676,
+  "text": "كَلَام",
+  "translation": "talk, speech",
+  "article": "NONE",
+  "transliteration": "kalām"
+ },
+ {
+  "rank": 677,
+  "text": "صَبْر",
+  "translation": "patience",
+  "article": "NONE",
+  "transliteration": "ṣabr"
+ },
+ {
+  "rank": 678,
+  "text": "حَظّ",
+  "translation": "luck",
+  "article": "NONE",
+  "transliteration": "ḥaẓẓ"
+ },
+ {
+  "rank": 679,
+  "text": "خَيْر",
+  "translation": "good, goodness",
+  "article": "NONE",
+  "transliteration": "khayr"
+ },
+ {
+  "rank": 680,
+  "text": "مَجْلِس",
+  "translation": "sitting room for guests (majlis)",
+  "article": "NONE",
+  "transliteration": "majlis"
+ },
+ {
+  "rank": 681,
+  "text": "ثَوْب",
+  "translation": "men's long robe (thobe)",
+  "article": "NONE",
+  "transliteration": "thawb"
+ },
+ {
+  "rank": 682,
+  "text": "عَبَاءَة",
+  "translation": "abaya",
+  "article": "NONE",
+  "transliteration": "ʿabāʾa",
+  "dialect": "عَبَايَة",
+  "dialectTransliteration": "ʿabāya"
+ },
+ {
+  "rank": 683,
+  "text": "غُتْرَة",
+  "translation": "men's headscarf (ghutra)",
+  "article": "NONE",
+  "transliteration": "ghutra"
+ },
+ {
+  "rank": 684,
+  "text": "عِقَال",
+  "translation": "black cord on the headscarf",
+  "article": "NONE",
+  "transliteration": "ʿiqāl",
+  "dialect": "عْقَال",
+  "dialectTransliteration": "ʿgāl"
+ },
+ {
+  "rank": 685,
+  "text": "حِجَاب",
+  "translation": "headscarf (hijab)",
+  "article": "NONE",
+  "transliteration": "ḥijāb"
+ },
+ {
+  "rank": 686,
+  "text": "بُخُور",
+  "translation": "incense",
+  "article": "NONE",
+  "transliteration": "bakhūr"
+ },
+ {
+  "rank": 687,
+  "text": "عُود",
+  "translation": "oud (scent; lute)",
+  "article": "NONE",
+  "transliteration": "ʿūd"
+ },
+ {
+  "rank": 688,
+  "text": "عِطْر",
+  "translation": "perfume",
+  "article": "NONE",
+  "transliteration": "ʿiṭr"
+ },
+ {
+  "rank": 689,
+  "text": "دَلَّة",
+  "translation": "Arabic coffee pot",
+  "article": "NONE",
+  "transliteration": "dalla"
+ },
+ {
+  "rank": 690,
+  "text": "قَهْوَة عَرَبِيَّة",
+  "translation": "Arabic coffee",
+  "article": "NONE",
+  "transliteration": "qahwa ʿarabiyya"
+ },
+ {
+  "rank": 691,
+  "text": "هَيْل",
+  "translation": "cardamom",
+  "article": "NONE",
+  "transliteration": "hayl",
+  "dialect": "هِيل",
+  "dialectTransliteration": "hēl"
+ },
+ {
+  "rank": 692,
+  "text": "كَبْسَة",
+  "translation": "kabsa (rice and meat)",
+  "article": "NONE",
+  "transliteration": "kabsa"
+ },
+ {
+  "rank": 693,
+  "text": "هَرِيس",
+  "translation": "harees (wheat and meat)",
+  "article": "NONE",
+  "transliteration": "harīs"
+ },
+ {
+  "rank": 694,
+  "text": "لُقَيْمَات",
+  "translation": "sweet dumplings (luqaimat)",
+  "article": "NONE",
+  "transliteration": "luqaymāt"
+ },
+ {
+  "rank": 695,
+  "text": "خَيْمَة",
+  "translation": "tent",
+  "article": "NONE",
+  "transliteration": "khayma"
+ },
+ {
+  "rank": 696,
+  "text": "مَزْرَعَة",
+  "translation": "farm",
+  "article": "NONE",
+  "transliteration": "mazraʿa"
+ },
+ {
+  "rank": 697,
+  "text": "بِئْر",
+  "translation": "well (for water)",
+  "article": "NONE",
+  "transliteration": "biʾr",
+  "dialect": "بِير",
+  "dialectTransliteration": "bīr"
+ },
+ {
+  "rank": 698,
+  "text": "وَاحَة",
+  "translation": "oasis",
+  "article": "NONE",
+  "transliteration": "wāḥa"
+ },
+ {
+  "rank": 699,
+  "text": "ذَهَب",
+  "translation": "gold",
+  "article": "NONE",
+  "transliteration": "dhahab"
+ },
+ {
+  "rank": 700,
+  "text": "لُؤْلُؤ",
+  "translation": "pearls",
+  "article": "NONE",
+  "transliteration": "luʾluʾ"
+ },
+ {
+  "rank": 701,
+  "text": "سَفِينَة",
+  "translation": "ship",
+  "article": "NONE",
+  "transliteration": "safīna"
+ },
+ {
+  "rank": 702,
+  "text": "قَارِب",
+  "translation": "boat",
+  "article": "NONE",
+  "transliteration": "qārib",
+  "dialect": "طَرَّاد",
+  "dialectTransliteration": "ṭarrād"
+ },
+ {
+  "rank": 703,
+  "text": "صَيْد",
+  "translation": "hunting; fishing",
+  "article": "NONE",
+  "transliteration": "ṣayd"
+ },
+ {
+  "rank": 704,
+  "text": "ضِيَافَة",
+  "translation": "hospitality",
+  "article": "NONE",
+  "transliteration": "ḍiyāfa"
+ },
+ {
+  "rank": 705,
+  "text": "كَرَم",
+  "translation": "generosity",
+  "article": "NONE",
+  "transliteration": "karam"
+ },
+ {
+  "rank": 706,
+  "text": "مُبَارَك",
+  "translation": "blessed",
+  "article": "NONE",
+  "transliteration": "mubārak"
+ },
+ {
+  "rank": 707,
+  "text": "رَمَضَان كَرِيم",
+  "translation": "Ramadan greetings (Ramadan Kareem)",
+  "article": "NONE",
+  "transliteration": "ramaḍān karīm"
+ },
+ {
+  "rank": 708,
+  "text": "عِيد مُبَارَك",
+  "translation": "Eid greetings (Eid Mubarak)",
+  "article": "NONE",
+  "transliteration": "ʿīd mubārak"
+ },
+ {
+  "rank": 709,
+  "text": "صَلَاة",
+  "translation": "prayer",
+  "article": "NONE",
+  "transliteration": "ṣalāh"
+ },
+ {
+  "rank": 710,
+  "text": "أَذَان",
+  "translation": "call to prayer",
+  "article": "NONE",
+  "transliteration": "adhān"
+ },
+ {
+  "rank": 711,
+  "text": "إِفْطَار",
+  "translation": "iftar (breaking the fast)",
+  "article": "NONE",
+  "transliteration": "ifṭār",
+  "dialect": "فُطُور",
+  "dialectTransliteration": "fuṭūr"
+ },
+ {
+  "rank": 712,
+  "text": "سُحُور",
+  "translation": "suhoor (meal before dawn)",
+  "article": "NONE",
+  "transliteration": "suḥūr"
+ },
+ {
+  "rank": 713,
+  "text": "السُّعُودِيَّة",
+  "translation": "Saudi Arabia",
+  "article": "NONE",
+  "transliteration": "as-suʿūdiyya"
+ },
+ {
+  "rank": 714,
+  "text": "الْإِمَارَات",
+  "translation": "the Emirates (UAE)",
+  "article": "NONE",
+  "transliteration": "al-imārāt"
+ },
+ {
+  "rank": 715,
+  "text": "الْكُوَيْت",
+  "translation": "Kuwait",
+  "article": "NONE",
+  "transliteration": "al-kuwayt"
+ },
+ {
+  "rank": 716,
+  "text": "قَطَر",
+  "translation": "Qatar",
+  "article": "NONE",
+  "transliteration": "qaṭar"
+ },
+ {
+  "rank": 717,
+  "text": "الْبَحْرَيْن",
+  "translation": "Bahrain",
+  "article": "NONE",
+  "transliteration": "al-baḥrayn"
+ },
+ {
+  "rank": 718,
+  "text": "عُمَان",
+  "translation": "Oman",
+  "article": "NONE",
+  "transliteration": "ʿumān"
+ },
+ {
+  "rank": 719,
+  "text": "مِصْر",
+  "translation": "Egypt",
+  "article": "NONE",
+  "transliteration": "miṣr"
+ },
+ {
+  "rank": 720,
+  "text": "الْمَغْرِب",
+  "translation": "Morocco",
+  "article": "NONE",
+  "transliteration": "al-maghrib"
+ },
+ {
+  "rank": 721,
+  "text": "بِرِيطَانِيَا",
+  "translation": "Britain",
+  "article": "NONE",
+  "transliteration": "birīṭāniyā"
+ },
+ {
+  "rank": 722,
+  "text": "هُولَنْدَا",
+  "translation": "the Netherlands",
+  "article": "NONE",
+  "transliteration": "hūlandā"
+ },
+ {
+  "rank": 723,
+  "text": "الصُّومَال",
+  "translation": "Somalia",
+  "article": "NONE",
+  "transliteration": "aṣ-ṣūmāl"
+ },
+ {
+  "rank": 724,
+  "text": "الرِّيَاض",
+  "translation": "Riyadh",
+  "article": "NONE",
+  "transliteration": "ar-riyāḍ"
+ },
+ {
+  "rank": 725,
+  "text": "دُبَي",
+  "translation": "Dubai",
+  "article": "NONE",
+  "transliteration": "dubay"
+ },
+ {
+  "rank": 726,
+  "text": "أَبُو ظَبْي",
+  "translation": "Abu Dhabi",
+  "article": "NONE",
+  "transliteration": "abū ẓaby"
+ },
+ {
+  "rank": 727,
+  "text": "جِدَّة",
+  "translation": "Jeddah",
+  "article": "NONE",
+  "transliteration": "jidda"
+ },
+ {
+  "rank": 728,
+  "text": "مَكَّة",
+  "translation": "Mecca",
+  "article": "NONE",
+  "transliteration": "makka"
+ },
+ {
+  "rank": 729,
+  "text": "سُعُودِيّ",
+  "translation": "Saudi (person)",
+  "article": "NONE",
+  "transliteration": "suʿūdiyy",
+  "dialect": "سُعُودِي",
+  "dialectTransliteration": "suʿūdi"
+ },
+ {
+  "rank": 730,
+  "text": "إِمَارَاتِيّ",
+  "translation": "Emirati",
+  "article": "NONE",
+  "transliteration": "imārātiyy",
+  "dialect": "إِمَارَاتِي",
+  "dialectTransliteration": "imārāti"
+ },
+ {
+  "rank": 731,
+  "text": "بِرِيطَانِيّ",
+  "translation": "British",
+  "article": "NONE",
+  "transliteration": "birīṭāniyy",
+  "dialect": "بِرِيطَانِي",
+  "dialectTransliteration": "birīṭāni"
+ },
+ {
+  "rank": 732,
+  "text": "أَجْنَبِيّ",
+  "translation": "foreigner, foreign",
+  "article": "NONE",
+  "transliteration": "ajnabiyy",
+  "dialect": "أَجْنَبِي",
+  "dialectTransliteration": "ajnabi"
+ },
+ {
+  "rank": 733,
+  "text": "خَلِيجِيّ",
+  "translation": "from the Gulf",
+  "article": "NONE",
+  "transliteration": "khalījiyy",
+  "dialect": "خَلِيجِي",
+  "dialectTransliteration": "khalīji"
+ },
+ {
+  "rank": 734,
+  "text": "خُبْز عَرَبِيّ",
+  "translation": "flatbread",
+  "article": "NONE",
+  "transliteration": "khubz ʿarabiyy"
+ },
+ {
+  "rank": 735,
+  "text": "زَيْت",
+  "translation": "oil",
+  "article": "NONE",
+  "transliteration": "zayt",
+  "dialect": "زِيت",
+  "dialectTransliteration": "zēt"
+ },
+ {
+  "rank": 736,
+  "text": "زُبْدَة",
+  "translation": "butter",
+  "article": "NONE",
+  "transliteration": "zubda"
+ },
+ {
+  "rank": 737,
+  "text": "عَسَل",
+  "translation": "honey",
+  "article": "NONE",
+  "transliteration": "ʿasal"
+ },
+ {
+  "rank": 738,
+  "text": "لَبَن",
+  "translation": "yoghurt drink (laban)",
+  "article": "NONE",
+  "transliteration": "laban"
+ },
+ {
+  "rank": 739,
+  "text": "شُورْبَة",
+  "translation": "soup",
+  "article": "NONE",
+  "transliteration": "shūrba"
+ },
+ {
+  "rank": 740,
+  "text": "سَلَطَة",
+  "translation": "salad",
+  "article": "NONE",
+  "transliteration": "salaṭa"
+ },
+ {
+  "rank": 741,
+  "text": "مَشْوِيّ",
+  "translation": "grilled",
+  "article": "NONE",
+  "transliteration": "mashwiyy",
+  "dialect": "مَشْوِي",
+  "dialectTransliteration": "mashwi"
+ },
+ {
+  "rank": 742,
+  "text": "مَقْلِيّ",
+  "translation": "fried",
+  "article": "NONE",
+  "transliteration": "maqliyy",
+  "dialect": "مَقْلِي",
+  "dialectTransliteration": "magli"
+ },
+ {
+  "rank": 743,
+  "text": "فُلْفُل",
+  "translation": "pepper",
+  "article": "NONE",
+  "transliteration": "fulful"
+ },
+ {
+  "rank": 744,
+  "text": "لَيْمُون",
+  "translation": "lemon",
+  "article": "NONE",
+  "transliteration": "laymūn",
+  "dialect": "لِيمُون",
+  "dialectTransliteration": "lēmūn"
+ },
+ {
+  "rank": 745,
+  "text": "بِطِّيخ",
+  "translation": "watermelon",
+  "article": "NONE",
+  "transliteration": "biṭṭīkh"
+ },
+ {
+  "rank": 746,
+  "text": "عِنَب",
+  "translation": "grapes",
+  "article": "NONE",
+  "transliteration": "ʿinab"
+ },
+ {
+  "rank": 747,
+  "text": "قَائِمَة الطَّعَام",
+  "translation": "menu",
+  "article": "NONE",
+  "transliteration": "qāʾimat aṭ-ṭaʿām",
+  "dialect": "مِنْيُو",
+  "dialectTransliteration": "minyū"
+ },
+ {
+  "rank": 748,
+  "text": "مَشْرُوب",
+  "translation": "drink",
+  "article": "NONE",
+  "transliteration": "mashrūb"
+ },
+ {
+  "rank": 749,
+  "text": "بَطَّانِيَّة",
+  "translation": "blanket",
+  "article": "NONE",
+  "transliteration": "baṭṭāniyya"
+ },
+ {
+  "rank": 750,
+  "text": "وِسَادَة",
+  "translation": "pillow",
+  "article": "NONE",
+  "transliteration": "wisāda",
+  "dialect": "مِخَدَّة",
+  "dialectTransliteration": "mikhadda"
+ },
+ {
+  "rank": 751,
+  "text": "مِرْآة",
+  "translation": "mirror",
+  "article": "NONE",
+  "transliteration": "mirʾāh",
+  "dialect": "مْرَايَة",
+  "dialectTransliteration": "mrāya"
+ },
+ {
+  "rank": 752,
+  "text": "صَابُون",
+  "translation": "soap",
+  "article": "NONE",
+  "transliteration": "ṣābūn"
+ },
+ {
+  "rank": 753,
+  "text": "مِنْشَفَة",
+  "translation": "towel",
+  "article": "NONE",
+  "transliteration": "minshafa",
+  "dialect": "فُوطَة",
+  "dialectTransliteration": "fūṭa"
+ },
+ {
+  "rank": 754,
+  "text": "فُرْشَاة أَسْنَان",
+  "translation": "toothbrush",
+  "article": "NONE",
+  "transliteration": "furshāt asnān"
+ },
+ {
+  "rank": 755,
+  "text": "غَسَّالَة",
+  "translation": "washing machine",
+  "article": "NONE",
+  "transliteration": "ghassāla"
+ },
+ {
+  "rank": 756,
+  "text": "فُرْن",
+  "translation": "oven",
+  "article": "NONE",
+  "transliteration": "furn"
+ },
+ {
+  "rank": 757,
+  "text": "قُمَامَة",
+  "translation": "rubbish",
+  "article": "NONE",
+  "transliteration": "qumāma",
+  "dialect": "زْبَالَة",
+  "dialectTransliteration": "zbāla"
+ },
+ {
+  "rank": 758,
+  "text": "دَرَج",
+  "translation": "stairs",
+  "article": "NONE",
+  "transliteration": "daraj"
+ },
+ {
+  "rank": 759,
+  "text": "مِصْعَد",
+  "translation": "lift",
+  "article": "NONE",
+  "transliteration": "miṣʿad"
+ },
+ {
+  "rank": 760,
+  "text": "سَطْح",
+  "translation": "roof (flat)",
+  "article": "NONE",
+  "transliteration": "saṭḥ"
+ },
+ {
+  "rank": 761,
+  "text": "جَرِيدَة",
+  "translation": "newspaper",
+  "article": "NONE",
+  "transliteration": "jarīda"
+ },
+ {
+  "rank": 762,
+  "text": "مَجَلَّة",
+  "translation": "magazine",
+  "article": "NONE",
+  "transliteration": "majalla"
+ },
+ {
+  "rank": 763,
+  "text": "رِوَايَة",
+  "translation": "novel",
+  "article": "NONE",
+  "transliteration": "riwāya"
+ },
+ {
+  "rank": 764,
+  "text": "رَسْم",
+  "translation": "drawing",
+  "article": "NONE",
+  "transliteration": "rasm"
+ },
+ {
+  "rank": 765,
+  "text": "نَادِي",
+  "translation": "club; gym",
+  "article": "NONE",
+  "transliteration": "nādī"
+ },
+ {
+  "rank": 766,
+  "text": "مَسْبَح",
+  "translation": "swimming pool",
+  "article": "NONE",
+  "transliteration": "masbaḥ"
+ },
+ {
+  "rank": 767,
+  "text": "سِينَمَا",
+  "translation": "cinema",
+  "article": "NONE",
+  "transliteration": "sīnamā"
+ },
+ {
+  "rank": 768,
+  "text": "مَتْحَف",
+  "translation": "museum",
+  "article": "NONE",
+  "transliteration": "matḥaf"
+ },
+ {
+  "rank": 769,
+  "text": "نُزْهَة",
+  "translation": "outing, picnic",
+  "article": "NONE",
+  "transliteration": "nuzha",
+  "dialect": "كَشْتَة",
+  "dialectTransliteration": "kashta"
+ },
+ {
+  "rank": 770,
+  "text": "تَخْيِيم",
+  "translation": "camping",
+  "article": "NONE",
+  "transliteration": "takhyīm"
+ },
+ {
+  "rank": 771,
+  "text": "أَهْلًا وَسَهْلًا",
+  "translation": "welcome",
+  "article": "NONE",
+  "transliteration": "ahlan wa-sahlan",
+  "dialect": "حَيَّاك",
+  "dialectTransliteration": "ḥayyāk"
+ },
+ {
+  "rank": 772,
+  "text": "تَشَرَّفْنَا",
+  "translation": "nice to meet you",
+  "article": "NONE",
+  "transliteration": "tasharrafnā"
+ },
+ {
+  "rank": 773,
+  "text": "مَا اسْمُكَ",
+  "translation": "what's your name? (to a man)",
+  "article": "NONE",
+  "transliteration": "mā smuk",
+  "dialect": "شِسْمَك",
+  "dialectTransliteration": "shismak"
+ },
+ {
+  "rank": 774,
+  "text": "اِسْمِي",
+  "translation": "my name is",
+  "article": "NONE",
+  "transliteration": "ismī"
+ },
+ {
+  "rank": 775,
+  "text": "مِنْ أَيْنَ أَنْتَ",
+  "translation": "where are you from? (to a man)",
+  "article": "NONE",
+  "transliteration": "min ayna anta",
+  "dialect": "مِن وَيْن إِنْتَ",
+  "dialectTransliteration": "min wēn inta"
+ },
+ {
+  "rank": 776,
+  "text": "أَنَا مِنْ بِرِيطَانِيَا",
+  "translation": "I'm from Britain",
+  "article": "NONE",
+  "transliteration": "anā min birīṭāniyā"
+ },
+ {
+  "rank": 777,
+  "text": "كَيْفَ حَالُكِ",
+  "translation": "how are you? (to a woman)",
+  "article": "NONE",
+  "transliteration": "kayfa ḥāluki",
+  "dialect": "شْلُونِك",
+  "dialectTransliteration": "shlōnik"
+ },
+ {
+  "rank": 778,
+  "text": "مَا الْأَخْبَار",
+  "translation": "what's new?",
+  "article": "NONE",
+  "transliteration": "mā l-akhbār",
+  "dialect": "وِشْ الْعِلْم",
+  "dialectTransliteration": "wish il-ʿilm"
+ },
+ {
+  "rank": 779,
+  "text": "لَا أَفْهَمُ",
+  "translation": "I don't understand",
+  "article": "NONE",
+  "transliteration": "lā afhamu",
+  "dialect": "مَا فَهِمْت",
+  "dialectTransliteration": "mā fihimt"
+ },
+ {
+  "rank": 780,
+  "text": "تَكَلَّمْ بِبُطْء",
+  "translation": "speak slowly (to a man)",
+  "article": "NONE",
+  "transliteration": "takallam bi-buṭʾ",
+  "dialect": "تْكَلَّم شْوَيّ شْوَيّ",
+  "dialectTransliteration": "tkallam shwayy shwayy"
+ },
+ {
+  "rank": 781,
+  "text": "أَعِدْ مِنْ فَضْلِكَ",
+  "translation": "say it again, please",
+  "article": "NONE",
+  "transliteration": "aʿid min faḍlik",
+  "dialect": "عِيدْهَا لَوْ سَمَحْت",
+  "dialectTransliteration": "ʿīdha law samaḥt"
+ },
+ {
+  "rank": 782,
+  "text": "مَاذَا تَعْنِي",
+  "translation": "what do you mean?",
+  "article": "NONE",
+  "transliteration": "mādhā taʿnī",
+  "dialect": "وِشْ تَقْصِد",
+  "dialectTransliteration": "wish tagṣid"
+ },
+ {
+  "rank": 783,
+  "text": "كَمْ السَّاعَة",
+  "translation": "what time is it?",
+  "article": "NONE",
+  "transliteration": "kam as-sāʿa",
+  "dialect": "كَم السَّاعَة",
+  "dialectTransliteration": "kam is-sāʿa"
+ },
+ {
+  "rank": 784,
+  "text": "أَيْنَ الْحَمَّام",
+  "translation": "where is the toilet?",
+  "article": "NONE",
+  "transliteration": "ayna l-ḥammām",
+  "dialect": "وَيْن الْحَمَّام",
+  "dialectTransliteration": "wēn il-ḥammām"
+ },
+ {
+  "rank": 785,
+  "text": "لَا مُشْكِلَة",
+  "translation": "no problem",
+  "article": "NONE",
+  "transliteration": "lā mushkila"
+ },
+ {
+  "rank": 786,
+  "text": "لَا يَهُمّ",
+  "translation": "it doesn't matter",
+  "article": "NONE",
+  "transliteration": "lā yahumm",
+  "dialect": "مُو مُشْكِلَة",
+  "dialectTransliteration": "mū mushkila"
+ },
+ {
+  "rank": 787,
+  "text": "بِالْعَافِيَة",
+  "translation": "enjoy your meal",
+  "article": "NONE",
+  "transliteration": "bil-ʿāfiya",
+  "dialect": "بِالْعَافْيَة",
+  "dialectTransliteration": "bil-ʿāfya"
+ },
+ {
+  "rank": 788,
+  "text": "سَلَامَتَك",
+  "translation": "get well soon (to a man)",
+  "article": "NONE",
+  "transliteration": "salāmatak"
+ },
+ {
+  "rank": 789,
+  "text": "اللّٰهُ يُعْطِيكَ الْعَافِيَة",
+  "translation": "God give you strength (thanks for your work)",
+  "article": "NONE",
+  "transliteration": "allāh yuʿṭīk al-ʿāfiya",
+  "dialect": "يِعْطِيك الْعَافْيَة",
+  "dialectTransliteration": "yiʿṭīk il-ʿāfya"
+ },
+ {
+  "rank": 790,
+  "text": "تُصْبِحُ عَلَى خَيْر",
+  "translation": "good night",
+  "article": "NONE",
+  "transliteration": "tuṣbiḥ ʿalā khayr",
+  "dialect": "تِصْبَح عَلَى خِير",
+  "dialectTransliteration": "tiṣbaḥ ʿala khēr"
+ },
+ {
+  "rank": 791,
+  "text": "نَوْمًا هَنِيئًا",
+  "translation": "sleep well",
+  "article": "NONE",
+  "transliteration": "nawman hanīʾan"
+ },
+ {
+  "rank": 792,
+  "text": "يَا اللّٰه",
+  "translation": "come on, let's go",
+  "article": "NONE",
+  "transliteration": "yā allāh",
+  "dialect": "يَلَّا",
+  "dialectTransliteration": "yalla"
+ },
+ {
+  "rank": 793,
+  "text": "وَاللّٰهِ",
+  "translation": "really, I swear",
+  "article": "NONE",
+  "transliteration": "wallāhi",
+  "dialect": "وَاللّٰه",
+  "dialectTransliteration": "wallāh"
+ },
+ {
+  "rank": 794,
+  "text": "مَا شَاءَ اللّٰه",
+  "translation": "how wonderful (God has willed it)",
+  "article": "NONE",
+  "transliteration": "mā shāʾa llāh"
+ },
+ {
+  "rank": 795,
+  "text": "الْحَمْدُ لِلّٰهِ عَلَى السَّلَامَة",
+  "translation": "welcome back safely",
+  "article": "NONE",
+  "transliteration": "al-ḥamdu lillāh ʿalā s-salāma"
+ },
+ {
+  "rank": 796,
+  "text": "لَا عَلَيْكَ",
+  "translation": "never mind (to a man)",
+  "article": "NONE",
+  "transliteration": "lā ʿalayk",
+  "dialect": "مَا عَلَيْه",
+  "dialectTransliteration": "mā ʿalēh"
+ },
+ {
+  "rank": 797,
+  "text": "صَحّ",
+  "translation": "right, correct",
+  "article": "NONE",
+  "transliteration": "ṣaḥḥ"
+ },
+ {
+  "rank": 798,
+  "text": "طَبْعًا لَا",
+  "translation": "of course not",
+  "article": "NONE",
+  "transliteration": "ṭabʿan lā"
+ },
+ {
+  "rank": 799,
+  "text": "أَكِيد",
+  "translation": "sure",
+  "article": "NONE",
+  "transliteration": "akīd"
+ },
+ {
+  "rank": 800,
+  "text": "يَعْنِي",
+  "translation": "I mean, like (filler)",
+  "article": "NONE",
+  "transliteration": "yaʿnī"
+ },
+ {
+  "rank": 801,
+  "text": "ذَهَبْتُ",
+  "translation": "I went",
+  "article": "NONE",
+  "transliteration": "dhahabtu",
+  "dialect": "رُحْت",
+  "dialectTransliteration": "ruḥt"
+ },
+ {
+  "rank": 802,
+  "text": "جِئْتُ",
+  "translation": "I came",
+  "article": "NONE",
+  "transliteration": "jiʾtu",
+  "dialect": "جِيت",
+  "dialectTransliteration": "jīt"
+ },
+ {
+  "rank": 803,
+  "text": "أَكَلْتُ",
+  "translation": "I ate",
+  "article": "NONE",
+  "transliteration": "akaltu",
+  "dialect": "أَكَلْت",
+  "dialectTransliteration": "akalt"
+ },
+ {
+  "rank": 804,
+  "text": "شَرِبْتُ",
+  "translation": "I drank",
+  "article": "NONE",
+  "transliteration": "sharibtu",
+  "dialect": "شِرِبْت",
+  "dialectTransliteration": "shiribt"
+ },
+ {
+  "rank": 805,
+  "text": "نِمْتُ",
+  "translation": "I slept",
+  "article": "NONE",
+  "transliteration": "nimtu",
+  "dialect": "نِمْت",
+  "dialectTransliteration": "nimt"
+ },
+ {
+  "rank": 806,
+  "text": "رَأَيْتُ",
+  "translation": "I saw",
+  "article": "NONE",
+  "transliteration": "raʾaytu",
+  "dialect": "شِفْت",
+  "dialectTransliteration": "shift"
+ },
+ {
+  "rank": 807,
+  "text": "قُلْتُ",
+  "translation": "I said",
+  "article": "NONE",
+  "transliteration": "qultu",
+  "dialect": "قِلْت",
+  "dialectTransliteration": "gilt"
+ },
+ {
+  "rank": 808,
+  "text": "فَعَلْتُ",
+  "translation": "I did",
+  "article": "NONE",
+  "transliteration": "faʿaltu",
+  "dialect": "سَوَّيْت",
+  "dialectTransliteration": "sawwēt"
+ },
+ {
+  "rank": 809,
+  "text": "اِشْتَرَيْتُ",
+  "translation": "I bought",
+  "article": "NONE",
+  "transliteration": "ishtaraytu",
+  "dialect": "شِرِيت",
+  "dialectTransliteration": "shirēt"
+ },
+ {
+  "rank": 810,
+  "text": "عَمِلْتُ",
+  "translation": "I worked",
+  "article": "NONE",
+  "transliteration": "ʿamiltu",
+  "dialect": "اِشْتَغَلْت",
+  "dialectTransliteration": "ishtaghalt"
+ },
+ {
+  "rank": 811,
+  "text": "دَرَسْتُ",
+  "translation": "I studied",
+  "article": "NONE",
+  "transliteration": "darastu",
+  "dialect": "دَرَسْت",
+  "dialectTransliteration": "darast"
+ },
+ {
+  "rank": 812,
+  "text": "كَتَبْتُ",
+  "translation": "I wrote",
+  "article": "NONE",
+  "transliteration": "katabtu",
+  "dialect": "كِتَبْت",
+  "dialectTransliteration": "kitabt"
+ },
+ {
+  "rank": 813,
+  "text": "قَرَأْتُ",
+  "translation": "I read (past)",
+  "article": "NONE",
+  "transliteration": "qaraʾtu",
+  "dialect": "قِرِيت",
+  "dialectTransliteration": "girēt"
+ },
+ {
+  "rank": 814,
+  "text": "سَمِعْتُ",
+  "translation": "I heard",
+  "article": "NONE",
+  "transliteration": "samiʿtu",
+  "dialect": "سِمِعْت",
+  "dialectTransliteration": "simiʿt"
+ },
+ {
+  "rank": 815,
+  "text": "فَهِمْتُ",
+  "translation": "I understood",
+  "article": "NONE",
+  "transliteration": "fahimtu",
+  "dialect": "فِهِمْت",
+  "dialectTransliteration": "fihimt"
+ },
+ {
+  "rank": 816,
+  "text": "نَسِيتُ",
+  "translation": "I forgot",
+  "article": "NONE",
+  "transliteration": "nasītu",
+  "dialect": "نِسِيت",
+  "dialectTransliteration": "nisēt"
+ },
+ {
+  "rank": 817,
+  "text": "وَصَلْتُ",
+  "translation": "I arrived",
+  "article": "NONE",
+  "transliteration": "waṣaltu",
+  "dialect": "وِصَلْت",
+  "dialectTransliteration": "wiṣalt"
+ },
+ {
+  "rank": 818,
+  "text": "رَجَعْتُ",
+  "translation": "I came back",
+  "article": "NONE",
+  "transliteration": "rajaʿtu",
+  "dialect": "رِجَعْت",
+  "dialectTransliteration": "rijaʿt"
+ },
+ {
+  "rank": 819,
+  "text": "خَرَجْتُ",
+  "translation": "I went out",
+  "article": "NONE",
+  "transliteration": "kharajtu",
+  "dialect": "طِلَعْت",
+  "dialectTransliteration": "ṭilaʿt"
+ },
+ {
+  "rank": 820,
+  "text": "دَخَلْتُ",
+  "translation": "I went in",
+  "article": "NONE",
+  "transliteration": "dakhaltu",
+  "dialect": "دِخَلْت",
+  "dialectTransliteration": "dikhalt"
+ },
+ {
+  "rank": 821,
+  "text": "سَافَرْتُ",
+  "translation": "I travelled",
+  "article": "NONE",
+  "transliteration": "sāfartu",
+  "dialect": "سَافَرْت",
+  "dialectTransliteration": "sāfart"
+ },
+ {
+  "rank": 822,
+  "text": "كَانَ",
+  "translation": "he was, it was",
+  "article": "NONE",
+  "transliteration": "kāna"
+ },
+ {
+  "rank": 823,
+  "text": "كُنْتُ",
+  "translation": "I was",
+  "article": "NONE",
+  "transliteration": "kuntu",
+  "dialect": "كِنْت",
+  "dialectTransliteration": "kint"
+ },
+ {
+  "rank": 824,
+  "text": "تُرِيدُ",
+  "translation": "you want (to a man)",
+  "article": "NONE",
+  "transliteration": "turīdu",
+  "dialect": "تَبِي",
+  "dialectTransliteration": "tabī"
+ },
+ {
+  "rank": 825,
+  "text": "تُرِيدِينَ",
+  "translation": "you want (to a woman)",
+  "article": "NONE",
+  "transliteration": "turīdīna",
+  "dialect": "تَبِين",
+  "dialectTransliteration": "tabīn"
+ },
+ {
+  "rank": 826,
+  "text": "تَعْرِفُ",
+  "translation": "you know (to a man)",
+  "article": "NONE",
+  "transliteration": "taʿrifu",
+  "dialect": "تَدْرِي",
+  "dialectTransliteration": "tadrī"
+ },
+ {
+  "rank": 827,
+  "text": "تَفْهَمُ",
+  "translation": "you understand (to a man)",
+  "article": "NONE",
+  "transliteration": "tafhamu",
+  "dialect": "تِفْهَم",
+  "dialectTransliteration": "tifham"
+ },
+ {
+  "rank": 828,
+  "text": "تَتَكَلَّمُ",
+  "translation": "you speak (to a man)",
+  "article": "NONE",
+  "transliteration": "tatakallamu",
+  "dialect": "تِتْكَلَّم",
+  "dialectTransliteration": "titkallam"
+ },
+ {
+  "rank": 829,
+  "text": "تَسْكُنُ",
+  "translation": "you live (to a man)",
+  "article": "NONE",
+  "transliteration": "taskunu",
+  "dialect": "تِسْكِن",
+  "dialectTransliteration": "tiskin"
+ },
+ {
+  "rank": 830,
+  "text": "تَعْمَلُ",
+  "translation": "you work (to a man)",
+  "article": "NONE",
+  "transliteration": "taʿmalu",
+  "dialect": "تِشْتَغِل",
+  "dialectTransliteration": "tishtaghil"
+ },
+ {
+  "rank": 831,
+  "text": "نَذْهَبُ",
+  "translation": "we go, let's go",
+  "article": "NONE",
+  "transliteration": "nadhhabu",
+  "dialect": "نْرُوح",
+  "dialectTransliteration": "nrūḥ"
+ },
+ {
+  "rank": 832,
+  "text": "نُرِيدُ",
+  "translation": "we want",
+  "article": "NONE",
+  "transliteration": "nurīdu",
+  "dialect": "نَبِي",
+  "dialectTransliteration": "nabī"
+ },
+ {
+  "rank": 833,
+  "text": "صَبَاحًا",
+  "translation": "in the morning",
+  "article": "NONE",
+  "transliteration": "ṣabāḥan",
+  "dialect": "الصُّبْح",
+  "dialectTransliteration": "iṣ-ṣubḥ"
+ },
+ {
+  "rank": 834,
+  "text": "مَسَاءً",
+  "translation": "in the evening",
+  "article": "NONE",
+  "transliteration": "masāʾan",
+  "dialect": "فِي اللِّيل",
+  "dialectTransliteration": "fil-lēl"
+ },
+ {
+  "rank": 835,
+  "text": "اللَّيْلَة",
+  "translation": "tonight",
+  "article": "NONE",
+  "transliteration": "al-layla",
+  "dialect": "اللِّيلَة",
+  "dialectTransliteration": "il-lēla"
+ },
+ {
+  "rank": 836,
+  "text": "هَذَا الْأُسْبُوع",
+  "translation": "this week",
+  "article": "NONE",
+  "transliteration": "hādhā l-usbūʿ"
+ },
+ {
+  "rank": 837,
+  "text": "الْأُسْبُوع الْقَادِم",
+  "translation": "next week",
+  "article": "NONE",
+  "transliteration": "al-usbūʿ al-qādim",
+  "dialect": "الْأُسْبُوع الْجَاي",
+  "dialectTransliteration": "il-usbūʿ il-jāy"
+ },
+ {
+  "rank": 838,
+  "text": "الْعَام الْمَاضِي",
+  "translation": "last year",
+  "article": "NONE",
+  "transliteration": "al-ʿām al-māḍī",
+  "dialect": "السَّنَة اللِّي رَاحَت",
+  "dialectTransliteration": "is-sana illi rāḥat"
+ },
+ {
+  "rank": 839,
+  "text": "أَوَّلَ أَمْسِ",
+  "translation": "the day before yesterday",
+  "article": "NONE",
+  "transliteration": "awwala ams",
+  "dialect": "أَمْس الْأَوَّل",
+  "dialectTransliteration": "ams il-awwal"
+ },
+ {
+  "rank": 840,
+  "text": "بَعْدَ غَدٍ",
+  "translation": "the day after tomorrow",
+  "article": "NONE",
+  "transliteration": "baʿda ghadin",
+  "dialect": "عَقْب بُكْرَة",
+  "dialectTransliteration": "ʿagb bukra"
+ },
+ {
+  "rank": 841,
+  "text": "كَثِير",
+  "translation": "many, much",
+  "article": "NONE",
+  "transliteration": "kathīr",
+  "dialect": "وَايِد",
+  "dialectTransliteration": "wāyid"
+ },
+ {
+  "rank": 842,
+  "text": "قَلِيل",
+  "translation": "few, little",
+  "article": "NONE",
+  "transliteration": "qalīl",
+  "dialect": "شْوَيّ",
+  "dialectTransliteration": "shwayy"
+ },
+ {
+  "rank": 843,
+  "text": "أَكْثَر",
+  "translation": "more",
+  "article": "NONE",
+  "transliteration": "akthar"
+ },
+ {
+  "rank": 844,
+  "text": "أَقَلّ",
+  "translation": "less",
+  "article": "NONE",
+  "transliteration": "aqall"
+ },
+ {
+  "rank": 845,
+  "text": "أَفْضَل",
+  "translation": "better, best",
+  "article": "NONE",
+  "transliteration": "afḍal",
+  "dialect": "أَحْسَن",
+  "dialectTransliteration": "aḥsan"
+ },
+ {
+  "rank": 846,
+  "text": "أَسْوَأ",
+  "translation": "worse, worst",
+  "article": "NONE",
+  "transliteration": "aswaʾ"
+ },
+ {
+  "rank": 847,
+  "text": "أَكْبَر",
+  "translation": "bigger, older",
+  "article": "NONE",
+  "transliteration": "akbar"
+ },
+ {
+  "rank": 848,
+  "text": "أَصْغَر",
+  "translation": "smaller, younger",
+  "article": "NONE",
+  "transliteration": "aṣghar"
+ },
+ {
+  "rank": 849,
+  "text": "الْيَمِين",
+  "translation": "on the right",
+  "article": "NONE",
+  "transliteration": "al-yamīn"
+ },
+ {
+  "rank": 850,
+  "text": "الْيَسَار",
+  "translation": "on the left",
+  "article": "NONE",
+  "transliteration": "al-yasār"
+ },
+ {
+  "rank": 851,
+  "text": "إِلَى الْأَمَام",
+  "translation": "straight on",
+  "article": "NONE",
+  "transliteration": "ilā l-amām",
+  "dialect": "سِيدَا",
+  "dialectTransliteration": "sīda"
+ },
+ {
+  "rank": 852,
+  "text": "شَمَال",
+  "translation": "north",
+  "article": "NONE",
+  "transliteration": "shamāl"
+ },
+ {
+  "rank": 853,
+  "text": "جَنُوب",
+  "translation": "south",
+  "article": "NONE",
+  "transliteration": "janūb"
+ },
+ {
+  "rank": 854,
+  "text": "شَرْق",
+  "translation": "east",
+  "article": "NONE",
+  "transliteration": "sharq"
+ },
+ {
+  "rank": 855,
+  "text": "غَرْب",
+  "translation": "west",
+  "article": "NONE",
+  "transliteration": "gharb"
+ },
+ {
+  "rank": 856,
+  "text": "كَبِير السِّنّ",
+  "translation": "elderly",
+  "article": "NONE",
+  "transliteration": "kabīr as-sinn"
+ },
+ {
+  "rank": 857,
+  "text": "شَبَاب",
+  "translation": "young people; guys",
+  "article": "NONE",
+  "transliteration": "shabāb"
+ },
+ {
+  "rank": 858,
+  "text": "بَنَات",
+  "translation": "girls",
+  "article": "NONE",
+  "transliteration": "banāt"
+ },
+ {
+  "rank": 859,
+  "text": "أَصْدِقَاء",
+  "translation": "friends",
+  "article": "NONE",
+  "transliteration": "aṣdiqāʾ",
+  "dialect": "رِبْع",
+  "dialectTransliteration": "rabʿ"
+ },
+ {
+  "rank": 860,
+  "text": "إِخْوَة",
+  "translation": "brothers, siblings",
+  "article": "NONE",
+  "transliteration": "ikhwa",
+  "dialect": "إِخْوَان",
+  "dialectTransliteration": "ikhwān"
+ },
+ {
+  "rank": 861,
+  "text": "أَخَوَات",
+  "translation": "sisters",
+  "article": "NONE",
+  "transliteration": "akhawāt",
+  "dialect": "خَوَات",
+  "dialectTransliteration": "khawāt"
+ },
+ {
+  "rank": 862,
+  "text": "عَرُوس",
+  "translation": "bride",
+  "article": "NONE",
+  "transliteration": "ʿarūs"
+ },
+ {
+  "rank": 863,
+  "text": "عَرِيس",
+  "translation": "groom",
+  "article": "NONE",
+  "transliteration": "ʿarīs"
+ },
+ {
+  "rank": 864,
+  "text": "مَلِك",
+  "translation": "king",
+  "article": "NONE",
+  "transliteration": "malik"
+ },
+ {
+  "rank": 865,
+  "text": "أَمِير",
+  "translation": "prince",
+  "article": "NONE",
+  "transliteration": "amīr"
+ },
+ {
+  "rank": 866,
+  "text": "شَيْخ",
+  "translation": "sheikh",
+  "article": "NONE",
+  "transliteration": "shaykh"
+ },
+ {
+  "rank": 867,
+  "text": "حُكُومَة",
+  "translation": "government",
+  "article": "NONE",
+  "transliteration": "ḥukūma"
+ },
+ {
+  "rank": 868,
+  "text": "دَوْلَة",
+  "translation": "state, country",
+  "article": "NONE",
+  "transliteration": "dawla"
+ },
+ {
+  "rank": 869,
+  "text": "تَارِيخ",
+  "translation": "history; date",
+  "article": "NONE",
+  "transliteration": "tārīkh"
+ },
+ {
+  "rank": 870,
+  "text": "ثَقَافَة",
+  "translation": "culture",
+  "article": "NONE",
+  "transliteration": "thaqāfa"
+ },
+ {
+  "rank": 871,
+  "text": "دِين",
+  "translation": "religion",
+  "article": "NONE",
+  "transliteration": "dīn"
+ },
+ {
+  "rank": 872,
+  "text": "قُرْآن",
+  "translation": "the Quran",
+  "article": "NONE",
+  "transliteration": "qurʾān"
+ },
+ {
+  "rank": 873,
+  "text": "مَدِينَة قَدِيمَة",
+  "translation": "old town",
+  "article": "NONE",
+  "transliteration": "madīna qadīma"
+ },
+ {
+  "rank": 874,
+  "text": "بُرْج",
+  "translation": "tower",
+  "article": "NONE",
+  "transliteration": "burj"
+ },
+ {
+  "rank": 875,
+  "text": "نَافُورَة",
+  "translation": "fountain",
+  "article": "NONE",
+  "transliteration": "nāfūra"
+ },
+ {
+  "rank": 876,
+  "text": "مِينَاء",
+  "translation": "port, harbour",
+  "article": "NONE",
+  "transliteration": "mīnāʾ"
+ },
+ {
+  "rank": 877,
+  "text": "جَزِيرَة",
+  "translation": "island",
+  "article": "NONE",
+  "transliteration": "jazīra"
+ },
+ {
+  "rank": 878,
+  "text": "نَهْر",
+  "translation": "river",
+  "article": "NONE",
+  "transliteration": "nahr"
+ },
+ {
+  "rank": 879,
+  "text": "بُحَيْرَة",
+  "translation": "lake",
+  "article": "NONE",
+  "transliteration": "buḥayra"
+ },
+ {
+  "rank": 880,
+  "text": "غَيْم",
+  "translation": "clouds",
+  "article": "NONE",
+  "transliteration": "ghaym"
+ },
+ {
+  "rank": 881,
+  "text": "ضَبَاب",
+  "translation": "fog",
+  "article": "NONE",
+  "transliteration": "ḍabāb"
+ },
+ {
+  "rank": 882,
+  "text": "بَرْق",
+  "translation": "lightning",
+  "article": "NONE",
+  "transliteration": "barq"
+ },
+ {
+  "rank": 883,
+  "text": "حَرَارَة",
+  "translation": "heat; temperature",
+  "article": "NONE",
+  "transliteration": "ḥarāra"
+ },
+ {
+  "rank": 884,
+  "text": "بَرْد",
+  "translation": "cold (weather)",
+  "article": "NONE",
+  "transliteration": "bard"
+ },
+ {
+  "rank": 885,
+  "text": "دَرَجَة",
+  "translation": "degree",
+  "article": "NONE",
+  "transliteration": "daraja"
+ },
+ {
+  "rank": 886,
+  "text": "أَتَأَخَّرُ",
+  "translation": "I'm late",
+  "article": "NONE",
+  "transliteration": "ataʾakhkharu",
+  "dialect": "أَتْأَخَّر",
+  "dialectTransliteration": "atʾakhkhar"
+ },
+ {
+  "rank": 887,
+  "text": "أَسْتَعْجِلُ",
+  "translation": "I hurry",
+  "article": "NONE",
+  "transliteration": "astaʿjilu",
+  "dialect": "أَسْتَعْجِل",
+  "dialectTransliteration": "astaʿjil"
+ },
+ {
+  "rank": 888,
+  "text": "أَنْتَبِهُ",
+  "translation": "I pay attention",
+  "article": "NONE",
+  "transliteration": "antabihu",
+  "dialect": "أَنْتِبِه",
+  "dialectTransliteration": "antibih"
+ },
+ {
+  "rank": 889,
+  "text": "أَمْلَأُ",
+  "translation": "I fill",
+  "article": "NONE",
+  "transliteration": "amlaʾu",
+  "dialect": "أَعَبِّي",
+  "dialectTransliteration": "aʿabbi"
+ },
+ {
+  "rank": 890,
+  "text": "أُفْرِغُ",
+  "translation": "I empty",
+  "article": "NONE",
+  "transliteration": "ufrighu",
+  "dialect": "أَفَضِّي",
+  "dialectTransliteration": "afaḍḍi"
+ },
+ {
+  "rank": 891,
+  "text": "أُشْعِلُ",
+  "translation": "I switch on",
+  "article": "NONE",
+  "transliteration": "ushʿilu",
+  "dialect": "أَشَغِّل",
+  "dialectTransliteration": "ashaghghil"
+ },
+ {
+  "rank": 892,
+  "text": "أُطْفِئُ",
+  "translation": "I switch off",
+  "article": "NONE",
+  "transliteration": "uṭfiʾu",
+  "dialect": "أَطَفِّي",
+  "dialectTransliteration": "aṭaffi"
+ },
+ {
+  "rank": 893,
+  "text": "أَرْمِي",
+  "translation": "I throw",
+  "article": "NONE",
+  "transliteration": "armī",
+  "dialect": "أَذِبّ",
+  "dialectTransliteration": "adhibb"
+ },
+ {
+  "rank": 894,
+  "text": "أُمْسِكُ",
+  "translation": "I hold, I catch",
+  "article": "NONE",
+  "transliteration": "umsiku",
+  "dialect": "أَمْسِك",
+  "dialectTransliteration": "amsik"
+ },
+ {
+  "rank": 895,
+  "text": "أَسْحَبُ",
+  "translation": "I pull",
+  "article": "NONE",
+  "transliteration": "asḥabu",
+  "dialect": "أَجُرّ",
+  "dialectTransliteration": "ajurr"
+ },
+ {
+  "rank": 896,
+  "text": "أَقْطَعُ",
+  "translation": "I cut",
+  "article": "NONE",
+  "transliteration": "aqṭaʿu",
+  "dialect": "أَقُصّ",
+  "dialectTransliteration": "aguṣṣ"
+ },
+ {
+  "rank": 897,
+  "text": "أَرْسُمُ",
+  "translation": "I draw",
+  "article": "NONE",
+  "transliteration": "arsumu",
+  "dialect": "أَرْسِم",
+  "dialectTransliteration": "arsim"
+ },
+ {
+  "rank": 898,
+  "text": "أَخِيطُ",
+  "translation": "I sew",
+  "article": "NONE",
+  "transliteration": "akhīṭu"
+ },
+ {
+  "rank": 899,
+  "text": "أَزْرَعُ",
+  "translation": "I plant",
+  "article": "NONE",
+  "transliteration": "azraʿu",
+  "dialect": "أَزْرَع",
+  "dialectTransliteration": "azraʿ"
+ },
+ {
+  "rank": 900,
+  "text": "أَصْعَدُ",
+  "translation": "I go up",
+  "article": "NONE",
+  "transliteration": "aṣʿadu",
+  "dialect": "أَطْلَع",
+  "dialectTransliteration": "aṭlaʿ"
+ },
+ {
+  "rank": 901,
+  "text": "أَسْقُطُ",
+  "translation": "I fall",
+  "article": "NONE",
+  "transliteration": "asquṭu",
+  "dialect": "أَطِيح",
+  "dialectTransliteration": "aṭīḥ"
+ },
+ {
+  "rank": 902,
+  "text": "أَحْلُمُ",
+  "translation": "I dream",
+  "article": "NONE",
+  "transliteration": "aḥlumu",
+  "dialect": "أَحْلَم",
+  "dialectTransliteration": "aḥlam"
+ },
+ {
+  "rank": 903,
+  "text": "أُصَدِّقُ",
+  "translation": "I believe (someone)",
+  "article": "NONE",
+  "transliteration": "uṣaddiqu",
+  "dialect": "أَصَدِّق",
+  "dialectTransliteration": "aṣaddig"
+ },
+ {
+  "rank": 904,
+  "text": "أَكْذِبُ",
+  "translation": "I lie",
+  "article": "NONE",
+  "transliteration": "akdhibu"
+ },
+ {
+  "rank": 905,
+  "text": "أُخْبِرُ",
+  "translation": "I tell (someone)",
+  "article": "NONE",
+  "transliteration": "ukhbiru",
+  "dialect": "أَقُول لَه",
+  "dialectTransliteration": "agūl lah"
+ },
+ {
+  "rank": 906,
+  "text": "أَتَمَشَّى",
+  "translation": "I go for a walk",
+  "article": "NONE",
+  "transliteration": "atamashshā",
+  "dialect": "أَتْمَشَّى",
+  "dialectTransliteration": "atmashsha"
+ },
+ {
+  "rank": 907,
+  "text": "أَتَسَوَّقُ",
+  "translation": "I go shopping",
+  "article": "NONE",
+  "transliteration": "atasawwaqu",
+  "dialect": "أَتْسَوَّق",
+  "dialectTransliteration": "atsawwag"
+ },
+ {
+  "rank": 908,
+  "text": "أَتَدَرَّبُ",
+  "translation": "I train, I practise",
+  "article": "NONE",
+  "transliteration": "atadarrabu",
+  "dialect": "أَتْمَرَّن",
+  "dialectTransliteration": "atmarran"
+ },
+ {
+  "rank": 909,
+  "text": "أَتَعَرَّفُ عَلَى",
+  "translation": "I get to know",
+  "article": "NONE",
+  "transliteration": "ataʿarrafu ʿalā",
+  "dialect": "أَتْعَرَّف عَلَى",
+  "dialectTransliteration": "atʿarraf ʿala"
+ },
+ {
+  "rank": 910,
+  "text": "أُحِسُّ بِالْبَرْد",
+  "translation": "I feel cold",
+  "article": "NONE",
+  "transliteration": "uḥissu bil-bard",
+  "dialect": "بَرْدَان",
+  "dialectTransliteration": "bardān"
+ },
+ {
+  "rank": 911,
+  "text": "أَعْطَشُ",
+  "translation": "I get thirsty",
+  "article": "NONE",
+  "transliteration": "aʿṭashu"
+ },
+ {
+  "rank": 912,
+  "text": "أَجُوعُ",
+  "translation": "I get hungry",
+  "article": "NONE",
+  "transliteration": "ajūʿu"
+ },
+ {
+  "rank": 913,
+  "text": "أَسْكُتُ",
+  "translation": "I keep quiet",
+  "article": "NONE",
+  "transliteration": "askutu",
+  "dialect": "أَسْكِت",
+  "dialectTransliteration": "askit"
+ },
+ {
+  "rank": 914,
+  "text": "أَصْرُخُ",
+  "translation": "I shout",
+  "article": "NONE",
+  "transliteration": "aṣrukhu",
+  "dialect": "أَصَارِخ",
+  "dialectTransliteration": "aṣārikh"
+ },
+ {
+  "rank": 915,
+  "text": "مِظَلَّة",
+  "translation": "umbrella",
+  "article": "NONE",
+  "transliteration": "miẓalla"
+ },
+ {
+  "rank": 916,
+  "text": "قُبَّعَة",
+  "translation": "hat, cap",
+  "article": "NONE",
+  "transliteration": "qubbaʿa",
+  "dialect": "كَاب",
+  "dialectTransliteration": "kāb"
+ },
+ {
+  "rank": 917,
+  "text": "بِنْطَال",
+  "translation": "trousers",
+  "article": "NONE",
+  "transliteration": "binṭāl",
+  "dialect": "بَنْطَلُون",
+  "dialectTransliteration": "banṭalōn"
+ },
+ {
+  "rank": 918,
+  "text": "فُسْتَان",
+  "translation": "dress",
+  "article": "NONE",
+  "transliteration": "fustān"
+ },
+ {
+  "rank": 919,
+  "text": "جَوَارِب",
+  "translation": "socks",
+  "article": "NONE",
+  "transliteration": "jawārib",
+  "dialect": "شُرَّاب",
+  "dialectTransliteration": "shurrāb"
+ },
+ {
+  "rank": 920,
+  "text": "خَاتَم",
+  "translation": "ring",
+  "article": "NONE",
+  "transliteration": "khātam"
+ },
+ {
+  "rank": 921,
+  "text": "مِحْفَظَة",
+  "translation": "wallet",
+  "article": "NONE",
+  "transliteration": "miḥfaẓa",
+  "dialect": "بُوك",
+  "dialectTransliteration": "būk"
+ },
+ {
+  "rank": 922,
+  "text": "قَلَم رَصَاص",
+  "translation": "pencil",
+  "article": "NONE",
+  "transliteration": "qalam raṣāṣ"
+ },
+ {
+  "rank": 923,
+  "text": "مِقَصّ",
+  "translation": "scissors",
+  "article": "NONE",
+  "transliteration": "miqaṣṣ"
+ },
+ {
+  "rank": 924,
+  "text": "صُنْدُوق",
+  "translation": "box",
+  "article": "NONE",
+  "transliteration": "ṣundūq"
+ },
+ {
+  "rank": 925,
+  "text": "زُجَاجَة",
+  "translation": "bottle",
+  "article": "NONE",
+  "transliteration": "zujāja",
+  "dialect": "غَرْشَة",
+  "dialectTransliteration": "gharsha"
+ },
+ {
+  "rank": 926,
+  "text": "عُلْبَة",
+  "translation": "tin, can, small box",
+  "article": "NONE",
+  "transliteration": "ʿulba"
+ },
+ {
+  "rank": 927,
+  "text": "كَهْرَبَاء",
+  "translation": "electricity",
+  "article": "NONE",
+  "transliteration": "kahrabāʾ",
+  "dialect": "كَهْرَبَا",
+  "dialectTransliteration": "kahraba"
+ },
+ {
+  "rank": 928,
+  "text": "مَاكِينَة",
+  "translation": "machine",
+  "article": "NONE",
+  "transliteration": "mākīna"
+ },
+ {
+  "rank": 929,
+  "text": "سِلْعَة",
+  "translation": "product, goods",
+  "article": "NONE",
+  "transliteration": "silʿa"
+ },
+ {
+  "rank": 930,
+  "text": "فَاتُورَة الْكَهْرَبَاء",
+  "translation": "electricity bill",
+  "article": "NONE",
+  "transliteration": "fātūrat al-kahrabāʾ"
+ },
+ {
+  "rank": 931,
+  "text": "مِرْوَحَة",
+  "translation": "fan",
+  "article": "NONE",
+  "transliteration": "mirwaḥa",
+  "dialect": "مَرْوَحَة",
+  "dialectTransliteration": "marwaḥa"
+ },
+ {
+  "rank": 932,
+  "text": "سَجَّادَة",
+  "translation": "carpet, rug",
+  "article": "NONE",
+  "transliteration": "sajjāda",
+  "dialect": "زُولِيَّة",
+  "dialectTransliteration": "zūliyya"
+ },
+ {
+  "rank": 933,
+  "text": "سِتَارَة",
+  "translation": "curtain",
+  "article": "NONE",
+  "transliteration": "sitāra"
+ },
+ {
+  "rank": 934,
+  "text": "كَنَبَة",
+  "translation": "sofa",
+  "article": "NONE",
+  "transliteration": "kanaba"
+ },
+ {
+  "rank": 935,
+  "text": "مَصْبَاح",
+  "translation": "lamp",
+  "article": "NONE",
+  "transliteration": "miṣbāḥ"
+ },
+ {
+  "rank": 936,
+  "text": "نَار",
+  "translation": "fire",
+  "article": "NONE",
+  "transliteration": "nār"
+ },
+ {
+  "rank": 937,
+  "text": "حَجَر",
+  "translation": "stone",
+  "article": "NONE",
+  "transliteration": "ḥajar"
+ },
+ {
+  "rank": 938,
+  "text": "خَشَب",
+  "translation": "wood",
+  "article": "NONE",
+  "transliteration": "khashab"
+ },
+ {
+  "rank": 939,
+  "text": "حَدِيد",
+  "translation": "iron, metal",
+  "article": "NONE",
+  "transliteration": "ḥadīd"
+ },
+ {
+  "rank": 940,
+  "text": "بِلَاسْتِيك",
+  "translation": "plastic",
+  "article": "NONE",
+  "transliteration": "blāstīk"
+ },
+ {
+  "rank": 941,
+  "text": "قُطْن",
+  "translation": "cotton",
+  "article": "NONE",
+  "transliteration": "quṭn"
+ },
+ {
+  "rank": 942,
+  "text": "كَتِف",
+  "translation": "shoulder",
+  "article": "NONE",
+  "transliteration": "katif"
+ },
+ {
+  "rank": 943,
+  "text": "رَقَبَة",
+  "translation": "neck",
+  "article": "NONE",
+  "transliteration": "raqaba"
+ },
+ {
+  "rank": 944,
+  "text": "صَدْر",
+  "translation": "chest",
+  "article": "NONE",
+  "transliteration": "ṣadr"
+ },
+ {
+  "rank": 945,
+  "text": "رُكْبَة",
+  "translation": "knee",
+  "article": "NONE",
+  "transliteration": "rukba"
+ },
+ {
+  "rank": 946,
+  "text": "دَم",
+  "translation": "blood",
+  "article": "NONE",
+  "transliteration": "dam"
+ },
+ {
+  "rank": 947,
+  "text": "جِسْم",
+  "translation": "body",
+  "article": "NONE",
+  "transliteration": "jism"
+ },
+ {
+  "rank": 948,
+  "text": "عُمْر",
+  "translation": "age",
+  "article": "NONE",
+  "transliteration": "ʿumr"
+ },
+ {
+  "rank": 949,
+  "text": "مِيلَاد",
+  "translation": "birth",
+  "article": "NONE",
+  "transliteration": "mīlād"
+ },
+ {
+  "rank": 950,
+  "text": "عِيد مِيلَاد",
+  "translation": "birthday",
+  "article": "NONE",
+  "transliteration": "ʿīd mīlād"
+ },
+ {
+  "rank": 951,
+  "text": "مَوْت",
+  "translation": "death",
+  "article": "NONE",
+  "transliteration": "mawt"
+ },
+ {
+  "rank": 952,
+  "text": "طُفُولَة",
+  "translation": "childhood",
+  "article": "NONE",
+  "transliteration": "ṭufūla"
+ },
+ {
+  "rank": 953,
+  "text": "شَخْصِيَّة",
+  "translation": "personality",
+  "article": "NONE",
+  "transliteration": "shakhṣiyya"
+ },
+ {
+  "rank": 954,
+  "text": "ابْتِسَامَة",
+  "translation": "smile",
+  "article": "NONE",
+  "transliteration": "ibtisāma"
+ },
+ {
+  "rank": 955,
+  "text": "ضَحِكَة",
+  "translation": "laugh",
+  "article": "NONE",
+  "transliteration": "ḍaḥka"
+ },
+ {
+  "rank": 956,
+  "text": "دُمُوع",
+  "translation": "tears",
+  "article": "NONE",
+  "transliteration": "dumūʿ"
+ },
+ {
+  "rank": 957,
+  "text": "خَوْف",
+  "translation": "fear",
+  "article": "NONE",
+  "transliteration": "khawf"
+ },
+ {
+  "rank": 958,
+  "text": "فَرَح",
+  "translation": "joy",
+  "article": "NONE",
+  "transliteration": "faraḥ"
+ },
+ {
+  "rank": 959,
+  "text": "غَضَب",
+  "translation": "anger",
+  "article": "NONE",
+  "transliteration": "ghaḍab",
+  "dialect": "زَعَل",
+  "dialectTransliteration": "zaʿal"
+ },
+ {
+  "rank": 960,
+  "text": "تَعَب",
+  "translation": "tiredness",
+  "article": "NONE",
+  "transliteration": "taʿab"
+ },
+ {
+  "rank": 961,
+  "text": "رَاحَة",
+  "translation": "rest, comfort",
+  "article": "NONE",
+  "transliteration": "rāḥa"
+ },
+ {
+  "rank": 962,
+  "text": "نَوْم",
+  "translation": "sleep",
+  "article": "NONE",
+  "transliteration": "nawm",
+  "dialect": "نُوم",
+  "dialectTransliteration": "nōm"
+ },
+ {
+  "rank": 963,
+  "text": "دَافِئ",
+  "translation": "warm",
+  "article": "NONE",
+  "transliteration": "dāfiʾ",
+  "dialect": "دَافِي",
+  "dialectTransliteration": "dāfi"
+ },
+ {
+  "rank": 964,
+  "text": "رَطْب",
+  "translation": "humid; damp",
+  "article": "NONE",
+  "transliteration": "raṭb"
+ },
+ {
+  "rank": 965,
+  "text": "جَافّ",
+  "translation": "dry",
+  "article": "NONE",
+  "transliteration": "jāff"
+ },
+ {
+  "rank": 966,
+  "text": "مُشْمِس",
+  "translation": "sunny",
+  "article": "NONE",
+  "transliteration": "mushmis"
+ },
+ {
+  "rank": 967,
+  "text": "مُرِيح",
+  "translation": "comfortable",
+  "article": "NONE",
+  "transliteration": "murīḥ"
+ },
+ {
+  "rank": 968,
+  "text": "خَطِير",
+  "translation": "dangerous",
+  "article": "NONE",
+  "transliteration": "khaṭīr"
+ },
+ {
+  "rank": 969,
+  "text": "آمِن",
+  "translation": "safe",
+  "article": "NONE",
+  "transliteration": "āmin"
+ },
+ {
+  "rank": 970,
+  "text": "مُتْعِب",
+  "translation": "tiring",
+  "article": "NONE",
+  "transliteration": "mutʿib"
+ },
+ {
+  "rank": 971,
+  "text": "مُمِلّ",
+  "translation": "boring",
+  "article": "NONE",
+  "transliteration": "mumill",
+  "dialect": "يِطَفِّش",
+  "dialectTransliteration": "yiṭaffish"
+ },
+ {
+  "rank": 972,
+  "text": "مُمْتِع",
+  "translation": "fun, enjoyable",
+  "article": "NONE",
+  "transliteration": "mumtiʿ",
+  "dialect": "وَنَاسَة",
+  "dialectTransliteration": "wanāsa"
+ },
+ {
+  "rank": 973,
+  "text": "عَادِيّ",
+  "translation": "normal, ordinary",
+  "article": "NONE",
+  "transliteration": "ʿādiyy",
+  "dialect": "عَادِي",
+  "dialectTransliteration": "ʿādi"
+ },
+ {
+  "rank": 974,
+  "text": "خَاصّ",
+  "translation": "private, special",
+  "article": "NONE",
+  "transliteration": "khāṣṣ"
+ },
+ {
+  "rank": 975,
+  "text": "عَامّ",
+  "translation": "public, general",
+  "article": "NONE",
+  "transliteration": "ʿāmm"
+ },
+ {
+  "rank": 976,
+  "text": "حَدِيث",
+  "translation": "modern",
+  "article": "NONE",
+  "transliteration": "ḥadīth"
+ },
+ {
+  "rank": 977,
+  "text": "مَحَلِّيّ",
+  "translation": "local",
+  "article": "NONE",
+  "transliteration": "maḥalliyy",
+  "dialect": "مَحَلِّي",
+  "dialectTransliteration": "maḥalli"
+ },
+ {
+  "rank": 978,
+  "text": "دُوَلِيّ",
+  "translation": "international",
+  "article": "NONE",
+  "transliteration": "duwaliyy",
+  "dialect": "دُوَلِي",
+  "dialectTransliteration": "duwali"
+ },
+ {
+  "rank": 979,
+  "text": "مُسْلِم",
+  "translation": "Muslim",
+  "article": "NONE",
+  "transliteration": "muslim"
+ },
+ {
+  "rank": 980,
+  "text": "مُؤَدَّب",
+  "translation": "polite",
+  "article": "NONE",
+  "transliteration": "muʾaddab"
+ },
+ {
+  "rank": 981,
+  "text": "كَسْلَان",
+  "translation": "lazy",
+  "article": "NONE",
+  "transliteration": "kaslān"
+ },
+ {
+  "rank": 982,
+  "text": "نَشِيط",
+  "translation": "active, energetic",
+  "article": "NONE",
+  "transliteration": "nashīṭ"
+ },
+ {
+  "rank": 983,
+  "text": "شُجَاع",
+  "translation": "brave",
+  "article": "NONE",
+  "transliteration": "shujāʿ"
+ },
+ {
+  "rank": 984,
+  "text": "كَرِيم",
+  "translation": "generous",
+  "article": "NONE",
+  "transliteration": "karīm"
+ },
+ {
+  "rank": 985,
+  "text": "صَادِق",
+  "translation": "honest",
+  "article": "NONE",
+  "transliteration": "ṣādiq"
+ }
+]

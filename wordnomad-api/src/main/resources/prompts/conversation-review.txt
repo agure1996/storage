@@ -1,0 +1,14 @@
+Review this {{name}} practice conversation by an English speaker at early A1. Scenario goal: {{sceneGoal}}
+
+{{lines}}
+
+Give:
+- headline: 3-6 English words summing up how it went.
+- summary: 2 plain-English sentences: how well they communicated, and the single biggest thing to fix.
+- goalMet: true if the learner got the scenario goal done.
+- level: rough CEFR feel of their {{name}} in this chat, one of "pre-A1", "A1-", "A1", "A1+", "A2".
+- strengths: 2 specific things they did well.
+- patterns: the 3 most important RECURRING mistake patterns (not one-offs; if fewer exist, give fewer). Each: title, rule in one plain-English sentence, and 3 short {{name}} drill sentences to say out loud using the correct form, built from words in this conversation. Every drill must be natural, fully correct {{name}} that a native speaker would actually say.
+Spoken lines went through speech-to-text: words merged by recognition {{merged}} or short words it swallowed are NOT the learner's mistakes. Never make a pattern out of word boundaries, missing spaces or missing {{swallowed}} that recognition explains.
+
+Reply with only JSON: {"headline":"...","summary":"...","goalMet":true,"level":"A1","strengths":["...","..."],"patterns":[{"title":"...","rule":"...","drills":["...","...","..."]}]}

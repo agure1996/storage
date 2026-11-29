@@ -1,0 +1,62 @@
+.card {
+  gap: var(--space-4);
+}
+
+.heading {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  margin-bottom: var(--space-2);
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.clue {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: 38px;
+  padding: var(--space-2) var(--space-3);
+  border: none;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: var(--align-start);
+  cursor: pointer;
+}
+
+.clue:hover {
+  background: var(--well);
+}
+
+.clue b {
+  min-width: 1.5em;
+  color: var(--muted);
+}
+
+.length {
+  margin-inline-start: auto;
+  font-size: var(--text-sm);
+  color: var(--muted);
+}
+
+.on {
+  background: var(--known-soft);
+}
+
+.solved span:first-of-type {
+  text-decoration: line-through;
+  color: var(--right);
+}
+
+.hinted span:first-of-type {
+  color: var(--action-text);
+}

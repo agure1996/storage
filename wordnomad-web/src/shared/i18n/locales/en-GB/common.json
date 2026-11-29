@@ -1,0 +1,153 @@
+{
+  "brand": "WordNomad",
+  "nav": {
+    "label": "Main",
+    "games": "Games",
+    "courses": "Courses",
+    "from": "from {{language}}",
+    "pages": {
+      "today": "Today",
+      "words": "Words",
+      "practice": "Practice",
+      "pronunciation": "Pronunciation",
+      "listening": "Listening",
+      "conversation": "Conversation",
+      "crossword": "Crossword",
+      "wordSearch": "Word search",
+      "settings": "Settings"
+    },
+    "menu": "Menu",
+    "close": "Close",
+    "more": "More"
+  },
+  "theme": {
+    "label": "Appearance",
+    "theme": "Theme",
+    "auto": "Auto",
+    "light": "Light",
+    "dark": "Dark",
+    "autoHint": "Auto follows your computer, and goes dark at night.",
+    "glass": "Glass",
+    "glassFull": "Glass",
+    "glassReduced": "Solid",
+    "glassHint": "Solid panels are easier to read and lighter on an older computer.",
+    "mood": "Right now",
+    "moods": {
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "evening": "Evening",
+      "night": "Night"
+    },
+    "palette": "Colours",
+    "paletteAuto": "Time of day",
+    "paletteHint": "On a holiday of the course's country, its colours come first.",
+    "palettes": {
+      "delft": "Delft blue",
+      "tulip": "Tulip",
+      "polder": "Polder",
+      "noordzee": "North Sea",
+      "dusk": "Desert dusk",
+      "oasis": "Oasis",
+      "nile": "Nile",
+      "souq": "Souq",
+      "lavender": "Lavender",
+      "graphite": "Graphite"
+    },
+    "photos": "Background",
+    "photosHint": "A photo of your course's country (Cairo for Egyptian). It stays the same while you work; only the photo changes, not the glass.",
+    "photosNone": "No photos downloaded yet: run get_backgrounds.bat in wordnomad-tools once. Until then, the colours.",
+    "looks": {
+      "off": "Colours only",
+      "offLine": "No photo",
+      "crisp": "Crisp",
+      "crispLine": "The photo as it is",
+      "soft": "Soft",
+      "softLine": "A touch of blur",
+      "faded": "Faded",
+      "fadedLine": "Sharp, but quieter",
+      "depth": "Depth",
+      "depthLine": "Sharp above, soft behind"
+    },
+    "photoNow": "This photo: {{title}}, by {{artist}} ({{licence}}).",
+    "photoSource": "Where it's from",
+    "size": "Size",
+    "sizeHint": "Makes everything bigger or smaller. Text stays sharp; the layout rearranges itself to fit."
+  },
+  "hearWord": {
+    "label": "Type something in {{language}} to hear it",
+    "button": "Hear it"
+  },
+  "speaker": {
+    "hear": "Hear: {{text}}"
+  },
+  "loading": {
+    "languages": "Loading your languages…",
+    "page": "Loading…"
+  },
+  "actions": {
+    "tryAgain": "Try again"
+  },
+  "errors": {
+    "notFound": {
+      "title": "Not found",
+      "detail": "This page or language pair does not exist."
+    },
+    "serverDown": {
+      "title": "The WordNomad server isn't responding",
+      "detail": "Start it with WordNomad.bat (or run the app in IntelliJ), then try again."
+    },
+    "unreachable": {
+      "title": "Can't reach the WordNomad server",
+      "detail": "Start it with WordNomad.bat (or run the app in IntelliJ), then try again."
+    },
+    "refused": {
+      "title": "The request was refused"
+    },
+    "unexpected": {
+      "title": "Something unexpected happened"
+    }
+  },
+  "mic": {
+    "start": "Start speaking",
+    "listening": "Listening… say it now. Press again when you're done.",
+    "problems": {
+      "unsupported": "This browser can't listen to your voice. Use Microsoft Edge or Google Chrome.",
+      "blocked": "Microphone blocked. Click the lock or mic icon in the address bar, allow the microphone, and try again.",
+      "no-speech": "Didn't hear anything. Press the mic and try again.",
+      "network": "Speech checking needs an internet connection. Check yours and try again.",
+      "other": "Couldn't listen just now. Try again.",
+      "wrong-language": "That came out as English. Try again, a little slower and closer to the mic."
+    },
+    "heard": "Heard so far:",
+    "starting": "Getting ready…"
+  },
+  "speech": {
+    "good": "Well done!",
+    "close": "Close.",
+    "off": "Not quite.",
+    "match": "{{percent}}% match",
+    "heard": "It heard:",
+    "nothing": "(nothing)"
+  },
+  "script": {
+    "label": "{{language}} script",
+    "vowels": "Vowel marks (harakat)",
+    "transliteration": "Transliteration",
+    "main": "Hear and practise",
+    "standard": "MSA",
+    "showOther": "Also show {{form}}",
+    "hearOther": "Hear in {{form}}: {{text}}",
+    "open": "{{language}} script and dialect"
+  },
+  "keyboard": {
+    "label": "Arabic keyboard",
+    "show": "Arabic keyboard",
+    "hide": "Hide keyboard",
+    "typeArabic": "My keys type Arabic",
+    "space": "space",
+    "backspace": "Delete"
+  },
+  "photos": {
+    "credit": "Photo: {{title}}, by {{artist}}"
+  }
+}

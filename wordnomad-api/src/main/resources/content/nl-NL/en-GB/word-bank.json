@@ -1,0 +1,6134 @@
+[
+ {
+  "rank": 1,
+  "text": "de",
+  "translation": "the (de-words)",
+  "article": "NONE"
+ },
+ {
+  "rank": 2,
+  "text": "van",
+  "translation": "of / from",
+  "article": "NONE"
+ },
+ {
+  "rank": 3,
+  "text": "het",
+  "translation": "the (het-words) / it",
+  "article": "NONE"
+ },
+ {
+  "rank": 4,
+  "text": "een",
+  "translation": "a / an",
+  "article": "NONE"
+ },
+ {
+  "rank": 5,
+  "text": "en",
+  "translation": "and",
+  "article": "NONE"
+ },
+ {
+  "rank": 6,
+  "text": "in",
+  "translation": "in",
+  "article": "NONE"
+ },
+ {
+  "rank": 7,
+  "text": "is",
+  "translation": "is",
+  "article": "NONE"
+ },
+ {
+  "rank": 8,
+  "text": "op",
+  "translation": "on",
+  "article": "NONE"
+ },
+ {
+  "rank": 9,
+  "text": "ik",
+  "translation": "I",
+  "article": "NONE"
+ },
+ {
+  "rank": 10,
+  "text": "dat",
+  "translation": "that",
+  "article": "NONE"
+ },
+ {
+  "rank": 11,
+  "text": "voor",
+  "translation": "for / before",
+  "article": "NONE"
+ },
+ {
+  "rank": 12,
+  "text": "je",
+  "translation": "you / your",
+  "article": "NONE"
+ },
+ {
+  "rank": 13,
+  "text": "te",
+  "translation": "to / too",
+  "article": "NONE"
+ },
+ {
+  "rank": 14,
+  "text": "met",
+  "translation": "with",
+  "article": "NONE"
+ },
+ {
+  "rank": 15,
+  "text": "niet",
+  "translation": "not",
+  "article": "NONE"
+ },
+ {
+  "rank": 16,
+  "text": "zijn",
+  "translation": "to be / his",
+  "article": "NONE"
+ },
+ {
+  "rank": 17,
+  "text": "die",
+  "translation": "that / those",
+  "article": "NONE"
+ },
+ {
+  "rank": 18,
+  "text": "als",
+  "translation": "if / as / when",
+  "article": "NONE"
+ },
+ {
+  "rank": 19,
+  "text": "er",
+  "translation": "there",
+  "article": "NONE"
+ },
+ {
+  "rank": 20,
+  "text": "maar",
+  "translation": "but",
+  "article": "NONE"
+ },
+ {
+  "rank": 21,
+  "text": "om",
+  "translation": "at / around / in order to",
+  "article": "NONE"
+ },
+ {
+  "rank": 22,
+  "text": "aan",
+  "translation": "on / at / to",
+  "article": "NONE"
+ },
+ {
+  "rank": 23,
+  "text": "hij",
+  "translation": "he",
+  "article": "NONE"
+ },
+ {
+  "rank": 24,
+  "text": "ook",
+  "translation": "also",
+  "article": "NONE"
+ },
+ {
+  "rank": 25,
+  "text": "ze",
+  "translation": "she / they",
+  "article": "NONE"
+ },
+ {
+  "rank": 26,
+  "text": "door",
+  "translation": "through / by",
+  "article": "NONE"
+ },
+ {
+  "rank": 27,
+  "text": "naar",
+  "translation": "to / towards",
+  "article": "NONE"
+ },
+ {
+  "rank": 28,
+  "text": "uit",
+  "translation": "out / from",
+  "article": "NONE"
+ },
+ {
+  "rank": 29,
+  "text": "bij",
+  "translation": "at / near / with",
+  "article": "NONE"
+ },
+ {
+  "rank": 30,
+  "text": "dan",
+  "translation": "then / than",
+  "article": "NONE"
+ },
+ {
+  "rank": 31,
+  "text": "dit",
+  "translation": "this",
+  "article": "NONE"
+ },
+ {
+  "rank": 32,
+  "text": "was",
+  "translation": "was",
+  "article": "NONE"
+ },
+ {
+  "rank": 33,
+  "text": "we",
+  "translation": "we",
+  "article": "NONE"
+ },
+ {
+  "rank": 34,
+  "text": "wat",
+  "translation": "what",
+  "article": "NONE"
+ },
+ {
+  "rank": 35,
+  "text": "heeft",
+  "translation": "has",
+  "article": "NONE"
+ },
+ {
+  "rank": 36,
+  "text": "of",
+  "translation": "or / whether",
+  "article": "NONE"
+ },
+ {
+  "rank": 37,
+  "text": "over",
+  "translation": "about / over",
+  "article": "NONE"
+ },
+ {
+  "rank": 38,
+  "text": "nog",
+  "translation": "still / yet",
+  "article": "NONE"
+ },
+ {
+  "rank": 39,
+  "text": "deze",
+  "translation": "these / this",
+  "article": "NONE"
+ },
+ {
+  "rank": 40,
+  "text": "hebben",
+  "translation": "to have",
+  "article": "NONE"
+ },
+ {
+  "rank": 41,
+  "text": "kan",
+  "translation": "can",
+  "article": "NONE"
+ },
+ {
+  "rank": 42,
+  "text": "meer",
+  "translation": "more",
+  "article": "NONE"
+ },
+ {
+  "rank": 43,
+  "text": "zo",
+  "translation": "so / like this",
+  "article": "NONE"
+ },
+ {
+  "rank": 44,
+  "text": "al",
+  "translation": "already",
+  "article": "NONE"
+ },
+ {
+  "rank": 45,
+  "text": "geen",
+  "translation": "no / not any",
+  "article": "NONE"
+ },
+ {
+  "rank": 46,
+  "text": "mijn",
+  "translation": "my",
+  "article": "NONE"
+ },
+ {
+  "rank": 47,
+  "text": "wel",
+  "translation": "indeed / well",
+  "article": "NONE"
+ },
+ {
+  "rank": 48,
+  "text": "tot",
+  "translation": "until",
+  "article": "NONE"
+ },
+ {
+  "rank": 49,
+  "text": "wordt",
+  "translation": "becomes / is (being)",
+  "article": "NONE"
+ },
+ {
+  "rank": 50,
+  "text": "heb",
+  "translation": "have",
+  "article": "NONE"
+ },
+ {
+  "rank": 51,
+  "text": "worden",
+  "translation": "to become",
+  "article": "NONE"
+ },
+ {
+  "rank": 52,
+  "text": "nu",
+  "translation": "now",
+  "article": "NONE"
+ },
+ {
+  "rank": 53,
+  "text": "haar",
+  "translation": "her / hair",
+  "article": "NONE"
+ },
+ {
+  "rank": 54,
+  "text": "ben",
+  "translation": "am",
+  "article": "NONE"
+ },
+ {
+  "rank": 55,
+  "text": "kunnen",
+  "translation": "to be able to",
+  "article": "NONE"
+ },
+ {
+  "rank": 56,
+  "text": "veel",
+  "translation": "a lot / many",
+  "article": "NONE"
+ },
+ {
+  "rank": 57,
+  "text": "jaar",
+  "translation": "year",
+  "article": "HET"
+ },
+ {
+  "rank": 58,
+  "text": "me",
+  "translation": "me",
+  "article": "NONE"
+ },
+ {
+  "rank": 59,
+  "text": "moet",
+  "translation": "must",
+  "article": "NONE"
+ },
+ {
+  "rank": 60,
+  "text": "hoe",
+  "translation": "how",
+  "article": "NONE"
+ },
+ {
+  "rank": 61,
+  "text": "mensen",
+  "translation": "people",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 62,
+  "text": "na",
+  "translation": "after",
+  "article": "NONE"
+ },
+ {
+  "rank": 63,
+  "text": "ons",
+  "translation": "us / our",
+  "article": "NONE"
+ },
+ {
+  "rank": 64,
+  "text": "waar",
+  "translation": "where / true",
+  "article": "NONE"
+ },
+ {
+  "rank": 65,
+  "text": "werd",
+  "translation": "became / was",
+  "article": "NONE"
+ },
+ {
+  "rank": 66,
+  "text": "goed",
+  "translation": "good",
+  "article": "NONE"
+ },
+ {
+  "rank": 67,
+  "text": "gaan",
+  "translation": "to go",
+  "article": "NONE"
+ },
+ {
+  "rank": 68,
+  "text": "gaat",
+  "translation": "goes",
+  "article": "NONE"
+ },
+ {
+  "rank": 69,
+  "text": "onze",
+  "translation": "our",
+  "article": "NONE"
+ },
+ {
+  "rank": 70,
+  "text": "wil",
+  "translation": "want",
+  "article": "NONE"
+ },
+ {
+  "rank": 71,
+  "text": "zich",
+  "translation": "himself / herself / themselves",
+  "article": "NONE"
+ },
+ {
+  "rank": 72,
+  "text": "zou",
+  "translation": "would",
+  "article": "NONE"
+ },
+ {
+  "rank": 73,
+  "text": "doen",
+  "translation": "to do",
+  "article": "NONE"
+ },
+ {
+  "rank": 74,
+  "text": "andere",
+  "translation": "other",
+  "article": "NONE"
+ },
+ {
+  "rank": 75,
+  "text": "hier",
+  "translation": "here",
+  "article": "NONE"
+ },
+ {
+  "rank": 76,
+  "text": "dus",
+  "translation": "so / therefore",
+  "article": "NONE"
+ },
+ {
+  "rank": 77,
+  "text": "tegen",
+  "translation": "against",
+  "article": "NONE"
+ },
+ {
+  "rank": 78,
+  "text": "maken",
+  "translation": "to make",
+  "article": "NONE"
+ },
+ {
+  "rank": 79,
+  "text": "alleen",
+  "translation": "only / alone",
+  "article": "NONE"
+ },
+ {
+  "rank": 80,
+  "text": "mij",
+  "translation": "me",
+  "article": "NONE"
+ },
+ {
+  "rank": 81,
+  "text": "onder",
+  "translation": "under",
+  "article": "NONE"
+ },
+ {
+  "rank": 82,
+  "text": "had",
+  "translation": "had",
+  "article": "NONE"
+ },
+ {
+  "rank": 83,
+  "text": "hun",
+  "translation": "their / them",
+  "article": "NONE"
+ },
+ {
+  "rank": 84,
+  "text": "twee",
+  "translation": "two",
+  "article": "NONE"
+ },
+ {
+  "rank": 85,
+  "text": "nieuwe",
+  "translation": "new",
+  "article": "NONE"
+ },
+ {
+  "rank": 86,
+  "text": "weer",
+  "translation": "again / weather",
+  "article": "NONE"
+ },
+ {
+  "rank": 87,
+  "text": "zien",
+  "translation": "to see",
+  "article": "NONE"
+ },
+ {
+  "rank": 88,
+  "text": "zal",
+  "translation": "will / shall",
+  "article": "NONE"
+ },
+ {
+  "rank": 89,
+  "text": "jij",
+  "translation": "you",
+  "article": "NONE"
+ },
+ {
+  "rank": 90,
+  "text": "moeten",
+  "translation": "to have to",
+  "article": "NONE"
+ },
+ {
+  "rank": 91,
+  "text": "eerste",
+  "translation": "first",
+  "article": "NONE"
+ },
+ {
+  "rank": 92,
+  "text": "komt",
+  "translation": "comes",
+  "article": "NONE"
+ },
+ {
+  "rank": 93,
+  "text": "wij",
+  "translation": "we",
+  "article": "NONE"
+ },
+ {
+  "rank": 94,
+  "text": "echt",
+  "translation": "really",
+  "article": "NONE"
+ },
+ {
+  "rank": 95,
+  "text": "eens",
+  "translation": "once / ever",
+  "article": "NONE"
+ },
+ {
+  "rank": 96,
+  "text": "daar",
+  "translation": "there",
+  "article": "NONE"
+ },
+ {
+  "rank": 97,
+  "text": "heel",
+  "translation": "very / whole",
+  "article": "NONE"
+ },
+ {
+  "rank": 98,
+  "text": "toch",
+  "translation": "still / anyway",
+  "article": "NONE"
+ },
+ {
+  "rank": 99,
+  "text": "dag",
+  "translation": "day",
+  "article": "DE"
+ },
+ {
+  "rank": 100,
+  "text": "mee",
+  "translation": "along / with",
+  "article": "NONE"
+ },
+ {
+  "rank": 101,
+  "text": "staat",
+  "translation": "stands / state",
+  "article": "NONE"
+ },
+ {
+  "rank": 102,
+  "text": "alle",
+  "translation": "all",
+  "article": "NONE"
+ },
+ {
+  "rank": 103,
+  "text": "tijd",
+  "translation": "time",
+  "article": "DE"
+ },
+ {
+  "rank": 104,
+  "text": "zij",
+  "translation": "she / they",
+  "article": "NONE"
+ },
+ {
+  "rank": 105,
+  "text": "zoals",
+  "translation": "such as / like",
+  "article": "NONE"
+ },
+ {
+  "rank": 106,
+  "text": "iets",
+  "translation": "something",
+  "article": "NONE"
+ },
+ {
+  "rank": 107,
+  "text": "komen",
+  "translation": "to come",
+  "article": "NONE"
+ },
+ {
+  "rank": 108,
+  "text": "leven",
+  "translation": "life / to live",
+  "article": "HET"
+ },
+ {
+  "rank": 109,
+  "text": "omdat",
+  "translation": "because",
+  "article": "NONE"
+ },
+ {
+  "rank": 110,
+  "text": "toen",
+  "translation": "when (past) / then",
+  "article": "NONE"
+ },
+ {
+  "rank": 111,
+  "text": "ga",
+  "translation": "go",
+  "article": "NONE"
+ },
+ {
+  "rank": 112,
+  "text": "waren",
+  "translation": "were",
+  "article": "NONE"
+ },
+ {
+  "rank": 113,
+  "text": "hem",
+  "translation": "him",
+  "article": "NONE"
+ },
+ {
+  "rank": 114,
+  "text": "jullie",
+  "translation": "you (plural)",
+  "article": "NONE"
+ },
+ {
+  "rank": 115,
+  "text": "tijdens",
+  "translation": "during",
+  "article": "NONE"
+ },
+ {
+  "rank": 116,
+  "text": "altijd",
+  "translation": "always",
+  "article": "NONE"
+ },
+ {
+  "rank": 117,
+  "text": "tussen",
+  "translation": "between",
+  "article": "NONE"
+ },
+ {
+  "rank": 118,
+  "text": "ja",
+  "translation": "yes",
+  "article": "NONE"
+ },
+ {
+  "rank": 119,
+  "text": "weet",
+  "translation": "know",
+  "article": "NONE"
+ },
+ {
+  "rank": 120,
+  "text": "wie",
+  "translation": "who",
+  "article": "NONE"
+ },
+ {
+  "rank": 121,
+  "text": "laten",
+  "translation": "to let",
+  "article": "NONE"
+ },
+ {
+  "rank": 122,
+  "text": "waarom",
+  "translation": "why",
+  "article": "NONE"
+ },
+ {
+  "rank": 123,
+  "text": "alles",
+  "translation": "everything",
+  "article": "NONE"
+ },
+ {
+  "rank": 124,
+  "text": "net",
+  "translation": "just",
+  "article": "NONE"
+ },
+ {
+  "rank": 125,
+  "text": "via",
+  "translation": "via",
+  "article": "NONE"
+ },
+ {
+  "rank": 126,
+  "text": "even",
+  "translation": "just / for a moment",
+  "article": "NONE"
+ },
+ {
+  "rank": 127,
+  "text": "gewoon",
+  "translation": "just / normal",
+  "article": "NONE"
+ },
+ {
+  "rank": 128,
+  "text": "grote",
+  "translation": "big",
+  "article": "NONE"
+ },
+ {
+  "rank": 129,
+  "text": "man",
+  "translation": "man",
+  "article": "DE"
+ },
+ {
+  "rank": 130,
+  "text": "terug",
+  "translation": "back",
+  "article": "NONE"
+ },
+ {
+  "rank": 131,
+  "text": "af",
+  "translation": "off / finished",
+  "article": "NONE"
+ },
+ {
+  "rank": 132,
+  "text": "laat",
+  "translation": "late / let",
+  "article": "NONE"
+ },
+ {
+  "rank": 133,
+  "text": "zonder",
+  "translation": "without",
+  "article": "NONE"
+ },
+ {
+  "rank": 134,
+  "text": "uur",
+  "translation": "hour",
+  "article": "HET"
+ },
+ {
+  "rank": 135,
+  "text": "steeds",
+  "translation": "always / increasingly",
+  "article": "NONE"
+ },
+ {
+  "rank": 136,
+  "text": "zie",
+  "translation": "see",
+  "article": "NONE"
+ },
+ {
+  "rank": 137,
+  "text": "bent",
+  "translation": "are (jij/u)",
+  "article": "NONE"
+ },
+ {
+  "rank": 138,
+  "text": "eigen",
+  "translation": "own",
+  "article": "NONE"
+ },
+ {
+  "rank": 139,
+  "text": "keer",
+  "translation": "time (occasion)",
+  "article": "NONE"
+ },
+ {
+  "rank": 140,
+  "text": "maakt",
+  "translation": "makes",
+  "article": "NONE"
+ },
+ {
+  "rank": 141,
+  "text": "willen",
+  "translation": "to want",
+  "article": "NONE"
+ },
+ {
+  "rank": 142,
+  "text": "iedereen",
+  "translation": "everyone",
+  "article": "NONE"
+ },
+ {
+  "rank": 143,
+  "text": "weg",
+  "translation": "away / road",
+  "article": "DE"
+ },
+ {
+  "rank": 144,
+  "text": "hele",
+  "translation": "whole",
+  "article": "NONE"
+ },
+ {
+  "rank": 145,
+  "text": "iemand",
+  "translation": "someone",
+  "article": "NONE"
+ },
+ {
+  "rank": 146,
+  "text": "binnen",
+  "translation": "inside / within",
+  "article": "NONE"
+ },
+ {
+  "rank": 147,
+  "text": "uw",
+  "translation": "your (formal)",
+  "article": "NONE"
+ },
+ {
+  "rank": 148,
+  "text": "werden",
+  "translation": "became / were",
+  "article": "NONE"
+ },
+ {
+  "rank": 149,
+  "text": "werk",
+  "translation": "work",
+  "article": "HET"
+ },
+ {
+  "rank": 150,
+  "text": "nooit",
+  "translation": "never",
+  "article": "NONE"
+ },
+ {
+  "rank": 151,
+  "text": "zit",
+  "translation": "sit / sits",
+  "article": "NONE"
+ },
+ {
+  "rank": 152,
+  "text": "één",
+  "translation": "one",
+  "article": "NONE"
+ },
+ {
+  "rank": 153,
+  "text": "drie",
+  "translation": "three",
+  "article": "NONE"
+ },
+ {
+  "rank": 154,
+  "text": "zelf",
+  "translation": "self / myself",
+  "article": "NONE"
+ },
+ {
+  "rank": 155,
+  "text": "aantal",
+  "translation": "number (amount)",
+  "article": "HET"
+ },
+ {
+  "rank": 156,
+  "text": "geven",
+  "translation": "to give",
+  "article": "NONE"
+ },
+ {
+  "rank": 157,
+  "text": "hebt",
+  "translation": "have (jij)",
+  "article": "NONE"
+ },
+ {
+  "rank": 158,
+  "text": "kinderen",
+  "translation": "children",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 159,
+  "text": "samen",
+  "translation": "together",
+  "article": "NONE"
+ },
+ {
+  "rank": 160,
+  "text": "vinden",
+  "translation": "to find / to think",
+  "article": "NONE"
+ },
+ {
+  "rank": 161,
+  "text": "kunt",
+  "translation": "can (jij/u)",
+  "article": "NONE"
+ },
+ {
+  "rank": 162,
+  "text": "plaats",
+  "translation": "place",
+  "article": "DE"
+ },
+ {
+  "rank": 163,
+  "text": "snel",
+  "translation": "fast",
+  "article": "NONE"
+ },
+ {
+  "rank": 164,
+  "text": "toe",
+  "translation": "to / closed",
+  "article": "NONE"
+ },
+ {
+  "rank": 165,
+  "text": "deel",
+  "translation": "part",
+  "article": "HET"
+ },
+ {
+  "rank": 166,
+  "text": "elkaar",
+  "translation": "each other",
+  "article": "NONE"
+ },
+ {
+  "rank": 167,
+  "text": "huis",
+  "translation": "house",
+  "article": "HET"
+ },
+ {
+  "rank": 168,
+  "text": "laatste",
+  "translation": "last",
+  "article": "NONE"
+ },
+ {
+  "rank": 169,
+  "text": "mag",
+  "translation": "may / is allowed",
+  "article": "NONE"
+ },
+ {
+  "rank": 170,
+  "text": "Nederland",
+  "translation": "the Netherlands",
+  "article": "NONE"
+ },
+ {
+  "rank": 171,
+  "text": "nodig",
+  "translation": "needed",
+  "article": "NONE"
+ },
+ {
+  "rank": 172,
+  "text": "vanaf",
+  "translation": "from",
+  "article": "NONE"
+ },
+ {
+  "rank": 173,
+  "text": "vind",
+  "translation": "find / think",
+  "article": "NONE"
+ },
+ {
+  "rank": 174,
+  "text": "vrouw",
+  "translation": "woman / wife",
+  "article": "DE"
+ },
+ {
+  "rank": 175,
+  "text": "weten",
+  "translation": "to know",
+  "article": "NONE"
+ },
+ {
+  "rank": 176,
+  "text": "doet",
+  "translation": "does",
+  "article": "NONE"
+ },
+ {
+  "rank": 177,
+  "text": "krijgen",
+  "translation": "to get",
+  "article": "NONE"
+ },
+ {
+  "rank": 178,
+  "text": "want",
+  "translation": "because",
+  "article": "NONE"
+ },
+ {
+  "rank": 179,
+  "text": "allemaal",
+  "translation": "all of it",
+  "article": "NONE"
+ },
+ {
+  "rank": 180,
+  "text": "beter",
+  "translation": "better",
+  "article": "NONE"
+ },
+ {
+  "rank": 181,
+  "text": "erg",
+  "translation": "very / bad",
+  "article": "NONE"
+ },
+ {
+  "rank": 182,
+  "text": "staan",
+  "translation": "to stand",
+  "article": "NONE"
+ },
+ {
+  "rank": 183,
+  "text": "zeggen",
+  "translation": "to say",
+  "article": "NONE"
+ },
+ {
+  "rank": 184,
+  "text": "zegt",
+  "translation": "says",
+  "article": "NONE"
+ },
+ {
+  "rank": 185,
+  "text": "denk",
+  "translation": "think",
+  "article": "NONE"
+ },
+ {
+  "rank": 186,
+  "text": "gemaakt",
+  "translation": "made",
+  "article": "NONE"
+ },
+ {
+  "rank": 187,
+  "text": "land",
+  "translation": "country",
+  "article": "HET"
+ },
+ {
+  "rank": 188,
+  "text": "naam",
+  "translation": "name",
+  "article": "DE"
+ },
+ {
+  "rank": 189,
+  "text": "zeker",
+  "translation": "sure / certainly",
+  "article": "NONE"
+ },
+ {
+  "rank": 190,
+  "text": "zullen",
+  "translation": "will / shall",
+  "article": "NONE"
+ },
+ {
+  "rank": 191,
+  "text": "misschien",
+  "translation": "maybe",
+  "article": "NONE"
+ },
+ {
+  "rank": 192,
+  "text": "stad",
+  "translation": "city",
+  "article": "DE"
+ },
+ {
+  "rank": 193,
+  "text": "verschillende",
+  "translation": "different / various",
+  "article": "NONE"
+ },
+ {
+  "rank": 194,
+  "text": "volgens",
+  "translation": "according to",
+  "article": "NONE"
+ },
+ {
+  "rank": 195,
+  "text": "anders",
+  "translation": "otherwise / different",
+  "article": "NONE"
+ },
+ {
+  "rank": 196,
+  "text": "goede",
+  "translation": "good",
+  "article": "NONE"
+ },
+ {
+  "rank": 197,
+  "text": "houden",
+  "translation": "to hold / to love",
+  "article": "NONE"
+ },
+ {
+  "rank": 198,
+  "text": "volgende",
+  "translation": "next",
+  "article": "NONE"
+ },
+ {
+  "rank": 199,
+  "text": "blijven",
+  "translation": "to stay",
+  "article": "NONE"
+ },
+ {
+  "rank": 200,
+  "text": "graag",
+  "translation": "gladly / please",
+  "article": "NONE"
+ },
+ {
+  "rank": 201,
+  "text": "jou",
+  "translation": "you",
+  "article": "NONE"
+ },
+ {
+  "rank": 202,
+  "text": "kwam",
+  "translation": "came",
+  "article": "NONE"
+ },
+ {
+  "rank": 203,
+  "text": "verder",
+  "translation": "further",
+  "article": "NONE"
+ },
+ {
+  "rank": 204,
+  "text": "wanneer",
+  "translation": "when",
+  "article": "NONE"
+ },
+ {
+  "rank": 205,
+  "text": "beste",
+  "translation": "best / dear",
+  "article": "NONE"
+ },
+ {
+  "rank": 206,
+  "text": "lang",
+  "translation": "long",
+  "article": "NONE"
+ },
+ {
+  "rank": 207,
+  "text": "niets",
+  "translation": "nothing",
+  "article": "NONE"
+ },
+ {
+  "rank": 208,
+  "text": "per",
+  "translation": "per",
+  "article": "NONE"
+ },
+ {
+  "rank": 209,
+  "text": "vandaag",
+  "translation": "today",
+  "article": "NONE"
+ },
+ {
+  "rank": 210,
+  "text": "vragen",
+  "translation": "to ask / questions",
+  "article": "NONE"
+ },
+ {
+  "rank": 211,
+  "text": "werken",
+  "translation": "to work",
+  "article": "NONE"
+ },
+ {
+  "rank": 212,
+  "text": "dagen",
+  "translation": "days",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 213,
+  "text": "eerst",
+  "translation": "first",
+  "article": "NONE"
+ },
+ {
+  "rank": 214,
+  "text": "elke",
+  "translation": "every",
+  "article": "NONE"
+ },
+ {
+  "rank": 215,
+  "text": "vraag",
+  "translation": "question / ask",
+  "article": "DE"
+ },
+ {
+  "rank": 216,
+  "text": "zelfs",
+  "translation": "even",
+  "article": "NONE"
+ },
+ {
+  "rank": 217,
+  "text": "gebruikt",
+  "translation": "used",
+  "article": "NONE"
+ },
+ {
+  "rank": 218,
+  "text": "gezien",
+  "translation": "seen",
+  "article": "NONE"
+ },
+ {
+  "rank": 219,
+  "text": "ging",
+  "translation": "went",
+  "article": "NONE"
+ },
+ {
+  "rank": 220,
+  "text": "nee",
+  "translation": "no",
+  "article": "NONE"
+ },
+ {
+  "rank": 221,
+  "text": "wereld",
+  "translation": "world",
+  "article": "DE"
+ },
+ {
+  "rank": 222,
+  "text": "helemaal",
+  "translation": "completely",
+  "article": "NONE"
+ },
+ {
+  "rank": 223,
+  "text": "jaren",
+  "translation": "years",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 224,
+  "text": "kom",
+  "translation": "come",
+  "article": "NONE"
+ },
+ {
+  "rank": 225,
+  "text": "lijkt",
+  "translation": "seems",
+  "article": "NONE"
+ },
+ {
+  "rank": 226,
+  "text": "paar",
+  "translation": "couple / pair",
+  "article": "HET"
+ },
+ {
+  "rank": 227,
+  "text": "doe",
+  "translation": "do",
+  "article": "NONE"
+ },
+ {
+  "rank": 228,
+  "text": "foto",
+  "translation": "photo",
+  "article": "DE"
+ },
+ {
+  "rank": 229,
+  "text": "geld",
+  "translation": "money",
+  "article": "HET"
+ },
+ {
+  "rank": 230,
+  "text": "kijk",
+  "translation": "look",
+  "article": "NONE"
+ },
+ {
+  "rank": 231,
+  "text": "vooral",
+  "translation": "especially",
+  "article": "NONE"
+ },
+ {
+  "rank": 232,
+  "text": "leuk",
+  "translation": "nice / fun",
+  "article": "NONE"
+ },
+ {
+  "rank": 233,
+  "text": "nemen",
+  "translation": "to take",
+  "article": "NONE"
+ },
+ {
+  "rank": 234,
+  "text": "vaak",
+  "translation": "often",
+  "article": "NONE"
+ },
+ {
+  "rank": 235,
+  "text": "achter",
+  "translation": "behind",
+  "article": "NONE"
+ },
+ {
+  "rank": 236,
+  "text": "gedaan",
+  "translation": "done",
+  "article": "NONE"
+ },
+ {
+  "rank": 237,
+  "text": "groot",
+  "translation": "big",
+  "article": "NONE"
+ },
+ {
+  "rank": 238,
+  "text": "natuurlijk",
+  "translation": "of course / natural",
+  "article": "NONE"
+ },
+ {
+  "rank": 239,
+  "text": "sinds",
+  "translation": "since",
+  "article": "NONE"
+ },
+ {
+  "rank": 240,
+  "text": "bijna",
+  "translation": "almost",
+  "article": "NONE"
+ },
+ {
+  "rank": 241,
+  "text": "geeft",
+  "translation": "gives",
+  "article": "NONE"
+ },
+ {
+  "rank": 242,
+  "text": "kijken",
+  "translation": "to look / to watch",
+  "article": "NONE"
+ },
+ {
+  "rank": 243,
+  "text": "mooi",
+  "translation": "beautiful",
+  "article": "NONE"
+ },
+ {
+  "rank": 244,
+  "text": "ten",
+  "translation": "at / to",
+  "article": "NONE"
+ },
+ {
+  "rank": 245,
+  "text": "week",
+  "translation": "week",
+  "article": "DE"
+ },
+ {
+  "rank": 246,
+  "text": "dood",
+  "translation": "dead / death",
+  "article": "DE"
+ },
+ {
+  "rank": 247,
+  "text": "hadden",
+  "translation": "had (plural)",
+  "article": "NONE"
+ },
+ {
+  "rank": 248,
+  "text": "familie",
+  "translation": "family",
+  "article": "DE"
+ },
+ {
+  "rank": 249,
+  "text": "kon",
+  "translation": "could",
+  "article": "NONE"
+ },
+ {
+  "rank": 250,
+  "text": "rond",
+  "translation": "around / round",
+  "article": "NONE"
+ },
+ {
+  "rank": 251,
+  "text": "wilt",
+  "translation": "want (jij/u)",
+  "article": "NONE"
+ },
+ {
+  "rank": 252,
+  "text": "zitten",
+  "translation": "to sit",
+  "article": "NONE"
+ },
+ {
+  "rank": 253,
+  "text": "jouw",
+  "translation": "your",
+  "article": "NONE"
+ },
+ {
+  "rank": 254,
+  "text": "kleine",
+  "translation": "small",
+  "article": "NONE"
+ },
+ {
+  "rank": 255,
+  "text": "moment",
+  "translation": "moment",
+  "article": "HET"
+ },
+ {
+  "rank": 256,
+  "text": "tweede",
+  "translation": "second",
+  "article": "NONE"
+ },
+ {
+  "rank": 257,
+  "text": "vrouwen",
+  "translation": "women",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 258,
+  "text": "ligt",
+  "translation": "lies",
+  "article": "NONE"
+ },
+ {
+  "rank": 259,
+  "text": "manier",
+  "translation": "way / manner",
+  "article": "DE"
+ },
+ {
+  "rank": 260,
+  "text": "politie",
+  "translation": "police",
+  "article": "DE"
+ },
+ {
+  "rank": 261,
+  "text": "welke",
+  "translation": "which",
+  "article": "NONE"
+ },
+ {
+  "rank": 262,
+  "text": "buiten",
+  "translation": "outside",
+  "article": "NONE"
+ },
+ {
+  "rank": 263,
+  "text": "enkele",
+  "translation": "a few",
+  "article": "NONE"
+ },
+ {
+  "rank": 264,
+  "text": "geleden",
+  "translation": "ago",
+  "article": "NONE"
+ },
+ {
+  "rank": 265,
+  "text": "geweest",
+  "translation": "been",
+  "article": "NONE"
+ },
+ {
+  "rank": 266,
+  "text": "kun",
+  "translation": "can (jij, in questions)",
+  "article": "NONE"
+ },
+ {
+  "rank": 267,
+  "text": "water",
+  "translation": "water",
+  "article": "HET"
+ },
+ {
+  "rank": 268,
+  "text": "zei",
+  "translation": "said",
+  "article": "NONE"
+ },
+ {
+  "rank": 269,
+  "text": "eten",
+  "translation": "to eat / food",
+  "article": "HET"
+ },
+ {
+  "rank": 270,
+  "text": "klaar",
+  "translation": "ready / done",
+  "article": "NONE"
+ },
+ {
+  "rank": 271,
+  "text": "mannen",
+  "translation": "men",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 272,
+  "text": "nieuw",
+  "translation": "new",
+  "article": "NONE"
+ },
+ {
+  "rank": 273,
+  "text": "oude",
+  "translation": "old",
+  "article": "NONE"
+ },
+ {
+  "rank": 274,
+  "text": "september",
+  "translation": "September",
+  "article": "NONE"
+ },
+ {
+  "rank": 275,
+  "text": "ter",
+  "translation": "at the / for",
+  "article": "NONE"
+ },
+ {
+  "rank": 276,
+  "text": "denken",
+  "translation": "to think",
+  "article": "NONE"
+ },
+ {
+  "rank": 277,
+  "text": "echter",
+  "translation": "however",
+  "article": "NONE"
+ },
+ {
+  "rank": 278,
+  "text": "enige",
+  "translation": "only / some",
+  "article": "NONE"
+ },
+ {
+  "rank": 279,
+  "text": "gebruik",
+  "translation": "use",
+  "article": "HET"
+ },
+ {
+  "rank": 280,
+  "text": "helpen",
+  "translation": "to help",
+  "article": "NONE"
+ },
+ {
+  "rank": 281,
+  "text": "hoop",
+  "translation": "hope",
+  "article": "DE"
+ },
+ {
+  "rank": 282,
+  "text": "men",
+  "translation": "one (people)",
+  "article": "NONE"
+ },
+ {
+  "rank": 283,
+  "text": "minder",
+  "translation": "less",
+  "article": "NONE"
+ },
+ {
+  "rank": 284,
+  "text": "nou",
+  "translation": "well / now",
+  "article": "NONE"
+ },
+ {
+  "rank": 285,
+  "text": "open",
+  "translation": "open",
+  "article": "NONE"
+ },
+ {
+  "rank": 286,
+  "text": "beetje",
+  "translation": "bit",
+  "article": "HET"
+ },
+ {
+  "rank": 287,
+  "text": "bekend",
+  "translation": "known",
+  "article": "NONE"
+ },
+ {
+  "rank": 288,
+  "text": "dingen",
+  "translation": "things",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 289,
+  "text": "genoeg",
+  "translation": "enough",
+  "article": "NONE"
+ },
+ {
+  "rank": 290,
+  "text": "groep",
+  "translation": "group",
+  "article": "DE"
+ },
+ {
+  "rank": 291,
+  "text": "later",
+  "translation": "later",
+  "article": "NONE"
+ },
+ {
+  "rank": 292,
+  "text": "maart",
+  "translation": "March",
+  "article": "NONE"
+ },
+ {
+  "rank": 293,
+  "text": "mogelijk",
+  "translation": "possible",
+  "article": "NONE"
+ },
+ {
+  "rank": 294,
+  "text": "ziet",
+  "translation": "sees",
+  "article": "NONE"
+ },
+ {
+  "rank": 295,
+  "text": "auto",
+  "translation": "car",
+  "article": "DE"
+ },
+ {
+  "rank": 296,
+  "text": "school",
+  "translation": "school",
+  "article": "DE"
+ },
+ {
+  "rank": 297,
+  "text": "soms",
+  "translation": "sometimes",
+  "article": "NONE"
+ },
+ {
+  "rank": 298,
+  "text": "thuis",
+  "translation": "at home",
+  "article": "NONE"
+ },
+ {
+  "rank": 299,
+  "text": "film",
+  "translation": "film",
+  "article": "DE"
+ },
+ {
+  "rank": 300,
+  "text": "gebruiken",
+  "translation": "to use",
+  "article": "NONE"
+ },
+ {
+  "rank": 301,
+  "text": "krijgt",
+  "translation": "gets",
+  "article": "NONE"
+ },
+ {
+  "rank": 302,
+  "text": "mooie",
+  "translation": "beautiful",
+  "article": "NONE"
+ },
+ {
+  "rank": 303,
+  "text": "niks",
+  "translation": "nothing",
+  "article": "NONE"
+ },
+ {
+  "rank": 304,
+  "text": "spelen",
+  "translation": "to play",
+  "article": "NONE"
+ },
+ {
+  "rank": 305,
+  "text": "zoek",
+  "translation": "search / look for",
+  "article": "NONE"
+ },
+ {
+  "rank": 306,
+  "text": "blijft",
+  "translation": "stays",
+  "article": "NONE"
+ },
+ {
+  "rank": 307,
+  "text": "hen",
+  "translation": "them",
+  "article": "NONE"
+ },
+ {
+  "rank": 308,
+  "text": "onderzoek",
+  "translation": "research",
+  "article": "HET"
+ },
+ {
+  "rank": 309,
+  "text": "terwijl",
+  "translation": "while",
+  "article": "NONE"
+ },
+ {
+  "rank": 310,
+  "text": "vier",
+  "translation": "four",
+  "article": "NONE"
+ },
+ {
+  "rank": 311,
+  "text": "zeg",
+  "translation": "say",
+  "article": "NONE"
+ },
+ {
+  "rank": 312,
+  "text": "zorgen",
+  "translation": "to take care / worries",
+  "article": "NONE"
+ },
+ {
+  "rank": 313,
+  "text": "eigenlijk",
+  "translation": "actually",
+  "article": "NONE"
+ },
+ {
+  "rank": 314,
+  "text": "informatie",
+  "translation": "information",
+  "article": "DE"
+ },
+ {
+  "rank": 315,
+  "text": "pas",
+  "translation": "only just / pass",
+  "article": "NONE"
+ },
+ {
+  "rank": 316,
+  "text": "waarin",
+  "translation": "in which",
+  "article": "NONE"
+ },
+ {
+  "rank": 317,
+  "text": "Amsterdam",
+  "translation": "Amsterdam",
+  "article": "NONE"
+ },
+ {
+  "rank": 318,
+  "text": "april",
+  "translation": "April",
+  "article": "NONE"
+ },
+ {
+  "rank": 319,
+  "text": "probleem",
+  "translation": "problem",
+  "article": "HET"
+ },
+ {
+  "rank": 320,
+  "text": "vanuit",
+  "translation": "from (out of)",
+  "article": "NONE"
+ },
+ {
+  "rank": 321,
+  "text": "video",
+  "translation": "video",
+  "article": "DE"
+ },
+ {
+  "rank": 322,
+  "text": "vindt",
+  "translation": "finds / thinks",
+  "article": "NONE"
+ },
+ {
+  "rank": 323,
+  "text": "zouden",
+  "translation": "would (plural)",
+  "article": "NONE"
+ },
+ {
+  "rank": 324,
+  "text": "maak",
+  "translation": "make",
+  "article": "NONE"
+ },
+ {
+  "rank": 325,
+  "text": "ooit",
+  "translation": "ever",
+  "article": "NONE"
+ },
+ {
+  "rank": 326,
+  "text": "soort",
+  "translation": "kind / sort",
+  "article": "DE"
+ },
+ {
+  "rank": 327,
+  "text": "vader",
+  "translation": "father",
+  "article": "DE"
+ },
+ {
+  "rank": 328,
+  "text": "vast",
+  "translation": "fixed / surely",
+  "article": "NONE"
+ },
+ {
+  "rank": 329,
+  "text": "vrienden",
+  "translation": "friends",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 330,
+  "text": "zeer",
+  "translation": "very",
+  "article": "NONE"
+ },
+ {
+  "rank": 331,
+  "text": "zuid",
+  "translation": "south",
+  "article": "NONE"
+ },
+ {
+  "rank": 332,
+  "text": "artikel",
+  "translation": "article",
+  "article": "HET"
+ },
+ {
+  "rank": 333,
+  "text": "begin",
+  "translation": "beginning",
+  "article": "HET"
+ },
+ {
+  "rank": 334,
+  "text": "gebied",
+  "translation": "area",
+  "article": "HET"
+ },
+ {
+  "rank": 335,
+  "text": "moest",
+  "translation": "had to",
+  "article": "NONE"
+ },
+ {
+  "rank": 336,
+  "text": "vrij",
+  "translation": "free",
+  "article": "NONE"
+ },
+ {
+  "rank": 337,
+  "text": "werkt",
+  "translation": "works",
+  "article": "NONE"
+ },
+ {
+  "rank": 338,
+  "text": "zodat",
+  "translation": "so that",
+  "article": "NONE"
+ },
+ {
+  "rank": 339,
+  "text": "Amerikaanse",
+  "translation": "American",
+  "article": "NONE"
+ },
+ {
+  "rank": 340,
+  "text": "best",
+  "translation": "best / quite",
+  "article": "NONE"
+ },
+ {
+  "rank": 341,
+  "text": "daarom",
+  "translation": "that's why",
+  "article": "NONE"
+ },
+ {
+  "rank": 342,
+  "text": "idee",
+  "translation": "idea",
+  "article": "HET"
+ },
+ {
+  "rank": 343,
+  "text": "leren",
+  "translation": "to learn",
+  "article": "NONE"
+ },
+ {
+  "rank": 344,
+  "text": "moeder",
+  "translation": "mother",
+  "article": "DE"
+ },
+ {
+  "rank": 345,
+  "text": "ongeveer",
+  "translation": "about / roughly",
+  "article": "NONE"
+ },
+ {
+  "rank": 346,
+  "text": "regio",
+  "translation": "region",
+  "article": "DE"
+ },
+ {
+  "rank": 347,
+  "text": "vijf",
+  "translation": "five",
+  "article": "NONE"
+ },
+ {
+  "rank": 348,
+  "text": "boven",
+  "translation": "above / upstairs",
+  "article": "NONE"
+ },
+ {
+  "rank": 349,
+  "text": "der",
+  "translation": "of the (old)",
+  "article": "NONE"
+ },
+ {
+  "rank": 350,
+  "text": "niemand",
+  "translation": "nobody",
+  "article": "NONE"
+ },
+ {
+  "rank": 351,
+  "text": "oktober",
+  "translation": "October",
+  "article": "NONE"
+ },
+ {
+  "rank": 352,
+  "text": "verhaal",
+  "translation": "story",
+  "article": "HET"
+ },
+ {
+  "rank": 353,
+  "text": "brengen",
+  "translation": "to bring",
+  "article": "NONE"
+ },
+ {
+  "rank": 354,
+  "text": "eerder",
+  "translation": "earlier",
+  "article": "NONE"
+ },
+ {
+  "rank": 355,
+  "text": "kans",
+  "translation": "chance",
+  "article": "DE"
+ },
+ {
+  "rank": 356,
+  "text": "meest",
+  "translation": "most",
+  "article": "NONE"
+ },
+ {
+  "rank": 357,
+  "text": "grootste",
+  "translation": "biggest",
+  "article": "NONE"
+ },
+ {
+  "rank": 358,
+  "text": "hand",
+  "translation": "hand",
+  "article": "DE"
+ },
+ {
+  "rank": 359,
+  "text": "horen",
+  "translation": "to hear",
+  "article": "NONE"
+ },
+ {
+  "rank": 360,
+  "text": "november",
+  "translation": "November",
+  "article": "NONE"
+ },
+ {
+  "rank": 361,
+  "text": "opnieuw",
+  "translation": "again",
+  "article": "NONE"
+ },
+ {
+  "rank": 362,
+  "text": "ander",
+  "translation": "other",
+  "article": "NONE"
+ },
+ {
+  "rank": 363,
+  "text": "bestaat",
+  "translation": "exists",
+  "article": "NONE"
+ },
+ {
+  "rank": 364,
+  "text": "echte",
+  "translation": "real",
+  "article": "NONE"
+ },
+ {
+  "rank": 365,
+  "text": "kreeg",
+  "translation": "got",
+  "article": "NONE"
+ },
+ {
+  "rank": 366,
+  "text": "meisje",
+  "translation": "girl",
+  "article": "HET"
+ },
+ {
+  "rank": 367,
+  "text": "muziek",
+  "translation": "music",
+  "article": "DE"
+ },
+ {
+  "rank": 368,
+  "text": "naast",
+  "translation": "next to",
+  "article": "NONE"
+ },
+ {
+  "rank": 369,
+  "text": "slechts",
+  "translation": "only",
+  "article": "NONE"
+ },
+ {
+  "rank": 370,
+  "text": "waarbij",
+  "translation": "whereby",
+  "article": "NONE"
+ },
+ {
+  "rank": 371,
+  "text": "zetten",
+  "translation": "to put",
+  "article": "NONE"
+ },
+ {
+  "rank": 372,
+  "text": "zoon",
+  "translation": "son",
+  "article": "DE"
+ },
+ {
+  "rank": 373,
+  "text": "daarna",
+  "translation": "after that",
+  "article": "NONE"
+ },
+ {
+  "rank": 374,
+  "text": "duidelijk",
+  "translation": "clear",
+  "article": "NONE"
+ },
+ {
+  "rank": 375,
+  "text": "hoofd",
+  "translation": "head",
+  "article": "HET"
+ },
+ {
+  "rank": 376,
+  "text": "kind",
+  "translation": "child",
+  "article": "HET"
+ },
+ {
+  "rank": 377,
+  "text": "minuten",
+  "translation": "minutes",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 378,
+  "text": "vond",
+  "translation": "found / thought",
+  "article": "NONE"
+ },
+ {
+  "rank": 379,
+  "text": "wachten",
+  "translation": "to wait",
+  "article": "NONE"
+ },
+ {
+  "rank": 380,
+  "text": "zorg",
+  "translation": "care / worry",
+  "article": "DE"
+ },
+ {
+  "rank": 381,
+  "text": "zowel",
+  "translation": "both",
+  "article": "NONE"
+ },
+ {
+  "rank": 382,
+  "text": "boek",
+  "translation": "book",
+  "article": "HET"
+ },
+ {
+  "rank": 383,
+  "text": "dank",
+  "translation": "thanks",
+  "article": "DE"
+ },
+ {
+  "rank": 384,
+  "text": "gehad",
+  "translation": "had (past participle)",
+  "article": "NONE"
+ },
+ {
+  "rank": 385,
+  "text": "gemeente",
+  "translation": "municipality / council",
+  "article": "DE"
+ },
+ {
+  "rank": 386,
+  "text": "gratis",
+  "translation": "free (no cost)",
+  "article": "NONE"
+ },
+ {
+  "rank": 387,
+  "text": "hoor",
+  "translation": "hear / you know",
+  "article": "NONE"
+ },
+ {
+  "rank": 388,
+  "text": "hou",
+  "translation": "hold / love",
+  "article": "NONE"
+ },
+ {
+  "rank": 389,
+  "text": "lekker",
+  "translation": "tasty / nice",
+  "article": "NONE"
+ },
+ {
+  "rank": 390,
+  "text": "maanden",
+  "translation": "months",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 391,
+  "text": "problemen",
+  "translation": "problems",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 392,
+  "text": "team",
+  "translation": "team",
+  "article": "HET"
+ },
+ {
+  "rank": 393,
+  "text": "vroeg",
+  "translation": "early / asked",
+  "article": "NONE"
+ },
+ {
+  "rank": 394,
+  "text": "weinig",
+  "translation": "little / few",
+  "article": "NONE"
+ },
+ {
+  "rank": 395,
+  "text": "belangrijk",
+  "translation": "important",
+  "article": "NONE"
+ },
+ {
+  "rank": 396,
+  "text": "blij",
+  "translation": "happy",
+  "article": "NONE"
+ },
+ {
+  "rank": 397,
+  "text": "druk",
+  "translation": "busy / pressure",
+  "article": "DE"
+ },
+ {
+  "rank": 398,
+  "text": "gelijk",
+  "translation": "equal / right",
+  "article": "NONE"
+ },
+ {
+  "rank": 399,
+  "text": "houdt",
+  "translation": "holds / loves",
+  "article": "NONE"
+ },
+ {
+  "rank": 400,
+  "text": "lopen",
+  "translation": "to walk",
+  "article": "NONE"
+ },
+ {
+  "rank": 401,
+  "text": "mogen",
+  "translation": "to be allowed",
+  "article": "NONE"
+ },
+ {
+  "rank": 402,
+  "text": "oud",
+  "translation": "old",
+  "article": "NONE"
+ },
+ {
+  "rank": 403,
+  "text": "precies",
+  "translation": "exactly",
+  "article": "NONE"
+ },
+ {
+  "rank": 404,
+  "text": "vol",
+  "translation": "full",
+  "article": "NONE"
+ },
+ {
+  "rank": 405,
+  "text": "afgelopen",
+  "translation": "past / last",
+  "article": "NONE"
+ },
+ {
+  "rank": 406,
+  "text": "beginnen",
+  "translation": "to begin",
+  "article": "NONE"
+ },
+ {
+  "rank": 407,
+  "text": "betekent",
+  "translation": "means",
+  "article": "NONE"
+ },
+ {
+  "rank": 408,
+  "text": "december",
+  "translation": "December",
+  "article": "NONE"
+ },
+ {
+  "rank": 409,
+  "text": "dezelfde",
+  "translation": "the same",
+  "article": "NONE"
+ },
+ {
+  "rank": 410,
+  "text": "geval",
+  "translation": "case",
+  "article": "HET"
+ },
+ {
+  "rank": 411,
+  "text": "miljoen",
+  "translation": "million",
+  "article": "HET"
+ },
+ {
+  "rank": 412,
+  "text": "sommige",
+  "translation": "some",
+  "article": "NONE"
+ },
+ {
+  "rank": 413,
+  "text": "zoeken",
+  "translation": "to search",
+  "article": "NONE"
+ },
+ {
+  "rank": 414,
+  "text": "zoveel",
+  "translation": "so much / so many",
+  "article": "NONE"
+ },
+ {
+  "rank": 415,
+  "text": "halen",
+  "translation": "to fetch / to get",
+  "article": "NONE"
+ },
+ {
+  "rank": 416,
+  "text": "lange",
+  "translation": "long",
+  "article": "NONE"
+ },
+ {
+  "rank": 417,
+  "text": "lezen",
+  "translation": "to read",
+  "article": "NONE"
+ },
+ {
+  "rank": 418,
+  "text": "mei",
+  "translation": "May",
+  "article": "NONE"
+ },
+ {
+  "rank": 419,
+  "text": "moeilijk",
+  "translation": "difficult",
+  "article": "NONE"
+ },
+ {
+  "rank": 420,
+  "text": "nummer",
+  "translation": "number",
+  "article": "HET"
+ },
+ {
+  "rank": 421,
+  "text": "ouders",
+  "translation": "parents",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 422,
+  "text": "partij",
+  "translation": "party",
+  "article": "DE"
+ },
+ {
+  "rank": 423,
+  "text": "top",
+  "translation": "top",
+  "article": "DE"
+ },
+ {
+  "rank": 424,
+  "text": "weken",
+  "translation": "weeks",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 425,
+  "text": "zaken",
+  "translation": "business / matters",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 426,
+  "text": "bezig",
+  "translation": "busy",
+  "article": "NONE"
+ },
+ {
+  "rank": 427,
+  "text": "januari",
+  "translation": "January",
+  "article": "NONE"
+ },
+ {
+  "rank": 428,
+  "text": "langs",
+  "translation": "along / past",
+  "article": "NONE"
+ },
+ {
+  "rank": 429,
+  "text": "morgen",
+  "translation": "tomorrow / morning",
+  "article": "NONE"
+ },
+ {
+  "rank": 430,
+  "text": "hulp",
+  "translation": "help",
+  "article": "DE"
+ },
+ {
+  "rank": 431,
+  "text": "klein",
+  "translation": "small",
+  "article": "NONE"
+ },
+ {
+  "rank": 432,
+  "text": "krijg",
+  "translation": "get",
+  "article": "NONE"
+ },
+ {
+  "rank": 433,
+  "text": "nadat",
+  "translation": "after",
+  "article": "NONE"
+ },
+ {
+  "rank": 434,
+  "text": "vele",
+  "translation": "many",
+  "article": "NONE"
+ },
+ {
+  "rank": 435,
+  "text": "bedankt",
+  "translation": "thanks",
+  "article": "NONE"
+ },
+ {
+  "rank": 436,
+  "text": "bijvoorbeeld",
+  "translation": "for example",
+  "article": "NONE"
+ },
+ {
+  "rank": 437,
+  "text": "delen",
+  "translation": "to share / parts",
+  "article": "NONE"
+ },
+ {
+  "rank": 438,
+  "text": "gevonden",
+  "translation": "found",
+  "article": "NONE"
+ },
+ {
+  "rank": 439,
+  "text": "maand",
+  "translation": "month",
+  "article": "DE"
+ },
+ {
+  "rank": 440,
+  "text": "noord",
+  "translation": "north",
+  "article": "NONE"
+ },
+ {
+  "rank": 441,
+  "text": "oorlog",
+  "translation": "war",
+  "article": "DE"
+ },
+ {
+  "rank": 442,
+  "text": "praten",
+  "translation": "to talk",
+  "article": "NONE"
+ },
+ {
+  "rank": 443,
+  "text": "recht",
+  "translation": "right / straight",
+  "article": "HET"
+ },
+ {
+  "rank": 444,
+  "text": "wilde",
+  "translation": "wanted",
+  "article": "NONE"
+ },
+ {
+  "rank": 445,
+  "text": "zag",
+  "translation": "saw",
+  "article": "NONE"
+ },
+ {
+  "rank": 446,
+  "text": "zet",
+  "translation": "put",
+  "article": "NONE"
+ },
+ {
+  "rank": 447,
+  "text": "begon",
+  "translation": "began",
+  "article": "NONE"
+ },
+ {
+  "rank": 448,
+  "text": "einde",
+  "translation": "end",
+  "article": "HET"
+ },
+ {
+  "rank": 449,
+  "text": "kamer",
+  "translation": "room",
+  "article": "DE"
+ },
+ {
+  "rank": 450,
+  "text": "maakte",
+  "translation": "made",
+  "article": "NONE"
+ },
+ {
+  "rank": 451,
+  "text": "meeste",
+  "translation": "most",
+  "article": "NONE"
+ },
+ {
+  "rank": 452,
+  "text": "plaatsen",
+  "translation": "places / to place",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 453,
+  "text": "prijs",
+  "translation": "price / prize",
+  "article": "DE"
+ },
+ {
+  "rank": 454,
+  "text": "programma",
+  "translation": "programme",
+  "article": "HET"
+ },
+ {
+  "rank": 455,
+  "text": "stond",
+  "translation": "stood",
+  "article": "NONE"
+ },
+ {
+  "rank": 456,
+  "text": "gaf",
+  "translation": "gave",
+  "article": "NONE"
+ },
+ {
+  "rank": 457,
+  "text": "liggen",
+  "translation": "to lie",
+  "article": "NONE"
+ },
+ {
+  "rank": 458,
+  "text": "meisjes",
+  "translation": "girls",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 459,
+  "text": "neem",
+  "translation": "take",
+  "article": "NONE"
+ },
+ {
+  "rank": 460,
+  "text": "orde",
+  "translation": "order",
+  "article": "DE"
+ },
+ {
+  "rank": 461,
+  "text": "volgen",
+  "translation": "to follow",
+  "article": "NONE"
+ },
+ {
+  "rank": 462,
+  "text": "deed",
+  "translation": "did",
+  "article": "NONE"
+ },
+ {
+  "rank": 463,
+  "text": "geef",
+  "translation": "give",
+  "article": "NONE"
+ },
+ {
+  "rank": 464,
+  "text": "geplaatst",
+  "translation": "placed / posted",
+  "article": "NONE"
+ },
+ {
+  "rank": 465,
+  "text": "juist",
+  "translation": "exactly / right",
+  "article": "NONE"
+ },
+ {
+  "rank": 466,
+  "text": "kant",
+  "translation": "side",
+  "article": "DE"
+ },
+ {
+  "rank": 467,
+  "text": "landen",
+  "translation": "countries",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 468,
+  "text": "reden",
+  "translation": "reason",
+  "article": "DE"
+ },
+ {
+  "rank": 469,
+  "text": "vanwege",
+  "translation": "because of",
+  "article": "NONE"
+ },
+ {
+  "rank": 470,
+  "text": "waardoor",
+  "translation": "because of which",
+  "article": "NONE"
+ },
+ {
+  "rank": 471,
+  "text": "zaak",
+  "translation": "matter / shop",
+  "article": "DE"
+ },
+ {
+  "rank": 472,
+  "text": "elk",
+  "translation": "each",
+  "article": "NONE"
+ },
+ {
+  "rank": 473,
+  "text": "euro",
+  "translation": "euro",
+  "article": "DE"
+ },
+ {
+  "rank": 474,
+  "text": "gevoel",
+  "translation": "feeling",
+  "article": "HET"
+ },
+ {
+  "rank": 475,
+  "text": "geworden",
+  "translation": "become",
+  "article": "NONE"
+ },
+ {
+  "rank": 476,
+  "text": "jonge",
+  "translation": "young",
+  "article": "NONE"
+ },
+ {
+  "rank": 477,
+  "text": "media",
+  "translation": "media",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 478,
+  "text": "valt",
+  "translation": "falls",
+  "article": "NONE"
+ },
+ {
+  "rank": 479,
+  "text": "voordat",
+  "translation": "before",
+  "article": "NONE"
+ },
+ {
+  "rank": 480,
+  "text": "aandacht",
+  "translation": "attention",
+  "article": "DE"
+ },
+ {
+  "rank": 481,
+  "text": "anderen",
+  "translation": "others",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 482,
+  "text": "beide",
+  "translation": "both",
+  "article": "NONE"
+ },
+ {
+  "rank": 483,
+  "text": "dacht",
+  "translation": "thought",
+  "article": "NONE"
+ },
+ {
+  "rank": 484,
+  "text": "geschiedenis",
+  "translation": "history",
+  "article": "DE"
+ },
+ {
+  "rank": 485,
+  "text": "hetzelfde",
+  "translation": "the same",
+  "article": "NONE"
+ },
+ {
+  "rank": 486,
+  "text": "juli",
+  "translation": "July",
+  "article": "NONE"
+ },
+ {
+  "rank": 487,
+  "text": "lees",
+  "translation": "read",
+  "article": "NONE"
+ },
+ {
+  "rank": 488,
+  "text": "midden",
+  "translation": "middle",
+  "article": "HET"
+ },
+ {
+  "rank": 489,
+  "text": "ogen",
+  "translation": "eyes",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 490,
+  "text": "proberen",
+  "translation": "to try",
+  "article": "NONE"
+ },
+ {
+  "rank": 491,
+  "text": "slecht",
+  "translation": "bad",
+  "article": "NONE"
+ },
+ {
+  "rank": 492,
+  "text": "stuk",
+  "translation": "piece / broken",
+  "article": "HET"
+ },
+ {
+  "rank": 493,
+  "text": "vervolgens",
+  "translation": "then / next",
+  "article": "NONE"
+ },
+ {
+  "rank": 494,
+  "text": "waarschijnlijk",
+  "translation": "probably",
+  "article": "NONE"
+ },
+ {
+  "rank": 495,
+  "text": "bedrijf",
+  "translation": "company",
+  "article": "HET"
+ },
+ {
+  "rank": 496,
+  "text": "februari",
+  "translation": "February",
+  "article": "NONE"
+ },
+ {
+  "rank": 497,
+  "text": "gegeven",
+  "translation": "given",
+  "article": "NONE"
+ },
+ {
+  "rank": 498,
+  "text": "gelukkig",
+  "translation": "happy / luckily",
+  "article": "NONE"
+ },
+ {
+  "rank": 499,
+  "text": "handen",
+  "translation": "hands",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 500,
+  "text": "juni",
+  "translation": "June",
+  "article": "NONE"
+ },
+ {
+  "rank": 501,
+  "text": "leden",
+  "translation": "members",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 502,
+  "text": "lichaam",
+  "translation": "body",
+  "article": "HET"
+ },
+ {
+  "rank": 503,
+  "text": "onderwijs",
+  "translation": "education",
+  "article": "HET"
+ },
+ {
+  "rank": 504,
+  "text": "plek",
+  "translation": "spot / place",
+  "article": "DE"
+ },
+ {
+  "rank": 505,
+  "text": "stellen",
+  "translation": "to put / to ask (a question)",
+  "article": "NONE"
+ },
+ {
+  "rank": 506,
+  "text": "wedstrijd",
+  "translation": "match / competition",
+  "article": "DE"
+ },
+ {
+  "rank": 507,
+  "text": "wist",
+  "translation": "knew",
+  "article": "NONE"
+ },
+ {
+  "rank": 508,
+  "text": "zes",
+  "translation": "six",
+  "article": "NONE"
+ },
+ {
+  "rank": 509,
+  "text": "dochter",
+  "translation": "daughter",
+  "article": "DE"
+ },
+ {
+  "rank": 510,
+  "text": "ervan",
+  "translation": "of it",
+  "article": "NONE"
+ },
+ {
+  "rank": 511,
+  "text": "meteen",
+  "translation": "immediately",
+  "article": "NONE"
+ },
+ {
+  "rank": 512,
+  "text": "persoon",
+  "translation": "person",
+  "article": "DE"
+ },
+ {
+  "rank": 513,
+  "text": "rol",
+  "translation": "role",
+  "article": "DE"
+ },
+ {
+  "rank": 514,
+  "text": "uiteindelijk",
+  "translation": "eventually",
+  "article": "NONE"
+ },
+ {
+  "rank": 515,
+  "text": "vorm",
+  "translation": "form / shape",
+  "article": "DE"
+ },
+ {
+  "rank": 516,
+  "text": "woord",
+  "translation": "word",
+  "article": "HET"
+ },
+ {
+  "rank": 517,
+  "text": "word",
+  "translation": "become",
+  "article": "NONE"
+ },
+ {
+  "rank": 518,
+  "text": "augustus",
+  "translation": "August",
+  "article": "NONE"
+ },
+ {
+  "rank": 519,
+  "text": "buurt",
+  "translation": "neighbourhood",
+  "article": "DE"
+ },
+ {
+  "rank": 520,
+  "text": "contact",
+  "translation": "contact",
+  "article": "HET"
+ },
+ {
+  "rank": 521,
+  "text": "gepubliceerd",
+  "translation": "published",
+  "article": "NONE"
+ },
+ {
+  "rank": 522,
+  "text": "hoge",
+  "translation": "high",
+  "article": "NONE"
+ },
+ {
+  "rank": 523,
+  "text": "kopen",
+  "translation": "to buy",
+  "article": "NONE"
+ },
+ {
+  "rank": 524,
+  "text": "leeftijd",
+  "translation": "age",
+  "article": "DE"
+ },
+ {
+  "rank": 525,
+  "text": "lid",
+  "translation": "member",
+  "article": "HET"
+ },
+ {
+  "rank": 526,
+  "text": "liefde",
+  "translation": "love",
+  "article": "DE"
+ },
+ {
+  "rank": 527,
+  "text": "minister",
+  "translation": "minister",
+  "article": "DE"
+ },
+ {
+  "rank": 528,
+  "text": "neemt",
+  "translation": "takes",
+  "article": "NONE"
+ },
+ {
+  "rank": 529,
+  "text": "toekomst",
+  "translation": "future",
+  "article": "DE"
+ },
+ {
+  "rank": 530,
+  "text": "verenigde",
+  "translation": "united",
+  "article": "NONE"
+ },
+ {
+  "rank": 531,
+  "text": "zat",
+  "translation": "sat",
+  "article": "NONE"
+ },
+ {
+  "rank": 532,
+  "text": "avond",
+  "translation": "evening",
+  "article": "DE"
+ },
+ {
+  "rank": 533,
+  "text": "betalen",
+  "translation": "to pay",
+  "article": "NONE"
+ },
+ {
+  "rank": 534,
+  "text": "denkt",
+  "translation": "thinks",
+  "article": "NONE"
+ },
+ {
+  "rank": 535,
+  "text": "doel",
+  "translation": "goal",
+  "article": "HET"
+ },
+ {
+  "rank": 536,
+  "text": "hart",
+  "translation": "heart",
+  "article": "HET"
+ },
+ {
+  "rank": 537,
+  "text": "heen",
+  "translation": "there (direction)",
+  "article": "NONE"
+ },
+ {
+  "rank": 538,
+  "text": "ieder",
+  "translation": "each / every",
+  "article": "NONE"
+ },
+ {
+  "rank": 539,
+  "text": "organisatie",
+  "translation": "organisation",
+  "article": "DE"
+ },
+ {
+  "rank": 540,
+  "text": "provincie",
+  "translation": "province",
+  "article": "DE"
+ },
+ {
+  "rank": 541,
+  "text": "tien",
+  "translation": "ten",
+  "article": "NONE"
+ },
+ {
+  "rank": 542,
+  "text": "vergeten",
+  "translation": "to forget",
+  "article": "NONE"
+ },
+ {
+  "rank": 543,
+  "text": "actie",
+  "translation": "action",
+  "article": "DE"
+ },
+ {
+  "rank": 544,
+  "text": "belangrijke",
+  "translation": "important",
+  "article": "NONE"
+ },
+ {
+  "rank": 545,
+  "text": "huidige",
+  "translation": "current",
+  "article": "NONE"
+ },
+ {
+  "rank": 546,
+  "text": "nationale",
+  "translation": "national",
+  "article": "NONE"
+ },
+ {
+  "rank": 547,
+  "text": "rest",
+  "translation": "rest",
+  "article": "DE"
+ },
+ {
+  "rank": 548,
+  "text": "bang",
+  "translation": "afraid",
+  "article": "NONE"
+ },
+ {
+  "rank": 549,
+  "text": "begint",
+  "translation": "begins",
+  "article": "NONE"
+ },
+ {
+  "rank": 550,
+  "text": "centrum",
+  "translation": "centre",
+  "article": "HET"
+ },
+ {
+  "rank": 551,
+  "text": "direct",
+  "translation": "directly",
+  "article": "NONE"
+ },
+ {
+  "rank": 552,
+  "text": "gezegd",
+  "translation": "said",
+  "article": "NONE"
+ },
+ {
+  "rank": 553,
+  "text": "inwoners",
+  "translation": "inhabitants",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 554,
+  "text": "jarige",
+  "translation": "birthday person",
+  "article": "DE"
+ },
+ {
+  "rank": 555,
+  "text": "kwamen",
+  "translation": "came (plural)",
+  "article": "NONE"
+ },
+ {
+  "rank": 556,
+  "text": "leuke",
+  "translation": "nice",
+  "article": "NONE"
+ },
+ {
+  "rank": 557,
+  "text": "loopt",
+  "translation": "walks",
+  "article": "NONE"
+ },
+ {
+  "rank": 558,
+  "text": "oh",
+  "translation": "oh",
+  "article": "NONE"
+ },
+ {
+  "rank": 559,
+  "text": "plan",
+  "translation": "plan",
+  "article": "HET"
+ },
+ {
+  "rank": 560,
+  "text": "president",
+  "translation": "president",
+  "article": "DE"
+ },
+ {
+  "rank": 561,
+  "text": "zichzelf",
+  "translation": "himself / herself",
+  "article": "NONE"
+ },
+ {
+  "rank": 562,
+  "text": "alsof",
+  "translation": "as if",
+  "article": "NONE"
+ },
+ {
+  "rank": 563,
+  "text": "basis",
+  "translation": "basis",
+  "article": "DE"
+ },
+ {
+  "rank": 564,
+  "text": "derde",
+  "translation": "third",
+  "article": "NONE"
+ },
+ {
+  "rank": 565,
+  "text": "enkel",
+  "translation": "only / ankle",
+  "article": "NONE"
+ },
+ {
+  "rank": 566,
+  "text": "geloof",
+  "translation": "faith / believe",
+  "article": "HET"
+ },
+ {
+  "rank": 567,
+  "text": "genoemd",
+  "translation": "called / named",
+  "article": "NONE"
+ },
+ {
+  "rank": 568,
+  "text": "mens",
+  "translation": "human",
+  "article": "DE"
+ },
+ {
+  "rank": 569,
+  "text": "overal",
+  "translation": "everywhere",
+  "article": "NONE"
+ },
+ {
+  "rank": 570,
+  "text": "politiek",
+  "translation": "politics",
+  "article": "DE"
+ },
+ {
+  "rank": 571,
+  "text": "project",
+  "translation": "project",
+  "article": "HET"
+ },
+ {
+  "rank": 572,
+  "text": "staten",
+  "translation": "states",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 573,
+  "text": "vertellen",
+  "translation": "to tell",
+  "article": "NONE"
+ },
+ {
+  "rank": 574,
+  "text": "waarvan",
+  "translation": "of which",
+  "article": "NONE"
+ },
+ {
+  "rank": 575,
+  "text": "woorden",
+  "translation": "words",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 576,
+  "text": "zin",
+  "translation": "sentence / desire",
+  "article": "DE"
+ },
+ {
+  "rank": 577,
+  "text": "bestaan",
+  "translation": "to exist",
+  "article": "NONE"
+ },
+ {
+  "rank": 578,
+  "text": "ervoor",
+  "translation": "for it / before it",
+  "article": "NONE"
+ },
+ {
+  "rank": 579,
+  "text": "Europese",
+  "translation": "European",
+  "article": "NONE"
+ },
+ {
+  "rank": 580,
+  "text": "extra",
+  "translation": "extra",
+  "article": "NONE"
+ },
+ {
+  "rank": 581,
+  "text": "grond",
+  "translation": "ground",
+  "article": "DE"
+ },
+ {
+  "rank": 582,
+  "text": "hoeveel",
+  "translation": "how much / many",
+  "article": "NONE"
+ },
+ {
+  "rank": 583,
+  "text": "konden",
+  "translation": "could (plural)",
+  "article": "NONE"
+ },
+ {
+  "rank": 584,
+  "text": "kort",
+  "translation": "short",
+  "article": "NONE"
+ },
+ {
+  "rank": 585,
+  "text": "leiden",
+  "translation": "to lead",
+  "article": "NONE"
+ },
+ {
+  "rank": 586,
+  "text": "seizoen",
+  "translation": "season",
+  "article": "HET"
+ },
+ {
+  "rank": 587,
+  "text": "vallen",
+  "translation": "to fall",
+  "article": "NONE"
+ },
+ {
+  "rank": 588,
+  "text": "algemeen",
+  "translation": "general",
+  "article": "NONE"
+ },
+ {
+  "rank": 589,
+  "text": "antwoord",
+  "translation": "answer",
+  "article": "HET"
+ },
+ {
+  "rank": 590,
+  "text": "bericht",
+  "translation": "message",
+  "article": "HET"
+ },
+ {
+  "rank": 591,
+  "text": "daarmee",
+  "translation": "with that",
+  "article": "NONE"
+ },
+ {
+  "rank": 592,
+  "text": "doden",
+  "translation": "dead / to kill",
+  "article": "NONE"
+ },
+ {
+  "rank": 593,
+  "text": "eind",
+  "translation": "end",
+  "article": "HET"
+ },
+ {
+  "rank": 594,
+  "text": "geweldig",
+  "translation": "great",
+  "article": "NONE"
+ },
+ {
+  "rank": 595,
+  "text": "hard",
+  "translation": "hard / fast",
+  "article": "NONE"
+ },
+ {
+  "rank": 596,
+  "text": "korte",
+  "translation": "short",
+  "article": "NONE"
+ },
+ {
+  "rank": 597,
+  "text": "links",
+  "translation": "left",
+  "article": "NONE"
+ },
+ {
+  "rank": 598,
+  "text": "meter",
+  "translation": "metre",
+  "article": "DE"
+ },
+ {
+  "rank": 599,
+  "text": "nam",
+  "translation": "took",
+  "article": "NONE"
+ },
+ {
+  "rank": 600,
+  "text": "omgeving",
+  "translation": "surroundings",
+  "article": "DE"
+ },
+ {
+  "rank": 601,
+  "text": "onderdeel",
+  "translation": "part",
+  "article": "HET"
+ },
+ {
+  "rank": 602,
+  "text": "speelt",
+  "translation": "plays",
+  "article": "NONE"
+ },
+ {
+  "rank": 603,
+  "text": "succes",
+  "translation": "success / good luck",
+  "article": "HET"
+ },
+ {
+  "rank": 604,
+  "text": "vanavond",
+  "translation": "tonight",
+  "article": "NONE"
+ },
+ {
+  "rank": 605,
+  "text": "ver",
+  "translation": "far",
+  "article": "NONE"
+ },
+ {
+  "rank": 606,
+  "text": "welkom",
+  "translation": "welcome",
+  "article": "NONE"
+ },
+ {
+  "rank": 607,
+  "text": "wet",
+  "translation": "law",
+  "article": "DE"
+ },
+ {
+  "rank": 608,
+  "text": "boeken",
+  "translation": "books / to book",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 609,
+  "text": "gebeurt",
+  "translation": "happens",
+  "article": "NONE"
+ },
+ {
+  "rank": 610,
+  "text": "gehouden",
+  "translation": "held",
+  "article": "NONE"
+ },
+ {
+  "rank": 611,
+  "text": "hoewel",
+  "translation": "although",
+  "article": "NONE"
+ },
+ {
+  "rank": 612,
+  "text": "iedere",
+  "translation": "every",
+  "article": "NONE"
+ },
+ {
+  "rank": 613,
+  "text": "kleur",
+  "translation": "colour",
+  "article": "DE"
+ },
+ {
+  "rank": 614,
+  "text": "langer",
+  "translation": "longer",
+  "article": "NONE"
+ },
+ {
+  "rank": 615,
+  "text": "site",
+  "translation": "site",
+  "article": "DE"
+ },
+ {
+  "rank": 616,
+  "text": "stap",
+  "translation": "step",
+  "article": "DE"
+ },
+ {
+  "rank": 617,
+  "text": "telefoon",
+  "translation": "phone",
+  "article": "DE"
+ },
+ {
+  "rank": 618,
+  "text": "vorige",
+  "translation": "previous",
+  "article": "NONE"
+ },
+ {
+  "rank": 619,
+  "text": "waarmee",
+  "translation": "with which",
+  "article": "NONE"
+ },
+ {
+  "rank": 620,
+  "text": "waarop",
+  "translation": "on which",
+  "article": "NONE"
+ },
+ {
+  "rank": 621,
+  "text": "wonen",
+  "translation": "to live",
+  "article": "NONE"
+ },
+ {
+  "rank": 622,
+  "text": "bed",
+  "translation": "bed",
+  "article": "HET"
+ },
+ {
+  "rank": 623,
+  "text": "beeld",
+  "translation": "image",
+  "article": "HET"
+ },
+ {
+  "rank": 624,
+  "text": "bezoek",
+  "translation": "visit",
+  "article": "HET"
+ },
+ {
+  "rank": 625,
+  "text": "dienst",
+  "translation": "service",
+  "article": "DE"
+ },
+ {
+  "rank": 626,
+  "text": "gek",
+  "translation": "crazy",
+  "article": "NONE"
+ },
+ {
+  "rank": 627,
+  "text": "inderdaad",
+  "translation": "indeed",
+  "article": "NONE"
+ },
+ {
+  "rank": 628,
+  "text": "jezelf",
+  "translation": "yourself",
+  "article": "NONE"
+ },
+ {
+  "rank": 629,
+  "text": "jongens",
+  "translation": "boys",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 630,
+  "text": "leger",
+  "translation": "army",
+  "article": "HET"
+ },
+ {
+  "rank": 631,
+  "text": "lijst",
+  "translation": "list",
+  "article": "DE"
+ },
+ {
+  "rank": 632,
+  "text": "los",
+  "translation": "loose",
+  "article": "NONE"
+ },
+ {
+  "rank": 633,
+  "text": "personen",
+  "translation": "persons",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 634,
+  "text": "rijden",
+  "translation": "to drive / to ride",
+  "article": "NONE"
+ },
+ {
+  "rank": 635,
+  "text": "stem",
+  "translation": "voice / vote",
+  "article": "DE"
+ },
+ {
+  "rank": 636,
+  "text": "verloren",
+  "translation": "lost",
+  "article": "NONE"
+ },
+ {
+  "rank": 637,
+  "text": "zwarte",
+  "translation": "black",
+  "article": "NONE"
+ },
+ {
+  "rank": 638,
+  "text": "belangrijkste",
+  "translation": "most important",
+  "article": "NONE"
+ },
+ {
+  "rank": 639,
+  "text": "blijf",
+  "translation": "stay",
+  "article": "NONE"
+ },
+ {
+  "rank": 640,
+  "text": "club",
+  "translation": "club",
+  "article": "DE"
+ },
+ {
+  "rank": 641,
+  "text": "erop",
+  "translation": "on it",
+  "article": "NONE"
+ },
+ {
+  "rank": 642,
+  "text": "geboren",
+  "translation": "born",
+  "article": "NONE"
+ },
+ {
+  "rank": 643,
+  "text": "genomen",
+  "translation": "taken",
+  "article": "NONE"
+ },
+ {
+  "rank": 644,
+  "text": "helaas",
+  "translation": "unfortunately",
+  "article": "NONE"
+ },
+ {
+  "rank": 645,
+  "text": "kent",
+  "translation": "knows",
+  "article": "NONE"
+ },
+ {
+  "rank": 646,
+  "text": "mis",
+  "translation": "miss / wrong",
+  "article": "NONE"
+ },
+ {
+  "rank": 647,
+  "text": "ontwikkeling",
+  "translation": "development",
+  "article": "DE"
+ },
+ {
+  "rank": 648,
+  "text": "rode",
+  "translation": "red",
+  "article": "NONE"
+ },
+ {
+  "rank": 649,
+  "text": "spel",
+  "translation": "game",
+  "article": "HET"
+ },
+ {
+  "rank": 650,
+  "text": "sterk",
+  "translation": "strong",
+  "article": "NONE"
+ },
+ {
+  "rank": 651,
+  "text": "totaal",
+  "translation": "total",
+  "article": "NONE"
+ },
+ {
+  "rank": 652,
+  "text": "veilig",
+  "translation": "safe",
+  "article": "NONE"
+ },
+ {
+  "rank": 653,
+  "text": "vriend",
+  "translation": "friend",
+  "article": "DE"
+ },
+ {
+  "rank": 654,
+  "text": "waaronder",
+  "translation": "including",
+  "article": "NONE"
+ },
+ {
+  "rank": 655,
+  "text": "bedrijven",
+  "translation": "companies",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 656,
+  "text": "begonnen",
+  "translation": "begun",
+  "article": "NONE"
+ },
+ {
+  "rank": 657,
+  "text": "diverse",
+  "translation": "various",
+  "article": "NONE"
+ },
+ {
+  "rank": 658,
+  "text": "inmiddels",
+  "translation": "by now",
+  "article": "NONE"
+ },
+ {
+  "rank": 659,
+  "text": "internationale",
+  "translation": "international",
+  "article": "NONE"
+ },
+ {
+  "rank": 660,
+  "text": "licht",
+  "translation": "light",
+  "article": "HET"
+ },
+ {
+  "rank": 661,
+  "text": "sociale",
+  "translation": "social",
+  "article": "NONE"
+ },
+ {
+  "rank": 662,
+  "text": "veranderen",
+  "translation": "to change",
+  "article": "NONE"
+ },
+ {
+  "rank": 663,
+  "text": "voorbij",
+  "translation": "past / over",
+  "article": "NONE"
+ },
+ {
+  "rank": 664,
+  "text": "voorkomen",
+  "translation": "to prevent",
+  "article": "NONE"
+ },
+ {
+  "rank": 665,
+  "text": "vormen",
+  "translation": "to form",
+  "article": "NONE"
+ },
+ {
+  "rank": 666,
+  "text": "aanwezig",
+  "translation": "present",
+  "article": "NONE"
+ },
+ {
+  "rank": 667,
+  "text": "eiland",
+  "translation": "island",
+  "article": "HET"
+ },
+ {
+  "rank": 668,
+  "text": "geschreven",
+  "translation": "written",
+  "article": "NONE"
+ },
+ {
+  "rank": 669,
+  "text": "hoeft",
+  "translation": "needs to",
+  "article": "NONE"
+ },
+ {
+  "rank": 670,
+  "text": "jongen",
+  "translation": "boy",
+  "article": "DE"
+ },
+ {
+  "rank": 671,
+  "text": "ken",
+  "translation": "know",
+  "article": "NONE"
+ },
+ {
+  "rank": 672,
+  "text": "link",
+  "translation": "link",
+  "article": "DE"
+ },
+ {
+  "rank": 673,
+  "text": "meestal",
+  "translation": "usually",
+  "article": "NONE"
+ },
+ {
+  "rank": 674,
+  "text": "pijn",
+  "translation": "pain",
+  "article": "DE"
+ },
+ {
+  "rank": 675,
+  "text": "prima",
+  "translation": "fine",
+  "article": "NONE"
+ },
+ {
+  "rank": 676,
+  "text": "punt",
+  "translation": "point",
+  "article": "HET"
+ },
+ {
+  "rank": 677,
+  "text": "stoppen",
+  "translation": "to stop",
+  "article": "NONE"
+ },
+ {
+  "rank": 678,
+  "text": "verwacht",
+  "translation": "expected",
+  "article": "NONE"
+ },
+ {
+  "rank": 679,
+  "text": "volgt",
+  "translation": "follows",
+  "article": "NONE"
+ },
+ {
+  "rank": 680,
+  "text": "actief",
+  "translation": "active",
+  "article": "NONE"
+ },
+ {
+  "rank": 681,
+  "text": "fijn",
+  "translation": "nice / pleasant",
+  "article": "NONE"
+ },
+ {
+  "rank": 682,
+  "text": "gekomen",
+  "translation": "come",
+  "article": "NONE"
+ },
+ {
+  "rank": 683,
+  "text": "gekregen",
+  "translation": "received",
+  "article": "NONE"
+ },
+ {
+  "rank": 684,
+  "text": "koning",
+  "translation": "king",
+  "article": "DE"
+ },
+ {
+  "rank": 685,
+  "text": "kop",
+  "translation": "cup / head",
+  "article": "DE"
+ },
+ {
+  "rank": 686,
+  "text": "liet",
+  "translation": "let / left",
+  "article": "NONE"
+ },
+ {
+  "rank": 687,
+  "text": "meerdere",
+  "translation": "several",
+  "article": "NONE"
+ },
+ {
+  "rank": 688,
+  "text": "nacht",
+  "translation": "night",
+  "article": "DE"
+ },
+ {
+  "rank": 689,
+  "text": "normaal",
+  "translation": "normal",
+  "article": "NONE"
+ },
+ {
+  "rank": 690,
+  "text": "politieke",
+  "translation": "political",
+  "article": "NONE"
+ },
+ {
+  "rank": 691,
+  "text": "prachtig",
+  "translation": "wonderful",
+  "article": "NONE"
+ },
+ {
+  "rank": 692,
+  "text": "regering",
+  "translation": "government",
+  "article": "DE"
+ },
+ {
+  "rank": 693,
+  "text": "straat",
+  "translation": "street",
+  "article": "DE"
+ },
+ {
+  "rank": 694,
+  "text": "trots",
+  "translation": "proud",
+  "article": "NONE"
+ },
+ {
+  "rank": 695,
+  "text": "voel",
+  "translation": "feel",
+  "article": "NONE"
+ },
+ {
+  "rank": 696,
+  "text": "vraagt",
+  "translation": "asks",
+  "article": "NONE"
+ },
+ {
+  "rank": 697,
+  "text": "vrije",
+  "translation": "free",
+  "article": "NONE"
+ },
+ {
+  "rank": 698,
+  "text": "zaterdag",
+  "translation": "Saturday",
+  "article": "DE"
+ },
+ {
+  "rank": 699,
+  "text": "belang",
+  "translation": "importance",
+  "article": "HET"
+ },
+ {
+  "rank": 700,
+  "text": "bovendien",
+  "translation": "moreover",
+  "article": "NONE"
+ },
+ {
+  "rank": 701,
+  "text": "broer",
+  "translation": "brother",
+  "article": "DE"
+ },
+ {
+  "rank": 702,
+  "text": "eindelijk",
+  "translation": "finally",
+  "article": "NONE"
+ },
+ {
+  "rank": 703,
+  "text": "ergens",
+  "translation": "somewhere",
+  "article": "NONE"
+ },
+ {
+  "rank": 704,
+  "text": "kennen",
+  "translation": "to know (someone)",
+  "article": "NONE"
+ },
+ {
+  "rank": 705,
+  "text": "live",
+  "translation": "live",
+  "article": "NONE"
+ },
+ {
+  "rank": 706,
+  "text": "namen",
+  "translation": "names",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 707,
+  "text": "Nederlands",
+  "translation": "Dutch",
+  "article": "HET"
+ },
+ {
+  "rank": 708,
+  "text": "noemen",
+  "translation": "to call / to name",
+  "article": "NONE"
+ },
+ {
+  "rank": 709,
+  "text": "partijen",
+  "translation": "parties",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 710,
+  "text": "periode",
+  "translation": "period",
+  "article": "DE"
+ },
+ {
+  "rank": 711,
+  "text": "richting",
+  "translation": "direction",
+  "article": "DE"
+ },
+ {
+  "rank": 712,
+  "text": "schreef",
+  "translation": "wrote",
+  "article": "NONE"
+ },
+ {
+  "rank": 713,
+  "text": "titel",
+  "translation": "title",
+  "article": "DE"
+ },
+ {
+  "rank": 714,
+  "text": "universiteit",
+  "translation": "university",
+  "article": "DE"
+ },
+ {
+  "rank": 715,
+  "text": "volledig",
+  "translation": "complete",
+  "article": "NONE"
+ },
+ {
+  "rank": 716,
+  "text": "zee",
+  "translation": "sea",
+  "article": "DE"
+ },
+ {
+  "rank": 717,
+  "text": "bepaalde",
+  "translation": "certain",
+  "article": "NONE"
+ },
+ {
+  "rank": 718,
+  "text": "brengt",
+  "translation": "brings",
+  "article": "NONE"
+ },
+ {
+  "rank": 719,
+  "text": "dorp",
+  "translation": "village",
+  "article": "HET"
+ },
+ {
+  "rank": 720,
+  "text": "gisteren",
+  "translation": "yesterday",
+  "article": "NONE"
+ },
+ {
+  "rank": 721,
+  "text": "kiezen",
+  "translation": "to choose",
+  "article": "NONE"
+ },
+ {
+  "rank": 722,
+  "text": "officiële",
+  "translation": "official",
+  "article": "NONE"
+ },
+ {
+  "rank": 723,
+  "text": "schrijven",
+  "translation": "to write",
+  "article": "NONE"
+ },
+ {
+  "rank": 724,
+  "text": "Afrika",
+  "translation": "Africa",
+  "article": "NONE"
+ },
+ {
+  "rank": 725,
+  "text": "blijkt",
+  "translation": "turns out",
+  "article": "NONE"
+ },
+ {
+  "rank": 726,
+  "text": "daarnaast",
+  "translation": "besides",
+  "article": "NONE"
+ },
+ {
+  "rank": 727,
+  "text": "heerlijk",
+  "translation": "delicious / lovely",
+  "article": "NONE"
+ },
+ {
+  "rank": 728,
+  "text": "hoogte",
+  "translation": "height",
+  "article": "NONE"
+ },
+ {
+  "rank": 729,
+  "text": "mocht",
+  "translation": "was allowed",
+  "article": "NONE"
+ },
+ {
+  "rank": 730,
+  "text": "ondanks",
+  "translation": "despite",
+  "article": "NONE"
+ },
+ {
+  "rank": 731,
+  "text": "overleden",
+  "translation": "died",
+  "article": "NONE"
+ },
+ {
+  "rank": 732,
+  "text": "raad",
+  "translation": "advice / council",
+  "article": "DE"
+ },
+ {
+  "rank": 733,
+  "text": "reis",
+  "translation": "journey / trip",
+  "article": "DE"
+ },
+ {
+  "rank": 734,
+  "text": "serie",
+  "translation": "series",
+  "article": "DE"
+ },
+ {
+  "rank": 735,
+  "text": "slapen",
+  "translation": "to sleep",
+  "article": "NONE"
+ },
+ {
+  "rank": 736,
+  "text": "start",
+  "translation": "start",
+  "article": "DE"
+ },
+ {
+  "rank": 737,
+  "text": "stel",
+  "translation": "couple / suppose",
+  "article": "HET"
+ },
+ {
+  "rank": 738,
+  "text": "stemmen",
+  "translation": "to vote / voices",
+  "article": "NONE"
+ },
+ {
+  "rank": 739,
+  "text": "sturen",
+  "translation": "to send",
+  "article": "NONE"
+ },
+ {
+  "rank": 740,
+  "text": "tegenwoordig",
+  "translation": "nowadays",
+  "article": "NONE"
+ },
+ {
+  "rank": 741,
+  "text": "versie",
+  "translation": "version",
+  "article": "DE"
+ },
+ {
+  "rank": 742,
+  "text": "vertrouwen",
+  "translation": "trust",
+  "article": "HET"
+ },
+ {
+  "rank": 743,
+  "text": "vriendin",
+  "translation": "girlfriend / friend (f)",
+  "article": "DE"
+ },
+ {
+  "rank": 744,
+  "text": "wakker",
+  "translation": "awake",
+  "article": "NONE"
+ },
+ {
+  "rank": 745,
+  "text": "ziekenhuis",
+  "translation": "hospital",
+  "article": "HET"
+ },
+ {
+  "rank": 746,
+  "text": "acht",
+  "translation": "eight",
+  "article": "NONE"
+ },
+ {
+  "rank": 747,
+  "text": "baan",
+  "translation": "job",
+  "article": "DE"
+ },
+ {
+  "rank": 748,
+  "text": "centraal",
+  "translation": "central",
+  "article": "NONE"
+ },
+ {
+  "rank": 749,
+  "text": "dicht",
+  "translation": "closed / close",
+  "article": "NONE"
+ },
+ {
+  "rank": 750,
+  "text": "dieren",
+  "translation": "animals",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 751,
+  "text": "gebracht",
+  "translation": "brought",
+  "article": "NONE"
+ },
+ {
+  "rank": 752,
+  "text": "gegaan",
+  "translation": "gone",
+  "article": "NONE"
+ },
+ {
+  "rank": 753,
+  "text": "gewonnen",
+  "translation": "won",
+  "article": "NONE"
+ },
+ {
+  "rank": 754,
+  "text": "half",
+  "translation": "half",
+  "article": "NONE"
+ },
+ {
+  "rank": 755,
+  "text": "overheid",
+  "translation": "government",
+  "article": "DE"
+ },
+ {
+  "rank": 756,
+  "text": "relatie",
+  "translation": "relationship",
+  "article": "DE"
+ },
+ {
+  "rank": 757,
+  "text": "ruim",
+  "translation": "spacious / over",
+  "article": "NONE"
+ },
+ {
+  "rank": 758,
+  "text": "rust",
+  "translation": "rest / calm",
+  "article": "DE"
+ },
+ {
+  "rank": 759,
+  "text": "slechte",
+  "translation": "bad",
+  "article": "NONE"
+ },
+ {
+  "rank": 760,
+  "text": "tekst",
+  "translation": "text",
+  "article": "DE"
+ },
+ {
+  "rank": 761,
+  "text": "vrijdag",
+  "translation": "Friday",
+  "article": "DE"
+ },
+ {
+  "rank": 762,
+  "text": "witte",
+  "translation": "white",
+  "article": "NONE"
+ },
+ {
+  "rank": 763,
+  "text": "bank",
+  "translation": "bank / sofa",
+  "article": "DE"
+ },
+ {
+  "rank": 764,
+  "text": "energie",
+  "translation": "energy",
+  "article": "DE"
+ },
+ {
+  "rank": 765,
+  "text": "gebouw",
+  "translation": "building",
+  "article": "HET"
+ },
+ {
+  "rank": 766,
+  "text": "gingen",
+  "translation": "went (plural)",
+  "article": "NONE"
+ },
+ {
+  "rank": 767,
+  "text": "helft",
+  "translation": "half",
+  "article": "DE"
+ },
+ {
+  "rank": 768,
+  "text": "helpt",
+  "translation": "helps",
+  "article": "NONE"
+ },
+ {
+  "rank": 769,
+  "text": "hoog",
+  "translation": "high",
+  "article": "NONE"
+ },
+ {
+  "rank": 770,
+  "text": "juiste",
+  "translation": "correct",
+  "article": "NONE"
+ },
+ {
+  "rank": 771,
+  "text": "klopt",
+  "translation": "is right",
+  "article": "NONE"
+ },
+ {
+  "rank": 772,
+  "text": "kracht",
+  "translation": "strength",
+  "article": "DE"
+ },
+ {
+  "rank": 773,
+  "text": "les",
+  "translation": "lesson",
+  "article": "DE"
+ },
+ {
+  "rank": 774,
+  "text": "ontvangen",
+  "translation": "to receive",
+  "article": "NONE"
+ },
+ {
+  "rank": 775,
+  "text": "pagina",
+  "translation": "page",
+  "article": "DE"
+ },
+ {
+  "rank": 776,
+  "text": "reactie",
+  "translation": "reaction",
+  "article": "DE"
+ },
+ {
+  "rank": 777,
+  "text": "ruimte",
+  "translation": "space",
+  "article": "DE"
+ },
+ {
+  "rank": 778,
+  "text": "situatie",
+  "translation": "situation",
+  "article": "DE"
+ },
+ {
+  "rank": 779,
+  "text": "sorry",
+  "translation": "sorry",
+  "article": "NONE"
+ },
+ {
+  "rank": 780,
+  "text": "spreken",
+  "translation": "to speak",
+  "article": "NONE"
+ },
+ {
+  "rank": 781,
+  "text": "systeem",
+  "translation": "system",
+  "article": "HET"
+ },
+ {
+  "rank": 782,
+  "text": "voelen",
+  "translation": "to feel",
+  "article": "NONE"
+ },
+ {
+  "rank": 783,
+  "text": "voelt",
+  "translation": "feels",
+  "article": "NONE"
+ },
+ {
+  "rank": 784,
+  "text": "zeven",
+  "translation": "seven",
+  "article": "NONE"
+ },
+ {
+  "rank": 785,
+  "text": "zondag",
+  "translation": "Sunday",
+  "article": "DE"
+ },
+ {
+  "rank": 786,
+  "text": "bekende",
+  "translation": "well-known",
+  "article": "NONE"
+ },
+ {
+  "rank": 787,
+  "text": "dankzij",
+  "translation": "thanks to",
+  "article": "NONE"
+ },
+ {
+  "rank": 788,
+  "text": "gebeuren",
+  "translation": "to happen",
+  "article": "NONE"
+ },
+ {
+  "rank": 789,
+  "text": "geheel",
+  "translation": "whole",
+  "article": "NONE"
+ },
+ {
+  "rank": 790,
+  "text": "hoort",
+  "translation": "hears / belongs",
+  "article": "NONE"
+ },
+ {
+  "rank": 791,
+  "text": "kaart",
+  "translation": "map / card / ticket",
+  "article": "DE"
+ },
+ {
+  "rank": 792,
+  "text": "kerk",
+  "translation": "church",
+  "article": "DE"
+ },
+ {
+  "rank": 793,
+  "text": "liever",
+  "translation": "rather",
+  "article": "NONE"
+ },
+ {
+  "rank": 794,
+  "text": "taal",
+  "translation": "language",
+  "article": "DE"
+ },
+ {
+  "rank": 795,
+  "text": "voorbeeld",
+  "translation": "example",
+  "article": "HET"
+ },
+ {
+  "rank": 796,
+  "text": "vroeger",
+  "translation": "in the past",
+  "article": "NONE"
+ },
+ {
+  "rank": 797,
+  "text": "west",
+  "translation": "west",
+  "article": "NONE"
+ },
+ {
+  "rank": 798,
+  "text": "bron",
+  "translation": "source",
+  "article": "DE"
+ },
+ {
+  "rank": 799,
+  "text": "feit",
+  "translation": "fact",
+  "article": "HET"
+ },
+ {
+  "rank": 800,
+  "text": "gevolg",
+  "translation": "consequence",
+  "article": "HET"
+ },
+ {
+  "rank": 801,
+  "text": "gezet",
+  "translation": "put",
+  "article": "NONE"
+ },
+ {
+  "rank": 802,
+  "text": "gezicht",
+  "translation": "face",
+  "article": "HET"
+ },
+ {
+  "rank": 803,
+  "text": "heet",
+  "translation": "is called / hot",
+  "article": "NONE"
+ },
+ {
+  "rank": 804,
+  "text": "prachtige",
+  "translation": "wonderful",
+  "article": "NONE"
+ },
+ {
+  "rank": 805,
+  "text": "punten",
+  "translation": "points",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 806,
+  "text": "radio",
+  "translation": "radio",
+  "article": "DE"
+ },
+ {
+  "rank": 807,
+  "text": "beschikbaar",
+  "translation": "available",
+  "article": "NONE"
+ },
+ {
+  "rank": 808,
+  "text": "betrokken",
+  "translation": "involved",
+  "article": "NONE"
+ },
+ {
+  "rank": 809,
+  "text": "blog",
+  "translation": "blog",
+  "article": "DE"
+ },
+ {
+  "rank": 810,
+  "text": "dragen",
+  "translation": "to carry / to wear",
+  "article": "NONE"
+ },
+ {
+  "rank": 811,
+  "text": "gehoord",
+  "translation": "heard",
+  "article": "NONE"
+ },
+ {
+  "rank": 812,
+  "text": "gelegen",
+  "translation": "located",
+  "article": "NONE"
+ },
+ {
+  "rank": 813,
+  "text": "gevallen",
+  "translation": "fallen / cases",
+  "article": "NONE"
+ },
+ {
+  "rank": 814,
+  "text": "heer",
+  "translation": "gentleman / lord",
+  "article": "DE"
+ },
+ {
+  "rank": 815,
+  "text": "jong",
+  "translation": "young",
+  "article": "NONE"
+ },
+ {
+  "rank": 816,
+  "text": "kennis",
+  "translation": "knowledge",
+  "article": "DE"
+ },
+ {
+  "rank": 817,
+  "text": "keuze",
+  "translation": "choice",
+  "article": "DE"
+ },
+ {
+  "rank": 818,
+  "text": "plezier",
+  "translation": "fun / pleasure",
+  "article": "HET"
+ },
+ {
+  "rank": 819,
+  "text": "slag",
+  "translation": "battle / blow",
+  "article": "DE"
+ },
+ {
+  "rank": 820,
+  "text": "speciale",
+  "translation": "special",
+  "article": "NONE"
+ },
+ {
+  "rank": 821,
+  "text": "activiteiten",
+  "translation": "activities",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 822,
+  "text": "cultuur",
+  "translation": "culture",
+  "article": "DE"
+ },
+ {
+  "rank": 823,
+  "text": "daarvan",
+  "translation": "of that",
+  "article": "NONE"
+ },
+ {
+  "rank": 824,
+  "text": "Duitse",
+  "translation": "German",
+  "article": "NONE"
+ },
+ {
+  "rank": 825,
+  "text": "economie",
+  "translation": "economy",
+  "article": "DE"
+ },
+ {
+  "rank": 826,
+  "text": "eerlijk",
+  "translation": "honest / fair",
+  "article": "NONE"
+ },
+ {
+  "rank": 827,
+  "text": "ene",
+  "translation": "one (the one)",
+  "article": "NONE"
+ },
+ {
+  "rank": 828,
+  "text": "gekozen",
+  "translation": "chosen",
+  "article": "NONE"
+ },
+ {
+  "rank": 829,
+  "text": "hotel",
+  "translation": "hotel",
+  "article": "HET"
+ },
+ {
+  "rank": 830,
+  "text": "leggen",
+  "translation": "to lay / to put",
+  "article": "NONE"
+ },
+ {
+  "rank": 831,
+  "text": "markt",
+  "translation": "market",
+  "article": "DE"
+ },
+ {
+  "rank": 832,
+  "text": "resultaten",
+  "translation": "results",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 833,
+  "text": "rustig",
+  "translation": "calm / quiet",
+  "article": "NONE"
+ },
+ {
+  "rank": 834,
+  "text": "samenwerking",
+  "translation": "cooperation",
+  "article": "DE"
+ },
+ {
+  "rank": 835,
+  "text": "snap",
+  "translation": "get it / understand",
+  "article": "NONE"
+ },
+ {
+  "rank": 836,
+  "text": "winnen",
+  "translation": "to win",
+  "article": "NONE"
+ },
+ {
+  "rank": 837,
+  "text": "wit",
+  "translation": "white",
+  "article": "NONE"
+ },
+ {
+  "rank": 838,
+  "text": "zomer",
+  "translation": "summer",
+  "article": "DE"
+ },
+ {
+  "rank": 839,
+  "text": "zwart",
+  "translation": "black",
+  "article": "NONE"
+ },
+ {
+  "rank": 840,
+  "text": "bijzonder",
+  "translation": "special",
+  "article": "NONE"
+ },
+ {
+  "rank": 841,
+  "text": "fout",
+  "translation": "mistake / wrong",
+  "article": "DE"
+ },
+ {
+  "rank": 842,
+  "text": "Franse",
+  "translation": "French",
+  "article": "NONE"
+ },
+ {
+  "rank": 843,
+  "text": "gedurende",
+  "translation": "during",
+  "article": "NONE"
+ },
+ {
+  "rank": 844,
+  "text": "geloven",
+  "translation": "to believe",
+  "article": "NONE"
+ },
+ {
+  "rank": 845,
+  "text": "genieten",
+  "translation": "to enjoy",
+  "article": "NONE"
+ },
+ {
+  "rank": 846,
+  "text": "gesprek",
+  "translation": "conversation",
+  "article": "HET"
+ },
+ {
+  "rank": 847,
+  "text": "lokale",
+  "translation": "local",
+  "article": "NONE"
+ },
+ {
+  "rank": 848,
+  "text": "lucht",
+  "translation": "air / sky",
+  "article": "DE"
+ },
+ {
+  "rank": 849,
+  "text": "makkelijk",
+  "translation": "easy",
+  "article": "NONE"
+ },
+ {
+  "rank": 850,
+  "text": "pakken",
+  "translation": "to grab",
+  "article": "NONE"
+ },
+ {
+  "rank": 851,
+  "text": "publiek",
+  "translation": "audience / public",
+  "article": "HET"
+ },
+ {
+  "rank": 852,
+  "text": "regels",
+  "translation": "rules",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 853,
+  "text": "val",
+  "translation": "fall",
+  "article": "DE"
+ },
+ {
+  "rank": 854,
+  "text": "verhalen",
+  "translation": "stories",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 855,
+  "text": "verschil",
+  "translation": "difference",
+  "article": "HET"
+ },
+ {
+  "rank": 856,
+  "text": "voetbal",
+  "translation": "football",
+  "article": "HET"
+ },
+ {
+  "rank": 857,
+  "text": "behalve",
+  "translation": "except",
+  "article": "NONE"
+ },
+ {
+  "rank": 858,
+  "text": "bereiken",
+  "translation": "to reach",
+  "article": "NONE"
+ },
+ {
+  "rank": 859,
+  "text": "brand",
+  "translation": "fire",
+  "article": "DE"
+ },
+ {
+  "rank": 860,
+  "text": "eraan",
+  "translation": "to it / on it",
+  "article": "NONE"
+ },
+ {
+  "rank": 861,
+  "text": "geslacht",
+  "translation": "gender / sex",
+  "article": "HET"
+ },
+ {
+  "rank": 862,
+  "text": "geweldige",
+  "translation": "great",
+  "article": "NONE"
+ },
+ {
+  "rank": 863,
+  "text": "haat",
+  "translation": "hate",
+  "article": "DE"
+ },
+ {
+  "rank": 864,
+  "text": "invloed",
+  "translation": "influence",
+  "article": "DE"
+ },
+ {
+  "rank": 865,
+  "text": "kunst",
+  "translation": "art",
+  "article": "DE"
+ },
+ {
+  "rank": 866,
+  "text": "moesten",
+  "translation": "had to (plural)",
+  "article": "NONE"
+ },
+ {
+  "rank": 867,
+  "text": "moord",
+  "translation": "murder",
+  "article": "DE"
+ },
+ {
+  "rank": 868,
+  "text": "park",
+  "translation": "park",
+  "article": "HET"
+ },
+ {
+  "rank": 869,
+  "text": "sport",
+  "translation": "sport",
+  "article": "DE"
+ },
+ {
+  "rank": 870,
+  "text": "stelt",
+  "translation": "puts / asks",
+  "article": "NONE"
+ },
+ {
+  "rank": 871,
+  "text": "strijd",
+  "translation": "fight / struggle",
+  "article": "DE"
+ },
+ {
+  "rank": 872,
+  "text": "bekijk",
+  "translation": "look at / watch",
+  "article": "NONE"
+ },
+ {
+  "rank": 873,
+  "text": "controle",
+  "translation": "check / control",
+  "article": "DE"
+ },
+ {
+  "rank": 874,
+  "text": "dames",
+  "translation": "ladies",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 875,
+  "text": "Engels",
+  "translation": "English",
+  "article": "HET"
+ },
+ {
+  "rank": 876,
+  "text": "geluk",
+  "translation": "luck / happiness",
+  "article": "HET"
+ },
+ {
+  "rank": 877,
+  "text": "gesproken",
+  "translation": "spoken",
+  "article": "NONE"
+ },
+ {
+  "rank": 878,
+  "text": "jongeren",
+  "translation": "young people",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 879,
+  "text": "koffie",
+  "translation": "coffee",
+  "article": "DE"
+ },
+ {
+  "rank": 880,
+  "text": "loop",
+  "translation": "walk",
+  "article": "DE"
+ },
+ {
+  "rank": 881,
+  "text": "macht",
+  "translation": "power",
+  "article": "DE"
+ },
+ {
+  "rank": 882,
+  "text": "moeite",
+  "translation": "effort",
+  "article": "DE"
+ },
+ {
+  "rank": 883,
+  "text": "ontstaan",
+  "translation": "to arise",
+  "article": "NONE"
+ },
+ {
+  "rank": 884,
+  "text": "persoonlijke",
+  "translation": "personal",
+  "article": "NONE"
+ },
+ {
+  "rank": 885,
+  "text": "procent",
+  "translation": "percent",
+  "article": "HET"
+ },
+ {
+  "rank": 886,
+  "text": "stop",
+  "translation": "stop",
+  "article": "NONE"
+ },
+ {
+  "rank": 887,
+  "text": "super",
+  "translation": "super",
+  "article": "NONE"
+ },
+ {
+  "rank": 888,
+  "text": "trekken",
+  "translation": "to pull",
+  "article": "NONE"
+ },
+ {
+  "rank": 889,
+  "text": "verkiezingen",
+  "translation": "elections",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 890,
+  "text": "waard",
+  "translation": "worth",
+  "article": "NONE"
+ },
+ {
+  "rank": 891,
+  "text": "aarde",
+  "translation": "earth",
+  "article": "DE"
+ },
+ {
+  "rank": 892,
+  "text": "band",
+  "translation": "band / tyre / bond",
+  "article": "DE"
+ },
+ {
+  "rank": 893,
+  "text": "begrijpen",
+  "translation": "to understand",
+  "article": "NONE"
+ },
+ {
+  "rank": 894,
+  "text": "betere",
+  "translation": "better",
+  "article": "NONE"
+ },
+ {
+  "rank": 895,
+  "text": "eeuw",
+  "translation": "century",
+  "article": "DE"
+ },
+ {
+  "rank": 896,
+  "text": "feest",
+  "translation": "party",
+  "article": "HET"
+ },
+ {
+  "rank": 897,
+  "text": "gevraagd",
+  "translation": "asked",
+  "article": "NONE"
+ },
+ {
+  "rank": 898,
+  "text": "gewone",
+  "translation": "ordinary",
+  "article": "NONE"
+ },
+ {
+  "rank": 899,
+  "text": "hond",
+  "translation": "dog",
+  "article": "DE"
+ },
+ {
+  "rank": 900,
+  "text": "huwelijk",
+  "translation": "marriage",
+  "article": "HET"
+ },
+ {
+  "rank": 901,
+  "text": "tevens",
+  "translation": "also",
+  "article": "NONE"
+ },
+ {
+  "rank": 902,
+  "text": "vakantie",
+  "translation": "holiday",
+  "article": "DE"
+ },
+ {
+  "rank": 903,
+  "text": "veiligheid",
+  "translation": "safety",
+  "article": "DE"
+ },
+ {
+  "rank": 904,
+  "text": "waarheid",
+  "translation": "truth",
+  "article": "DE"
+ },
+ {
+  "rank": 905,
+  "text": "wacht",
+  "translation": "wait",
+  "article": "NONE"
+ },
+ {
+  "rank": 906,
+  "text": "wees",
+  "translation": "be (command) / orphan",
+  "article": "NONE"
+ },
+ {
+  "rank": 907,
+  "text": "bevolking",
+  "translation": "population",
+  "article": "DE"
+ },
+ {
+  "rank": 908,
+  "text": "bieden",
+  "translation": "to offer",
+  "article": "NONE"
+ },
+ {
+  "rank": 909,
+  "text": "bouwen",
+  "translation": "to build",
+  "article": "NONE"
+ },
+ {
+  "rank": 910,
+  "text": "deur",
+  "translation": "door",
+  "article": "DE"
+ },
+ {
+  "rank": 911,
+  "text": "erbij",
+  "translation": "with it / as well",
+  "article": "NONE"
+ },
+ {
+  "rank": 912,
+  "text": "ervaring",
+  "translation": "experience",
+  "article": "DE"
+ },
+ {
+  "rank": 913,
+  "text": "films",
+  "translation": "films",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 914,
+  "text": "gebeurd",
+  "translation": "happened",
+  "article": "NONE"
+ },
+ {
+  "rank": 915,
+  "text": "mezelf",
+  "translation": "myself",
+  "article": "NONE"
+ },
+ {
+  "rank": 916,
+  "text": "opgenomen",
+  "translation": "recorded / included",
+  "article": "NONE"
+ },
+ {
+  "rank": 917,
+  "text": "stand",
+  "translation": "score / position",
+  "article": "DE"
+ },
+ {
+  "rank": 918,
+  "text": "studenten",
+  "translation": "students",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 919,
+  "text": "terecht",
+  "translation": "rightly",
+  "article": "NONE"
+ },
+ {
+  "rank": 920,
+  "text": "vermoord",
+  "translation": "murdered",
+  "article": "NONE"
+ },
+ {
+  "rank": 921,
+  "text": "viel",
+  "translation": "fell",
+  "article": "NONE"
+ },
+ {
+  "rank": 922,
+  "text": "voormalige",
+  "translation": "former",
+  "article": "NONE"
+ },
+ {
+  "rank": 923,
+  "text": "vorig",
+  "translation": "last / previous",
+  "article": "NONE"
+ },
+ {
+  "rank": 924,
+  "text": "bevat",
+  "translation": "contains",
+  "article": "NONE"
+ },
+ {
+  "rank": 925,
+  "text": "bracht",
+  "translation": "brought",
+  "article": "NONE"
+ },
+ {
+  "rank": 926,
+  "text": "Britse",
+  "translation": "British",
+  "article": "NONE"
+ },
+ {
+  "rank": 927,
+  "text": "burgemeester",
+  "translation": "mayor",
+  "article": "DE"
+ },
+ {
+  "rank": 928,
+  "text": "doordat",
+  "translation": "because",
+  "article": "NONE"
+ },
+ {
+  "rank": 929,
+  "text": "kilometer",
+  "translation": "kilometre",
+  "article": "DE"
+ },
+ {
+  "rank": 930,
+  "text": "kosten",
+  "translation": "costs / to cost",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 931,
+  "text": "let",
+  "translation": "pay attention",
+  "article": "NONE"
+ },
+ {
+  "rank": 932,
+  "text": "lijn",
+  "translation": "line",
+  "article": "DE"
+ },
+ {
+  "rank": 933,
+  "text": "namelijk",
+  "translation": "namely / you see",
+  "article": "NONE"
+ },
+ {
+  "rank": 934,
+  "text": "opdracht",
+  "translation": "assignment / task",
+  "article": "DE"
+ },
+ {
+  "rank": 935,
+  "text": "oplossing",
+  "translation": "solution",
+  "article": "DE"
+ },
+ {
+  "rank": 936,
+  "text": "ronde",
+  "translation": "round",
+  "article": "DE"
+ },
+ {
+  "rank": 937,
+  "text": "Rusland",
+  "translation": "Russia",
+  "article": "NONE"
+ },
+ {
+  "rank": 938,
+  "text": "schuld",
+  "translation": "fault / debt",
+  "article": "DE"
+ },
+ {
+  "rank": 939,
+  "text": "verlaten",
+  "translation": "to leave",
+  "article": "NONE"
+ },
+ {
+  "rank": 940,
+  "text": "welk",
+  "translation": "which",
+  "article": "NONE"
+ },
+ {
+  "rank": 941,
+  "text": "zoekt",
+  "translation": "searches",
+  "article": "NONE"
+ },
+ {
+  "rank": 942,
+  "text": "drinken",
+  "translation": "to drink",
+  "article": "NONE"
+ },
+ {
+  "rank": 943,
+  "text": "gezin",
+  "translation": "family (household)",
+  "article": "HET"
+ },
+ {
+  "rank": 944,
+  "text": "hoger",
+  "translation": "higher",
+  "article": "NONE"
+ },
+ {
+  "rank": 945,
+  "text": "kwijt",
+  "translation": "lost",
+  "article": "NONE"
+ },
+ {
+  "rank": 946,
+  "text": "mening",
+  "translation": "opinion",
+  "article": "DE"
+ },
+ {
+  "rank": 947,
+  "text": "niveau",
+  "translation": "level",
+  "article": "HET"
+ },
+ {
+  "rank": 948,
+  "text": "post",
+  "translation": "post / mail",
+  "article": "DE"
+ },
+ {
+  "rank": 949,
+  "text": "stuur",
+  "translation": "send / steering wheel",
+  "article": "NONE"
+ },
+ {
+  "rank": 950,
+  "text": "verleden",
+  "translation": "past",
+  "article": "HET"
+ },
+ {
+  "rank": 951,
+  "text": "zon",
+  "translation": "sun",
+  "article": "DE"
+ },
+ {
+  "rank": 952,
+  "text": "afstand",
+  "translation": "distance",
+  "article": "DE"
+ },
+ {
+  "rank": 953,
+  "text": "beelden",
+  "translation": "images",
+  "article": "PLURAL"
+ },
+ {
+  "rank": 954,
+  "text": "beschermen",
+  "translation": "to protect",
+  "article": "NONE"
+ },
+ {
+  "rank": 955,
+  "text": "betreft",
+  "translation": "concerns",
+  "article": "NONE"
+ },
+ {
+  "rank": 956,
+  "text": "bleef",
+  "translation": "stayed",
+  "article": "NONE"
+ },
+ {
+  "rank": 957,
+  "text": "blijkbaar",
+  "translation": "apparently",
+  "article": "NONE"
+ },
+ {
+  "rank": 958,
+  "text": "festival",
+  "translation": "festival",
+  "article": "HET"
+ },
+ {
+  "rank": 959,
+  "text": "functie",
+  "translation": "function / position",
+  "article": "DE"
+ },
+ {
+  "rank": 960,
+  "text": "jeugd",
+  "translation": "youth",
+  "article": "DE"
+ },
+ {
+  "rank": 961,
+  "text": "komende",
+  "translation": "coming",
+  "article": "NONE"
+ },
+ {
+  "rank": 962,
+  "text": "last",
+  "translation": "bother / burden",
+  "article": "DE"
+ },
+ {
+  "rank": 963,
+  "text": "Londen",
+  "translation": "London",
+  "article": "NONE"
+ },
+ {
+  "rank": 964,
+  "text": "perfect",
+  "translation": "perfect",
+  "article": "NONE"
+ },
+ {
+  "rank": 965,
+  "text": "plannen",
+  "translation": "plans / to plan",
+  "article": "NONE"
+ },
+ {
+  "rank": 966,
+  "text": "rechter",
+  "translation": "judge / right (side)",
+  "article": "DE"
+ },
+ {
+  "rank": 967,
+  "text": "respect",
+  "translation": "respect",
+  "article": "HET"
+ },
+ {
+  "rank": 968,
+  "text": "schip",
+  "translation": "ship",
+  "article": "HET"
+ },
+ {
+  "rank": 969,
+  "text": "Spanje",
+  "translation": "Spain",
+  "article": "NONE"
+ },
+ {
+  "rank": 970,
+  "text": "speciaal",
+  "translation": "special",
+  "article": "NONE"
+ },
+ {
+  "rank": 971,
+  "text": "veranderd",
+  "translation": "changed",
+  "article": "NONE"
+ },
+ {
+  "rank": 972,
+  "text": "vlak",
+  "translation": "flat / right (close)",
+  "article": "NONE"
+ },
+ {
+  "rank": 973,
+  "text": "volk",
+  "translation": "people (nation)",
+  "article": "HET"
+ },
+ {
+  "rank": 974,
+  "text": "boos",
+  "translation": "angry",
+  "article": "NONE"
+ },
+ {
+  "rank": 975,
+  "text": "enorm",
+  "translation": "enormous",
+  "article": "NONE"
+ },
+ {
+  "rank": 976,
+  "text": "houd",
+  "translation": "hold / love",
+  "article": "NONE"
+ },
+ {
+  "rank": 977,
+  "text": "kijkt",
+  "translation": "looks",
+  "article": "NONE"
+ },
+ {
+  "rank": 978,
+  "text": "kost",
+  "translation": "costs",
+  "article": "NONE"
+ },
+ {
+  "rank": 979,
+  "text": "lijken",
+  "translation": "to seem",
+  "article": "NONE"
+ },
+ {
+  "rank": 980,
+  "text": "maandag",
+  "translation": "Monday",
+  "article": "DE"
+ },
+ {
+  "rank": 981,
+  "text": "museum",
+  "translation": "museum",
+  "article": "HET"
+ },
+ {
+  "rank": 982,
+  "text": "oosten",
+  "translation": "east",
+  "article": "HET"
+ },
+ {
+  "rank": 983,
+  "text": "overzicht",
+  "translation": "overview",
+  "article": "HET"
+ },
+ {
+  "rank": 984,
+  "text": "boterham",
+  "translation": "sandwich",
+  "article": "DE"
+ },
+ {
+  "rank": 985,
+  "text": "menu",
+  "translation": "menu",
+  "article": "HET"
+ },
+ {
+  "rank": 986,
+  "text": "krant",
+  "translation": "newspaper",
+  "article": "DE"
+ },
+ {
+  "rank": 987,
+  "text": "melk",
+  "translation": "milk",
+  "article": "DE"
+ },
+ {
+  "rank": 988,
+  "text": "vlieg",
+  "translation": "fly (insect)",
+  "article": "DE"
+ },
+ {
+  "rank": 989,
+  "text": "vliegtuig",
+  "translation": "aeroplane",
+  "article": "HET"
+ },
+ {
+  "rank": 990,
+  "text": "handschoen",
+  "translation": "glove",
+  "article": "DE"
+ },
+ {
+  "rank": 991,
+  "text": "werfkelder",
+  "translation": "wharf cellar (Utrecht)",
+  "article": "DE"
+ },
+ {
+  "rank": 992,
+  "text": "werf",
+  "translation": "wharf / shipyard",
+  "article": "DE"
+ },
+ {
+  "rank": 993,
+  "text": "kelder",
+  "translation": "cellar",
+  "article": "DE"
+ },
+ {
+  "rank": 994,
+  "text": "kookboek",
+  "translation": "cookbook",
+  "article": "HET"
+ },
+ {
+  "rank": 995,
+  "text": "woordenboek",
+  "translation": "dictionary",
+  "article": "HET"
+ },
+ {
+  "rank": 996,
+  "text": "voordeur",
+  "translation": "front door",
+  "article": "DE"
+ },
+ {
+  "rank": 997,
+  "text": "slaapkamer",
+  "translation": "bedroom",
+  "article": "DE"
+ },
+ {
+  "rank": 998,
+  "text": "huisje",
+  "translation": "little house",
+  "article": "HET"
+ },
+ {
+  "rank": 999,
+  "text": "tafel",
+  "translation": "table",
+  "article": "DE"
+ },
+ {
+  "rank": 1000,
+  "text": "tafeltje",
+  "translation": "little table",
+  "article": "HET"
+ },
+ {
+  "rank": 1001,
+  "text": "mannetje",
+  "translation": "little man",
+  "article": "HET"
+ },
+ {
+  "rank": 1002,
+  "text": "brood",
+  "translation": "bread",
+  "article": "HET"
+ },
+ {
+  "rank": 1003,
+  "text": "thee",
+  "translation": "tea",
+  "article": "DE"
+ },
+ {
+  "rank": 1004,
+  "text": "raam",
+  "translation": "window",
+  "article": "HET"
+ },
+ {
+  "rank": 1005,
+  "text": "fiets",
+  "translation": "bike",
+  "article": "DE"
+ },
+ {
+  "rank": 1006,
+  "text": "vis",
+  "translation": "fish",
+  "article": "DE"
+ },
+ {
+  "rank": 1007,
+  "text": "voet",
+  "translation": "foot",
+  "article": "DE"
+ },
+ {
+  "rank": 1008,
+  "text": "schoen",
+  "translation": "shoe",
+  "article": "DE"
+ },
+ {
+  "rank": 1009,
+  "text": "tuin",
+  "translation": "garden",
+  "article": "DE"
+ },
+ {
+  "rank": 1010,
+  "text": "muis",
+  "translation": "mouse",
+  "article": "DE"
+ },
+ {
+  "rank": 1011,
+  "text": "ui",
+  "translation": "onion",
+  "article": "DE"
+ },
+ {
+  "rank": 1012,
+  "text": "boter",
+  "translation": "butter",
+  "article": "DE"
+ },
+ {
+  "rank": 1013,
+  "text": "kaas",
+  "translation": "cheese",
+  "article": "DE"
+ },
+ {
+  "rank": 1014,
+  "text": "appel",
+  "translation": "apple",
+  "article": "DE"
+ },
+ {
+  "rank": 1015,
+  "text": "trein",
+  "translation": "train",
+  "article": "DE"
+ },
+ {
+  "rank": 1016,
+  "text": "station",
+  "translation": "station",
+  "article": "HET"
+ },
+ {
+  "rank": 1017,
+  "text": "winkel",
+  "translation": "shop",
+  "article": "DE"
+ },
+ {
+  "rank": 1018,
+  "text": "boot",
+  "translation": "boat",
+  "article": "DE"
+ },
+ {
+  "rank": 1019,
+  "text": "maan",
+  "translation": "moon",
+  "article": "DE"
+ },
+ {
+  "rank": 1020,
+  "text": "leraar",
+  "translation": "teacher (m)",
+  "article": "DE"
+ },
+ {
+  "rank": 1021,
+  "text": "lerares",
+  "translation": "teacher (f)",
+  "article": "DE"
+ },
+ {
+  "rank": 1022,
+  "text": "Engeland",
+  "translation": "England",
+  "article": "NONE"
+ }
+]

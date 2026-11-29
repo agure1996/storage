@@ -1,0 +1,730 @@
+[
+ {
+  "id": "ar-a0-taaruf",
+  "level": "A0",
+  "title": "تَعَارُف",
+  "translation": "Meeting someone",
+  "speakers": [
+   {
+    "name": "Noura",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Fahad",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "مَرْحَبًا، أَنَا نُورَة.",
+    "translation": "Hello, I'm Noura.",
+    "transliteration": "marḥaban, anā Nūra.",
+    "dialect": "هَلَا، أَنَا نُورَة.",
+    "dialectTransliteration": "halā, ana Nūra."
+   },
+   {
+    "speaker": 1,
+    "text": "أَهْلًا نُورَة، أَنَا فَهْد.",
+    "translation": "Hi Noura, I'm Fahad.",
+    "transliteration": "ahlan Nūra, anā Fahd.",
+    "dialect": "هَلَا وَالله نُورَة، أَنَا فَهْد.",
+    "dialectTransliteration": "halā wallāh Nūra, ana Fahd."
+   },
+   {
+    "speaker": 0,
+    "text": "كَيْفَ حَالُكَ يَا فَهْد؟",
+    "translation": "How are you, Fahad?",
+    "transliteration": "kayfa ḥāluka yā Fahd?",
+    "dialect": "شْلُونَك يَا فَهْد؟",
+    "dialectTransliteration": "shlōnak yā Fahd?"
+   },
+   {
+    "speaker": 1,
+    "text": "بِخَيْرٍ، الْحَمْدُ لِلّٰهِ. وَأَنْتِ؟",
+    "translation": "Fine, thank God. And you?",
+    "transliteration": "bikhayr, al-ḥamdu lillāh. wa-anti?",
+    "dialect": "بْخِير، الْحَمْدُ لِلّٰه. وَإِنْتِي؟",
+    "dialectTransliteration": "bkhēr, il-ḥamdu lillāh. w-inti?"
+   },
+   {
+    "speaker": 0,
+    "text": "أَنَا بِخَيْرٍ، شُكْرًا.",
+    "translation": "I'm fine, thanks.",
+    "transliteration": "anā bikhayr, shukran.",
+    "dialect": "أَنَا زِينَة، مَشْكُور.",
+    "dialectTransliteration": "ana zēna, mashkūr."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is the woman's name?",
+    "options": [
+     "Noura",
+     "Fahad",
+     "Sara"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "How is Fahad?",
+    "options": [
+     "Tired",
+     "Fine",
+     "Busy"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "ar-a0-maqha",
+  "level": "A0",
+  "title": "فِي الْمَقْهَى",
+  "translation": "At the café",
+  "speakers": [
+   {
+    "name": "Sara",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Khalid",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 1,
+    "text": "أَهْلًا، مَاذَا تُرِيدِينَ؟",
+    "translation": "Welcome, what would you like?",
+    "transliteration": "ahlan, mādhā turīdīn?",
+    "dialect": "هَلَا، وِشْ تَبِين؟",
+    "dialectTransliteration": "halā, wish tabīn?"
+   },
+   {
+    "speaker": 0,
+    "text": "أُرِيدُ قَهْوَةً مِنْ فَضْلِكَ.",
+    "translation": "I'd like a coffee, please.",
+    "transliteration": "urīdu qahwa min faḍlik.",
+    "dialect": "أَبِي قَهْوَة لَوْ سَمَحْت.",
+    "dialectTransliteration": "abī gahwa law samaḥt."
+   },
+   {
+    "speaker": 1,
+    "text": "قَهْوَةٌ عَرَبِيَّةٌ؟",
+    "translation": "Arabic coffee?",
+    "transliteration": "qahwa ʿarabiyya?",
+    "dialect": "قَهْوَة عَرَبِيَّة؟",
+    "dialectTransliteration": "gahwa ʿarabiyya?"
+   },
+   {
+    "speaker": 0,
+    "text": "نَعَمْ، وَمَاءً أَيْضًا.",
+    "translation": "Yes, and water too.",
+    "transliteration": "naʿam, wa-māʾan ayḍan.",
+    "dialect": "إِيه، وَمَاي بَعَد.",
+    "dialectTransliteration": "ēh, w-māy baʿad."
+   },
+   {
+    "speaker": 1,
+    "text": "حَسَنًا، دَقِيقَةً وَاحِدَةً.",
+    "translation": "Okay, one minute.",
+    "transliteration": "ḥasanan, daqīqa wāḥida.",
+    "dialect": "طَيِّب، دِقِيقَة وَحْدَة.",
+    "dialectTransliteration": "ṭayyib, dgīga waḥda."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What does Sara order?",
+    "options": [
+     "Tea",
+     "Coffee",
+     "Juice"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What else does she want?",
+    "options": [
+     "Bread",
+     "Water",
+     "Nothing"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "ar-a0-souq",
+  "level": "A0",
+  "title": "أَيْنَ السُّوقُ؟",
+  "translation": "Where is the market?",
+  "speakers": [
+   {
+    "name": "Maryam",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Yousef",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 1,
+    "text": "مِنْ فَضْلِكِ، أَيْنَ السُّوقُ؟",
+    "translation": "Excuse me, where is the market?",
+    "transliteration": "min faḍliki, ayna as-sūq?",
+    "dialect": "لَوْ سَمَحْتِي، وَيْن السُّوق؟",
+    "dialectTransliteration": "law samaḥti, wēn is-sūg?"
+   },
+   {
+    "speaker": 0,
+    "text": "السُّوقُ قَرِيبٌ، هُنَاكَ عَلَى الْيَمِينِ.",
+    "translation": "The market is near, over there on the right.",
+    "transliteration": "as-sūq qarīb, hunāka ʿalā al-yamīn.",
+    "dialect": "السُّوق قْرِيب، هِنَاك عَلَى الْيَمِين.",
+    "dialectTransliteration": "is-sūg grīb, hnāk ʿala il-yimīn."
+   },
+   {
+    "speaker": 1,
+    "text": "شُكْرًا كَثِيرًا.",
+    "translation": "Thanks a lot.",
+    "transliteration": "shukran kathīran.",
+    "dialect": "مَشْكُورَة وَايِد.",
+    "dialectTransliteration": "mashkūra wāyid."
+   },
+   {
+    "speaker": 0,
+    "text": "عَفْوًا.",
+    "translation": "You're welcome.",
+    "transliteration": "ʿafwan.",
+    "dialect": "الْعَفُو.",
+    "dialectTransliteration": "il-ʿafu."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Where is the market?",
+    "options": [
+     "Far away",
+     "On the right",
+     "On the left"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Who knows the way?",
+    "options": [
+     "Maryam",
+     "Yousef",
+     "Nobody"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "ar-a0-siar",
+  "level": "A0",
+  "title": "كَمِ السِّعْرُ؟",
+  "translation": "How much is it?",
+  "speakers": [
+   {
+    "name": "Hessa",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Saeed",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "كَمْ سِعْرُ هَذَا؟",
+    "translation": "How much is this?",
+    "transliteration": "kam siʿru hādhā?",
+    "dialect": "بِكَمْ هَذَا؟",
+    "dialectTransliteration": "bikam hādha?"
+   },
+   {
+    "speaker": 1,
+    "text": "خَمْسَةُ رِيَالَاتٍ.",
+    "translation": "Five riyals.",
+    "transliteration": "khamsat riyālāt.",
+    "dialect": "خَمْس رِيَالَات.",
+    "dialectTransliteration": "khams riyālāt."
+   },
+   {
+    "speaker": 0,
+    "text": "وَهَذَا؟",
+    "translation": "And this?",
+    "transliteration": "wa-hādhā?"
+   },
+   {
+    "speaker": 1,
+    "text": "عَشَرَةُ رِيَالَاتٍ.",
+    "translation": "Ten riyals.",
+    "transliteration": "ʿasharat riyālāt.",
+    "dialect": "عَشْر رِيَالَات.",
+    "dialectTransliteration": "ʿashr riyālāt."
+   },
+   {
+    "speaker": 0,
+    "text": "حَسَنًا، أُرِيدُ الِاثْنَيْنِ.",
+    "translation": "Okay, I want both.",
+    "transliteration": "ḥasanan, urīdu al-ithnayn.",
+    "dialect": "طَيِّب، أَبِي الثِّنِين.",
+    "dialectTransliteration": "ṭayyib, abī ith-thnēn."
+   }
+  ],
+  "questions": [
+   {
+    "question": "How much is the first thing?",
+    "options": [
+     "Five riyals",
+     "Ten riyals",
+     "Two riyals"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "What does Hessa buy?",
+    "options": [
+     "Nothing",
+     "Only one",
+     "Both"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "ar-a1-amal",
+  "level": "A1",
+  "title": "فِي الْعَمَلِ",
+  "translation": "At work",
+  "speakers": [
+   {
+    "name": "Reem",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Ahmed",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "صَبَاحُ الْخَيْرِ يَا أَحْمَد، أَنْتَ مُتَأَخِّرٌ الْيَوْمَ.",
+    "translation": "Good morning Ahmed, you're late today.",
+    "transliteration": "ṣabāḥ al-khayr yā Aḥmad, anta mutaʾakhkhir al-yawm.",
+    "dialect": "صَبَاح الْخِير يَا أَحْمَد، إِنْتَ مِتْأَخِّر الْيُوم.",
+    "dialectTransliteration": "ṣabāḥ il-khēr yā Aḥmad, inta mitʾakhkhir il-yōm."
+   },
+   {
+    "speaker": 1,
+    "text": "نَعَمْ، كَانَ الطَّرِيقُ مُزْدَحِمًا جِدًّا.",
+    "translation": "Yes, the road was very busy.",
+    "transliteration": "naʿam, kāna aṭ-ṭarīq muzdaḥiman jiddan.",
+    "dialect": "إِيه، الطَّرِيق كَان زَحْمَة مَرَّة.",
+    "dialectTransliteration": "ēh, iṭ-ṭarīg kān zaḥma marra."
+   },
+   {
+    "speaker": 0,
+    "text": "هَلْ تُرِيدُ قَهْوَةً؟",
+    "translation": "Do you want a coffee?",
+    "transliteration": "hal turīdu qahwa?",
+    "dialect": "تَبِي قَهْوَة؟",
+    "dialectTransliteration": "tabī gahwa?"
+   },
+   {
+    "speaker": 1,
+    "text": "نَعَمْ، أَحْتَاجُ قَهْوَةً الْآنَ!",
+    "translation": "Yes, I need a coffee now!",
+    "transliteration": "naʿam, aḥtāju qahwa al-ān!",
+    "dialect": "إِيه، أَحْتَاج قَهْوَة الْحِين!",
+    "dialectTransliteration": "ēh, aḥtāj gahwa il-ḥīn!"
+   },
+   {
+    "speaker": 0,
+    "text": "عِنْدَنَا اجْتِمَاعٌ بَعْدَ سَاعَةٍ.",
+    "translation": "We have a meeting in an hour.",
+    "transliteration": "ʿindanā ijtimāʿ baʿda sāʿa.",
+    "dialect": "عِنْدَنَا اجْتِمَاع بَعَد سَاعَة.",
+    "dialectTransliteration": "ʿindana ijtimāʿ baʿad sāʿa."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Why was Ahmed late?",
+    "options": [
+     "He was ill",
+     "The road was busy",
+     "He overslept"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "When is the meeting?",
+    "options": [
+     "Now",
+     "In an hour",
+     "Tomorrow"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "ar-a1-ijaza",
+  "level": "A1",
+  "title": "الْعُطْلَةُ",
+  "translation": "The weekend",
+  "speakers": [
+   {
+    "name": "Lulwa",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Faisal",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 1,
+    "text": "مَاذَا فَعَلْتِ فِي الْعُطْلَةِ؟",
+    "translation": "What did you do at the weekend?",
+    "transliteration": "mādhā faʿalti fī al-ʿuṭla?",
+    "dialect": "وِشْ سَوَّيْتِي فِي الْإِجَازَة؟",
+    "dialectTransliteration": "wish sawwēti fil-ijāza?"
+   },
+   {
+    "speaker": 0,
+    "text": "ذَهَبْتُ إِلَى الْبَحْرِ مَعَ أُخْتِي.",
+    "translation": "I went to the sea with my sister.",
+    "transliteration": "dhahabtu ilā al-baḥr maʿa ukhtī.",
+    "dialect": "رِحْت الْبَحَر مَعَ أُخْتِي.",
+    "dialectTransliteration": "riḥt il-baḥar maʿa ukhtī."
+   },
+   {
+    "speaker": 1,
+    "text": "جَمِيلٌ! هَلْ كَانَ الْجَوُّ حَارًّا؟",
+    "translation": "Nice! Was the weather hot?",
+    "transliteration": "jamīl! hal kāna al-jaww ḥārran?",
+    "dialect": "حِلْو! كَان الْجَوّ حَرّ؟",
+    "dialectTransliteration": "ḥilu! kān il-jaww ḥarr?"
+   },
+   {
+    "speaker": 0,
+    "text": "لَا، كَانَ جَمِيلًا. وَأَنْتَ؟",
+    "translation": "No, it was lovely. And you?",
+    "transliteration": "lā, kāna jamīlan. wa-anta?",
+    "dialect": "لَا، كَان حِلْو. وَإِنْتَ؟",
+    "dialectTransliteration": "lā, kān ḥilu. w-inta?"
+   },
+   {
+    "speaker": 1,
+    "text": "بَقِيتُ فِي الْبَيْتِ وَنِمْتُ كَثِيرًا.",
+    "translation": "I stayed at home and slept a lot.",
+    "transliteration": "baqītu fī al-bayt wa-nimtu kathīran.",
+    "dialect": "قَعَدْت فِي الْبِيت وَنِمْت وَايِد.",
+    "dialectTransliteration": "gaʿadt fil-bēt w-nimt wāyid."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Where did Lulwa go?",
+    "options": [
+     "To the market",
+     "To the sea",
+     "To work"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Who did she go with?",
+    "options": [
+     "Her sister",
+     "Her friend",
+     "Her mother"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "What did Faisal do?",
+    "options": [
+     "He worked",
+     "He travelled",
+     "He stayed at home"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "ar-a1-tabib",
+  "level": "A1",
+  "title": "عِنْدَ الطَّبِيبِ",
+  "translation": "At the doctor's",
+  "speakers": [
+   {
+    "name": "Aisha",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Dr Hamad",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 1,
+    "text": "مَا الْمُشْكِلَةُ؟",
+    "translation": "What's the problem?",
+    "transliteration": "mā al-mushkila?",
+    "dialect": "وِشْ فِيكِ؟",
+    "dialectTransliteration": "wish fīki?"
+   },
+   {
+    "speaker": 0,
+    "text": "رَأْسِي يُؤْلِمُنِي مُنْذُ يَوْمَيْنِ.",
+    "translation": "My head has hurt for two days.",
+    "transliteration": "raʾsī yuʾlimunī mundhu yawmayn.",
+    "dialect": "رَاسِي يُوجِعْنِي مِن يُومَين.",
+    "dialectTransliteration": "rāsī yūjiʿnī min yōmēn."
+   },
+   {
+    "speaker": 1,
+    "text": "هَلْ تَنَامِينَ جَيِّدًا؟",
+    "translation": "Do you sleep well?",
+    "transliteration": "hal tanāmīna jayyidan?",
+    "dialect": "تَنَامِين زِين؟",
+    "dialectTransliteration": "tanāmīn zēn?"
+   },
+   {
+    "speaker": 0,
+    "text": "لَا، أَنَامُ قَلِيلًا.",
+    "translation": "No, I don't sleep much.",
+    "transliteration": "lā, anāmu qalīlan.",
+    "dialect": "لَا، أَنَام شْوَيّ.",
+    "dialectTransliteration": "lā, anām shwayy."
+   },
+   {
+    "speaker": 1,
+    "text": "اِشْرَبِي مَاءً كَثِيرًا وَنَامِي جَيِّدًا.",
+    "translation": "Drink lots of water and sleep well.",
+    "transliteration": "ishrabī māʾan kathīran wa-nāmī jayyidan.",
+    "dialect": "اِشْرَبِي مَاي وَايِد وَنَامِي زِين.",
+    "dialectTransliteration": "ishrabī māy wāyid w-nāmī zēn."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What hurts?",
+    "options": [
+     "Her back",
+     "Her head",
+     "Her hand"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "For how long?",
+    "options": [
+     "Two days",
+     "A week",
+     "Since this morning"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "What does the doctor say?",
+    "options": [
+     "Drink water and sleep",
+     "Take a holiday",
+     "Eat more"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "ar-a2-safar",
+  "level": "A2",
+  "title": "السَّفَرُ",
+  "translation": "Travel plans",
+  "speakers": [
+   {
+    "name": "Hind",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Majid",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "سَمِعْتُ أَنَّكَ سَتُسَافِرُ الشَّهْرَ الْقَادِمَ.",
+    "translation": "I heard you're travelling next month.",
+    "transliteration": "samiʿtu annaka satusāfiru ash-shahr al-qādim.",
+    "dialect": "سِمَعْت إِنَّك بِتْسَافِر الشَّهَر الْجَاي.",
+    "dialectTransliteration": "simaʿt innak bitsāfir ish-shahar ij-jāy."
+   },
+   {
+    "speaker": 1,
+    "text": "نَعَمْ، سَأَذْهَبُ إِلَى دُبَيّ لِلْعَمَلِ ثُمَّ إِلَى الرِّيَاضِ لِزِيَارَةِ عَائِلَتِي.",
+    "translation": "Yes, I'm going to Dubai for work, then to Riyadh to visit my family.",
+    "transliteration": "naʿam, saʾadhhabu ilā Dubayy lil-ʿamal thumma ilā ar-Riyāḍ li-ziyārat ʿāʾilatī.",
+    "dialect": "إِيه، بَرُوح دُبَيّ لِلشُّغُل وَبَعْدِين الرِّيَاض أَزُور أَهْلِي.",
+    "dialectTransliteration": "ēh, barūḥ Dubayy lish-shughul w-baʿdēn ir-Riyāḍ azūr ahlī."
+   },
+   {
+    "speaker": 0,
+    "text": "كَمْ يَوْمًا سَتَبْقَى هُنَاكَ؟",
+    "translation": "How many days will you stay there?",
+    "transliteration": "kam yawman satabqā hunāk?",
+    "dialect": "كَمْ يُوم بِتْقْعُد هِنَاك؟",
+    "dialectTransliteration": "kam yōm bitgʿud hnāk?"
+   },
+   {
+    "speaker": 1,
+    "text": "أُسْبُوعًا فِي دُبَيّ وَأُسْبُوعَيْنِ فِي الرِّيَاضِ.",
+    "translation": "A week in Dubai and two weeks in Riyadh.",
+    "transliteration": "usbūʿan fī Dubayy wa-usbūʿayn fī ar-Riyāḍ.",
+    "dialect": "أُسْبُوع فِي دُبَيّ وَأُسْبُوعَين فِي الرِّيَاض.",
+    "dialectTransliteration": "usbūʿ fī Dubayy w-usbūʿēn fir-Riyāḍ."
+   },
+   {
+    "speaker": 0,
+    "text": "رِحْلَةٌ سَعِيدَةٌ! لَا تَنْسَ أَنْ تُرْسِلَ لِي صُوَرًا.",
+    "translation": "Have a good trip! Don't forget to send me photos.",
+    "transliteration": "riḥla saʿīda! lā tansa an tursila lī ṣuwaran.",
+    "dialect": "رِحْلَة سَعِيدَة! لَا تِنْسَى تِرْسِل لِي صُوَر.",
+    "dialectTransliteration": "riḥla saʿīda! lā tinsā tirsil lī ṣuwar."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Why is Majid going to Dubai?",
+    "options": [
+     "For work",
+     "For a holiday",
+     "To study"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "How long will he stay in Riyadh?",
+    "options": [
+     "One week",
+     "Two weeks",
+     "A month"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What does Hind ask for?",
+    "options": [
+     "A present",
+     "Photos",
+     "A phone call"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "ar-a2-shaqqa",
+  "level": "A2",
+  "title": "شَقَّةٌ لِلْإِيجَارِ",
+  "translation": "A flat to rent",
+  "speakers": [
+   {
+    "name": "Dana",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Turki",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "أَبْحَثُ عَنْ شَقَّةٍ صَغِيرَةٍ قَرِيبَةٍ مِنَ الْمَدِينَةِ.",
+    "translation": "I'm looking for a small flat near the city.",
+    "transliteration": "abḥathu ʿan shaqqa ṣaghīra qarība min al-madīna.",
+    "dialect": "أَدَوِّر شَقَّة صْغِيرَة قْرِيبَة مِن الْمَدِينَة.",
+    "dialectTransliteration": "adawwir shagga ṣghīra grība min il-madīna."
+   },
+   {
+    "speaker": 1,
+    "text": "عِنْدِي شَقَّةٌ بِغُرْفَتَيْنِ، الْإِيجَارُ أَلْفَا رِيَالٍ فِي الشَّهْرِ.",
+    "translation": "I have a two-room flat; the rent is two thousand riyals a month.",
+    "transliteration": "ʿindī shaqqa bi-ghurfatayn, al-ījār alfā riyāl fī ash-shahr.",
+    "dialect": "عِنْدِي شَقَّة غُرْفَتَين، الْإِيجَار أَلْفَين رِيَال بِالشَّهَر.",
+    "dialectTransliteration": "ʿindī shagga ghurfatēn, il-ījār alfēn riyāl bish-shahar."
+   },
+   {
+    "speaker": 0,
+    "text": "هَذَا غَالٍ قَلِيلًا. هَلْ فِيهَا مَوْقِفُ سَيَّارَةٍ؟",
+    "translation": "That's a bit expensive. Does it have parking?",
+    "transliteration": "hādhā ghālin qalīlan. hal fīhā mawqif sayyāra?",
+    "dialect": "هَذَا غَالِي شْوَيّ. فِيهَا مَوَاقِف؟",
+    "dialectTransliteration": "hādha ghālī shwayy. fīha mawāgif?"
+   },
+   {
+    "speaker": 1,
+    "text": "نَعَمْ، وَالْمَاءُ وَالْكَهْرَبَاءُ مَعَ الْإِيجَارِ.",
+    "translation": "Yes, and water and electricity are included in the rent.",
+    "transliteration": "naʿam, wal-māʾ wal-kahrabāʾ maʿa al-ījār.",
+    "dialect": "إِيه، وَالْمَاي وَالْكَهْرَبَا مَعَ الْإِيجَار.",
+    "dialectTransliteration": "ēh, wil-māy wil-kahraba maʿa il-ījār."
+   },
+   {
+    "speaker": 0,
+    "text": "مُمْتَازٌ، مَتَى أَسْتَطِيعُ أَنْ أَرَاهَا؟",
+    "translation": "Excellent, when can I see it?",
+    "transliteration": "mumtāz, matā astaṭīʿu an arāhā?",
+    "dialect": "مُمْتَاز، مَتَى أَقْدَر أَشُوفْهَا؟",
+    "dialectTransliteration": "mumtāz, mitā agdar ashūfha?"
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is Dana looking for?",
+    "options": [
+     "A big house",
+     "A small flat",
+     "An office"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "How much is the rent?",
+    "options": [
+     "1,000 riyals",
+     "2,000 riyals",
+     "3,000 riyals"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What is included in the rent?",
+    "options": [
+     "Water and electricity",
+     "Furniture",
+     "Internet"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+]

@@ -1,0 +1,1237 @@
+openapi: 3.0.3
+info:
+  title: WordNomad API
+  version: 0.6.0
+  description: |
+    WordNomad: backend for the language study app.
+
+    **This file is the source of truth.** The Java interfaces and models in
+    `dev.wordnomad.api.generated` are generated from it on every build (`mvn compile`).
+    To change the API: edit this file first, build, then implement the new or changed
+    method in the matching controller. Never edit generated code.
+
+    Errors use RFC 9457 problem details (`application/problem+json`, see `ProblemDetail`).
+
+    **Language pairs.** Progress is kept per pair: `source` is the language you already speak,
+    `target` the one you are learning, both BCP-47 codes such as `en-GB` and `nl-NL`.
+    Every learning route lives under `/api/pairs/{source}/{target}/…`, so switching language
+    is just a different URL. `GET /api/languages` lists the pairs this server supports.
+    A badly formed code gives 400; a well-formed but unsupported pair gives 404.
+servers:
+  - url: http://localhost:8765
+tags:
+  - name: Languages
+    description: Which languages and language pairs this server supports.
+  - name: Words
+    description: Word scores. Unused words fade 15% a day.
+  - name: Practice
+    description: Every answer given in an exercise.
+  - name: Progress
+    description: Current level on the A0 → A2 ladder.
+  - name: Content
+    description: |
+      Course material for a pair: the word bank, example sentences, listening dialogues and drills, the pronunciation guide, conversation scenes. The same for every learner,
+      read from `content/{target}/{source}/` on the server's classpath. Responses carry an ETag, so browsers
+      re-download only when the content changes (otherwise 304 Not Modified).
+  - name: Conversations
+    description: Saved conversation-practice sessions.
+  - name: Claude
+    description: Server-side proxy to the Claude API (the key never reaches the browser).
+  - name: Speech
+    description: |
+      Native neural voices for text without a recording yet (a conversation reply, something typed to hear). The
+      server makes the recording once with Microsoft's voices (edge-tts) and keeps it with the others under /audio.
+
+paths:
+  # ---------------------------------------------------------------- Languages
+  /api/languages:
+    get:
+      tags: [Languages]
+      operationId: getLanguages
+      summary: Supported languages, pairs and the default pair
+      responses:
+        '200':
+          description: The language catalog (from the server configuration)
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/LanguageCatalog' }
+
+  # ---------------------------------------------------------------- Words
+  /api/pairs/{source}/{target}/words:
+    parameters:
+      - $ref: '#/components/parameters/SourceLanguage'
+      - $ref: '#/components/parameters/TargetLanguage'
+    get:
+      tags: [Words]
+      operationId: listWords
+      summary: All words for this pair, weakest first
+      responses:
+        '200':
+          description: Words with today's (faded) score
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: '#/components/schemas/Word' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+  /api/pairs/{source}/{target}/words/stats:
+    parameters:
+      - $ref: '#/components/parameters/SourceLanguage'
+      - $ref: '#/components/parameters/TargetLanguage'
+    get:
+      tags: [Words]
+      operationId: getWordStats
+      summary: How many words are in each memory band
+      responses:
+        '200':
+          description: Counts per band
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/WordStats' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+  /api/pairs/{source}/{target}/words/{id}:
+    parameters:
+      - $ref: '#/components/parameters/SourceLanguage'
+      - $ref: '#/components/parameters/TargetLanguage'
+    put:
+      tags: [Words]
+      operationId: addWord
+      summary: Add a word to practise, or correct its text and translation
+      description: |
+        A new word starts at score 30 (fading), so it comes up in the next review round.
+        For a word you already have, only `text` and `translation` change; its score and history stay.
+      parameters:
+        - $ref: '#/components/parameters/WordId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/AddWordRequest' }
+      responses:
+        '200':
+          description: The word as stored
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Word' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+    get:
+      tags: [Words]
+      operationId: getWord
+      summary: One word
+      parameters:
+        - $ref: '#/components/parameters/WordId'
+      responses:
+        '200':
+          description: The word
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Word' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+  /api/pairs/{source}/{target}/words/{id}/answers:
+    parameters:
+      - $ref: '#/components/parameters/SourceLanguage'
+      - $ref: '#/components/parameters/TargetLanguage'
+    post:
+      tags: [Words]
+      operationId: recordWordAnswer
+      summary: Record a right or wrong answer for a word
+      description: Creates the word on its first answer, which is why `text` is needed then.
+      parameters:
+        - $ref: '#/components/parameters/WordId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/AnswerRequest' }
+      responses:
+        '200':
+          description: The word after the answer
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Word' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+
+  # ---------------------------------------------------------------- Practice
+  /api/pairs/{source}/{target}/attempts:
+    parameters:
+      - $ref: '#/components/parameters/SourceLanguage'
+      - $ref: '#/components/parameters/TargetLanguage'
+    post:
+      tags: [Practice]
+      operationId: recordAttempt
+      summary: Record one exercise answer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/RecordAttemptRequest' }
+      responses:
+        '201':
+          description: Saved
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Attempt' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+    get:
+      tags: [Practice]
+      operationId: listAttempts
+      summary: Answers from the last N days, oldest first
+      parameters:
+        - name: days
+          in: query
+          required: false
+          schema: { type: integer, format: int32, minimum: 1, maximum: 365, default: 14 }
+      responses:
+        '200':
+          description: Answers
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: '#/components/schemas/Attempt' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+
+  # ---------------------------------------------------------------- Progress
+  /api/pairs/{source}/{target}/progress:
+    parameters:
+      - $ref: '#/components/parameters/SourceLanguage'
+      - $ref: '#/components/parameters/TargetLanguage'
+    get:
+      tags: [Progress]
+      operationId: getProgress
+      summary: Current level and what the next milestone still needs
+      responses:
+        '200':
+          description: Progress
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Progress' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+
+  # ---------------------------------------------------------------- Content
+  /api/pairs/{source}/{target}/content/word-bank:
+    parameters:
+      - $ref: '#/components/parameters/SourceLanguage'
+      - $ref: '#/components/parameters/TargetLanguage'
+    get:
+      tags: [Content]
+      operationId: getWordBank
+      parameters:
+        - $ref: '#/components/parameters/DialectLocale'
+      summary: The most common words of the target language, most frequent first
+      responses:
+        '200':
+          description: The word bank
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/WordBank' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+  /api/pairs/{source}/{target}/content/sentences:
+    parameters:
+      - $ref: '#/components/parameters/SourceLanguage'
+      - $ref: '#/components/parameters/TargetLanguage'
+    get:
+      tags: [Content]
+      operationId: getExampleSentences
+      parameters:
+        - $ref: '#/components/parameters/DialectLocale'
+      summary: One example sentence for many word-bank words
+      responses:
+        '200':
+          description: The example sentences
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/ExampleSentences' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+  /api/pairs/{source}/{target}/content/dialogues:
+    parameters:
+      - $ref: '#/components/parameters/SourceLanguage'
+      - $ref: '#/components/parameters/TargetLanguage'
+    get:
+      tags: [Content]
+      operationId: getDialogues
+      parameters:
+        - $ref: '#/components/parameters/DialectLocale'
+      summary: Listening dialogues with comprehension questions, easiest first
+      responses:
+        '200':
+          description: The dialogues
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Dialogues' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+
+  /api/pairs/{source}/{target}/content/pronunciation:
+    parameters:
+      - $ref: '#/components/parameters/SourceLanguage'
+      - $ref: '#/components/parameters/TargetLanguage'
+    get:
+      tags: [Content]
+      operationId: getPronunciationGuide
+      summary: Practice phrases, verb tables and the vowel guide for the pronunciation page
+      responses:
+        '200':
+          description: The pronunciation guide
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/PronunciationGuide' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+
+  /api/pairs/{source}/{target}/content/listening:
+    parameters:
+      - $ref: '#/components/parameters/SourceLanguage'
+      - $ref: '#/components/parameters/TargetLanguage'
+    get:
+      tags: [Content]
+      operationId: getListeningDrills
+      summary: 'Short listening drills beside the dialogues: vowel pairs, numbers and word order'
+      responses:
+        '200':
+          description: The listening drills
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/ListeningDrills' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+
+  /api/pairs/{source}/{target}/content/conversation:
+    parameters:
+      - $ref: '#/components/parameters/SourceLanguage'
+      - $ref: '#/components/parameters/TargetLanguage'
+    get:
+      tags: [Content]
+      operationId: getConversationGuide
+      summary: 'Scenes and speaking styles for conversation practice (Gesprek)'
+      responses:
+        '200':
+          description: The conversation guide
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/ConversationGuide' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+
+  # ---------------------------------------------------------------- Conversations
+  /api/pairs/{source}/{target}/conversations:
+    parameters:
+      - $ref: '#/components/parameters/SourceLanguage'
+      - $ref: '#/components/parameters/TargetLanguage'
+    get:
+      tags: [Conversations]
+      operationId: listConversations
+      summary: The 40 most recent conversations, newest first
+      responses:
+        '200':
+          description: Conversation summaries
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: '#/components/schemas/ConversationSummary' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+  /api/pairs/{source}/{target}/conversations/{id}:
+    parameters:
+      - $ref: '#/components/parameters/SourceLanguage'
+      - $ref: '#/components/parameters/TargetLanguage'
+      - $ref: '#/components/parameters/ConversationId'
+    get:
+      tags: [Conversations]
+      operationId: getConversation
+      summary: The full conversation, exactly as the page saved it
+      responses:
+        '200':
+          description: The conversation JSON (shape owned by the Gesprek page)
+          content:
+            application/json:
+              schema: { type: object, additionalProperties: true }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+    put:
+      tags: [Conversations]
+      operationId: saveConversation
+      summary: Create or replace a conversation
+      description: A conversation id belongs to one pair; saving it under another pair gives 409.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { type: object, additionalProperties: true }
+      responses:
+        '200':
+          description: Saved
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/ConversationSummary' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+        '409':
+          description: The id is already used by a conversation in another language pair
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/ProblemDetail' }
+
+  # ---------------------------------------------------------------- Claude
+  /api/pairs/{source}/{target}/conversation-marks:
+    parameters:
+      - $ref: '#/components/parameters/SourceLanguage'
+      - $ref: '#/components/parameters/TargetLanguage'
+    post:
+      tags: [Claude]
+      operationId: markMessage
+      summary: Mark the learner's last message and play the partner's next line (Gesprek)
+      description: |
+        The browser names the scene and the speaking style and sends the level and the turns; the server builds the
+        prompt from the course content (scene, style, how locals talk, the learner's weak spots, word-bank hints), so
+        the API key can only be used for Gesprek's own prompts. Turns are cleaned and size-checked first; the last one
+        must be the learner's. Claude's answer comes back as text for the page to read. At most 30 Gesprek calls a
+        minute (429, reason `tooFast`). Billed as purpose `mark`.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/ConversationMarkRequest' }
+      responses:
+        '200': { $ref: '#/components/responses/ClaudeAnswer' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+        '429': { $ref: '#/components/responses/ClaudeTooMany' }
+        '502': { $ref: '#/components/responses/ClaudeFailed' }
+        '503': { $ref: '#/components/responses/ClaudeNotConfigured' }
+  /api/pairs/{source}/{target}/conversation-reviews:
+    parameters:
+      - $ref: '#/components/parameters/SourceLanguage'
+      - $ref: '#/components/parameters/TargetLanguage'
+    post:
+      tags: [Claude]
+      operationId: reviewConversation
+      summary: Review a whole conversation (Gesprek)
+      description: Like conversation-marks, for the end-of-conversation review. Billed as purpose `review`.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/ConversationReviewRequest' }
+      responses:
+        '200': { $ref: '#/components/responses/ClaudeAnswer' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+        '429': { $ref: '#/components/responses/ClaudeTooMany' }
+        '502': { $ref: '#/components/responses/ClaudeFailed' }
+        '503': { $ref: '#/components/responses/ClaudeNotConfigured' }
+  /api/pairs/{source}/{target}/sentence-checks:
+    parameters:
+      - $ref: '#/components/parameters/SourceLanguage'
+      - $ref: '#/components/parameters/TargetLanguage'
+    post:
+      tags: [Claude]
+      operationId: checkSentence
+      summary: Correct, explain and translate a short text the learner typed (the pronunciation page)
+      description: |
+        The browser sends only the text; the server builds the prompt, so the key can't be used for anything else.
+        The text is cleaned first (invisible and control characters, angle brackets, extra spaces) and must still
+        have a letter in it and be at most 280 characters. At most 20 checks a minute (429, reason `tooFast`).
+        Claude's answer is read and cleaned here: only the fields below come back. Costs count towards the monthly
+        budget like every other Claude call (purpose `check`).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/SentenceCheckRequest' }
+      responses:
+        '200':
+          description: The check and what it cost
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/SentenceCheck' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+        '429':
+          description: Too many checks a minute (reason `tooFast`), monthly budget used up, or Claude is rate limiting
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/ProblemDetail' }
+        '502':
+          description: Claude could not be reached, refused the call, or answered in a shape that couldn't be read
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/ProblemDetail' }
+        '503':
+          description: No API key is configured on the server
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/ProblemDetail' }
+  /api/speech:
+    post:
+      tags: [Speech]
+      operationId: createSpeech
+      summary: A recording of a short text in a native voice, made now if there isn't one yet
+      description: |
+        Uses the same voices and file names as the recordings made ahead of time (generate_audio.py), so a text is
+        only ever fetched once. The browser plays the returned URL; when this fails it uses its own voice instead.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/SpeechRequest' }
+      responses:
+        '200':
+          description: Where the recording is
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/SpeechClip' }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '503':
+          description: The voice service could not make it (no internet, edge-tts missing, or Microsoft refused)
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/ProblemDetail' }
+  /api/claude/usage:
+    get:
+      tags: [Claude]
+      operationId: getClaudeUsage
+      summary: This month's Claude spending
+      responses:
+        '200':
+          description: Usage
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Usage' }
+
+components:
+  parameters:
+    SourceLanguage:
+      name: source
+      in: path
+      required: true
+      description: The language you already speak (BCP-47), e.g. `en-GB`
+      schema: { $ref: '#/components/schemas/LanguageCode' }
+    TargetLanguage:
+      name: target
+      in: path
+      required: true
+      description: The language you are learning (BCP-47), e.g. `nl-NL`
+      schema: { $ref: '#/components/schemas/LanguageCode' }
+    DialectLocale:
+      name: dialect
+      in: query
+      required: false
+      description: |
+        Which of the target language's dialects (see Language.dialects) fills the `dialect` fields, by locale,
+        e.g. `ar-EG` for Egyptian Arabic. Left out: the first (default) dialect. One the language doesn't have: 400.
+      schema: { $ref: '#/components/schemas/LanguageCode' }
+    WordId:
+      name: id
+      in: path
+      required: true
+      description: Lowercase slug, e.g. `de-boterham`
+      schema: { type: string, pattern: "^[a-z0-9à-ÿ][a-z0-9à-ÿ'-]{0,119}$" }
+    ConversationId:
+      name: id
+      in: path
+      required: true
+      schema: { type: string, pattern: '^[A-Za-z0-9_-]{1,64}$' }
+
+  responses:
+    ClaudeAnswer:
+      description: Claude's answer and what it cost
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/CompletionResponse' }
+    ClaudeTooMany:
+      description: Too many calls a minute (reason `tooFast`), monthly budget used up, or Claude is rate limiting
+      content:
+        application/problem+json:
+          schema: { $ref: '#/components/schemas/ProblemDetail' }
+    ClaudeFailed:
+      description: Claude could not be reached or refused the call
+      content:
+        application/problem+json:
+          schema: { $ref: '#/components/schemas/ProblemDetail' }
+    ClaudeNotConfigured:
+      description: No API key is configured on the server
+      content:
+        application/problem+json:
+          schema: { $ref: '#/components/schemas/ProblemDetail' }
+    BadRequest:
+      description: The request was invalid
+      content:
+        application/problem+json:
+          schema: { $ref: '#/components/schemas/ProblemDetail' }
+    NotFound:
+      description: Not found
+      content:
+        application/problem+json:
+          schema: { $ref: '#/components/schemas/ProblemDetail' }
+
+  schemas:
+    LanguageCode:
+      type: string
+      pattern: '^[a-z]{2,3}-[A-Z]{2}$'
+      example: nl-NL
+
+    Language:
+      type: object
+      required: [code, name, flag, flagEmoji, ttsVoice, speechLocale, direction, dialects]
+      properties:
+        code: { $ref: '#/components/schemas/LanguageCode' }
+        name: { type: string, description: the language's own name, example: Nederlands }
+        flag: { type: string, description: 'ISO country code for the flag picture only, e.g. NL', example: NL }
+        flagEmoji: { type: string, description: 'the same flag as an emoji, made from the country code, so a new language only needs the code', example: 🇳🇱 }
+        ttsVoice: { type: string, description: text-to-speech voice for this language, example: nl-NL-FennaNeural }
+        speechLocale: { type: string, description: locale for speech recognition, example: nl-NL }
+        direction: { type: string, enum: [LTR, RTL], description: 'which way it is written; RTL text (Arabic) is laid out right to left' }
+        dialects:
+          type: array
+          description: 'spoken varieties taught next to the standard language, the default first (e.g. Khaleeji, then Egyptian); empty for none'
+          items: { $ref: '#/components/schemas/Dialect' }
+
+    Dialect:
+      type: object
+      description: A spoken variety taught next to the standard language, e.g. Khaleeji (Gulf Arabic) or Egyptian next to Modern Standard Arabic.
+      required: [name, locale, flagEmoji]
+      properties:
+        name: { type: string, example: Khaleeji }
+        locale: { type: string, description: locale to speak and hear it with, example: ar-AE }
+        flagEmoji: { type: string, description: "the flag of the locale's country, shown instead of the name where space is short", example: 🇦🇪 }
+
+    LanguagePair:
+      type: object
+      required: [source, target]
+      properties:
+        source: { $ref: '#/components/schemas/LanguageCode' }
+        target: { $ref: '#/components/schemas/LanguageCode' }
+
+    LanguageCatalog:
+      type: object
+      required: [languages, pairs, defaultPair]
+      properties:
+        languages:
+          type: array
+          items: { $ref: '#/components/schemas/Language' }
+        pairs:
+          type: array
+          items: { $ref: '#/components/schemas/LanguagePair' }
+        defaultPair: { $ref: '#/components/schemas/LanguagePair' }
+
+    ProblemDetail:
+      type: object
+      description: RFC 9457 error body
+      properties:
+        type: { type: string }
+        title: { type: string }
+        status: { type: integer, format: int32 }
+        detail: { type: string }
+        instance: { type: string }
+        reason:
+          type: string
+          description: |
+            On Claude errors, why it failed: `unreachable`, `keyRefused`, `noCredit`, `rejected` (Claude won't take the
+            request: a setting or model id, needs a fix), `rateLimited`, `overloaded` (Anthropic down or busy) or
+            `budgetUsed` (this month's WordNomad budget); on sentence checks also `tooFast` (too many a minute),
+            `garbled` or `cutOff` (Claude's answer couldn't be read).
+          enum: [unreachable, keyRefused, noCredit, rejected, rateLimited, overloaded, budgetUsed, tooFast, garbled, cutOff]
+        upstreamMessage: { type: string, description: "On Claude errors, Anthropic's own error message, when it sent one" }
+
+    WordBand:
+      type: string
+      enum: [STRONG, OK, FADING, LOST]
+
+    Word:
+      type: object
+      required: [id, text, currentScore, band, lastUsedAt, correctCount, wrongCount]
+      properties:
+        id: { type: string, example: de-fiets }
+        text: { type: string, description: the word in the target language, example: de fiets }
+        translation: { type: string, nullable: true, description: the word in the source language, example: bike }
+        currentScore: { type: number, format: double, description: 0-100 after fading, example: 72.5 }
+        band: { $ref: '#/components/schemas/WordBand' }
+        lastUsedAt: { type: string, format: date-time }
+        correctCount: { type: integer, format: int32 }
+        wrongCount: { type: integer, format: int32 }
+        note: { type: string, nullable: true, description: 'a reminder about the word, e.g. "ie, not ei"' }
+
+    AddWordRequest:
+      type: object
+      required: [text]
+      properties:
+        text: { type: string, minLength: 1, maxLength: 200, description: 'the word in the target language, with its article, e.g. "de fiets"' }
+        translation: { type: string, maxLength: 300, description: the word in the source language }
+
+    WordStats:
+      type: object
+      required: [strong, ok, fading, lost, known, total]
+      properties:
+        strong: { type: integer, format: int32 }
+        ok: { type: integer, format: int32 }
+        fading: { type: integer, format: int32 }
+        lost: { type: integer, format: int32 }
+        known: { type: integer, format: int32, description: words scoring 50 or more }
+        total: { type: integer, format: int32 }
+
+    AnswerRequest:
+      type: object
+      required: [correct]
+      properties:
+        correct: { type: boolean }
+        text: { type: string, maxLength: 200, description: 'the word in the target language; needed only the first time it is answered' }
+        translation: { type: string, maxLength: 300, description: the word in the source language }
+
+    PracticeMode:
+      type: string
+      enum: [DICTATION, COMPREHENSION, SPEAKING, LISTENING]
+      description: |
+        DICTATION: hear the target language, type it. COMPREHENSION: hear it, type the meaning.
+        SPEAKING: say it aloud. LISTENING: questions after a dialogue.
+
+    ContentLevel:
+      type: string
+      enum: [WORDS, SENTENCES, A0, A1, A2]
+
+    RecordAttemptRequest:
+      type: object
+      required: [mode, level, correct]
+      properties:
+        mode: { $ref: '#/components/schemas/PracticeMode' }
+        level: { $ref: '#/components/schemas/ContentLevel' }
+        correct: { type: boolean }
+
+    Attempt:
+      type: object
+      required: [id, mode, level, correct, attemptedAt]
+      properties:
+        id: { type: integer, format: int64 }
+        mode: { $ref: '#/components/schemas/PracticeMode' }
+        level: { $ref: '#/components/schemas/ContentLevel' }
+        correct: { type: boolean }
+        attemptedAt: { type: string, format: date-time }
+
+    RequirementProgress:
+      type: object
+      required: [label, percent, met, value]
+      properties:
+        label: { type: string, example: Know 250 words }
+        percent: { type: integer, format: int32 }
+        met: { type: boolean }
+        value: { type: string, example: 213 / 250 }
+
+    Progress:
+      type: object
+      required: [level, levelName, percentToNext, knownWords, nextRequirements]
+      properties:
+        level: { type: string, example: A1.1 }
+        levelName: { type: string, example: First words }
+        nextLevel: { type: string, nullable: true, description: null when every measurable milestone is reached }
+        nextLevelName: { type: string, nullable: true }
+        percentToNext: { type: integer, format: int32 }
+        knownWords: { type: integer, format: int32 }
+        nextRequirements:
+          type: array
+          items: { $ref: '#/components/schemas/RequirementProgress' }
+
+    Article:
+      type: string
+      enum: [DE, HET, PLURAL, NONE]
+      description: |
+        The article a noun takes. PLURAL: a plural noun (always "de"). NONE: not a noun.
+        Only meaningful for languages with articles; others use NONE.
+
+    WordBankEntry:
+      type: object
+      required: [rank, text, translation, article]
+      properties:
+        rank: { type: integer, format: int32, minimum: 1, description: '1 = most common', example: 412 }
+        text: { type: string, description: 'the word in the target language, without its article', example: fiets }
+        translation: { type: string, description: the meaning in the source language, example: bike }
+        article: { $ref: '#/components/schemas/Article' }
+        transliteration: { type: string, nullable: true, description: 'how the text sounds in Latin letters (for scripts like Arabic)', example: kitāb }
+        dialect: { type: string, nullable: true, description: 'the same in the chosen dialect (see the dialect parameter), when it differs', example: كْتَاب }
+        dialectTransliteration: { type: string, nullable: true, example: ktāb }
+
+    WordBank:
+      type: object
+      required: [entries]
+      properties:
+        entries:
+          type: array
+          items: { $ref: '#/components/schemas/WordBankEntry' }
+
+    ExampleSentence:
+      type: object
+      required: [word, text, translation]
+      properties:
+        word: { type: string, description: the word-bank word this sentence shows, example: fiets }
+        text: { type: string, example: 'Ik ga met de fiets.' }
+        translation: { type: string, example: "I'm going by bike." }
+        transliteration: { type: string, nullable: true, description: 'how the text sounds in Latin letters (for scripts like Arabic)', example: kitāb }
+        dialect: { type: string, nullable: true, description: 'the same in the chosen dialect (see the dialect parameter), when it differs', example: كْتَاب }
+        dialectTransliteration: { type: string, nullable: true, example: ktāb }
+
+    ExampleSentences:
+      type: object
+      required: [sentences]
+      properties:
+        sentences:
+          type: array
+          items: { $ref: '#/components/schemas/ExampleSentence' }
+
+    Voice:
+      type: string
+      enum: [FEMALE, MALE]
+
+    Speaker:
+      type: object
+      required: [name, voice]
+      properties:
+        name: { type: string, example: Lisa }
+        voice: { $ref: '#/components/schemas/Voice' }
+
+    DialogueLine:
+      type: object
+      required: [speaker, text, translation]
+      properties:
+        speaker: { type: integer, format: int32, minimum: 0, maximum: 1, description: index into the dialogue's speakers }
+        text: { type: string, example: 'Hallo! Ik ben Lisa.' }
+        translation: { type: string, example: "Hello! I'm Lisa." }
+        transliteration: { type: string, nullable: true, description: 'how the text sounds in Latin letters (for scripts like Arabic)', example: kitāb }
+        dialect: { type: string, nullable: true, description: 'the same in the chosen dialect (see the dialect parameter), when it differs', example: كْتَاب }
+        dialectTransliteration: { type: string, nullable: true, example: ktāb }
+
+    DialogueQuestion:
+      type: object
+      required: [question, options, answer]
+      properties:
+        question: { type: string, description: in the source language, example: 'Where is Tom from?' }
+        options:
+          type: array
+          minItems: 2
+          items: { type: string }
+        answer: { type: integer, format: int32, minimum: 0, description: index of the right option }
+
+    Dialogue:
+      type: object
+      required: [id, level, title, translation, speakers, lines, questions]
+      properties:
+        id: { type: string, example: a0-kennis }
+        level: { type: string, enum: [A0, A1, A2] }
+        title: { type: string, description: in the target language, example: Kennismaken }
+        translation: { type: string, description: the title in the source language, example: Meeting someone }
+        speakers:
+          type: array
+          minItems: 2
+          maxItems: 2
+          items: { $ref: '#/components/schemas/Speaker' }
+        lines:
+          type: array
+          items: { $ref: '#/components/schemas/DialogueLine' }
+        questions:
+          type: array
+          items: { $ref: '#/components/schemas/DialogueQuestion' }
+
+    Dialogues:
+      type: object
+      required: [dialogues]
+      properties:
+        dialogues:
+          type: array
+          items: { $ref: '#/components/schemas/Dialogue' }
+
+    PronunciationGuide:
+      type: object
+      description: |
+        Fixed material for practising pronunciation, written for one language pair: the explanations
+        ("like British hut") are in the source language and compare with its sounds.
+      required: [phrases, verbs, tenses, vowelGroups]
+      properties:
+        phrases:
+          type: array
+          description: Short phrases from the lessons, in the target language, to tap and hear
+          items: { type: string, example: 'Waar werk je?' }
+        verbs:
+          type: array
+          description: The verbs in the tables, in column order
+          items: { $ref: '#/components/schemas/Verb' }
+        tenses:
+          type: array
+          items: { $ref: '#/components/schemas/VerbTense' }
+        vowelGroups:
+          type: array
+          items: { $ref: '#/components/schemas/VowelGroup' }
+
+    Verb:
+      type: object
+      required: [infinitive, meaning, irregular]
+      properties:
+        infinitive: { type: string, example: zijn }
+        meaning: { type: string, example: to be }
+        irregular: { type: boolean, description: true for verbs to learn by heart }
+
+    VerbTense:
+      type: object
+      required: [tense, note, rows]
+      properties:
+        tense: { type: string, enum: [PRESENT, PAST] }
+        note: { type: string, description: 'how the forms work, in the source language' }
+        rows:
+          type: array
+          items: { $ref: '#/components/schemas/ConjugationRow' }
+
+    ConjugationRow:
+      type: object
+      required: [who, spoken, meaning, forms]
+      properties:
+        who: { type: string, description: the pronouns as shown, example: 'jij / je' }
+        spoken: { type: string, description: the one pronoun read aloud with each form, example: jij }
+        meaning: { type: string, example: you }
+        forms:
+          type: array
+          description: one form per verb, in the order of PronunciationGuide.verbs
+          items: { type: string, example: bent }
+
+    VowelGroup:
+      type: object
+      required: [title, sounds]
+      properties:
+        title: { type: string, example: 'Short: one letter, syllable closed by a consonant' }
+        sounds:
+          type: array
+          items: { $ref: '#/components/schemas/VowelSound' }
+
+    VowelSound:
+      type: object
+      required: [spelling, soundsLike]
+      properties:
+        spelling: { type: string, example: ui }
+        soundsLike: { type: string, example: 'Start from "how", keep lips rounded. No English match' }
+        example: { type: string, nullable: true, description: a real word with the sound (a letter alone is read as its name), example: huis }
+        meaning: { type: string, nullable: true, example: house }
+        anchor: { type: string, nullable: true, description: 'a word in the source language with a similar sound, to compare with; null when there is no close match', example: how }
+
+    ListeningDrills:
+      type: object
+      required: [vowelPairs, numbers, wordOrder]
+      properties:
+        vowelPairs:
+          type: array
+          items: { $ref: '#/components/schemas/VowelPair' }
+        numbers:
+          type: array
+          items: { $ref: '#/components/schemas/NumberWord' }
+        wordOrder: { $ref: '#/components/schemas/WordOrderGuide' }
+
+    VowelPair:
+      type: object
+      description: Two words that differ only in a short or long vowel.
+      required: [shortWord, longWord, meaning]
+      properties:
+        shortWord: { type: string, example: man }
+        longWord: { type: string, example: maan }
+        meaning: { type: string, example: man / moon }
+
+    NumberWord:
+      type: object
+      required: [value, word, commonSlip, tip, needsWork]
+      properties:
+        value: { type: integer, format: int32, example: 7 }
+        word: { type: string, example: zeven }
+        commonSlip: { type: string, description: how a beginner tends to write it from memory, example: seiben }
+        tip: { type: string, example: 'v, not b. The end goes lazy: "ZAY-vuh".' }
+        needsWork: { type: boolean, description: true when the slip changes the sound and is worth fixing }
+
+    WordOrderGuide:
+      type: object
+      required: [rules, examples, tasks]
+      properties:
+        rules:
+          type: array
+          items: { $ref: '#/components/schemas/WordOrderRule' }
+        examples:
+          type: array
+          items: { $ref: '#/components/schemas/WordOrderExample' }
+        tasks:
+          type: array
+          items: { $ref: '#/components/schemas/WordOrderTask' }
+
+    WordOrderRule:
+      type: object
+      required: [rule, detail]
+      properties:
+        rule: { type: string, example: The main verb is always in slot 2. }
+        detail: { type: string, example: 'Not word 2, slot 2.' }
+
+    SentenceRole:
+      type: string
+      enum: [VERB, SUBJECT, REST]
+
+    SentencePart:
+      type: object
+      required: [text, role]
+      properties:
+        text: { type: string, example: verhuisde }
+        role: { $ref: '#/components/schemas/SentenceRole' }
+
+    WordOrderExample:
+      type: object
+      required: [title, translation, parts]
+      properties:
+        title: { type: string, example: 'Normal sentence: verb in slot 2' }
+        translation: { type: string, example: I moved to England. }
+        parts:
+          type: array
+          minItems: 1
+          items: { $ref: '#/components/schemas/SentencePart' }
+
+    WordOrderTask:
+      type: object
+      description: Put the words in the right order. The answer is the words as listed.
+      required: [translation, words]
+      properties:
+        translation: { type: string, example: Now I live in England. }
+        words:
+          type: array
+          minItems: 2
+          items: { type: string }
+
+    ConversationGuide:
+      type: object
+      required: [scenes, styles, learnerFocus, profiles]
+      properties:
+        scenes:
+          type: array
+          minItems: 1
+          items: { $ref: '#/components/schemas/ConversationScene' }
+        styles:
+          type: array
+          minItems: 1
+          items: { $ref: '#/components/schemas/TalkStyle' }
+        learnerFocus:
+          type: string
+          description: mistakes typical for a speaker of the source language, which the marking checks with extra care
+          example: 'verb-second word order, de vs het'
+        profiles:
+          type: array
+          description: how locals really talk in each dialect taught; empty for a language without dialects
+          items: { $ref: '#/components/schemas/SpeechProfile' }
+
+    SpeechProfile:
+      type: object
+      description: "How locals talk in one dialect beyond its words: greeting replies, forms of address, reactions, religious phrases, politeness, loanwords, what to avoid."
+      required: [dialect, summary, habits, sections]
+      properties:
+        dialect: { type: string, description: the dialect's locale (see Language.dialects), example: ar-EG }
+        summary: { type: string, description: "the dialect's feel, in the source language" }
+        habits: { type: array, items: { type: string }, description: 'ways of talking worth knowing, in the source language' }
+        sections: { type: array, items: { $ref: '#/components/schemas/ProfileSection' } }
+
+    ProfileSection:
+      type: object
+      required: [id, title, phrases]
+      properties:
+        id: { type: string, pattern: '^[a-z0-9-]{1,40}$', example: greetings }
+        title: { type: string, description: in the source language, example: Greetings and their replies }
+        phrases: { type: array, minItems: 1, items: { $ref: '#/components/schemas/LocalPhrase' } }
+
+    LocalPhrase:
+      type: object
+      description: Something locals really say, with what it means and when it fits.
+      required: [text, transliteration, meaning]
+      properties:
+        text: { type: string, example: صباح الخير }
+        transliteration: { type: string, example: ṣabāḥ il-khēr }
+        meaning: { type: string, example: Good morning }
+        reply: { type: string, nullable: true, description: the answer locals expect, example: صباح النور }
+        replyTransliteration: { type: string, nullable: true, example: ṣabāḥ in-nūr }
+        note: { type: string, nullable: true, description: 'when to say it, or a habit to know' }
+
+    ConversationScene:
+      type: object
+      description: A role-play with a goal. The partner opens; the learner has 8 messages.
+      required: [id, label, partner, partnerVoice, place, goal, role, openingLine, openingTranslation]
+      properties:
+        id: { type: string, pattern: '^[a-z0-9-]{1,40}$', example: cafe }
+        label: { type: string, description: in the target language, example: Café }
+        partner: { type: string, example: Sanne }
+        partnerVoice: { $ref: '#/components/schemas/Voice' }
+        place: { type: string, example: 'Café De Kade, Delft' }
+        goal: { type: string, description: in the source language, example: 'Order a drink and something to eat, then ask for the bill.' }
+        role: { type: string, description: who the partner is and what they do; goes into the prompt, example: 'Sanne, a friendly waiter at a café in Delft.' }
+        openingLine: { type: string, example: 'Goedemiddag! Wat wilt u drinken?' }
+        openingTranslation: { type: string, example: 'Good afternoon! What would you like to drink?' }
+        dialect: { type: string, nullable: true, description: 'the dialect the scene is set in (see Language.dialects); offered with speaking styles in that dialect and with the standard language. Null fits every style', example: ar-EG }
+
+    TalkStyle:
+      type: object
+      description: How the partner talks, from careful textbook language to casual local speech.
+      required: [id, label, note, rule, naturalVersion, asksEveryTurn]
+      properties:
+        id: { type: string, pattern: '^[a-z0-9-]{1,40}$', example: natural }
+        label: { type: string, example: Natural }
+        note: { type: string, description: shown to the learner, example: 'How people really talk.' }
+        rule: { type: string, description: the speaking-style instruction for the partner in the prompt }
+        naturalVersion: { type: string, description: 'added to the rule for the "natural" correction, e.g. ", in relaxed everyday spoken style"; empty for textbook' }
+        asksEveryTurn: { type: boolean, description: true when the partner ends every reply with a question }
+        dialect: { type: string, nullable: true, description: 'the dialect the partner speaks in this style, by locale (see Language.dialects): their voice and your speech recognition follow it; null for the standard language', example: ar-EG }
+
+    ConversationSummary:
+      type: object
+      required: [id, scene, answerMode, speakingLevel, startedAt, ended]
+      properties:
+        id: { type: string }
+        scene: { type: string, example: cafe }
+        answerMode: { type: string, example: voice }
+        speakingLevel: { type: string, example: A1 }
+        startedAt: { type: string, format: date-time }
+        averageScore: { type: number, format: double, nullable: true }
+        ended: { type: boolean }
+
+    ConversationMarkRequest:
+      type: object
+      required: [scene, style, level, turns]
+      properties:
+        scene: { type: string, pattern: '^[a-z0-9-]{1,40}$', description: 'A scene id from the conversation guide', example: cafe }
+        style: { type: string, pattern: '^[a-z0-9-]{1,40}$', description: 'A speaking style id from the conversation guide', example: clear }
+        level: { type: string, pattern: '^(A1|A2)$', example: A1 }
+        model: { type: string, maxLength: 80, description: defaults to the server's configured model }
+        turns:
+          type: array
+          minItems: 1
+          maxItems: 24
+          description: The conversation up to and including the message to mark (the last turn, the learner's)
+          items: { $ref: '#/components/schemas/ChatTurn' }
+    ConversationReviewRequest:
+      type: object
+      required: [scene, turns]
+      properties:
+        scene: { type: string, pattern: '^[a-z0-9-]{1,40}$', example: cafe }
+        model: { type: string, maxLength: 80 }
+        turns:
+          type: array
+          minItems: 1
+          maxItems: 24
+          items: { $ref: '#/components/schemas/ChatTurn' }
+    ChatTurn:
+      type: object
+      required: [role]
+      description: 'A learner''s message (role you: text, voice, alts, feedback) or the partner''s line (role them: nl, style)'
+      properties:
+        role: { type: string, pattern: '^(you|them)$' }
+        text: { type: string, maxLength: 1000, description: 'The learner''s message (at most 500 characters after cleaning)' }
+        voice: { type: boolean, description: 'Spoken: a voice note as the speech recogniser heard it' }
+        alts:
+          type: array
+          maxItems: 5
+          description: The recogniser's other guesses for the same speech, best first
+          items: { type: string, maxLength: 1000 }
+        nl: { type: string, maxLength: 1600, description: 'The partner''s line in the language being learned' }
+        style: { type: string, maxLength: 40, description: 'The speaking style the partner''s line was said in' }
+        feedback: { $ref: '#/components/schemas/TurnFeedback' }
+    TurnFeedback:
+      type: object
+      required: [corrected, issues]
+      description: For the review, what the marking said about a message
+      properties:
+        corrected: { type: string, maxLength: 1200 }
+        issues:
+          type: array
+          maxItems: 8
+          items: { $ref: '#/components/schemas/TurnIssue' }
+    TurnIssue:
+      type: object
+      required: [type, wrong, right]
+      properties:
+        type: { type: string, maxLength: 40 }
+        wrong: { type: string, maxLength: 400 }
+        right: { type: string, maxLength: 400 }
+
+    CompletionResponse:
+      type: object
+      required: [text, model, inputTokens, outputTokens, costUsd, monthSpendUsd, monthlyBudgetUsd]
+      properties:
+        text: { type: string }
+        model: { type: string }
+        inputTokens: { type: integer, format: int32 }
+        outputTokens: { type: integer, format: int32 }
+        costUsd: { type: number }
+        monthSpendUsd: { type: number }
+        monthlyBudgetUsd: { type: number }
+        stopReason:
+          type: string
+          description: |
+            Why Claude stopped: `end_turn` normally, `max_tokens` when the answer was cut off at the limit (still
+            billed). A cut-off answer is usually broken JSON, and asking again gets the same, so don't retry it.
+          example: end_turn
+
+    SentenceCheckRequest:
+      type: object
+      additionalProperties: false
+      required: [text]
+      properties:
+        text: { type: string, minLength: 1, maxLength: 600, description: 'What the learner typed. Cleaned on the server, then at most 280 characters.', example: ik ben toe aan koffie }
+        dialect: { type: string, pattern: '^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$', description: 'A dialect of the target language to accept, by locale (e.g. ar-EG). Left out: its default dialect.', example: ar-EG }
+        model: { type: string, maxLength: 80, description: 'One of the models allowed on the server; left out: the default', example: claude-haiku-4-5-20251001 }
+    SentenceCheck:
+      type: object
+      required: [original, corrected, changed, reason, translation, words, model, costUsd, monthSpendUsd, monthlyBudgetUsd]
+      properties:
+        original: { type: string, description: 'The text as checked (after cleaning)', example: ik ben toe aan koffie }
+        corrected: { type: string, example: Ik ben toe aan koffie. }
+        changed: { type: boolean, description: 'Whether corrected differs from original (decided by the server, not Claude)' }
+        reason: { type: string, description: 'One sentence on what changed and why, in the learner''s language; empty when nothing changed' }
+        translation: { type: string, example: I'm ready for a coffee. }
+        words:
+          type: array
+          maxItems: 6
+          items: { $ref: '#/components/schemas/CheckedWord' }
+        model: { type: string }
+        costUsd: { type: number }
+        monthSpendUsd: { type: number }
+        monthlyBudgetUsd: { type: number }
+    CheckedWord:
+      type: object
+      required: [word, meaning]
+      properties:
+        word: { type: string, example: toe aan }
+        meaning: { type: string, description: 'Its literal meaning in the learner''s language', example: ready for }
+
+    SpeechVoice:
+      type: string
+      description: |
+        A recorded voice, named as in audio/index.js: language, then f (woman), c (Colette, Dutch), m (man),
+        g (Gulf woman, Khaleeji), k (Gulf man), e (Egyptian woman) or s (Egyptian man). `en` is the English voice for sound-alikes.
+      enum: [nl-f, nl-c, nl-m, en, ar-f, ar-m, ar-g, ar-k, ar-e, ar-s]
+
+    SpeechRequest:
+      type: object
+      required: [text, voice]
+      properties:
+        text: { type: string, minLength: 1, maxLength: 400, example: 'شلونك؟' }
+        voice: { $ref: '#/components/schemas/SpeechVoice' }
+
+    SpeechClip:
+      type: object
+      required: [url, made]
+      properties:
+        url: { type: string, example: /audio/ar/3fa1c0ffee000000.mp3 }
+        made: { type: boolean, description: 'true when the recording was made for this request, false when it already existed' }
+
+    Usage:
+      type: object
+      required: [month, spentUsd, budgetUsd, calls, configured]
+      properties:
+        month: { type: string, example: 2026-10 }
+        spentUsd: { type: number }
+        budgetUsd: { type: number }
+        calls: { type: integer, format: int64 }
+        configured: { type: boolean, description: false when no API key is set }

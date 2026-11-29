@@ -1,0 +1,117 @@
+.line {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.playing {
+  background: var(--action-soft);
+  border-color: var(--action-soft-edge);
+}
+
+.play {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--glass-edge);
+  background: var(--well);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.play:hover {
+  background: var(--selected);
+}
+
+.play svg {
+  width: 12px;
+  height: 12px;
+  fill: currentColor;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.who {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.text {
+  font-size: var(--text-lg);
+  line-height: 1.45;
+}
+
+.veil {
+  filter: blur(6px);
+  user-select: none;
+}
+
+.newWord {
+  text-decoration: underline dotted var(--action);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  cursor: help;
+}
+
+.english {
+  font-size: var(--text-sm);
+  color: var(--muted);
+}
+
+.say {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.mic {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: 30px;
+  padding: 0 var(--space-2);
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: var(--text-sm);
+  cursor: pointer;
+}
+
+.mic:hover {
+  background: var(--well);
+  color: var(--text);
+}
+
+.mic svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.live {
+  border-color: var(--action);
+  background: var(--action-soft);
+  color: var(--action-text);
+}
+
+.sayNote {
+  font-size: var(--text-sm);
+  color: var(--muted);
+}

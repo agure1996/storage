@@ -1,0 +1,15 @@
+{
+  "phrases": ["Guten Tag."],
+  "verbs": [
+    { "infinitive": "sein", "meaning": "to be", "irregular": true },
+    { "infinitive": "haben", "meaning": "to have", "irregular": true }
+  ],
+  "tenses": [
+    {
+      "tense": "PRESENT",
+      "note": "One form is missing on purpose.",
+      "rows": [{ "who": "ich", "spoken": "ich", "meaning": "I", "forms": ["bin"] }]
+    }
+  ],
+  "vowelGroups": []
+}

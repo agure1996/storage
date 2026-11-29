@@ -1,0 +1,15 @@
+# Only used by tests that forget the "test" profile (Spring activates "default" when none is set).
+# Same protections as application-test.yml: nothing here reaches your local database or the real Claude API.
+spring:
+  datasource:
+    url: jdbc:postgresql://127.0.0.1:9/no-database-in-tests
+  docker:
+    compose:
+      enabled: false
+
+wordnomad:
+  audio:
+    dir: target/test-audio
+  claude:
+    api-key: ""
+    base-url: http://127.0.0.1:9

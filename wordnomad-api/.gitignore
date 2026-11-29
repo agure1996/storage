@@ -1,0 +1,14 @@
+target/
+*.iml
+.idea/
+.vscode/
+*.log
+.DS_Store
+
+# local databases (H2 files) and their trace logs
+*.mv.db
+*.trace.db
+
+# secrets: never commit API keys
+.env
+*.env

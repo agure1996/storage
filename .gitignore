@@ -1,0 +1,44 @@
+# Windows folder shortcuts in Documents (not real folders)
+My Music/
+My Pictures/
+My Videos/
+
+# Build output and dependencies (wordnomad-api and wordnomad-web also have their own .gitignore)
+node_modules/
+target/
+dist/
+coverage/
+__pycache__/
+*.pyc
+
+# Editors and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets: the Claude key lives in the ANTHROPIC_API_KEY environment variable, never in a file
+.env
+.env.*
+*.env
+*.bak*
+
+# Logs and leftovers
+*.log
+_to_delete/
+_deploy/
+
+# Big generated media: rebuilt by the scripts in wordnomad-tools
+#   recordings:  generate_audio.py   ->  wordnomad-audio/
+#   photos:      get_backgrounds.py  ->  wordnomad-web/public/backgrounds/
+wordnomad-audio/ar/
+wordnomad-audio/en/
+wordnomad-audio/nl/
+wordnomad-audio/generate-state.json
+wordnomad-web/public/backgrounds/*.jpg
+wordnomad-web/public/backgrounds/candidates/
+
+# the key file: move it somewhere safe, never commit it
+anthropic-key.txt

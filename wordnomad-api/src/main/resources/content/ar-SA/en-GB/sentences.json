@@ -1,0 +1,2562 @@
+[
+ {
+  "word": "مَرْحَبًا",
+  "text": "مَرْحَبًا، كَيْفَ حَالُكَ؟",
+  "translation": "Hello, how are you?",
+  "transliteration": "marḥaban, kayfa ḥāluk?",
+  "dialect": "هَلَا، شْلُونَك؟",
+  "dialectTransliteration": "halā, shlōnak?"
+ },
+ {
+  "word": "أُرِيدُ",
+  "text": "أُرِيدُ قَهْوَةً مِنْ فَضْلِكَ.",
+  "translation": "I'd like a coffee, please.",
+  "transliteration": "urīdu qahwa min faḍlik.",
+  "dialect": "أَبِي قَهْوَة لَوْ سَمَحْت.",
+  "dialectTransliteration": "abī gahwa law samaḥt."
+ },
+ {
+  "word": "أَيْنَ",
+  "text": "أَيْنَ السُّوقُ؟",
+  "translation": "Where is the market?",
+  "transliteration": "ayna as-sūq?",
+  "dialect": "وَيْن السُّوق؟",
+  "dialectTransliteration": "wēn is-sūg?"
+ },
+ {
+  "word": "مَاذَا",
+  "text": "مَاذَا تُرِيدُ؟",
+  "translation": "What do you want?",
+  "transliteration": "mādhā turīd?",
+  "dialect": "وِشْ تَبِي؟",
+  "dialectTransliteration": "wish tabī?"
+ },
+ {
+  "word": "أَعْرِفُ",
+  "text": "لَا أَعْرِفُ.",
+  "translation": "I don't know.",
+  "transliteration": "lā aʿrif.",
+  "dialect": "مَا أَدْرِي.",
+  "dialectTransliteration": "mā adrī."
+ },
+ {
+  "word": "الْآنَ",
+  "text": "أَنَا مَشْغُولٌ الْآنَ.",
+  "translation": "I'm busy now.",
+  "transliteration": "anā mashghūl al-ān.",
+  "dialect": "أَنَا مَشْغُول الْحِين.",
+  "dialectTransliteration": "ana mashghūl il-ḥīn."
+ },
+ {
+  "word": "غَدًا",
+  "text": "أَرَاكَ غَدًا.",
+  "translation": "See you tomorrow.",
+  "transliteration": "arāka ghadan.",
+  "dialect": "أَشُوفَك بُكْرَة.",
+  "dialectTransliteration": "ashūfak bukra."
+ },
+ {
+  "word": "جَيِّد",
+  "text": "هَذَا جَيِّدٌ جِدًّا.",
+  "translation": "This is very good.",
+  "transliteration": "hādhā jayyid jiddan.",
+  "dialect": "هَذَا مَرَّة زِين.",
+  "dialectTransliteration": "hādha marra zēn."
+ },
+ {
+  "word": "مَاء",
+  "text": "أُرِيدُ مَاءً بَارِدًا.",
+  "translation": "I want cold water.",
+  "transliteration": "urīdu māʾan bāridan.",
+  "dialect": "أَبِي مَاي بَارِد.",
+  "dialectTransliteration": "abī māy bārid."
+ },
+ {
+  "word": "كَيْفَ",
+  "text": "كَيْفَ أَذْهَبُ إِلَى الْمَطْعَمِ؟",
+  "translation": "How do I get to the restaurant?",
+  "transliteration": "kayfa adhhabu ilā al-maṭʿam?",
+  "dialect": "شْلُون أَرُوح الْمَطْعَم؟",
+  "dialectTransliteration": "shlōn arūḥ il-maṭʿam?"
+ },
+ {
+  "word": "لِمَاذَا",
+  "text": "لِمَاذَا أَنْتَ تَعْبَانُ؟",
+  "translation": "Why are you tired?",
+  "transliteration": "limādhā anta taʿbān?",
+  "dialect": "لِيش إِنْتَ تَعْبَان؟",
+  "dialectTransliteration": "lēsh inta taʿbān?"
+ },
+ {
+  "word": "أَفْهَمُ",
+  "text": "أَفْهَمُ قَلِيلًا.",
+  "translation": "I understand a little.",
+  "transliteration": "afhamu qalīlan.",
+  "dialect": "أَفْهَم شْوَيّ.",
+  "dialectTransliteration": "afham shwayy."
+ },
+ {
+  "word": "أَتَكَلَّمُ",
+  "text": "أَتَكَلَّمُ الْعَرَبِيَّةَ قَلِيلًا.",
+  "translation": "I speak a little Arabic.",
+  "transliteration": "atakallamu al-ʿarabiyya qalīlan.",
+  "dialect": "أَتْكَلَّم عَرَبِي شْوَيّ.",
+  "dialectTransliteration": "atkallam ʿarabi shwayy."
+ },
+ {
+  "word": "بَيْت",
+  "text": "بَيْتِي قَرِيبٌ مِنْ هُنَا.",
+  "translation": "My house is near here.",
+  "transliteration": "baytī qarīb min hunā.",
+  "dialect": "بِيتِي قْرِيب مِن هِنَا.",
+  "dialectTransliteration": "bētī grīb min hina."
+ },
+ {
+  "word": "نُقُود",
+  "text": "لَيْسَ عِنْدِي نُقُودٌ.",
+  "translation": "I don't have any money.",
+  "transliteration": "laysa ʿindī nuqūd.",
+  "dialect": "مَا عِنْدِي فُلُوس.",
+  "dialectTransliteration": "mā ʿindī flūs."
+ },
+ {
+  "word": "أَسْتَطِيعُ",
+  "text": "هَلْ أَسْتَطِيعُ أَنْ أَجْلِسَ هُنَا؟",
+  "translation": "Can I sit here?",
+  "transliteration": "hal astaṭīʿu an ajlisa hunā?",
+  "dialect": "أَقْدَر أَقْعَد هِنَا؟",
+  "dialectTransliteration": "agdar agʿad hina?"
+ },
+ {
+  "word": "صَدِيق",
+  "text": "هَذَا صَدِيقِي.",
+  "translation": "This is my friend.",
+  "transliteration": "hādhā ṣadīqī.",
+  "dialect": "هَذَا خَوِيِّي.",
+  "dialectTransliteration": "hādha khawiyyi."
+ },
+ {
+  "word": "جَائِع",
+  "text": "أَنَا جَائِعٌ جِدًّا.",
+  "translation": "I'm very hungry.",
+  "transliteration": "anā jāʾiʿ jiddan.",
+  "dialect": "أَنَا مَرَّة جُوعَان.",
+  "dialectTransliteration": "ana marra jōʿān."
+ },
+ {
+  "word": "رُبَّمَا",
+  "text": "رُبَّمَا غَدًا.",
+  "translation": "Maybe tomorrow.",
+  "transliteration": "rubbamā ghadan.",
+  "dialect": "يِمْكِن بُكْرَة.",
+  "dialectTransliteration": "yimkin bukra."
+ },
+ {
+  "word": "اِنْتَظِرْ",
+  "text": "اِنْتَظِرْ قَلِيلًا مِنْ فَضْلِكَ.",
+  "translation": "Wait a little, please.",
+  "transliteration": "intaẓir qalīlan min faḍlik.",
+  "dialect": "اِصْبِر شْوَيّ لَوْ سَمَحْت.",
+  "dialectTransliteration": "iṣbir shwayy law samaḥt."
+ },
+ {
+  "word": "عَمَل",
+  "text": "أَذْهَبُ إِلَى الْعَمَلِ صَبَاحًا.",
+  "translation": "I go to work in the morning.",
+  "transliteration": "adhhabu ilā al-ʿamal ṣabāḥan.",
+  "dialect": "أَرُوح الشُّغُل الصُّبْح.",
+  "dialectTransliteration": "arūḥ ish-shughul iṣ-ṣubḥ."
+ },
+ {
+  "word": "أَرَى",
+  "text": "لَا أَرَى شَيْئًا.",
+  "translation": "I can't see anything.",
+  "transliteration": "lā arā shayʾan.",
+  "dialect": "مَا أَشُوف شَي.",
+  "dialectTransliteration": "mā ashūf shay."
+ },
+ {
+  "word": "كَثِيرًا",
+  "text": "شُكْرًا كَثِيرًا.",
+  "translation": "Thank you very much.",
+  "transliteration": "shukran kathīran.",
+  "dialect": "مَشْكُور وَايِد.",
+  "dialectTransliteration": "mashkūr wāyid."
+ },
+ {
+  "word": "لَكِنْ",
+  "text": "أُحِبُّ الْقَهْوَةَ لَكِنْ لَا أُحِبُّ الشَّايَ.",
+  "translation": "I like coffee but I don't like tea.",
+  "transliteration": "uḥibbu al-qahwa lākin lā uḥibbu ash-shāy.",
+  "dialect": "أَحِبّ الْقَهْوَة بَسّ مَا أَحِبّ الشَّاي.",
+  "dialectTransliteration": "aḥibb il-gahwa bass mā aḥibb ish-shāy."
+ },
+ {
+  "word": "أَيْضًا",
+  "text": "وَأَنَا أَيْضًا.",
+  "translation": "Me too.",
+  "transliteration": "wa-anā ayḍan.",
+  "dialect": "وَأَنَا بَعَد.",
+  "dialectTransliteration": "w-ana baʿad."
+ },
+ {
+  "word": "مَنْ",
+  "text": "مَنْ هَذَا؟",
+  "translation": "Who is this?",
+  "transliteration": "man hādhā?",
+  "dialect": "مِنُو هَذَا؟",
+  "dialectTransliteration": "minū hādha?"
+ },
+ {
+  "word": "حَارّ",
+  "text": "الْجَوُّ حَارٌّ الْيَوْمَ.",
+  "translation": "The weather is hot today.",
+  "transliteration": "al-jaww ḥārr al-yawm.",
+  "dialect": "الْجَوّ حَرّ الْيُوم.",
+  "dialectTransliteration": "il-jaww ḥarr il-yōm."
+ },
+ {
+  "word": "جَمِيل",
+  "text": "الْمَدِينَةُ جَمِيلَةٌ.",
+  "translation": "The city is beautiful.",
+  "transliteration": "al-madīna jamīla.",
+  "dialect": "الْمَدِينَة حِلْوَة.",
+  "dialectTransliteration": "il-madīna ḥilwa."
+ },
+ {
+  "word": "تَعَالَ",
+  "text": "تَعَالَ هُنَا.",
+  "translation": "Come here.",
+  "transliteration": "taʿāla hunā.",
+  "dialect": "تَعَال هِنَا.",
+  "dialectTransliteration": "taʿāl hina."
+ },
+ {
+  "word": "أَحْتَاجُ",
+  "text": "أَحْتَاجُ مُسَاعَدَةً.",
+  "translation": "I need help.",
+  "transliteration": "aḥtāju musāʿada.",
+  "dialect": "أَحْتَاج مُسَاعَدَة.",
+  "dialectTransliteration": "aḥtāj musāʿada."
+ },
+ {
+  "word": "كِتَاب",
+  "text": "هَذَا كِتَابٌ جَدِيدٌ.",
+  "translation": "This is a new book.",
+  "transliteration": "hādhā kitāb jadīd.",
+  "dialect": "هَذَا كِتَاب جَدِيد.",
+  "dialectTransliteration": "hādha kitāb jadīd."
+ },
+ {
+  "word": "قَلَم",
+  "text": "عِنْدِي قَلَمٌ أَزْرَقُ.",
+  "translation": "I have a blue pen.",
+  "transliteration": "ʿindī qalam azraq.",
+  "dialect": "عِنْدِي قَلَم أَزْرَق.",
+  "dialectTransliteration": "ʿindi galam azrag."
+ },
+ {
+  "word": "بَاب",
+  "text": "افْتَحِ الْبَابَ مِنْ فَضْلِكَ.",
+  "translation": "Open the door, please.",
+  "transliteration": "iftaḥ al-bāb min faḍlik.",
+  "dialect": "افْتَح الْبَاب لَوْ سَمَحْت.",
+  "dialectTransliteration": "iftaḥ il-bāb law samaḥt."
+ },
+ {
+  "word": "سَيَّارَة",
+  "text": "سَيَّارَتِي بَيْضَاءُ.",
+  "translation": "My car is white.",
+  "transliteration": "sayyāratī bayḍāʾ.",
+  "dialect": "سَيَّارْتِي بِيضَا.",
+  "dialectTransliteration": "sayyārti bēḍa."
+ },
+ {
+  "word": "مَدِينَة",
+  "text": "الرِّيَاضُ مَدِينَةٌ كَبِيرَةٌ.",
+  "translation": "Riyadh is a big city.",
+  "transliteration": "ar-riyāḍ madīna kabīra.",
+  "dialect": "الرِّيَاض مَدِينَة كْبِيرَة.",
+  "dialectTransliteration": "ir-riyāḍ madīna kbīra."
+ },
+ {
+  "word": "سُوق",
+  "text": "أَذْهَبُ إِلَى السُّوقِ يَوْمَ الْجُمُعَةِ.",
+  "translation": "I go to the market on Friday.",
+  "transliteration": "adhhabu ilā as-sūq yawm al-jumuʿa.",
+  "dialect": "أَرُوح السُّوق يُوم الْجُمْعَة.",
+  "dialectTransliteration": "arūḥ is-sūg yōm il-jumʿa."
+ },
+ {
+  "word": "مَدْرَسَة",
+  "text": "الْمَدْرَسَةُ قَرِيبَةٌ مِنَ الْبَيْتِ.",
+  "translation": "The school is near the house.",
+  "transliteration": "al-madrasa qarība min al-bayt.",
+  "dialect": "الْمَدْرَسَة قْرِيبَة مِن الْبِيت.",
+  "dialectTransliteration": "il-madrasa grība min il-bēt."
+ },
+ {
+  "word": "أَب",
+  "text": "أَبِي يَعْمَلُ فِي بَنْكٍ.",
+  "translation": "My father works in a bank.",
+  "transliteration": "abī yaʿmalu fī bank.",
+  "dialect": "أَبُوي يِشْتَغِل فِي بَنْك.",
+  "dialectTransliteration": "abūy yishtaghil fi bank."
+ },
+ {
+  "word": "أُمّ",
+  "text": "أُمِّي تَطْبُخُ طَعَامًا لَذِيذًا.",
+  "translation": "My mother cooks delicious food.",
+  "transliteration": "ummī taṭbukhu ṭaʿāman ladhīdhan.",
+  "dialect": "أُمِّي تِطْبُخ أَكِل لَذِيذ.",
+  "dialectTransliteration": "ummi tiṭbukh akil ladhīdh."
+ },
+ {
+  "word": "أَخ",
+  "text": "أَخِي طَالِبٌ فِي الْجَامِعَةِ.",
+  "translation": "My brother is a university student.",
+  "transliteration": "akhī ṭālib fī al-jāmiʿa.",
+  "dialect": "أَخُوي طَالِب فِي الْجَامْعَة.",
+  "dialectTransliteration": "akhūy ṭālib fil-jāmʿa."
+ },
+ {
+  "word": "أُخْت",
+  "text": "أُخْتِي تُحِبُّ الْقِرَاءَةَ.",
+  "translation": "My sister loves reading.",
+  "transliteration": "ukhtī tuḥibbu al-qirāʾa.",
+  "dialect": "أُخْتِي تْحِبّ الْقِرَايَة.",
+  "dialectTransliteration": "ukhti tḥibb il-girāya."
+ },
+ {
+  "word": "وَلَد",
+  "text": "الْوَلَدُ يَلْعَبُ فِي الْحَدِيقَةِ.",
+  "translation": "The boy is playing in the park.",
+  "transliteration": "al-walad yalʿabu fī al-ḥadīqa.",
+  "dialect": "الْوَلَد يِلْعَب فِي الْحَدِيقَة.",
+  "dialectTransliteration": "il-walad yilʿab fil-ḥadīga."
+ },
+ {
+  "word": "بِنْت",
+  "text": "الْبِنْتُ تَكْتُبُ دَرْسَهَا.",
+  "translation": "The girl is writing her lesson.",
+  "transliteration": "al-bint taktubu darsahā.",
+  "dialect": "الْبِنْت تِكْتِب دَرْسَهَا.",
+  "dialectTransliteration": "il-bint tiktib darsaha."
+ },
+ {
+  "word": "طِفْل",
+  "text": "الطِّفْلُ نَائِمٌ الْآنَ.",
+  "translation": "The child is asleep now.",
+  "transliteration": "aṭ-ṭifl nāʾim al-ān.",
+  "dialect": "الطِّفْل نَايِم الْحِين.",
+  "dialectTransliteration": "iṭ-ṭifl nāyim il-ḥīn."
+ },
+ {
+  "word": "يَوْم",
+  "text": "الْيَوْمُ يَوْمٌ جَمِيلٌ.",
+  "translation": "Today is a beautiful day.",
+  "transliteration": "al-yawm yawm jamīl.",
+  "dialect": "الْيُوم يُوم حِلْو.",
+  "dialectTransliteration": "il-yōm yōm ḥilu."
+ },
+ {
+  "word": "لَيْلَة",
+  "text": "سَهِرْنَا لَيْلَةً كَامِلَةً.",
+  "translation": "We stayed up a whole night.",
+  "transliteration": "sahirnā layla kāmila.",
+  "dialect": "سِهَرْنَا لِيلَة كَامْلَة.",
+  "dialectTransliteration": "siharna lēla kāmla."
+ },
+ {
+  "word": "صَبَاح",
+  "text": "أَشْرَبُ الْقَهْوَةَ كُلَّ صَبَاحٍ.",
+  "translation": "I drink coffee every morning.",
+  "transliteration": "ashrabu al-qahwa kulla ṣabāḥ.",
+  "dialect": "أَشْرَب الْقَهْوَة كِل صَبَاح.",
+  "dialectTransliteration": "ashrab il-gahwa kil ṣabāḥ."
+ },
+ {
+  "word": "سَاعَة",
+  "text": "الدَّرْسُ سَاعَةٌ وَاحِدَةٌ.",
+  "translation": "The lesson is one hour.",
+  "transliteration": "ad-dars sāʿa wāḥida.",
+  "dialect": "الدَّرْس سَاعَة وَحْدَة.",
+  "dialectTransliteration": "id-dars sāʿa waḥda."
+ },
+ {
+  "word": "وَقْت",
+  "text": "لَيْسَ عِنْدِي وَقْتٌ الْيَوْمَ.",
+  "translation": "I don't have time today.",
+  "transliteration": "laysa ʿindī waqt al-yawm.",
+  "dialect": "مَا عِنْدِي وَقْت الْيُوم.",
+  "dialectTransliteration": "mā ʿindi wagt il-yōm."
+ },
+ {
+  "word": "أُسْبُوع",
+  "text": "أُسَافِرُ بَعْدَ أُسْبُوعٍ.",
+  "translation": "I'm travelling in a week.",
+  "transliteration": "usāfiru baʿda usbūʿ.",
+  "dialect": "أَسَافِر بَعَد أُسْبُوع.",
+  "dialectTransliteration": "asāfir baʿad usbūʿ."
+ },
+ {
+  "word": "شَهْر",
+  "text": "أَعِيشُ هُنَا مُنْذُ شَهْرٍ.",
+  "translation": "I've lived here for a month.",
+  "transliteration": "aʿīshu hunā mundhu shahr.",
+  "dialect": "أَعِيش هِنَا مِن شَهَر.",
+  "dialectTransliteration": "aʿīsh hina min shahar."
+ },
+ {
+  "word": "كَبِير",
+  "text": "الْبَيْتُ كَبِيرٌ جِدًّا.",
+  "translation": "The house is very big.",
+  "transliteration": "al-bayt kabīr jiddan.",
+  "dialect": "الْبِيت مَرَّة كْبِير.",
+  "dialectTransliteration": "il-bēt marra kbīr."
+ },
+ {
+  "word": "صَغِير",
+  "text": "عِنْدِي سُؤَالٌ صَغِيرٌ.",
+  "translation": "I have a small question.",
+  "transliteration": "ʿindī suʾāl ṣaghīr.",
+  "dialect": "عِنْدِي سُؤَال صْغَيِّر.",
+  "dialectTransliteration": "ʿindi suʾāl ṣghayyir."
+ },
+ {
+  "word": "جَدِيد",
+  "text": "هَلْ هَذَا الْهَاتِفُ جَدِيدٌ؟",
+  "translation": "Is this phone new?",
+  "transliteration": "hal hādhā al-hātif jadīd?",
+  "dialect": "هَذَا التِّلِفُون جَدِيد؟",
+  "dialectTransliteration": "hādha it-tilifōn jadīd?"
+ },
+ {
+  "word": "قَدِيم",
+  "text": "هَذَا مَسْجِدٌ قَدِيمٌ.",
+  "translation": "This is an old mosque.",
+  "transliteration": "hādhā masjid qadīm.",
+  "dialect": "هَذَا مَسْجِد قَدِيم.",
+  "dialectTransliteration": "hādha masjid gadīm."
+ },
+ {
+  "word": "بَارِد",
+  "text": "الْمَاءُ بَارِدٌ.",
+  "translation": "The water is cold.",
+  "transliteration": "al-māʾ bārid.",
+  "dialect": "الْمَاي بَارِد.",
+  "dialectTransliteration": "il-māy bārid."
+ },
+ {
+  "word": "سَعِيد",
+  "text": "أَنَا سَعِيدٌ الْيَوْمَ.",
+  "translation": "I'm happy today.",
+  "transliteration": "anā saʿīd al-yawm.",
+  "dialect": "أَنَا مِسْتَانِس الْيُوم.",
+  "dialectTransliteration": "ana mistānis il-yōm."
+ },
+ {
+  "word": "تَعْبَان",
+  "text": "أَنَا تَعْبَانُ قَلِيلًا.",
+  "translation": "I'm a bit tired.",
+  "transliteration": "anā taʿbān qalīlan.",
+  "dialect": "أَنَا تَعْبَان شْوَيّ.",
+  "dialectTransliteration": "ana taʿbān shwayy."
+ },
+ {
+  "word": "عَطْشَان",
+  "text": "هَلْ أَنْتَ عَطْشَانُ؟",
+  "translation": "Are you thirsty?",
+  "transliteration": "hal anta ʿaṭshān?",
+  "dialect": "إِنْتَ عَطْشَان؟",
+  "dialectTransliteration": "inta ʿaṭshān?"
+ },
+ {
+  "word": "مَشْغُول",
+  "text": "أَبِي مَشْغُولٌ الْيَوْمَ.",
+  "translation": "My father is busy today.",
+  "transliteration": "abī mashghūl al-yawm.",
+  "dialect": "أَبُوي مَشْغُول الْيُوم.",
+  "dialectTransliteration": "abūy mashghūl il-yōm."
+ },
+ {
+  "word": "مَطْعَم",
+  "text": "هَذَا الْمَطْعَمُ مُمْتَازٌ.",
+  "translation": "This restaurant is excellent.",
+  "transliteration": "hādhā al-maṭʿam mumtāz.",
+  "dialect": "هَذَا الْمَطْعَم مُمْتَاز.",
+  "dialectTransliteration": "hādha il-maṭʿam mumtāz."
+ },
+ {
+  "word": "مُسْتَشْفَى",
+  "text": "أَيْنَ الْمُسْتَشْفَى؟",
+  "translation": "Where is the hospital?",
+  "transliteration": "ayna al-mustashfā?",
+  "dialect": "وَيْن الْمُسْتَشْفَى؟",
+  "dialectTransliteration": "wēn il-mustashfa?"
+ },
+ {
+  "word": "مَسْجِد",
+  "text": "الْمَسْجِدُ بِجَانِبِ الْبَيْتِ.",
+  "translation": "The mosque is next to the house.",
+  "transliteration": "al-masjid bi-jānib al-bayt.",
+  "dialect": "الْمَسْجِد جَنْب الْبِيت.",
+  "dialectTransliteration": "il-masjid janb il-bēt."
+ },
+ {
+  "word": "اِسْم",
+  "text": "مَا اسْمُ هَذَا الشَّارِعِ؟",
+  "translation": "What is the name of this street?",
+  "transliteration": "mā ism hādhā ash-shāriʿ?",
+  "dialect": "وِشْ اسْم هَذَا الشَّارِع؟",
+  "dialectTransliteration": "wish ism hādha ish-shāriʿ?"
+ },
+ {
+  "word": "لُغَة",
+  "text": "الْعَرَبِيَّةُ لُغَةٌ جَمِيلَةٌ.",
+  "translation": "Arabic is a beautiful language.",
+  "transliteration": "al-ʿarabiyya lugha jamīla.",
+  "dialect": "الْعَرَبِي لُغَة حِلْوَة.",
+  "dialectTransliteration": "il-ʿarabi lugha ḥilwa."
+ },
+ {
+  "word": "بَعِيد",
+  "text": "الْمَطَارُ بَعِيدٌ.",
+  "translation": "The airport is far.",
+  "transliteration": "al-maṭār baʿīd.",
+  "dialect": "الْمَطَار بَعِيد.",
+  "dialectTransliteration": "il-maṭār baʿīd."
+ },
+ {
+  "word": "خُبْز",
+  "text": "أُرِيدُ خُبْزًا طَازَجًا.",
+  "translation": "I want fresh bread.",
+  "transliteration": "urīdu khubzan ṭāzajan.",
+  "dialect": "أَبِي خُبْز طَازَج.",
+  "dialectTransliteration": "abi khubz ṭāzaj."
+ },
+ {
+  "word": "قَهْوَة",
+  "text": "الْقَهْوَةُ حَارَّةٌ.",
+  "translation": "The coffee is hot.",
+  "transliteration": "al-qahwa ḥārra.",
+  "dialect": "الْقَهْوَة حَارَّة.",
+  "dialectTransliteration": "il-gahwa ḥārra."
+ },
+ {
+  "word": "شَاي",
+  "text": "شَايٌ بِالْحَلِيبِ مِنْ فَضْلِكَ.",
+  "translation": "Tea with milk, please.",
+  "transliteration": "shāy bil-ḥalīb min faḍlik.",
+  "dialect": "شَاي بِحَلِيب لَوْ سَمَحْت.",
+  "dialectTransliteration": "shāy bḥalīb law samaḥt."
+ },
+ {
+  "word": "طَعَام",
+  "text": "الطَّعَامُ جَاهِزٌ.",
+  "translation": "The food is ready.",
+  "transliteration": "aṭ-ṭaʿām jāhiz.",
+  "dialect": "الْأَكِل جَاهِز.",
+  "dialectTransliteration": "il-akil jāhiz."
+ },
+ {
+  "word": "عَائِلَة",
+  "text": "عَائِلَتِي كَبِيرَةٌ.",
+  "translation": "My family is big.",
+  "transliteration": "ʿāʾilatī kabīra.",
+  "dialect": "أَهَلِي كْثِير.",
+  "dialectTransliteration": "ahali kthīr."
+ },
+ {
+  "word": "جَار",
+  "text": "جَارِي رَجُلٌ لَطِيفٌ.",
+  "translation": "My neighbour is a kind man.",
+  "transliteration": "jārī rajul laṭīf.",
+  "dialect": "جَارِي رِيَّال طَيِّب.",
+  "dialectTransliteration": "jāri rayyāl ṭayyib."
+ },
+ {
+  "word": "ضَيْف",
+  "text": "عِنْدَنَا ضَيْفٌ اللَّيْلَةَ.",
+  "translation": "We have a guest tonight.",
+  "transliteration": "ʿindanā ḍayf al-layla.",
+  "dialect": "عِنْدَنَا ضِيف اللِّيلَة.",
+  "dialectTransliteration": "ʿindana ḍēf il-lēla."
+ },
+ {
+  "word": "طَالِب",
+  "text": "أَنَا طَالِبٌ فِي هَذِهِ الْمَدْرَسَةِ.",
+  "translation": "I'm a student at this school.",
+  "transliteration": "anā ṭālib fī hādhihi al-madrasa.",
+  "dialect": "أَنَا طَالِب فِي هَالْمَدْرَسَة.",
+  "dialectTransliteration": "ana ṭālib fi hal-madrasa."
+ },
+ {
+  "word": "مُعَلِّم",
+  "text": "الْمُعَلِّمُ يَشْرَحُ الدَّرْسَ.",
+  "translation": "The teacher is explaining the lesson.",
+  "transliteration": "al-muʿallim yashraḥu ad-dars.",
+  "dialect": "الْمُدَرِّس يِشْرَح الدَّرْس.",
+  "dialectTransliteration": "il-mudarris yishraḥ id-dars."
+ },
+ {
+  "word": "طَبِيب",
+  "text": "أَحْتَاجُ طَبِيبًا.",
+  "translation": "I need a doctor.",
+  "transliteration": "aḥtāju ṭabīban.",
+  "dialect": "أَحْتَاج دَكْتُور.",
+  "dialectTransliteration": "aḥtāj daktōr."
+ },
+ {
+  "word": "سَائِق",
+  "text": "السَّائِقُ يَنْتَظِرُ.",
+  "translation": "The driver is waiting.",
+  "transliteration": "as-sāʾiq yantaẓiru.",
+  "dialect": "الدْرَيْوِل يِنْطِر.",
+  "dialectTransliteration": "id-drēwil yinṭir."
+ },
+ {
+  "word": "وَجْه",
+  "text": "اغْسِلْ وَجْهَكَ.",
+  "translation": "Wash your face.",
+  "transliteration": "ighsil wajhak.",
+  "dialect": "اغْسِل وَجْهَك.",
+  "dialectTransliteration": "ighsil wajhak."
+ },
+ {
+  "word": "عَيْن",
+  "text": "عَيْنِي تُؤْلِمُنِي.",
+  "translation": "My eye hurts.",
+  "transliteration": "ʿaynī tuʾlimunī.",
+  "dialect": "عِينِي تُوجِعْنِي.",
+  "dialectTransliteration": "ʿēni tūjiʿni."
+ },
+ {
+  "word": "شَعْر",
+  "text": "شَعْرُهَا طَوِيلٌ.",
+  "translation": "Her hair is long.",
+  "transliteration": "shaʿruhā ṭawīl.",
+  "dialect": "شَعَرْهَا طَوِيل.",
+  "dialectTransliteration": "shaʿarha ṭawīl."
+ },
+ {
+  "word": "يَد",
+  "text": "يَدِي بَارِدَةٌ.",
+  "translation": "My hand is cold.",
+  "transliteration": "yadī bārida.",
+  "dialect": "إِيدِي بَارْدَة.",
+  "dialectTransliteration": "īdi bārda."
+ },
+ {
+  "word": "ظَهْر",
+  "text": "ظَهْرِي يُؤْلِمُنِي.",
+  "translation": "My back hurts.",
+  "transliteration": "ẓahrī yuʾlimunī.",
+  "dialect": "ظَهْرِي يُوجِعْنِي.",
+  "dialectTransliteration": "ẓahri yūjiʿni."
+ },
+ {
+  "word": "قَلْب",
+  "text": "قَلْبُهُ طَيِّبٌ.",
+  "translation": "He has a kind heart.",
+  "transliteration": "qalbuhu ṭayyib.",
+  "dialect": "قَلْبَه طَيِّب.",
+  "dialectTransliteration": "galbah ṭayyib."
+ },
+ {
+  "word": "صَوْت",
+  "text": "صَوْتُهَا جَمِيلٌ.",
+  "translation": "Her voice is beautiful.",
+  "transliteration": "ṣawtuhā jamīl.",
+  "dialect": "صُوتْهَا حِلْو.",
+  "dialectTransliteration": "ṣōtha ḥilu."
+ },
+ {
+  "word": "مَرِيض",
+  "text": "أَنَا مَرِيضٌ الْيَوْمَ.",
+  "translation": "I'm ill today.",
+  "transliteration": "anā marīḍ al-yawm.",
+  "dialect": "أَنَا تَعْبَان الْيُوم.",
+  "dialectTransliteration": "ana taʿbān il-yōm."
+ },
+ {
+  "word": "دَوَاء",
+  "text": "خُذِ الدَّوَاءَ بَعْدَ الْأَكْلِ.",
+  "translation": "Take the medicine after eating.",
+  "transliteration": "khudh ad-dawāʾ baʿda al-akl.",
+  "dialect": "خِذ الدَّوَا بَعَد الْأَكِل.",
+  "dialectTransliteration": "khidh id-dawa baʿad il-akil."
+ },
+ {
+  "word": "غُرْفَة",
+  "text": "غُرْفَتِي فِي الطَّابِقِ الثَّانِي.",
+  "translation": "My room is on the second floor.",
+  "transliteration": "ghurfatī fī aṭ-ṭābiq ath-thānī.",
+  "dialect": "غُرْفْتِي فِي الدُّور الثَّانِي.",
+  "dialectTransliteration": "ghurfti fid-dōr ith-thāni."
+ },
+ {
+  "word": "مَطْبَخ",
+  "text": "الْمَطْبَخُ نَظِيفٌ.",
+  "translation": "The kitchen is clean.",
+  "transliteration": "al-maṭbakh naẓīf.",
+  "dialect": "الْمَطْبَخ نَظِيف.",
+  "dialectTransliteration": "il-maṭbakh naẓīf."
+ },
+ {
+  "word": "سَرِير",
+  "text": "السَّرِيرُ مُرِيحٌ.",
+  "translation": "The bed is comfortable.",
+  "transliteration": "as-sarīr murīḥ.",
+  "dialect": "السَّرِير مُرِيح.",
+  "dialectTransliteration": "is-sarīr murīḥ."
+ },
+ {
+  "word": "كُرْسِيّ",
+  "text": "اجْلِسْ عَلَى الْكُرْسِيِّ.",
+  "translation": "Sit on the chair.",
+  "transliteration": "ijlis ʿalā al-kursiyy.",
+  "dialect": "اقْعَد عَلَى الْكُرْسِي.",
+  "dialectTransliteration": "igʿad ʿala il-kursi."
+ },
+ {
+  "word": "طَاوِلَة",
+  "text": "الْكِتَابُ عَلَى الطَّاوِلَةِ.",
+  "translation": "The book is on the table.",
+  "transliteration": "al-kitāb ʿalā aṭ-ṭāwila.",
+  "dialect": "الْكِتَاب عَلَى الطَّاوْلَة.",
+  "dialectTransliteration": "il-kitāb ʿala iṭ-ṭāwla."
+ },
+ {
+  "word": "مِفْتَاح",
+  "text": "أَيْنَ الْمِفْتَاحُ؟",
+  "translation": "Where is the key?",
+  "transliteration": "ayna al-miftāḥ?",
+  "dialect": "وَيْن الْمِفْتَاح؟",
+  "dialectTransliteration": "wēn il-miftāḥ?"
+ },
+ {
+  "word": "ثَلَّاجَة",
+  "text": "الْحَلِيبُ فِي الثَّلَّاجَةِ.",
+  "translation": "The milk is in the fridge.",
+  "transliteration": "al-ḥalīb fī ath-thallāja.",
+  "dialect": "الْحَلِيب فِي الثَّلَّاجَة.",
+  "dialectTransliteration": "il-ḥalīb fith-thallāja."
+ },
+ {
+  "word": "مُكَيِّف",
+  "text": "الْمُكَيِّفُ لَا يَعْمَلُ.",
+  "translation": "The air conditioner isn't working.",
+  "transliteration": "al-mukayyif lā yaʿmal.",
+  "dialect": "الْمُكَيِّف خَرْبَان.",
+  "dialectTransliteration": "il-mukayyif kharbān."
+ },
+ {
+  "word": "هَاتِف",
+  "text": "هَاتِفِي جَدِيدٌ.",
+  "translation": "My phone is new.",
+  "transliteration": "hātifī jadīd.",
+  "dialect": "تِلِفُونِي جَدِيد.",
+  "dialectTransliteration": "tilifōni jadīd."
+ },
+ {
+  "word": "حَدِيقَة",
+  "text": "نَمْشِي فِي الْحَدِيقَةِ مَسَاءً.",
+  "translation": "We walk in the park in the evening.",
+  "transliteration": "namshī fī al-ḥadīqa masāʾan.",
+  "dialect": "نِمْشِي فِي الْحَدِيقَة فِي اللِّيل.",
+  "dialectTransliteration": "nimshi fil-ḥadīga fil-lēl."
+ },
+ {
+  "word": "قَمِيص",
+  "text": "هَذَا الْقَمِيصُ جَمِيلٌ.",
+  "translation": "This shirt is nice.",
+  "transliteration": "hādhā al-qamīṣ jamīl.",
+  "dialect": "هَذَا الْقَمِيص حِلْو.",
+  "dialectTransliteration": "hādha il-gamīṣ ḥilu."
+ },
+ {
+  "word": "حَقِيبَة",
+  "text": "حَقِيبَتِي ثَقِيلَةٌ.",
+  "translation": "My bag is heavy.",
+  "transliteration": "ḥaqībatī thaqīla.",
+  "dialect": "شَنْطَتِي ثْقِيلَة.",
+  "dialectTransliteration": "shanṭati thgīla."
+ },
+ {
+  "word": "حَلِيب",
+  "text": "أَشْرَبُ الْحَلِيبَ كُلَّ يَوْمٍ.",
+  "translation": "I drink milk every day.",
+  "transliteration": "ashrabu al-ḥalīb kulla yawm.",
+  "dialect": "أَشْرَب حَلِيب كِل يُوم.",
+  "dialectTransliteration": "ashrab ḥalīb kil yōm."
+ },
+ {
+  "word": "عَصِير",
+  "text": "أُرِيدُ عَصِيرَ بُرْتُقَالٍ.",
+  "translation": "I'd like orange juice.",
+  "transliteration": "urīdu ʿaṣīr burtuqāl.",
+  "dialect": "أَبِي عَصِير بُرْتُقَال.",
+  "dialectTransliteration": "abi ʿaṣīr burtugāl."
+ },
+ {
+  "word": "سُكَّر",
+  "text": "بِدُونِ سُكَّرٍ مِنْ فَضْلِكَ.",
+  "translation": "Without sugar, please.",
+  "transliteration": "bi-dūn sukkar min faḍlik.",
+  "dialect": "بِدُون سُكَّر لَوْ سَمَحْت.",
+  "dialectTransliteration": "bidūn sukkar law samaḥt."
+ },
+ {
+  "word": "مِلْح",
+  "text": "الطَّعَامُ يَحْتَاجُ مِلْحًا.",
+  "translation": "The food needs salt.",
+  "transliteration": "aṭ-ṭaʿām yaḥtāju milḥan.",
+  "dialect": "الْأَكِل يَبِي لَه مِلْح.",
+  "dialectTransliteration": "il-akil yabī lah milḥ."
+ },
+ {
+  "word": "أَرُزّ",
+  "text": "نَأْكُلُ الْأَرُزَّ مَعَ الدَّجَاجِ.",
+  "translation": "We eat rice with chicken.",
+  "transliteration": "naʾkulu al-aruzz maʿa ad-dajāj.",
+  "dialect": "نَاكِل عَيْش وِيَّا دَجَاج.",
+  "dialectTransliteration": "nākil ʿēsh wiyya dajāj."
+ },
+ {
+  "word": "دَجَاج",
+  "text": "الدَّجَاجُ مَشْوِيٌّ.",
+  "translation": "The chicken is grilled.",
+  "transliteration": "ad-dajāj mashwiyy.",
+  "dialect": "الدَّجَاج مَشْوِي.",
+  "dialectTransliteration": "id-dajāj mashwi."
+ },
+ {
+  "word": "لَحْم",
+  "text": "لَا آكُلُ اللَّحْمَ كَثِيرًا.",
+  "translation": "I don't eat much meat.",
+  "transliteration": "lā ākulu al-laḥm kathīran.",
+  "dialect": "مَا آكِل لَحَم وَايِد.",
+  "dialectTransliteration": "mā ākil laḥam wāyid."
+ },
+ {
+  "word": "سَمَك",
+  "text": "السَّمَكُ طَازَجٌ الْيَوْمَ.",
+  "translation": "The fish is fresh today.",
+  "transliteration": "as-samak ṭāzaj al-yawm.",
+  "dialect": "السَّمَك طَازَج الْيُوم.",
+  "dialectTransliteration": "is-samak ṭāzaj il-yōm."
+ },
+ {
+  "word": "بَيْض",
+  "text": "أَطْبُخُ الْبَيْضَ لِلْفُطُورِ.",
+  "translation": "I cook eggs for breakfast.",
+  "transliteration": "aṭbukhu al-bayḍ lil-fuṭūr.",
+  "dialect": "أَطْبُخ بِيض حَق الْفُطُور.",
+  "dialectTransliteration": "aṭbukh bēḍ ḥagg il-fuṭūr."
+ },
+ {
+  "word": "جُبْن",
+  "text": "هَلْ عِنْدَكُمْ جُبْنٌ؟",
+  "translation": "Do you have cheese?",
+  "transliteration": "hal ʿindakum jubn?",
+  "dialect": "عِنْدِكُم جِبْن؟",
+  "dialectTransliteration": "ʿindikum jibn?"
+ },
+ {
+  "word": "تَمْر",
+  "text": "التَّمْرُ حُلْوٌ جِدًّا.",
+  "translation": "The dates are very sweet.",
+  "transliteration": "at-tamr ḥulw jiddan.",
+  "dialect": "التَّمَر مَرَّة حِلْو.",
+  "dialectTransliteration": "it-tamar marra ḥilu."
+ },
+ {
+  "word": "فَاكِهَة",
+  "text": "أُحِبُّ الْفَاكِهَةَ.",
+  "translation": "I love fruit.",
+  "transliteration": "uḥibbu al-fākiha.",
+  "dialect": "أَحِبّ الْفَوَاكِه.",
+  "dialectTransliteration": "aḥibb il-fawākih."
+ },
+ {
+  "word": "خُضَار",
+  "text": "الْخُضَارُ رَخِيصَةٌ هُنَا.",
+  "translation": "Vegetables are cheap here.",
+  "transliteration": "al-khuḍār rakhīṣa hunā.",
+  "dialect": "الْخُضَار رْخِيصَة هِنَا.",
+  "dialectTransliteration": "il-khuḍār rkhīṣa hina."
+ },
+ {
+  "word": "مَوْز",
+  "text": "أَشْتَرِي الْمَوْزَ مِنَ السُّوقِ.",
+  "translation": "I buy bananas at the market.",
+  "transliteration": "ashtarī al-mawz min as-sūq.",
+  "dialect": "أَشْتِرِي الْمُوز مِن السُّوق.",
+  "dialectTransliteration": "ashtiri il-mōz min is-sūg."
+ },
+ {
+  "word": "بَصَل",
+  "text": "لَا أُحِبُّ الْبَصَلَ.",
+  "translation": "I don't like onions.",
+  "transliteration": "lā uḥibbu al-baṣal.",
+  "dialect": "مَا أَحِبّ الْبَصَل.",
+  "dialectTransliteration": "mā aḥibb il-baṣal."
+ },
+ {
+  "word": "حَلْوَى",
+  "text": "مَاذَا عِنْدَكُمْ مِنَ الْحَلْوَى؟",
+  "translation": "What desserts do you have?",
+  "transliteration": "mādhā ʿindakum min al-ḥalwā?",
+  "dialect": "وِشْ عِنْدِكُم حَلَا؟",
+  "dialectTransliteration": "wish ʿindikum ḥala?"
+ },
+ {
+  "word": "فُطُور",
+  "text": "الْفُطُورُ جَاهِزٌ.",
+  "translation": "Breakfast is ready.",
+  "transliteration": "al-fuṭūr jāhiz.",
+  "dialect": "الْفُطُور جَاهِز.",
+  "dialectTransliteration": "il-fuṭūr jāhiz."
+ },
+ {
+  "word": "غَدَاء",
+  "text": "نَتَغَدَّى فِي الْمَطْعَمِ.",
+  "translation": "We're having lunch at the restaurant.",
+  "transliteration": "natagaddā fī al-maṭʿam.",
+  "dialect": "بِنْتِغَدَّى فِي الْمَطْعَم.",
+  "dialectTransliteration": "bintighadda fil-maṭʿam."
+ },
+ {
+  "word": "عَشَاء",
+  "text": "الْعَشَاءُ السَّاعَةَ ثَمَانٍ.",
+  "translation": "Dinner is at eight.",
+  "transliteration": "al-ʿashāʾ as-sāʿa thamānin.",
+  "dialect": "الْعَشَا السَّاعَة ثَمَان.",
+  "dialectTransliteration": "il-ʿasha is-sāʿa thamān."
+ },
+ {
+  "word": "صَحْن",
+  "text": "الصَّحْنُ عَلَى الطَّاوِلَةِ.",
+  "translation": "The plate is on the table.",
+  "transliteration": "aṣ-ṣaḥn ʿalā aṭ-ṭāwila.",
+  "dialect": "الصَّحَن عَلَى الطَّاوْلَة.",
+  "dialectTransliteration": "iṣ-ṣaḥan ʿala iṭ-ṭāwla."
+ },
+ {
+  "word": "فَاتُورَة",
+  "text": "الْفَاتُورَةُ مِنْ فَضْلِكَ.",
+  "translation": "The bill, please.",
+  "transliteration": "al-fātūra min faḍlik.",
+  "dialect": "الْفَاتُورَة لَوْ سَمَحْت.",
+  "dialectTransliteration": "il-fātūra law samaḥt."
+ },
+ {
+  "word": "لَذِيذ",
+  "text": "هَذَا الطَّعَامُ لَذِيذٌ.",
+  "translation": "This food is delicious.",
+  "transliteration": "hādhā aṭ-ṭaʿām ladhīdh.",
+  "dialect": "هَذَا الْأَكِل لَذِيذ.",
+  "dialectTransliteration": "hādha il-akil ladhīdh."
+ },
+ {
+  "word": "شَارِع",
+  "text": "بَيْتِي فِي هَذَا الشَّارِعِ.",
+  "translation": "My house is on this street.",
+  "transliteration": "baytī fī hādhā ash-shāriʿ.",
+  "dialect": "بِيتِي فِي هَالشَّارِع.",
+  "dialectTransliteration": "bēti fi hash-shāriʿ."
+ },
+ {
+  "word": "طَرِيق",
+  "text": "الطَّرِيقُ طَوِيلٌ.",
+  "translation": "The road is long.",
+  "transliteration": "aṭ-ṭarīq ṭawīl.",
+  "dialect": "الطَّرِيق طَوِيل.",
+  "dialectTransliteration": "iṭ-ṭarīg ṭawīl."
+ },
+ {
+  "word": "صَيْدَلِيَّة",
+  "text": "هَلْ هُنَاكَ صَيْدَلِيَّةٌ قَرِيبَةٌ؟",
+  "translation": "Is there a pharmacy nearby?",
+  "transliteration": "hal hunāka ṣaydaliyya qarība?",
+  "dialect": "فِيه صَيْدَلِيَّة قْرِيبَة؟",
+  "dialectTransliteration": "fīh ṣaydaliyya grība?"
+ },
+ {
+  "word": "بَنْك",
+  "text": "الْبَنْكُ مُغْلَقٌ الْيَوْمَ.",
+  "translation": "The bank is closed today.",
+  "transliteration": "al-bank mughlaq al-yawm.",
+  "dialect": "الْبَنْك مْسَكَّر الْيُوم.",
+  "dialectTransliteration": "il-bank msakkar il-yōm."
+ },
+ {
+  "word": "مَكْتَب",
+  "text": "أَعْمَلُ فِي مَكْتَبٍ.",
+  "translation": "I work in an office.",
+  "transliteration": "aʿmalu fī maktab.",
+  "dialect": "أَشْتَغِل فِي مَكْتَب.",
+  "dialectTransliteration": "ashtaghil fi maktab."
+ },
+ {
+  "word": "فُنْدُق",
+  "text": "الْفُنْدُقُ قَرِيبٌ مِنَ الْبَحْرِ.",
+  "translation": "The hotel is near the sea.",
+  "transliteration": "al-funduq qarīb min al-baḥr.",
+  "dialect": "الْفُنْدُق قْرِيب مِن الْبَحَر.",
+  "dialectTransliteration": "il-fundug grīb min il-baḥar."
+ },
+ {
+  "word": "مَطَار",
+  "text": "أَذْهَبُ إِلَى الْمَطَارِ غَدًا.",
+  "translation": "I'm going to the airport tomorrow.",
+  "transliteration": "adhhabu ilā al-maṭār ghadan.",
+  "dialect": "بَرُوح الْمَطَار بُكْرَة.",
+  "dialectTransliteration": "barūḥ il-maṭār bukra."
+ },
+ {
+  "word": "مَحَطَّة",
+  "text": "أَيْنَ الْمَحَطَّةُ؟",
+  "translation": "Where is the station?",
+  "transliteration": "ayna al-maḥaṭṭa?",
+  "dialect": "وَيْن الْمَحَطَّة؟",
+  "dialectTransliteration": "wēn il-maḥaṭṭa?"
+ },
+ {
+  "word": "جَامِعَة",
+  "text": "أَدْرُسُ فِي الْجَامِعَةِ.",
+  "translation": "I study at the university.",
+  "transliteration": "adrusu fī al-jāmiʿa.",
+  "dialect": "أَدْرِس فِي الْجَامْعَة.",
+  "dialectTransliteration": "adris fil-jāmʿa."
+ },
+ {
+  "word": "مَكْتَبَة",
+  "text": "الْمَكْتَبَةُ هَادِئَةٌ.",
+  "translation": "The library is quiet.",
+  "transliteration": "al-maktaba hādiʾa.",
+  "dialect": "الْمَكْتَبَة هَادْيَة.",
+  "dialectTransliteration": "il-maktaba hādya."
+ },
+ {
+  "word": "بَحْر",
+  "text": "الْبَحْرُ جَمِيلٌ الْيَوْمَ.",
+  "translation": "The sea is beautiful today.",
+  "transliteration": "al-baḥr jamīl al-yawm.",
+  "dialect": "الْبَحَر حِلْو الْيُوم.",
+  "dialectTransliteration": "il-baḥar ḥilu il-yōm."
+ },
+ {
+  "word": "صَحْرَاء",
+  "text": "نَذْهَبُ إِلَى الصَّحْرَاءِ فِي الشِّتَاءِ.",
+  "translation": "We go to the desert in winter.",
+  "transliteration": "nadhhabu ilā aṣ-ṣaḥrāʾ fī ash-shitāʾ.",
+  "dialect": "نْرُوح الْبَرّ فِي الشِّتَا.",
+  "dialectTransliteration": "nrūḥ il-barr fish-shita."
+ },
+ {
+  "word": "جَبَل",
+  "text": "الْجَبَلُ عَالٍ جِدًّا.",
+  "translation": "The mountain is very high.",
+  "transliteration": "al-jabal ʿālin jiddan.",
+  "dialect": "الْجَبَل مَرَّة عَالِي.",
+  "dialectTransliteration": "il-jabal marra ʿāli."
+ },
+ {
+  "word": "قَرْيَة",
+  "text": "جَدِّي يَعِيشُ فِي قَرْيَةٍ.",
+  "translation": "My grandfather lives in a village.",
+  "transliteration": "jaddī yaʿīshu fī qarya.",
+  "dialect": "جَدِّي يْعِيش فِي قَرْيَة.",
+  "dialectTransliteration": "jaddi yʿīsh fi garya."
+ },
+ {
+  "word": "جِسْر",
+  "text": "نَمْشِي عَلَى الْجِسْرِ.",
+  "translation": "We walk over the bridge.",
+  "transliteration": "namshī ʿalā al-jisr.",
+  "dialect": "نِمْشِي عَلَى الْجِسِر.",
+  "dialectTransliteration": "nimshi ʿala il-jisir."
+ },
+ {
+  "word": "رِحْلَة",
+  "text": "كَانَتِ الرِّحْلَةُ طَوِيلَةً.",
+  "translation": "The journey was long.",
+  "transliteration": "kānat ar-riḥla ṭawīla.",
+  "dialect": "الرِّحْلَة كَانَت طَوِيلَة.",
+  "dialectTransliteration": "ir-riḥla kānat ṭawīla."
+ },
+ {
+  "word": "طَائِرَة",
+  "text": "الطَّائِرَةُ تَصِلُ السَّاعَةَ خَمْسٍ.",
+  "translation": "The plane arrives at five.",
+  "transliteration": "aṭ-ṭāʾira taṣilu as-sāʿa khams.",
+  "dialect": "الطَّيَّارَة تُوصَل السَّاعَة خَمْس.",
+  "dialectTransliteration": "iṭ-ṭayyāra tūṣal is-sāʿa khams."
+ },
+ {
+  "word": "حَافِلَة",
+  "text": "أَرْكَبُ الْحَافِلَةَ إِلَى الْعَمَلِ.",
+  "translation": "I take the bus to work.",
+  "transliteration": "arkabu al-ḥāfila ilā al-ʿamal.",
+  "dialect": "أَرْكَب الْبَاص لِلشُّغُل.",
+  "dialectTransliteration": "arkab il-bāṣ lish-shughul."
+ },
+ {
+  "word": "قِطَار",
+  "text": "الْقِطَارُ سَرِيعٌ.",
+  "translation": "The train is fast.",
+  "transliteration": "al-qiṭār sarīʿ.",
+  "dialect": "الْقِطَار سَرِيع.",
+  "dialectTransliteration": "il-giṭār sarīʿ."
+ },
+ {
+  "word": "تَذْكِرَة",
+  "text": "أُرِيدُ تَذْكِرَةً وَاحِدَةً.",
+  "translation": "I'd like one ticket.",
+  "transliteration": "urīdu tadhkira wāḥida.",
+  "dialect": "أَبِي تِكِت وَاحِد.",
+  "dialectTransliteration": "abi tikit wāḥid."
+ },
+ {
+  "word": "خَرِيطَة",
+  "text": "هَلْ عِنْدَكَ خَرِيطَةٌ؟",
+  "translation": "Do you have a map?",
+  "transliteration": "hal ʿindaka kharīṭa?",
+  "dialect": "عِنْدَك خَرِيطَة؟",
+  "dialectTransliteration": "ʿindak kharīṭa?"
+ },
+ {
+  "word": "زَحْمَة",
+  "text": "الزَّحْمَةُ شَدِيدَةٌ الْيَوْمَ.",
+  "translation": "The traffic is terrible today.",
+  "transliteration": "az-zaḥma shadīda al-yawm.",
+  "dialect": "الزَّحْمَة مَرَّة الْيُوم.",
+  "dialectTransliteration": "iz-zaḥma marra il-yōm."
+ },
+ {
+  "word": "بَنْزِين",
+  "text": "السَّيَّارَةُ تَحْتَاجُ بَنْزِينًا.",
+  "translation": "The car needs petrol.",
+  "transliteration": "as-sayyāra taḥtāju banzīnan.",
+  "dialect": "السَّيَّارَة تَبِي بَنْزِين.",
+  "dialectTransliteration": "is-sayyāra tabi banzīn."
+ },
+ {
+  "word": "سِعْر",
+  "text": "مَا سِعْرُ هَذَا؟",
+  "translation": "What's the price of this?",
+  "transliteration": "mā siʿr hādhā?",
+  "dialect": "كَم سِعْر هَذَا؟",
+  "dialectTransliteration": "kam siʿr hādha?"
+ },
+ {
+  "word": "رَخِيص",
+  "text": "هَذَا رَخِيصٌ جِدًّا.",
+  "translation": "This is very cheap.",
+  "transliteration": "hādhā rakhīṣ jiddan.",
+  "dialect": "هَذَا مَرَّة رْخِيص.",
+  "dialectTransliteration": "hādha marra rkhīṣ."
+ },
+ {
+  "word": "بِطَاقَة",
+  "text": "هَلْ أَدْفَعُ بِالْبِطَاقَةِ؟",
+  "translation": "Can I pay by card?",
+  "transliteration": "hal adfaʿu bil-biṭāqa?",
+  "dialect": "أَقْدَر أَدْفَع بِالْكَرْت؟",
+  "dialectTransliteration": "agdar adfaʿ bil-kart?"
+ },
+ {
+  "word": "لَوْن",
+  "text": "مَا لَوْنُكَ الْمُفَضَّلُ؟",
+  "translation": "What's your favourite colour?",
+  "transliteration": "mā lawnuka al-mufaḍḍal?",
+  "dialect": "وِشْ لُونَك الْمُفَضَّل؟",
+  "dialectTransliteration": "wish lōnak il-mufaḍḍal?"
+ },
+ {
+  "word": "دَقِيقَة",
+  "text": "انْتَظِرْ دَقِيقَةً.",
+  "translation": "Wait a minute.",
+  "transliteration": "intaẓir daqīqa.",
+  "dialect": "انْطِر دَقِيقَة.",
+  "dialectTransliteration": "inṭir dagīga."
+ },
+ {
+  "word": "سَنَة",
+  "text": "أَتَعَلَّمُ الْعَرَبِيَّةَ مُنْذُ سَنَةٍ.",
+  "translation": "I've been learning Arabic for a year.",
+  "transliteration": "ataʿallamu al-ʿarabiyya mundhu sana.",
+  "dialect": "أَتْعَلَّم عَرَبِي مِن سَنَة.",
+  "dialectTransliteration": "atʿallam ʿarabi min sana."
+ },
+ {
+  "word": "عُطْلَة",
+  "text": "غَدًا عُطْلَةٌ.",
+  "translation": "Tomorrow is a day off.",
+  "transliteration": "ghadan ʿuṭla.",
+  "dialect": "بُكْرَة إِجَازَة.",
+  "dialectTransliteration": "bukra ijāza."
+ },
+ {
+  "word": "عِيد",
+  "text": "عِيدٌ سَعِيدٌ!",
+  "translation": "Happy Eid!",
+  "transliteration": "ʿīd saʿīd!",
+  "dialect": "عِيدْكُم مُبَارَك!",
+  "dialectTransliteration": "ʿīdkum mubārak!"
+ },
+ {
+  "word": "شَمْس",
+  "text": "الشَّمْسُ قَوِيَّةٌ الْيَوْمَ.",
+  "translation": "The sun is strong today.",
+  "transliteration": "ash-shams qawiyya al-yawm.",
+  "dialect": "الشَّمْس قَوْيَة الْيُوم.",
+  "dialectTransliteration": "ish-shams gawya il-yōm."
+ },
+ {
+  "word": "قَمَر",
+  "text": "الْقَمَرُ جَمِيلٌ اللَّيْلَةَ.",
+  "translation": "The moon is beautiful tonight.",
+  "transliteration": "al-qamar jamīl al-layla.",
+  "dialect": "الْقَمَر حِلْو اللِّيلَة.",
+  "dialectTransliteration": "il-gamar ḥilu il-lēla."
+ },
+ {
+  "word": "مَطَر",
+  "text": "الْيَوْمَ مَطَرٌ.",
+  "translation": "It's raining today.",
+  "transliteration": "al-yawm maṭar.",
+  "dialect": "الْيُوم فِيه مَطَر.",
+  "dialectTransliteration": "il-yōm fīh maṭar."
+ },
+ {
+  "word": "غُبَار",
+  "text": "فِي الْجَوِّ غُبَارٌ.",
+  "translation": "There's dust in the air.",
+  "transliteration": "fī al-jaww ghubār.",
+  "dialect": "فِي الْجَوّ غُبَار.",
+  "dialectTransliteration": "fil-jaww ghubār."
+ },
+ {
+  "word": "صَيْف",
+  "text": "الصَّيْفُ حَارٌّ جِدًّا هُنَا.",
+  "translation": "Summer is very hot here.",
+  "transliteration": "aṣ-ṣayf ḥārr jiddan hunā.",
+  "dialect": "الْقَيْظ مَرَّة حَرّ هِنَا.",
+  "dialectTransliteration": "il-gēḍ marra ḥarr hina."
+ },
+ {
+  "word": "شِتَاء",
+  "text": "الشِّتَاءُ جَمِيلٌ فِي الْخَلِيجِ.",
+  "translation": "Winter is lovely in the Gulf.",
+  "transliteration": "ash-shitāʾ jamīl fī al-khalīj.",
+  "dialect": "الشِّتَا حِلْو فِي الْخَلِيج.",
+  "dialectTransliteration": "ish-shita ḥilu fil-khalīj."
+ },
+ {
+  "word": "نَخْلَة",
+  "text": "فِي الْبَيْتِ نَخْلَةٌ كَبِيرَةٌ.",
+  "translation": "There's a big palm tree at the house.",
+  "transliteration": "fī al-bayt nakhla kabīra.",
+  "dialect": "فِي الْبِيت نَخْلَة كْبِيرَة.",
+  "dialectTransliteration": "fil-bēt nakhla kbīra."
+ },
+ {
+  "word": "جَمَل",
+  "text": "الْجَمَلُ فِي الصَّحْرَاءِ.",
+  "translation": "The camel is in the desert.",
+  "transliteration": "al-jamal fī aṣ-ṣaḥrāʾ.",
+  "dialect": "الْجَمَل فِي الْبَرّ.",
+  "dialectTransliteration": "il-jamal fil-barr."
+ },
+ {
+  "word": "صَقْر",
+  "text": "الصَّقْرُ طَائِرٌ سَرِيعٌ.",
+  "translation": "The falcon is a fast bird.",
+  "transliteration": "aṣ-ṣaqr ṭāʾir sarīʿ.",
+  "dialect": "الصَّقِر طَيْر سَرِيع.",
+  "dialectTransliteration": "iṣ-ṣagir ṭēr sarīʿ."
+ },
+ {
+  "word": "أَبْيَض",
+  "text": "الْبَيْتُ أَبْيَضُ.",
+  "translation": "The house is white.",
+  "transliteration": "al-bayt abyaḍ.",
+  "dialect": "الْبِيت أَبْيَض.",
+  "dialectTransliteration": "il-bēt abyaḍ."
+ },
+ {
+  "word": "أَسْوَد",
+  "text": "قَهْوَةٌ سَوْدَاءُ مِنْ فَضْلِكَ.",
+  "translation": "Black coffee, please.",
+  "transliteration": "qahwa sawdāʾ min faḍlik.",
+  "dialect": "قَهْوَة سُودَا لَوْ سَمَحْت.",
+  "dialectTransliteration": "gahwa sōda law samaḥt."
+ },
+ {
+  "word": "أَحْمَر",
+  "text": "السَّيَّارَةُ الْحَمْرَاءُ لِي.",
+  "translation": "The red car is mine.",
+  "transliteration": "as-sayyāra al-ḥamrāʾ lī.",
+  "dialect": "السَّيَّارَة الْحَمْرَا حَقِّي.",
+  "dialectTransliteration": "is-sayyāra il-ḥamra ḥaggi."
+ },
+ {
+  "word": "أَزْرَق",
+  "text": "السَّمَاءُ زَرْقَاءُ.",
+  "translation": "The sky is blue.",
+  "transliteration": "as-samāʾ zarqāʾ.",
+  "dialect": "السَّمَا زَرْقَا.",
+  "dialectTransliteration": "is-sama zarga."
+ },
+ {
+  "word": "أَخْضَر",
+  "text": "الشَّايُ الْأَخْضَرُ لَذِيذٌ.",
+  "translation": "Green tea is tasty.",
+  "transliteration": "ash-shāy al-akhḍar ladhīdh.",
+  "dialect": "الشَّاي الْأَخْضَر لَذِيذ.",
+  "dialectTransliteration": "ish-shāy il-akhḍar ladhīdh."
+ },
+ {
+  "word": "أَذْهَبُ",
+  "text": "أَذْهَبُ إِلَى الْبَيْتِ الْآنَ.",
+  "translation": "I'm going home now.",
+  "transliteration": "adhhabu ilā al-bayt al-ān.",
+  "dialect": "أَرُوح الْبِيت الْحِين.",
+  "dialectTransliteration": "arūḥ il-bēt il-ḥīn."
+ },
+ {
+  "word": "أُحِبُّ",
+  "text": "أُحِبُّ هَذِهِ الْمَدِينَةَ.",
+  "translation": "I love this city.",
+  "transliteration": "uḥibbu hādhihi al-madīna.",
+  "dialect": "أَحِبّ هَالْمَدِينَة.",
+  "dialectTransliteration": "aḥibb hal-madīna."
+ },
+ {
+  "word": "أَسْكُنُ",
+  "text": "أَسْكُنُ فِي لَنْدَن.",
+  "translation": "I live in London.",
+  "transliteration": "askunu fī landan.",
+  "dialect": "أَسْكُن فِي لَنْدَن.",
+  "dialectTransliteration": "askun fi landan."
+ },
+ {
+  "word": "أَشْرَبُ",
+  "text": "أَشْرَبُ الْمَاءَ كَثِيرًا.",
+  "translation": "I drink a lot of water.",
+  "transliteration": "ashrabu al-māʾ kathīran.",
+  "dialect": "أَشْرَب مَاي وَايِد.",
+  "dialectTransliteration": "ashrab māy wāyid."
+ },
+ {
+  "word": "آكُلُ",
+  "text": "آكُلُ الْفُطُورَ فِي الْبَيْتِ.",
+  "translation": "I eat breakfast at home.",
+  "transliteration": "ākulu al-fuṭūr fī al-bayt.",
+  "dialect": "آكِل الْفُطُور فِي الْبِيت.",
+  "dialectTransliteration": "ākil il-fuṭūr fil-bēt."
+ },
+ {
+  "word": "أَنَامُ",
+  "text": "أَنَامُ مُبَكِّرًا.",
+  "translation": "I go to bed early.",
+  "transliteration": "anāmu mubakkiran.",
+  "dialect": "أَنَام بَدْرِي.",
+  "dialectTransliteration": "anām badri."
+ },
+ {
+  "word": "أَعْمَلُ",
+  "text": "أَعْمَلُ كُلَّ يَوْمٍ.",
+  "translation": "I work every day.",
+  "transliteration": "aʿmalu kulla yawm.",
+  "dialect": "أَشْتَغِل كِل يُوم.",
+  "dialectTransliteration": "ashtaghil kil yōm."
+ },
+ {
+  "word": "أَشْتَرِي",
+  "text": "أَشْتَرِي الْخُبْزَ كُلَّ صَبَاحٍ.",
+  "translation": "I buy bread every morning.",
+  "transliteration": "ashtarī al-khubz kulla ṣabāḥ.",
+  "dialect": "أَشْتِرِي خُبْز كِل صَبَاح.",
+  "dialectTransliteration": "ashtiri khubz kil ṣabāḥ."
+ },
+ {
+  "word": "أَقُولُ",
+  "text": "مَاذَا أَقُولُ؟",
+  "translation": "What do I say?",
+  "transliteration": "mādhā aqūlu?",
+  "dialect": "وِشْ أَقُول؟",
+  "dialectTransliteration": "wish agūl?"
+ },
+ {
+  "word": "أَجْلِسُ",
+  "text": "أَجْلِسُ هُنَا.",
+  "translation": "I'll sit here.",
+  "transliteration": "ajlisu hunā.",
+  "dialect": "أَقْعَد هِنَا.",
+  "dialectTransliteration": "agʿad hina."
+ },
+ {
+  "word": "آتِي",
+  "text": "آتِي غَدًا.",
+  "translation": "I'm coming tomorrow.",
+  "transliteration": "ātī ghadan.",
+  "dialect": "أَجِي بُكْرَة.",
+  "dialectTransliteration": "aji bukra."
+ },
+ {
+  "word": "أَفْتَحُ",
+  "text": "أَفْتَحُ الشُّبَّاكَ.",
+  "translation": "I'll open the window.",
+  "transliteration": "aftaḥu ash-shubbāk.",
+  "dialect": "أَفْتَح الدَّرِيشَة.",
+  "dialectTransliteration": "aftaḥ id-darīsha."
+ },
+ {
+  "word": "أُغْلِقُ",
+  "text": "أُغْلِقُ الْبَابَ.",
+  "translation": "I close the door.",
+  "transliteration": "ughliqu al-bāb.",
+  "dialect": "أَسَكِّر الْبَاب.",
+  "dialectTransliteration": "asakkir il-bāb."
+ },
+ {
+  "word": "أَكْتُبُ",
+  "text": "أَكْتُبُ رِسَالَةً.",
+  "translation": "I'm writing a message.",
+  "transliteration": "aktubu risāla.",
+  "dialect": "أَكْتِب رِسَالَة.",
+  "dialectTransliteration": "aktib risāla."
+ },
+ {
+  "word": "أَقْرَأُ",
+  "text": "أَقْرَأُ كِتَابًا كُلَّ لَيْلَةٍ.",
+  "translation": "I read a book every night.",
+  "transliteration": "aqraʾu kitāban kulla layla.",
+  "dialect": "أَقْرَا كِتَاب كِل لِيلَة.",
+  "dialectTransliteration": "agra kitāb kil lēla."
+ },
+ {
+  "word": "أَسْمَعُ",
+  "text": "لَا أَسْمَعُ جَيِّدًا.",
+  "translation": "I can't hear well.",
+  "transliteration": "lā asmaʿu jayyidan.",
+  "dialect": "مَا أَسْمَع زِين.",
+  "dialectTransliteration": "mā asmaʿ zēn."
+ },
+ {
+  "word": "أَنْتَظِرُ",
+  "text": "أَنْتَظِرُ صَدِيقِي.",
+  "translation": "I'm waiting for my friend.",
+  "transliteration": "antaẓiru ṣadīqī.",
+  "dialect": "أَنْطِر خَوِيِّي.",
+  "dialectTransliteration": "anṭir khawiyyi."
+ },
+ {
+  "word": "أُفَكِّرُ",
+  "text": "أُفَكِّرُ فِي الْأَمْرِ.",
+  "translation": "I'm thinking about it.",
+  "transliteration": "ufakkiru fī al-amr.",
+  "dialect": "أَفَكِّر فِيهَا.",
+  "dialectTransliteration": "afakkir fīha."
+ },
+ {
+  "word": "أَتَذَكَّرُ",
+  "text": "لَا أَتَذَكَّرُ اسْمَهُ.",
+  "translation": "I don't remember his name.",
+  "transliteration": "lā atadhakkaru ismahu.",
+  "dialect": "مَا أَتْذَكَّر اسْمَه.",
+  "dialectTransliteration": "mā atdhakkar isma."
+ },
+ {
+  "word": "أَنْسَى",
+  "text": "أَنْسَى كَثِيرًا.",
+  "translation": "I forget a lot.",
+  "transliteration": "ansā kathīran.",
+  "dialect": "أَنْسَى وَايِد.",
+  "dialectTransliteration": "ansa wāyid."
+ },
+ {
+  "word": "أَتَعَلَّمُ",
+  "text": "أَتَعَلَّمُ الْعَرَبِيَّةَ.",
+  "translation": "I'm learning Arabic.",
+  "transliteration": "ataʿallamu al-ʿarabiyya.",
+  "dialect": "أَتْعَلَّم عَرَبِي.",
+  "dialectTransliteration": "atʿallam ʿarabi."
+ },
+ {
+  "word": "أَدْرُسُ",
+  "text": "أَدْرُسُ فِي الْمَسَاءِ.",
+  "translation": "I study in the evening.",
+  "transliteration": "adrusu fī al-masāʾ.",
+  "dialect": "أَدْرِس فِي اللِّيل.",
+  "dialectTransliteration": "adris fil-lēl."
+ },
+ {
+  "word": "أُسَاعِدُ",
+  "text": "أُسَاعِدُ أُمِّي فِي الْمَطْبَخِ.",
+  "translation": "I help my mother in the kitchen.",
+  "transliteration": "usāʿidu ummī fī al-maṭbakh.",
+  "dialect": "أَسَاعِد أُمِّي فِي الْمَطْبَخ.",
+  "dialectTransliteration": "asāʿid ummi fil-maṭbakh."
+ },
+ {
+  "word": "أَسْأَلُ",
+  "text": "أَسْأَلُ الْمُعَلِّمَ.",
+  "translation": "I ask the teacher.",
+  "transliteration": "asʾalu al-muʿallim.",
+  "dialect": "أَسْأَل الْمُدَرِّس.",
+  "dialectTransliteration": "asʾal il-mudarris."
+ },
+ {
+  "word": "أَتَّصِلُ",
+  "text": "أَتَّصِلُ بِكَ غَدًا.",
+  "translation": "I'll call you tomorrow.",
+  "transliteration": "attaṣilu bika ghadan.",
+  "dialect": "أَدِقّ عَلَيْك بُكْرَة.",
+  "dialectTransliteration": "adigg ʿalēk bukra."
+ },
+ {
+  "word": "آخُذُ",
+  "text": "آخُذُ هَذَا.",
+  "translation": "I'll take this one.",
+  "transliteration": "ākhudhu hādhā.",
+  "dialect": "آخِذ هَذَا.",
+  "dialectTransliteration": "ākhidh hādha."
+ },
+ {
+  "word": "أُعْطِي",
+  "text": "أُعْطِيكَ الْكِتَابَ.",
+  "translation": "I'll give you the book.",
+  "transliteration": "uʿṭīka al-kitāb.",
+  "dialect": "أَعْطِيك الْكِتَاب.",
+  "dialectTransliteration": "aʿṭīk il-kitāb."
+ },
+ {
+  "word": "أَضَعُ",
+  "text": "أَضَعُ الْمِفْتَاحَ هُنَا.",
+  "translation": "I put the key here.",
+  "transliteration": "aḍaʿu al-miftāḥ hunā.",
+  "dialect": "أَحُطّ الْمِفْتَاح هِنَا.",
+  "dialectTransliteration": "aḥuṭṭ il-miftāḥ hina."
+ },
+ {
+  "word": "أَجِدُ",
+  "text": "لَا أَجِدُ هَاتِفِي.",
+  "translation": "I can't find my phone.",
+  "transliteration": "lā ajidu hātifī.",
+  "dialect": "مَا أَلْقَى تِلِفُونِي.",
+  "dialectTransliteration": "mā alga tilifōni."
+ },
+ {
+  "word": "أَبْحَثُ",
+  "text": "أَبْحَثُ عَنْ عَمَلٍ.",
+  "translation": "I'm looking for a job.",
+  "transliteration": "abḥathu ʿan ʿamal.",
+  "dialect": "أَدَوِّر شُغُل.",
+  "dialectTransliteration": "adawwir shughul."
+ },
+ {
+  "word": "أَبْدَأُ",
+  "text": "أَبْدَأُ الْعَمَلَ السَّاعَةَ ثَمَانٍ.",
+  "translation": "I start work at eight.",
+  "transliteration": "abdaʾu al-ʿamal as-sāʿa thamānin.",
+  "dialect": "أَبْدَا الشُّغُل السَّاعَة ثَمَان.",
+  "dialectTransliteration": "abda ish-shughul is-sāʿa thamān."
+ },
+ {
+  "word": "أُنْهِي",
+  "text": "أُنْهِي الْعَمَلَ مُتَأَخِّرًا.",
+  "translation": "I finish work late.",
+  "transliteration": "unhī al-ʿamal mutaʾakhkhiran.",
+  "dialect": "أَخَلِّص الشُّغُل مِتْأَخِّر.",
+  "dialectTransliteration": "akhalliṣ ish-shughul mitʾakhkhir."
+ },
+ {
+  "word": "أَبْقَى",
+  "text": "أَبْقَى فِي الْبَيْتِ الْيَوْمَ.",
+  "translation": "I'm staying at home today.",
+  "transliteration": "abqā fī al-bayt al-yawm.",
+  "dialect": "أَقْعَد فِي الْبِيت الْيُوم.",
+  "dialectTransliteration": "agʿad fil-bēt il-yōm."
+ },
+ {
+  "word": "أَدْخُلُ",
+  "text": "هَلْ أَدْخُلُ؟",
+  "translation": "Shall I come in?",
+  "transliteration": "hal adkhulu?",
+  "dialect": "أَدْخِل؟",
+  "dialectTransliteration": "adkhil?"
+ },
+ {
+  "word": "أَخْرُجُ",
+  "text": "أَخْرُجُ مَعَ أَصْدِقَائِي.",
+  "translation": "I'm going out with my friends.",
+  "transliteration": "akhruju maʿa aṣdiqāʾī.",
+  "dialect": "أَطْلَع مَع رَبْعِي.",
+  "dialectTransliteration": "aṭlaʿ maʿ rabʿi."
+ },
+ {
+  "word": "أَلْعَبُ",
+  "text": "أَلْعَبُ كُرَةَ الْقَدَمِ.",
+  "translation": "I play football.",
+  "transliteration": "alʿabu kurat al-qadam.",
+  "dialect": "أَلْعَب كُورَة.",
+  "dialectTransliteration": "alʿab kōra."
+ },
+ {
+  "word": "أَطْبُخُ",
+  "text": "أَطْبُخُ الْعَشَاءَ.",
+  "translation": "I'm cooking dinner.",
+  "transliteration": "aṭbukhu al-ʿashāʾ.",
+  "dialect": "أَطْبُخ الْعَشَا.",
+  "dialectTransliteration": "aṭbukh il-ʿasha."
+ },
+ {
+  "word": "أَغْسِلُ",
+  "text": "أَغْسِلُ يَدَيَّ.",
+  "translation": "I wash my hands.",
+  "transliteration": "aghsilu yadayya.",
+  "dialect": "أَغْسِل إِيدَيْنِي.",
+  "dialectTransliteration": "aghsil īdēni."
+ },
+ {
+  "word": "أَلْبَسُ",
+  "text": "أَلْبَسُ الْقَمِيصَ الْأَبْيَضَ.",
+  "translation": "I'm wearing the white shirt.",
+  "transliteration": "albasu al-qamīṣ al-abyaḍ.",
+  "dialect": "أَلْبَس الْقَمِيص الْأَبْيَض.",
+  "dialectTransliteration": "albas il-gamīṣ il-abyaḍ."
+ },
+ {
+  "word": "أَحْمِلُ",
+  "text": "أَحْمِلُ الْحَقِيبَةَ.",
+  "translation": "I'm carrying the bag.",
+  "transliteration": "aḥmilu al-ḥaqība.",
+  "dialect": "أَشِيل الشَّنْطَة.",
+  "dialectTransliteration": "ashīl ish-shanṭa."
+ },
+ {
+  "word": "أَزُورُ",
+  "text": "أَزُورُ جَدَّتِي يَوْمَ الْجُمُعَةِ.",
+  "translation": "I visit my grandmother on Friday.",
+  "transliteration": "azūru jaddatī yawm al-jumuʿa.",
+  "dialect": "أَزُور جَدَّتِي يُوم الْجُمْعَة.",
+  "dialectTransliteration": "azūr jaddti yōm il-jumʿa."
+ },
+ {
+  "word": "أَشْعُرُ",
+  "text": "أَشْعُرُ بِالْبَرْدِ.",
+  "translation": "I feel cold.",
+  "transliteration": "ashʿuru bil-bard.",
+  "dialect": "أَحِسّ بِالْبَرْد.",
+  "dialectTransliteration": "aḥiss bil-bard."
+ },
+ {
+  "word": "أَضْحَكُ",
+  "text": "أَضْحَكُ كَثِيرًا مَعَهُ.",
+  "translation": "I laugh a lot with him.",
+  "transliteration": "aḍḥaku kathīran maʿahu.",
+  "dialect": "أَضْحَك وَايِد مَعَه.",
+  "dialectTransliteration": "aḍḥak wāyid maʿah."
+ },
+ {
+  "word": "أَسْبَحُ",
+  "text": "أَسْبَحُ فِي الْبَحْرِ.",
+  "translation": "I swim in the sea.",
+  "transliteration": "asbaḥu fī al-baḥr.",
+  "dialect": "أَسْبَح فِي الْبَحَر.",
+  "dialectTransliteration": "asbaḥ fil-baḥar."
+ },
+ {
+  "word": "أَقُودُ",
+  "text": "أَقُودُ السَّيَّارَةَ إِلَى الْعَمَلِ.",
+  "translation": "I drive to work.",
+  "transliteration": "aqūdu as-sayyāra ilā al-ʿamal.",
+  "dialect": "أَسُوق السَّيَّارَة لِلشُّغُل.",
+  "dialectTransliteration": "asūg is-sayyāra lish-shughul."
+ },
+ {
+  "word": "أُصَلِّي",
+  "text": "أُصَلِّي فِي الْمَسْجِدِ.",
+  "translation": "I pray at the mosque.",
+  "transliteration": "uṣallī fī al-masjid.",
+  "dialect": "أَصَلِّي فِي الْمَسْجِد.",
+  "dialectTransliteration": "aṣalli fil-masjid."
+ },
+ {
+  "word": "أَصُومُ",
+  "text": "أَصُومُ فِي رَمَضَانَ.",
+  "translation": "I fast in Ramadan.",
+  "transliteration": "aṣūmu fī ramaḍān.",
+  "dialect": "أَصُوم فِي رَمَضَان.",
+  "dialectTransliteration": "aṣūm fi ramaḍān."
+ },
+ {
+  "word": "أَرْتَاحُ",
+  "text": "أَرْتَاحُ بَعْدَ الْعَمَلِ.",
+  "translation": "I rest after work.",
+  "transliteration": "artāḥu baʿda al-ʿamal.",
+  "dialect": "أَرْتَاح بَعَد الشُّغُل.",
+  "dialectTransliteration": "artāḥ baʿad ish-shughul."
+ },
+ {
+  "word": "أَسْتَيْقِظُ",
+  "text": "أَسْتَيْقِظُ السَّاعَةَ سِتٍّ.",
+  "translation": "I wake up at six.",
+  "transliteration": "astayqiẓu as-sāʿa sitt.",
+  "dialect": "أَقُوم السَّاعَة سِتّ.",
+  "dialectTransliteration": "agūm is-sāʿa sitt."
+ },
+ {
+  "word": "أُفَضِّلُ",
+  "text": "أُفَضِّلُ الشَّايَ.",
+  "translation": "I prefer tea.",
+  "transliteration": "ufaḍḍilu ash-shāy.",
+  "dialect": "أَفَضِّل الشَّاي.",
+  "dialectTransliteration": "afaḍḍil ish-shāy."
+ },
+ {
+  "word": "أَظُنُّ",
+  "text": "أَظُنُّ أَنَّهُ فِي الْبَيْتِ.",
+  "translation": "I think he's at home.",
+  "transliteration": "aẓunnu annahu fī al-bayt.",
+  "dialect": "أَتْوَقَّع إِنَّه فِي الْبِيت.",
+  "dialectTransliteration": "atwaggaʿ innah fil-bēt."
+ },
+ {
+  "word": "أَتَمَنَّى",
+  "text": "أَتَمَنَّى لَكَ يَوْمًا جَمِيلًا.",
+  "translation": "I wish you a nice day.",
+  "transliteration": "atamannā laka yawman jamīlan.",
+  "dialect": "أَتْمَنَّى لَك يُوم حِلْو.",
+  "dialectTransliteration": "atmanna lak yōm ḥilu."
+ },
+ {
+  "word": "أَخَافُ",
+  "text": "أَخَافُ مِنَ الْكِلَابِ.",
+  "translation": "I'm afraid of dogs.",
+  "transliteration": "akhāfu min al-kilāb.",
+  "dialect": "أَخَاف مِن الْكِلَاب.",
+  "dialectTransliteration": "akhāf min il-kilāb."
+ },
+ {
+  "word": "أُحَاوِلُ",
+  "text": "أُحَاوِلُ أَنْ أَتَكَلَّمَ.",
+  "translation": "I'm trying to speak.",
+  "transliteration": "uḥāwilu an atakallama.",
+  "dialect": "أَحَاوِل أَتْكَلَّم.",
+  "dialectTransliteration": "aḥāwil atkallam."
+ },
+ {
+  "word": "أُوَافِقُ",
+  "text": "أُوَافِقُ مَعَكَ.",
+  "translation": "I agree with you.",
+  "transliteration": "uwāfiqu maʿak.",
+  "dialect": "أَوَافِقَك.",
+  "dialectTransliteration": "awāfgak."
+ },
+ {
+  "word": "أَشْرَحُ",
+  "text": "أَشْرَحُ لَكَ الدَّرْسَ.",
+  "translation": "I'll explain the lesson to you.",
+  "transliteration": "ashraḥu laka ad-dars.",
+  "dialect": "أَشْرَح لَك الدَّرْس.",
+  "dialectTransliteration": "ashraḥ lak id-dars."
+ },
+ {
+  "word": "أُكَرِّرُ",
+  "text": "أُكَرِّرُ الْكَلِمَةَ.",
+  "translation": "I repeat the word.",
+  "transliteration": "ukarriru al-kalima.",
+  "dialect": "أَعِيد الْكَلِمَة.",
+  "dialectTransliteration": "aʿīd il-kalima."
+ },
+ {
+  "word": "أَطْلُبُ",
+  "text": "أَطْلُبُ الطَّعَامَ.",
+  "translation": "I'm ordering food.",
+  "transliteration": "aṭlubu aṭ-ṭaʿām.",
+  "dialect": "أَطْلُب أَكِل.",
+  "dialectTransliteration": "aṭlub akil."
+ },
+ {
+  "word": "أَحْجِزُ",
+  "text": "أَحْجِزُ طَاوِلَةً لِشَخْصَيْنِ.",
+  "translation": "I'm booking a table for two.",
+  "transliteration": "aḥjizu ṭāwila li-shakhṣayn.",
+  "dialect": "أَحْجِز طَاوْلَة لِشَخْصَيْن.",
+  "dialectTransliteration": "aḥjiz ṭāwla lishakhṣēn."
+ },
+ {
+  "word": "أُصْلِحُ",
+  "text": "أُصْلِحُ السَّيَّارَةَ.",
+  "translation": "I'm fixing the car.",
+  "transliteration": "uṣliḥu as-sayyāra.",
+  "dialect": "أَصَلِّح السَّيَّارَة.",
+  "dialectTransliteration": "aṣalliḥ is-sayyāra."
+ },
+ {
+  "word": "أَعِيشُ",
+  "text": "أَعِيشُ مَعَ عَائِلَتِي.",
+  "translation": "I live with my family.",
+  "transliteration": "aʿīshu maʿa ʿāʾilatī.",
+  "dialect": "أَعِيش مَع أَهَلِي.",
+  "dialectTransliteration": "aʿīsh maʿ ahali."
+ },
+ {
+  "word": "أَفْعَلُ",
+  "text": "مَاذَا أَفْعَلُ؟",
+  "translation": "What do I do?",
+  "transliteration": "mādhā afʿalu?",
+  "dialect": "وِشْ أَسَوِّي؟",
+  "dialectTransliteration": "wish asawwi?"
+ },
+ {
+  "word": "أَتَحَدَّثُ",
+  "text": "أَتَحَدَّثُ مَعَ جَارِي.",
+  "translation": "I'm chatting with my neighbour.",
+  "transliteration": "ataḥaddathu maʿa jārī.",
+  "dialect": "أَسُولِف مَع جَارِي.",
+  "dialectTransliteration": "asōlif maʿ jāri."
+ },
+ {
+  "word": "أَشْتَاقُ",
+  "text": "أَشْتَاقُ إِلَى عَائِلَتِي.",
+  "translation": "I miss my family.",
+  "transliteration": "ashtāqu ilā ʿāʾilatī.",
+  "dialect": "مِشْتَاق لِأَهَلِي.",
+  "dialectTransliteration": "mishtāg li-ahali."
+ },
+ {
+  "word": "أَشْكُرُ",
+  "text": "أَشْكُرُكَ كَثِيرًا.",
+  "translation": "I thank you very much.",
+  "transliteration": "ashkuruka kathīran.",
+  "dialect": "أَشْكُرَك وَايِد.",
+  "dialectTransliteration": "ashkurak wāyid."
+ },
+ {
+  "word": "أَدْعُو",
+  "text": "أَدْعُوكَ إِلَى الْعَشَاءِ.",
+  "translation": "I'm inviting you to dinner.",
+  "transliteration": "adʿūka ilā al-ʿashāʾ.",
+  "dialect": "أَعْزِمَك عَلَى الْعَشَا.",
+  "dialectTransliteration": "aʿzimak ʿala il-ʿasha."
+ },
+ {
+  "word": "أُسَافِرُ",
+  "text": "أُسَافِرُ إِلَى دُبَي.",
+  "translation": "I'm travelling to Dubai.",
+  "transliteration": "usāfiru ilā dubay.",
+  "dialect": "أَسَافِر دُبَي.",
+  "dialectTransliteration": "asāfir dubay."
+ },
+ {
+  "word": "أَصِلُ",
+  "text": "أَصِلُ بَعْدَ سَاعَةٍ.",
+  "translation": "I arrive in an hour.",
+  "transliteration": "aṣilu baʿda sāʿa.",
+  "dialect": "أَوْصَل بَعَد سَاعَة.",
+  "dialectTransliteration": "awṣal baʿad sāʿa."
+ },
+ {
+  "word": "أَمْشِي",
+  "text": "أَمْشِي إِلَى الْعَمَلِ.",
+  "translation": "I walk to work.",
+  "transliteration": "amshī ilā al-ʿamal.",
+  "dialect": "أَمْشِي لِلشُّغُل.",
+  "dialectTransliteration": "amshi lish-shughul."
+ },
+ {
+  "word": "أَرْجِعُ",
+  "text": "أَرْجِعُ إِلَى الْبَيْتِ مَسَاءً.",
+  "translation": "I come back home in the evening.",
+  "transliteration": "arjiʿu ilā al-bayt masāʾan.",
+  "dialect": "أَرْجَع الْبِيت فِي اللِّيل.",
+  "dialectTransliteration": "arjaʿ il-bēt fil-lēl."
+ },
+ {
+  "word": "أَدْفَعُ",
+  "text": "أَدْفَعُ الْحِسَابَ.",
+  "translation": "I'll pay the bill.",
+  "transliteration": "adfaʿu al-ḥisāb.",
+  "dialect": "أَدْفَع الْحِسَاب.",
+  "dialectTransliteration": "adfaʿ il-ḥisāb."
+ },
+ {
+  "word": "أَخْتَارُ",
+  "text": "أَخْتَارُ هَذَا اللَّوْنَ.",
+  "translation": "I choose this colour.",
+  "transliteration": "akhtāru hādhā al-lawn.",
+  "dialect": "أَخْتَار هَاللُّون.",
+  "dialectTransliteration": "akhtār hal-lōn."
+ },
+ {
+  "word": "طَوِيل",
+  "text": "أَخِي طَوِيلٌ.",
+  "translation": "My brother is tall.",
+  "transliteration": "akhī ṭawīl.",
+  "dialect": "أَخُوي طَوِيل.",
+  "dialectTransliteration": "akhūy ṭawīl."
+ },
+ {
+  "word": "قَصِير",
+  "text": "الدَّرْسُ قَصِيرٌ الْيَوْمَ.",
+  "translation": "The lesson is short today.",
+  "transliteration": "ad-dars qaṣīr al-yawm.",
+  "dialect": "الدَّرْس قْصِير الْيُوم.",
+  "dialectTransliteration": "id-dars gṣīr il-yōm."
+ },
+ {
+  "word": "سَرِيع",
+  "text": "الْإِنْتَرْنِتُ سَرِيعٌ هُنَا.",
+  "translation": "The internet is fast here.",
+  "transliteration": "al-intarnit sarīʿ hunā.",
+  "dialect": "النِّت سَرِيع هِنَا.",
+  "dialectTransliteration": "in-net sarīʿ hina."
+ },
+ {
+  "word": "سَهْل",
+  "text": "هَذَا السُّؤَالُ سَهْلٌ.",
+  "translation": "This question is easy.",
+  "transliteration": "hādhā as-suʾāl sahl.",
+  "dialect": "هَذَا السُّؤَال سَهْل.",
+  "dialectTransliteration": "hādha is-suʾāl sahl."
+ },
+ {
+  "word": "صَعْب",
+  "text": "الْعَرَبِيَّةُ لَيْسَتْ صَعْبَةً.",
+  "translation": "Arabic isn't difficult.",
+  "transliteration": "al-ʿarabiyya laysat ṣaʿba.",
+  "dialect": "الْعَرَبِي مُو صَعْب.",
+  "dialectTransliteration": "il-ʿarabi mū ṣaʿb."
+ },
+ {
+  "word": "نَظِيف",
+  "text": "الْبَيْتُ نَظِيفٌ.",
+  "translation": "The house is clean.",
+  "transliteration": "al-bayt naẓīf.",
+  "dialect": "الْبِيت نَظِيف.",
+  "dialectTransliteration": "il-bēt naẓīf."
+ },
+ {
+  "word": "مَفْتُوح",
+  "text": "الْمَحَلُّ مَفْتُوحٌ.",
+  "translation": "The shop is open.",
+  "transliteration": "al-maḥall maftūḥ.",
+  "dialect": "الْمَحَلّ مَفْتُوح.",
+  "dialectTransliteration": "il-maḥall maftūḥ."
+ },
+ {
+  "word": "مُغْلَق",
+  "text": "الْمَطْعَمُ مُغْلَقٌ يَوْمَ الْأَحَدِ.",
+  "translation": "The restaurant is closed on Sunday.",
+  "transliteration": "al-maṭʿam mughlaq yawm al-aḥad.",
+  "dialect": "الْمَطْعَم مْسَكَّر يُوم الْأَحَد.",
+  "dialectTransliteration": "il-maṭʿam msakkar yōm il-aḥad."
+ },
+ {
+  "word": "غَنِيّ",
+  "text": "هُوَ رَجُلٌ غَنِيٌّ.",
+  "translation": "He's a rich man.",
+  "transliteration": "huwa rajul ghaniyy.",
+  "dialect": "هُو رِيَّال غَنِي.",
+  "dialectTransliteration": "hū rayyāl ghani."
+ },
+ {
+  "word": "قَوِيّ",
+  "text": "الْقَهْوَةُ قَوِيَّةٌ.",
+  "translation": "The coffee is strong.",
+  "transliteration": "al-qahwa qawiyya.",
+  "dialect": "الْقَهْوَة قَوْيَة.",
+  "dialectTransliteration": "il-gahwa gawya."
+ },
+ {
+  "word": "ثَقِيل",
+  "text": "الصُّنْدُوقُ ثَقِيلٌ.",
+  "translation": "The box is heavy.",
+  "transliteration": "aṣ-ṣundūq thaqīl.",
+  "dialect": "الصُّنْدُوق ثْقِيل.",
+  "dialectTransliteration": "iṣ-ṣundūg thgīl."
+ },
+ {
+  "word": "هَادِئ",
+  "text": "الْحَيُّ هَادِئٌ.",
+  "translation": "The neighbourhood is quiet.",
+  "transliteration": "al-ḥayy hādiʾ.",
+  "dialect": "الْحَيّ هَادِي.",
+  "dialectTransliteration": "il-ḥayy hādi."
+ },
+ {
+  "word": "مُهِمّ",
+  "text": "هَذَا مُهِمٌّ جِدًّا.",
+  "translation": "This is very important.",
+  "transliteration": "hādhā muhimm jiddan.",
+  "dialect": "هَذَا مَرَّة مُهِمّ.",
+  "dialectTransliteration": "hādha marra muhimm."
+ },
+ {
+  "word": "صَحِيح",
+  "text": "هَذَا صَحِيحٌ.",
+  "translation": "That's right.",
+  "transliteration": "hādhā ṣaḥīḥ.",
+  "dialect": "هَذَا صَحِيح.",
+  "dialectTransliteration": "hādha ṣaḥīḥ."
+ },
+ {
+  "word": "خَطَأ",
+  "text": "هَذَا خَطَأٌ.",
+  "translation": "That's wrong.",
+  "transliteration": "hādhā khaṭaʾ.",
+  "dialect": "هَذَا غَلَط.",
+  "dialectTransliteration": "hādha ghalaṭ."
+ },
+ {
+  "word": "مَشْهُور",
+  "text": "هَذَا الْمَطْعَمُ مَشْهُورٌ.",
+  "translation": "This restaurant is famous.",
+  "transliteration": "hādhā al-maṭʿam mashhūr.",
+  "dialect": "هَذَا الْمَطْعَم مَشْهُور.",
+  "dialectTransliteration": "hādha il-maṭʿam mashhūr."
+ },
+ {
+  "word": "لَطِيف",
+  "text": "جَارِي لَطِيفٌ جِدًّا.",
+  "translation": "My neighbour is very kind.",
+  "transliteration": "jārī laṭīf jiddan.",
+  "dialect": "جَارِي مَرَّة لَطِيف.",
+  "dialectTransliteration": "jāri marra laṭīf."
+ },
+ {
+  "word": "ذَكِيّ",
+  "text": "هِيَ طَالِبَةٌ ذَكِيَّةٌ.",
+  "translation": "She's a clever student.",
+  "transliteration": "hiya ṭāliba dhakiyya.",
+  "dialect": "هِي طَالْبَة ذَكْيَة.",
+  "dialectTransliteration": "hī ṭālba dhakya."
+ },
+ {
+  "word": "غَرِيب",
+  "text": "هَذَا شَيْءٌ غَرِيبٌ.",
+  "translation": "This is something strange.",
+  "transliteration": "hādhā shayʾ gharīb.",
+  "dialect": "هَذَا شَي غَرِيب.",
+  "dialectTransliteration": "hādha shay gharīb."
+ },
+ {
+  "word": "رَائِع",
+  "text": "الْمَنْظَرُ رَائِعٌ.",
+  "translation": "The view is wonderful.",
+  "transliteration": "al-manẓar rāʾiʿ.",
+  "dialect": "الْمَنْظَر رَهِيب.",
+  "dialectTransliteration": "il-manẓar rahīb."
+ },
+ {
+  "word": "مُمْتَاز",
+  "text": "عَمَلُكَ مُمْتَازٌ.",
+  "translation": "Your work is excellent.",
+  "transliteration": "ʿamaluka mumtāz.",
+  "dialect": "شُغْلَك مُمْتَاز.",
+  "dialectTransliteration": "shughlak mumtāz."
+ },
+ {
+  "word": "حَزِين",
+  "text": "لِمَاذَا أَنْتَ حَزِينٌ؟",
+  "translation": "Why are you sad?",
+  "transliteration": "limādhā anta ḥazīn?",
+  "dialect": "لِيش إِنْتَ زَعْلَان؟",
+  "dialectTransliteration": "lēsh inta zaʿlān?"
+ },
+ {
+  "word": "جَاهِز",
+  "text": "أَنَا جَاهِزٌ.",
+  "translation": "I'm ready.",
+  "transliteration": "anā jāhiz.",
+  "dialect": "أَنَا جَاهِز.",
+  "dialectTransliteration": "ana jāhiz."
+ },
+ {
+  "word": "بَسِيط",
+  "text": "السُّؤَالُ بَسِيطٌ.",
+  "translation": "The question is simple.",
+  "transliteration": "as-suʾāl basīṭ.",
+  "dialect": "السُّؤَال بَسِيط.",
+  "dialectTransliteration": "is-suʾāl basīṭ."
+ },
+ {
+  "word": "عَرَبِيّ",
+  "text": "أَتَعَلَّمُ الْخَطَّ الْعَرَبِيَّ.",
+  "translation": "I'm learning Arabic script.",
+  "transliteration": "ataʿallamu al-khaṭṭ al-ʿarabiyy.",
+  "dialect": "أَتْعَلَّم الْخَطّ الْعَرَبِي.",
+  "dialectTransliteration": "atʿallam il-khaṭṭ il-ʿarabi."
+ },
+ {
+  "word": "أَلْف",
+  "text": "السِّعْرُ أَلْفُ رِيَالٍ.",
+  "translation": "The price is a thousand riyals.",
+  "transliteration": "as-siʿr alf riyāl.",
+  "dialect": "السِّعْر أَلْف رِيَال.",
+  "dialectTransliteration": "is-siʿr alf riyāl."
+ },
+ {
+  "word": "رَقْم",
+  "text": "مَا رَقْمُ هَاتِفِكَ؟",
+  "translation": "What's your phone number?",
+  "transliteration": "mā raqm hātifik?",
+  "dialect": "كَم رَقْم تِلِفُونَك؟",
+  "dialectTransliteration": "kam ragm tilifōnak?"
+ },
+ {
+  "word": "شَرِكَة",
+  "text": "أَعْمَلُ فِي شَرِكَةٍ كَبِيرَةٍ.",
+  "translation": "I work for a big company.",
+  "transliteration": "aʿmalu fī sharika kabīra.",
+  "dialect": "أَشْتَغِل فِي شَرِكَة كْبِيرَة.",
+  "dialectTransliteration": "ashtaghil fi sharika kbīra."
+ },
+ {
+  "word": "اِجْتِمَاع",
+  "text": "عِنْدِي اجْتِمَاعٌ السَّاعَةَ عَشْرٍ.",
+  "translation": "I have a meeting at ten.",
+  "transliteration": "ʿindī ijtimāʿ as-sāʿa ʿashr.",
+  "dialect": "عِنْدِي اجْتِمَاع السَّاعَة عَشْر.",
+  "dialectTransliteration": "ʿindi ijtimāʿ is-sāʿa ʿashr."
+ },
+ {
+  "word": "مَشْرُوع",
+  "text": "الْمَشْرُوعُ جَدِيدٌ.",
+  "translation": "The project is new.",
+  "transliteration": "al-mashrūʿ jadīd.",
+  "dialect": "الْمَشْرُوع جَدِيد.",
+  "dialectTransliteration": "il-mashrūʿ jadīd."
+ },
+ {
+  "word": "زَمِيل",
+  "text": "زَمِيلِي مِنْ مِصْرَ.",
+  "translation": "My colleague is from Egypt.",
+  "transliteration": "zamīlī min miṣr.",
+  "dialect": "زَمِيلِي مِن مِصْر.",
+  "dialectTransliteration": "zamīli min miṣr."
+ },
+ {
+  "word": "رِسَالَة",
+  "text": "وَصَلَتْنِي رِسَالَةٌ.",
+  "translation": "I got a message.",
+  "transliteration": "waṣalatnī risāla.",
+  "dialect": "وِصْلَتْنِي رِسَالَة.",
+  "dialectTransliteration": "wiṣlatni risāla."
+ },
+ {
+  "word": "مَوْعِد",
+  "text": "عِنْدِي مَوْعِدٌ مَعَ الطَّبِيبِ.",
+  "translation": "I have a doctor's appointment.",
+  "transliteration": "ʿindī mawʿid maʿa aṭ-ṭabīb.",
+  "dialect": "عِنْدِي مَوْعِد مَع الدَّكْتُور.",
+  "dialectTransliteration": "ʿindi mawʿid maʿ id-daktōr."
+ },
+ {
+  "word": "مُشْكِلَة",
+  "text": "مَا الْمُشْكِلَةُ؟",
+  "translation": "What's the problem?",
+  "transliteration": "mā al-mushkila?",
+  "dialect": "وِشْ الْمُشْكِلَة؟",
+  "dialectTransliteration": "wish il-mushkila?"
+ },
+ {
+  "word": "فِكْرَة",
+  "text": "هَذِهِ فِكْرَةٌ جَيِّدَةٌ.",
+  "translation": "That's a good idea.",
+  "transliteration": "hādhihi fikra jayyida.",
+  "dialect": "هَذِي فِكْرَة زِينَة.",
+  "dialectTransliteration": "hādhi fikra zēna."
+ },
+ {
+  "word": "خُطَّة",
+  "text": "مَا خُطَّتُكَ الْيَوْمَ؟",
+  "translation": "What's your plan today?",
+  "transliteration": "mā khuṭṭatuka al-yawm?",
+  "dialect": "وِشْ خُطَّتَك الْيُوم؟",
+  "dialectTransliteration": "wish khuṭṭatak il-yōm?"
+ },
+ {
+  "word": "دَرْس",
+  "text": "الدَّرْسُ الْأَوَّلُ سَهْلٌ.",
+  "translation": "The first lesson is easy.",
+  "transliteration": "ad-dars al-awwal sahl.",
+  "dialect": "الدَّرْس الْأَوَّل سَهْل.",
+  "dialectTransliteration": "id-dars il-awwal sahl."
+ },
+ {
+  "word": "اِمْتِحَان",
+  "text": "عِنْدِي امْتِحَانٌ غَدًا.",
+  "translation": "I have an exam tomorrow.",
+  "transliteration": "ʿindī imtiḥān ghadan.",
+  "dialect": "عِنْدِي امْتِحَان بُكْرَة.",
+  "dialectTransliteration": "ʿindi imtiḥān bukra."
+ },
+ {
+  "word": "سُؤَال",
+  "text": "عِنْدِي سُؤَالٌ.",
+  "translation": "I have a question.",
+  "transliteration": "ʿindī suʾāl.",
+  "dialect": "عِنْدِي سُؤَال.",
+  "dialectTransliteration": "ʿindi suʾāl."
+ },
+ {
+  "word": "كَلِمَة",
+  "text": "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟",
+  "translation": "What does this word mean?",
+  "transliteration": "mā maʿnā hādhihi al-kalima?",
+  "dialect": "وِشْ مَعْنَى هَالْكَلِمَة؟",
+  "dialectTransliteration": "wish maʿna hal-kalima?"
+ },
+ {
+  "word": "قِصَّة",
+  "text": "هَذِهِ قِصَّةٌ جَمِيلَةٌ.",
+  "translation": "This is a lovely story.",
+  "transliteration": "hādhihi qiṣṣa jamīla.",
+  "dialect": "هَذِي سَالْفَة حِلْوَة.",
+  "dialectTransliteration": "hādhi sālfa ḥilwa."
+ },
+ {
+  "word": "دَفْتَر",
+  "text": "اكْتُبْ فِي الدَّفْتَرِ.",
+  "translation": "Write in the notebook.",
+  "transliteration": "uktub fī ad-daftar.",
+  "dialect": "اكْتِب فِي الدَّفْتَر.",
+  "dialectTransliteration": "iktib fid-daftar."
+ },
+ {
+  "word": "لَهْجَة",
+  "text": "أُحِبُّ اللَّهْجَةَ الْخَلِيجِيَّةَ.",
+  "translation": "I love the Gulf dialect.",
+  "transliteration": "uḥibbu al-lahja al-khalījiyya.",
+  "dialect": "أَحِبّ اللَّهْجَة الْخَلِيجِيَّة.",
+  "dialectTransliteration": "aḥibb il-lahja il-khalījiyya."
+ },
+ {
+  "word": "شَاحِن",
+  "text": "هَلْ عِنْدَكَ شَاحِنٌ؟",
+  "translation": "Do you have a charger?",
+  "transliteration": "hal ʿindaka shāḥin?",
+  "dialect": "عِنْدَك شَاحِن؟",
+  "dialectTransliteration": "ʿindak shāḥin?"
+ },
+ {
+  "word": "تَطْبِيق",
+  "text": "هَذَا التَّطْبِيقُ مُفِيدٌ.",
+  "translation": "This app is useful.",
+  "transliteration": "hādhā at-taṭbīq mufīd.",
+  "dialect": "هَذَا التَّطْبِيق مُفِيد.",
+  "dialectTransliteration": "hādha it-taṭbīg mufīd."
+ },
+ {
+  "word": "صُورَة",
+  "text": "هَذِهِ صُورَةُ عَائِلَتِي.",
+  "translation": "This is a photo of my family.",
+  "transliteration": "hādhihi ṣūrat ʿāʾilatī.",
+  "dialect": "هَذِي صُورَة أَهَلِي.",
+  "dialectTransliteration": "hādhi ṣūrat ahali."
+ },
+ {
+  "word": "عِيَادَة",
+  "text": "الْعِيَادَةُ مَفْتُوحَةٌ صَبَاحًا.",
+  "translation": "The clinic is open in the morning.",
+  "transliteration": "al-ʿiyāda maftūḥa ṣabāḥan.",
+  "dialect": "الْعِيَادَة مَفْتُوحَة الصُّبْح.",
+  "dialectTransliteration": "il-ʿiyāda maftūḥa iṣ-ṣubḥ."
+ },
+ {
+  "word": "صُدَاع",
+  "text": "عِنْدِي صُدَاعٌ.",
+  "translation": "I have a headache.",
+  "transliteration": "ʿindī ṣudāʿ.",
+  "dialect": "عِنْدِي عَوَار رَاس.",
+  "dialectTransliteration": "ʿindi ʿawār rās."
+ },
+ {
+  "word": "حَادِث",
+  "text": "وَقَعَ حَادِثٌ فِي الطَّرِيقِ.",
+  "translation": "There was an accident on the road.",
+  "transliteration": "waqaʿa ḥādith fī aṭ-ṭarīq.",
+  "dialect": "صَار حَادِث فِي الطَّرِيق.",
+  "dialectTransliteration": "ṣār ḥādith fiṭ-ṭarīg."
+ },
+ {
+  "word": "عُنْوَان",
+  "text": "مَا عُنْوَانُكَ؟",
+  "translation": "What's your address?",
+  "transliteration": "mā ʿunwānuk?",
+  "dialect": "وِشْ عُنْوَانَك؟",
+  "dialectTransliteration": "wish ʿunwānak?"
+ },
+ {
+  "word": "حَيَاة",
+  "text": "الْحَيَاةُ جَمِيلَةٌ.",
+  "translation": "Life is beautiful.",
+  "transliteration": "al-ḥayāh jamīla.",
+  "dialect": "الْحَيَاة حِلْوَة.",
+  "dialectTransliteration": "il-ḥayāh ḥilwa."
+ },
+ {
+  "word": "أَخْبَار",
+  "text": "مَا الْأَخْبَارُ الْيَوْمَ؟",
+  "translation": "What's the news today?",
+  "transliteration": "mā al-akhbār al-yawm?",
+  "dialect": "وِشْ الْأَخْبَار الْيُوم؟",
+  "dialectTransliteration": "wish il-akhbār il-yōm?"
+ },
+ {
+  "word": "فُرْصَة",
+  "text": "هَذِهِ فُرْصَةٌ جَيِّدَةٌ.",
+  "translation": "This is a good opportunity.",
+  "transliteration": "hādhihi furṣa jayyida.",
+  "dialect": "هَذِي فُرْصَة زِينَة.",
+  "dialectTransliteration": "hādhi furṣa zēna."
+ },
+ {
+  "word": "هَدِيَّة",
+  "text": "هَذِهِ هَدِيَّةٌ لَكَ.",
+  "translation": "This is a present for you.",
+  "transliteration": "hādhihi hadiyya lak.",
+  "dialect": "هَذِي هَدِيَّة لَك.",
+  "dialectTransliteration": "hādhi hadiyya lak."
+ },
+ {
+  "word": "حَفْلَة",
+  "text": "الْحَفْلَةُ اللَّيْلَةَ.",
+  "translation": "The party is tonight.",
+  "transliteration": "al-ḥafla al-layla.",
+  "dialect": "الْحَفْلَة اللِّيلَة.",
+  "dialectTransliteration": "il-ḥafla il-lēla."
+ },
+ {
+  "word": "أُغْنِيَة",
+  "text": "أُحِبُّ هَذِهِ الْأُغْنِيَةَ.",
+  "translation": "I love this song.",
+  "transliteration": "uḥibbu hādhihi al-ughniya.",
+  "dialect": "أَحِبّ هَالْأُغْنِيَة.",
+  "dialectTransliteration": "aḥibb hal-ughniya."
+ },
+ {
+  "word": "رِيَاضَة",
+  "text": "أُحِبُّ الرِّيَاضَةَ.",
+  "translation": "I like sport.",
+  "transliteration": "uḥibbu ar-riyāḍa.",
+  "dialect": "أَحِبّ الرِّيَاضَة.",
+  "dialectTransliteration": "aḥibb ir-riyāḍa."
+ },
+ {
+  "word": "حَظّ",
+  "text": "حَظًّا سَعِيدًا!",
+  "translation": "Good luck!",
+  "transliteration": "ḥaẓẓan saʿīdan!",
+  "dialect": "بِالتَّوْفِيق!",
+  "dialectTransliteration": "bit-tawfīg!"
+ },
+ {
+  "word": "مَجْلِس",
+  "text": "الضُّيُوفُ فِي الْمَجْلِسِ.",
+  "translation": "The guests are in the majlis.",
+  "transliteration": "aḍ-ḍuyūf fī al-majlis.",
+  "dialect": "الضُّيُوف فِي الْمَجْلِس.",
+  "dialectTransliteration": "iḍ-ḍuyūf fil-majlis."
+ },
+ {
+  "word": "عِطْر",
+  "text": "هَذَا الْعِطْرُ جَمِيلٌ.",
+  "translation": "This perfume is lovely.",
+  "transliteration": "hādhā al-ʿiṭr jamīl.",
+  "dialect": "هَذَا الْعِطِر حِلْو.",
+  "dialectTransliteration": "hādha il-ʿiṭir ḥilu."
+ },
+ {
+  "word": "بُخُور",
+  "text": "رَائِحَةُ الْبُخُورِ جَمِيلَةٌ.",
+  "translation": "The incense smells lovely.",
+  "transliteration": "rāʾiḥat al-bakhūr jamīla.",
+  "dialect": "رِيحَة الْبُخُور حِلْوَة.",
+  "dialectTransliteration": "rīḥat il-bakhūr ḥilwa."
+ },
+ {
+  "word": "خَيْمَة",
+  "text": "نَنَامُ فِي خَيْمَةٍ.",
+  "translation": "We sleep in a tent.",
+  "transliteration": "nanāmu fī khayma.",
+  "dialect": "نْنَام فِي خَيْمَة.",
+  "dialectTransliteration": "nnām fi khayma."
+ },
+ {
+  "word": "ذَهَب",
+  "text": "هَذَا الْخَاتَمُ مِنْ ذَهَبٍ.",
+  "translation": "This ring is gold.",
+  "transliteration": "hādhā al-khātam min dhahab.",
+  "dialect": "هَذَا الْخَاتَم ذَهَب.",
+  "dialectTransliteration": "hādha il-khātam dhahab."
+ },
+ {
+  "word": "صَلَاة",
+  "text": "وَقْتُ الصَّلَاةِ الْآنَ.",
+  "translation": "It's prayer time now.",
+  "transliteration": "waqt aṣ-ṣalāh al-ān.",
+  "dialect": "وَقْت الصَّلَاة الْحِين.",
+  "dialectTransliteration": "wagt iṣ-ṣalāh il-ḥīn."
+ },
+ {
+  "word": "زَيْت",
+  "text": "الزَّيْتُ فِي الْمَطْبَخِ.",
+  "translation": "The oil is in the kitchen.",
+  "transliteration": "az-zayt fī al-maṭbakh.",
+  "dialect": "الزِّيت فِي الْمَطْبَخ.",
+  "dialectTransliteration": "iz-zēt fil-maṭbakh."
+ },
+ {
+  "word": "عَسَل",
+  "text": "أَضَعُ الْعَسَلَ فِي الشَّايِ.",
+  "translation": "I put honey in my tea.",
+  "transliteration": "aḍaʿu al-ʿasal fī ash-shāy.",
+  "dialect": "أَحُطّ عَسَل فِي الشَّاي.",
+  "dialectTransliteration": "aḥuṭṭ ʿasal fish-shāy."
+ },
+ {
+  "word": "سَلَطَة",
+  "text": "سَلَطَةٌ مِنْ فَضْلِكَ.",
+  "translation": "A salad, please.",
+  "transliteration": "salaṭa min faḍlik.",
+  "dialect": "سَلَطَة لَوْ سَمَحْت.",
+  "dialectTransliteration": "salaṭa law samaḥt."
+ },
+ {
+  "word": "لَيْمُون",
+  "text": "عَصِيرُ لَيْمُونٍ بِالنَّعْنَاعِ.",
+  "translation": "Lemon juice with mint.",
+  "transliteration": "ʿaṣīr laymūn bin-naʿnāʿ.",
+  "dialect": "عَصِير لِيمُون بِنَعْنَاع.",
+  "dialectTransliteration": "ʿaṣīr lēmūn bnaʿnāʿ."
+ },
+ {
+  "word": "مِرْآة",
+  "text": "الْمِرْآةُ فِي الْحَمَّامِ.",
+  "translation": "The mirror is in the bathroom.",
+  "transliteration": "al-mirʾāh fī al-ḥammām.",
+  "dialect": "الْمْرَايَة فِي الْحَمَّام.",
+  "dialectTransliteration": "il-mrāya fil-ḥammām."
+ },
+ {
+  "word": "صَابُون",
+  "text": "أَيْنَ الصَّابُونُ؟",
+  "translation": "Where's the soap?",
+  "transliteration": "ayna aṣ-ṣābūn?",
+  "dialect": "وَيْن الصَّابُون؟",
+  "dialectTransliteration": "wēn iṣ-ṣābūn?"
+ },
+ {
+  "word": "جَرِيدَة",
+  "text": "أَقْرَأُ الْجَرِيدَةَ صَبَاحًا.",
+  "translation": "I read the newspaper in the morning.",
+  "transliteration": "aqraʾu al-jarīda ṣabāḥan.",
+  "dialect": "أَقْرَا الْجَرِيدَة الصُّبْح.",
+  "dialectTransliteration": "agra il-jarīda iṣ-ṣubḥ."
+ },
+ {
+  "word": "نَادِي",
+  "text": "أَذْهَبُ إِلَى النَّادِي مَسَاءً.",
+  "translation": "I go to the gym in the evening.",
+  "transliteration": "adhhabu ilā an-nādī masāʾan.",
+  "dialect": "أَرُوح النَّادِي فِي اللِّيل.",
+  "dialectTransliteration": "arūḥ in-nādi fil-lēl."
+ },
+ {
+  "word": "مَتْحَف",
+  "text": "الْمَتْحَفُ مَفْتُوحٌ الْيَوْمَ.",
+  "translation": "The museum is open today.",
+  "transliteration": "al-matḥaf maftūḥ al-yawm.",
+  "dialect": "الْمَتْحَف مَفْتُوح الْيُوم.",
+  "dialectTransliteration": "il-matḥaf maftūḥ il-yōm."
+ },
+ {
+  "word": "بُرْج",
+  "text": "الْبُرْجُ عَالٍ جِدًّا.",
+  "translation": "The tower is very tall.",
+  "transliteration": "al-burj ʿālin jiddan.",
+  "dialect": "الْبُرْج مَرَّة عَالِي.",
+  "dialectTransliteration": "il-burj marra ʿāli."
+ },
+ {
+  "word": "جَزِيرَة",
+  "text": "نَذْهَبُ إِلَى الْجَزِيرَةِ بِالْقَارِبِ.",
+  "translation": "We go to the island by boat.",
+  "transliteration": "nadhhabu ilā al-jazīra bil-qārib.",
+  "dialect": "نْرُوح الْجَزِيرَة بِالطَّرَّاد.",
+  "dialectTransliteration": "nrūḥ il-jazīra biṭ-ṭarrād."
+ },
+ {
+  "word": "حَرَارَة",
+  "text": "الْحَرَارَةُ أَرْبَعُونَ دَرَجَةً.",
+  "translation": "The temperature is forty degrees.",
+  "transliteration": "al-ḥarāra arbaʿūn daraja.",
+  "dialect": "الْحَرَارَة أَرْبَعِين دَرَجَة.",
+  "dialectTransliteration": "il-ḥarāra arbaʿīn daraja."
+ },
+ {
+  "word": "مِظَلَّة",
+  "text": "خُذْ مِظَلَّةً، الْجَوُّ مُمْطِرٌ.",
+  "translation": "Take an umbrella, it's rainy.",
+  "transliteration": "khudh miẓalla, al-jaww mumṭir.",
+  "dialect": "خِذ مِظَلَّة، الْجَوّ مُمْطِر.",
+  "dialectTransliteration": "khidh miẓalla, il-jaww mumṭir."
+ },
+ {
+  "word": "زُجَاجَة",
+  "text": "زُجَاجَةُ مَاءٍ مِنْ فَضْلِكَ.",
+  "translation": "A bottle of water, please.",
+  "transliteration": "zujājat māʾ min faḍlik.",
+  "dialect": "غَرْشَة مَاي لَوْ سَمَحْت.",
+  "dialectTransliteration": "gharshat māy law samaḥt."
+ },
+ {
+  "word": "كَهْرَبَاء",
+  "text": "انْقَطَعَتِ الْكَهْرَبَاءُ.",
+  "translation": "The electricity went off.",
+  "transliteration": "inqaṭaʿat al-kahrabāʾ.",
+  "dialect": "طَفَت الْكَهْرَبَا.",
+  "dialectTransliteration": "ṭafat il-kahraba."
+ },
+ {
+  "word": "عُمْر",
+  "text": "كَمْ عُمْرُكَ؟",
+  "translation": "How old are you?",
+  "transliteration": "kam ʿumruk?",
+  "dialect": "كَم عُمْرَك؟",
+  "dialectTransliteration": "kam ʿumrak?"
+ },
+ {
+  "word": "مُمِلّ",
+  "text": "الْفِيلْمُ مُمِلٌّ.",
+  "translation": "The film is boring.",
+  "transliteration": "al-film mumill.",
+  "dialect": "الْفِيلْم يِطَفِّش.",
+  "dialectTransliteration": "il-film yiṭaffish."
+ },
+ {
+  "word": "مُمْتِع",
+  "text": "كَانَ الْيَوْمُ مُمْتِعًا.",
+  "translation": "The day was fun.",
+  "transliteration": "kāna al-yawm mumtiʿan.",
+  "dialect": "كَان الْيُوم وَنَاسَة.",
+  "dialectTransliteration": "kān il-yōm wanāsa."
+ },
+ {
+  "word": "كَرِيم",
+  "text": "أَهْلُ الْخَلِيجِ كُرَمَاءُ.",
+  "translation": "Gulf people are generous.",
+  "transliteration": "ahl al-khalīj kuramāʾ.",
+  "dialect": "أَهَل الْخَلِيج كُرَمَا.",
+  "dialectTransliteration": "ahal il-khalīj kurama."
+ }
+]

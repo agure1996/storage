@@ -1,0 +1,250 @@
+{
+  "vowelPairs": [
+    {
+      "shortWord": "man",
+      "longWord": "maan",
+      "meaning": "man / moon"
+    },
+    {
+      "shortWord": "ram",
+      "longWord": "raam",
+      "meaning": "ram / window"
+    },
+    {
+      "shortWord": "makken",
+      "longWord": "maken",
+      "meaning": "tame / to make"
+    },
+    {
+      "shortWord": "vel",
+      "longWord": "veel",
+      "meaning": "skin / many"
+    },
+    {
+      "shortWord": "pot",
+      "longWord": "poot",
+      "meaning": "pot / paw"
+    },
+    {
+      "shortWord": "zon",
+      "longWord": "zoon",
+      "meaning": "sun / son"
+    }
+  ],
+  "numbers": [
+    {
+      "value": 1,
+      "word": "een",
+      "commonSlip": "ein",
+      "tip": "Good. ee = “ay”.",
+      "needsWork": false
+    },
+    {
+      "value": 2,
+      "word": "twee",
+      "commonSlip": "twei",
+      "tip": "Good. Same ee = “ay”, no y at the end.",
+      "needsWork": false
+    },
+    {
+      "value": 3,
+      "word": "drie",
+      "commonSlip": "dree",
+      "tip": "Spot on. ie = English “ee”.",
+      "needsWork": false
+    },
+    {
+      "value": 4,
+      "word": "vier",
+      "commonSlip": "veir",
+      "tip": "Close. Sounds like “veer”.",
+      "needsWork": false
+    },
+    {
+      "value": 5,
+      "word": "vijf",
+      "commonSlip": "vief",
+      "tip": "Fix: ij is not “ee”. Sounds like “vayf”, mouth wide.",
+      "needsWork": true
+    },
+    {
+      "value": 6,
+      "word": "zes",
+      "commonSlip": "sez",
+      "tip": "Fix: starts with z, ends with s. “zess”.",
+      "needsWork": true
+    },
+    {
+      "value": 7,
+      "word": "zeven",
+      "commonSlip": "seiben",
+      "tip": "Fix: v, not b. And the end goes lazy: “ZAY-vuh”.",
+      "needsWork": true
+    },
+    {
+      "value": 8,
+      "word": "acht",
+      "commonSlip": "aght",
+      "tip": "Good instinct. ch is the throaty sound, like clearing your throat.",
+      "needsWork": false
+    },
+    {
+      "value": 9,
+      "word": "negen",
+      "commonSlip": "neigen",
+      "tip": "Close. g is throaty too, end goes lazy: “NAY-ghuh”.",
+      "needsWork": true
+    },
+    {
+      "value": 10,
+      "word": "tien",
+      "commonSlip": "tien",
+      "tip": "Perfect.",
+      "needsWork": false
+    }
+  ],
+  "wordOrder": {
+    "rules": [
+      {
+        "rule": "The main verb is always in slot 2.",
+        "detail": "Not word 2, slot 2. If something other than \"ik\" fills slot 1, \"ik\" moves behind the verb."
+      },
+      {
+        "rule": "Toen (when), omdat (because) and dat (that) kick the verb to the end.",
+        "detail": "Only to the end of their own part of the sentence, not the whole sentence."
+      },
+      {
+        "rule": "A whole toen-part counts as slot 1.",
+        "detail": "So the next thing must be the verb, then \"ik\"."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Normal sentence: verb in slot 2",
+        "translation": "I moved to England.",
+        "parts": [
+          {
+            "text": "Ik",
+            "role": "SUBJECT"
+          },
+          {
+            "text": "verhuisde",
+            "role": "VERB"
+          },
+          {
+            "text": "naar Engeland.",
+            "role": "REST"
+          }
+        ]
+      },
+      {
+        "title": "Something else in slot 1: ik jumps behind the verb",
+        "translation": "In 2000 I moved to England.",
+        "parts": [
+          {
+            "text": "In 2000",
+            "role": "REST"
+          },
+          {
+            "text": "verhuisde",
+            "role": "VERB"
+          },
+          {
+            "text": "ik",
+            "role": "SUBJECT"
+          },
+          {
+            "text": "naar Engeland.",
+            "role": "REST"
+          }
+        ]
+      },
+      {
+        "title": "Toen sends its verb to the end",
+        "translation": "when I was ten years old",
+        "parts": [
+          {
+            "text": "Toen",
+            "role": "REST"
+          },
+          {
+            "text": "ik",
+            "role": "SUBJECT"
+          },
+          {
+            "text": "tien jaar oud",
+            "role": "REST"
+          },
+          {
+            "text": "was",
+            "role": "VERB"
+          }
+        ]
+      },
+      {
+        "title": "Whole sentence: the toen-part is slot 1, so verb, then ik",
+        "translation": "When I was ten years old, I lived in London.",
+        "parts": [
+          {
+            "text": "Toen ik tien jaar oud was,",
+            "role": "REST"
+          },
+          {
+            "text": "woonde",
+            "role": "VERB"
+          },
+          {
+            "text": "ik",
+            "role": "SUBJECT"
+          },
+          {
+            "text": "in Londen.",
+            "role": "REST"
+          }
+        ]
+      }
+    ],
+    "tasks": [
+      {
+        "translation": "When I was ten years old, I lived in London.",
+        "words": [
+          "Toen",
+          "ik",
+          "tien",
+          "jaar",
+          "oud",
+          "was,",
+          "woonde",
+          "ik",
+          "in",
+          "Londen."
+        ]
+      },
+      {
+        "translation": "When I was four years old, I moved to England.",
+        "words": [
+          "Toen",
+          "ik",
+          "vier",
+          "jaar",
+          "oud",
+          "was,",
+          "verhuisde",
+          "ik",
+          "naar",
+          "Engeland."
+        ]
+      },
+      {
+        "translation": "Now I live in England.",
+        "words": [
+          "Nu",
+          "woon",
+          "ik",
+          "in",
+          "Engeland."
+        ]
+      }
+    ]
+  }
+}

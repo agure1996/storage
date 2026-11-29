@@ -1,0 +1,61 @@
+{
+  "name": "Gesprek: mark a message in the intro scene (Jeroen) and reply as Jeroen",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "bodyPatterns": [
+      {
+        "contains": "marks the learner's LAST message"
+      },
+      {
+        "contains": "2. The conversation partner: Jeroen"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "request-id": "req_fake_{{randomValue length=24 type='ALPHANUMERIC'}}"
+    },
+    "bodyFileName": "mark-response.hbs",
+    "transformers": [
+      "response-template"
+    ],
+    "transformerParameters": {
+      "dutchHelp": "Hallo! Leuk je te ontmoeten.",
+      "replies": [
+        [
+          "Leuk je te ontmoeten! Waar ben je geboren?",
+          "Nice to meet you! Where were you born?"
+        ],
+        [
+          "Interessant! En waar woon je nu?",
+          "Interesting! And where do you live now?"
+        ],
+        [
+          "Gezellig. Wat voor werk doe je?",
+          "Nice. What kind of work do you do?"
+        ],
+        [
+          "Wat leuk! Werk je hier in de buurt?",
+          "How nice! Do you work near here?"
+        ],
+        [
+          "Mooi zo. Ik woon hiernaast, op nummer twaalf.",
+          "Great. I live next door, at number twelve."
+        ],
+        [
+          "Nou, leuk je te leren kennen. Tot ziens!",
+          "Well, nice getting to know you. Bye!"
+        ]
+      ]
+    },
+    "delayDistribution": {
+      "type": "uniform",
+      "lower": 600,
+      "upper": 1600
+    }
+  }
+}

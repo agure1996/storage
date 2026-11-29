@@ -1,0 +1,233 @@
+/* Shared by the listening drills (vowel pairs, numbers, word order, vowel cheat sheet) and the voice card. */
+.card {
+  gap: var(--space-4);
+}
+
+.note,
+.meaning,
+.slip {
+  font-size: var(--text-sm);
+  color: var(--muted);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.item,
+.example,
+.vowel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--line);
+}
+
+.item:last-child,
+.example:last-child,
+.vowel:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 36px;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--glass-edge);
+  border-radius: 8px;
+  background: var(--well);
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.chip:hover {
+  background: var(--selected);
+}
+
+.chip svg {
+  width: 9px;
+  height: 9px;
+  fill: currentColor;
+}
+
+.strong {
+  border-color: var(--action-soft-edge);
+  color: var(--action-text);
+}
+
+.on {
+  background: var(--action-soft);
+  border-color: var(--action);
+}
+
+.link {
+  font-size: var(--text-sm);
+  color: var(--action-text);
+}
+
+.speed {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--soft);
+}
+
+.speed input {
+  width: 100%;
+  accent-color: var(--action);
+}
+
+/* numbers */
+.number {
+  display: grid;
+  grid-template-columns: 28px auto 1fr;
+  grid-template-areas: 'value word slip' 'tip tip tip';
+  align-items: center;
+  gap: var(--space-1) var(--space-3);
+}
+
+.value {
+  grid-area: value;
+  font-weight: 750;
+  font-size: var(--text-lg);
+  text-align: var(--align-end);
+}
+
+.number .chip {
+  grid-area: word;
+}
+
+.number .slip {
+  grid-area: slip;
+}
+
+.number .tip {
+  grid-area: tip;
+  padding-inline-start: calc(28px + var(--space-3));
+}
+
+.tip {
+  font-size: var(--text-sm);
+  color: var(--soft);
+}
+
+.fix {
+  color: var(--action-text);
+  font-weight: 650;
+}
+
+/* word order */
+.rules {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-inline-start: var(--space-5);
+  font-size: var(--text-sm);
+  color: var(--soft);
+}
+
+.exampleTitle,
+.subTitle {
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.part {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 var(--space-3);
+  border-radius: 8px;
+  border: 1px solid var(--glass-edge);
+  font-weight: 650;
+}
+
+.verb {
+  background: var(--action-soft);
+  border-color: var(--action-soft-edge);
+  color: var(--action-text);
+}
+
+.subject {
+  background: var(--known-soft);
+  border-color: var(--known);
+  color: var(--known);
+}
+
+.rest {
+  background: var(--well);
+}
+
+.build {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--well);
+}
+
+.answer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  min-height: 46px;
+  padding: var(--space-2);
+  border: 1px dashed var(--glass-edge);
+  border-radius: 8px;
+}
+
+.tile {
+  min-height: 34px;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--glass-edge);
+  border-radius: 8px;
+  background: var(--glass-bg);
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tile:hover {
+  background: var(--selected);
+}
+
+.ok {
+  color: var(--right);
+  font-weight: 700;
+}
+
+.no {
+  color: var(--fading);
+  font-size: var(--text-sm);
+}
+
+/* vowel cheat sheet */
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.spelling {
+  font-size: var(--text-lg);
+  font-weight: 750;
+}

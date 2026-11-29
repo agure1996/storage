@@ -1,0 +1,76 @@
+# Default settings. Anything here can be overridden with an environment variable,
+# e.g. WORDNOMAD_CLAUDE_MONTHLY_BUDGET_USD=10 or ANTHROPIC_API_KEY=sk-ant-...
+
+server:
+  port: 8765                      # same port the old serve.py used, so browser data stays put
+  address: ${SERVER_ADDRESS:127.0.0.1}   # only this computer: nothing else on the Wi-Fi can reach it (or spend the budget)
+
+spring:
+  application:
+    name: wordnomad-api
+  datasource:
+    # PostgreSQL. Locally it runs in Docker from compose.yaml (see README, "Run it").
+    # In the cloud, set DB_URL, DB_USER and DB_PASSWORD.
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/wordnomad}
+    username: ${DB_USER:wordnomad}
+    password: ${DB_PASSWORD:wordnomad}
+  docker:
+    compose:
+      # From the IDE: start compose.yaml's database with the app, keep it running afterwards
+      # (stopping it on every restart is slow). Data lives in a Docker volume, so it survives either way.
+      lifecycle-management: start-only
+  jpa:
+    open-in-view: false           # no lazy loading from controllers
+    hibernate:
+      ddl-auto: none              # Flyway owns the schema (src/main/resources/db/migration)
+  flyway:
+    locations: classpath:db/migration
+  mvc:
+    problemdetails:
+      enabled: true               # errors come back as RFC 9457 JSON
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+    url: /openapi/wordnomad-api.yaml     # show the hand-written contract, not one guessed from the code
+
+wordnomad:
+  languages:
+    # Languages the app can teach or teach from. To add one: add it here, add a pair below. No code changes.
+    # code: BCP-47 tag · name: the language's own name · flag: two-letter country code, shown as its flag emoji
+    # direction: rtl for right-to-left scripts (default ltr) · dialects: spoken varieties taught alongside, default first
+    # (quote flags YAML reads as true/false, e.g. flag: "NO" for Norway)
+    supported:
+      - { code: en-GB, name: English,    flag: GB, tts-voice: en-GB-SoniaNeural, speech-locale: en-GB }
+      - { code: nl-NL, name: Nederlands, flag: NL, tts-voice: nl-NL-FennaNeural, speech-locale: nl-NL }
+      # Arabic: written right to left, taught as Modern Standard Arabic with Khaleeji (Gulf, the default) or Egyptian beside it.
+      - { code: ar-SA, name: العربية, flag: SA, tts-voice: ar-SA-ZariyahNeural, speech-locale: ar-SA, direction: rtl, dialects: [ { name: Khaleeji, locale: ar-AE }, { name: Egyptian, locale: ar-EG } ] }
+    # source = the language you speak, target = the one you learn. Progress is kept per pair.
+    pairs:
+      - { source: en-GB, target: nl-NL }
+      - { source: en-GB, target: ar-SA }
+    default-pair: { source: en-GB, target: nl-NL }   # the pair the web app starts on
+  audio:
+    # Folder with the recorded voices (generate_audio.py writes it). Served at http://localhost:8765/audio/
+    dir: ${WORDNOMAD_AUDIO_DIR:../wordnomad-audio}
+  claude:
+    api-key: ${ANTHROPIC_API_KEY}             # set it with: setx ANTHROPIC_API_KEY "..." (never in this file)
+    base-url: https://api.anthropic.com
+    default-model: claude-haiku-4-5-20251001
+    max-output-tokens: 2000                   # Arabic needs ~2.5x the tokens of Dutch (an Arabic review asks for 2000)
+    monthly-budget-usd: 5.00                  # requests are refused once this month's spend reaches it
+    models:                                   # allowed models, their price in USD per million tokens, and
+                                              # thinking: how to tell it not to think first (left out = send none)
+      claude-haiku-4-5-20251001:              # Anthropic list price, checked 2026-11-28
+        input-per-million: 1.00
+        output-per-million: 5.00
+      claude-sonnet-5-5:                      # Anthropic list price, checked 2026-11-28
+        input-per-million: 2.00
+        output-per-million: 10.00
+        thinking: between_tools               # thinks by default and rejects "disabled" (a 400); this is its "off"

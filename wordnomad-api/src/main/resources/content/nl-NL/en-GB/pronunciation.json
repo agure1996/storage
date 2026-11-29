@@ -1,0 +1,375 @@
+{
+  "phrases": [
+    "ik werk, jij werkt, hij werkt, wij werken",
+    "Waar werk je?",
+    "Morgen ga ik naar Amsterdam.",
+    "Toen ik tien jaar oud was, woonde ik in Londen.",
+    "Heeft u een menu?",
+    "Ik begrijp een beetje Nederlands.",
+    "Kunt u langzamer praten?",
+    "Woon je in Amsterdam? Nee, ik woon in Londen.",
+    "het kind, het meisje, het huis, de vrouw, de boterham",
+    "een, twee, drie, vier, vijf, zes, zeven, acht, negen, tien",
+    "man, maan. bek, beek. pot, poot. zon, zoon.",
+    "vlieg, vliegtuig, handschoen, ziekenhuis",
+    "huis, hout. tuin, touw. muis, mouw.",
+    "vrouw, koud, hout, oud",
+    "huis, tuin, muis, ui",
+    "gisteren, vandaag, morgen",
+    "Vandaag werk ik in Londen.",
+    "Gisteren was ik in Londen."
+  ],
+  "verbs": [
+    {
+      "infinitive": "zijn",
+      "meaning": "to be",
+      "irregular": true
+    },
+    {
+      "infinitive": "hebben",
+      "meaning": "to have",
+      "irregular": true
+    },
+    {
+      "infinitive": "werken",
+      "meaning": "to work",
+      "irregular": false
+    }
+  ],
+  "tenses": [
+    {
+      "tense": "PRESENT",
+      "note": "zijn and hebben are irregular, so learn them by heart. werken shows the normal pattern: ik = stem, jij/hij = stem + t, plural = full verb. Questions drop the t after jij/je: Ben jij…? Heb jij…? Werk jij…? With u the t stays: Bent u…? Heeft u…?",
+      "rows": [
+        {
+          "who": "ik",
+          "spoken": "ik",
+          "meaning": "I",
+          "forms": [
+            "ben",
+            "heb",
+            "werk"
+          ]
+        },
+        {
+          "who": "jij / je",
+          "spoken": "jij",
+          "meaning": "you",
+          "forms": [
+            "bent",
+            "hebt",
+            "werkt"
+          ]
+        },
+        {
+          "who": "u",
+          "spoken": "u",
+          "meaning": "you (formal)",
+          "forms": [
+            "bent",
+            "heeft",
+            "werkt"
+          ]
+        },
+        {
+          "who": "hij / zij / het",
+          "spoken": "hij",
+          "meaning": "he / she / it",
+          "forms": [
+            "is",
+            "heeft",
+            "werkt"
+          ]
+        },
+        {
+          "who": "wij / we",
+          "spoken": "wij",
+          "meaning": "we",
+          "forms": [
+            "zijn",
+            "hebben",
+            "werken"
+          ]
+        },
+        {
+          "who": "jullie",
+          "spoken": "jullie",
+          "meaning": "you all",
+          "forms": [
+            "zijn",
+            "hebben",
+            "werken"
+          ]
+        },
+        {
+          "who": "zij / ze",
+          "spoken": "zij",
+          "meaning": "they",
+          "forms": [
+            "zijn",
+            "hebben",
+            "werken"
+          ]
+        }
+      ]
+    },
+    {
+      "tense": "PAST",
+      "note": "Past tense has only two forms: one for singular (was, had, werkte) and one for plural (waren, hadden, werkten). werkte is the normal pattern for most verbs: stem + te, plural stem + ten.",
+      "rows": [
+        {
+          "who": "ik",
+          "spoken": "ik",
+          "meaning": "I",
+          "forms": [
+            "was",
+            "had",
+            "werkte"
+          ]
+        },
+        {
+          "who": "jij / je",
+          "spoken": "jij",
+          "meaning": "you",
+          "forms": [
+            "was",
+            "had",
+            "werkte"
+          ]
+        },
+        {
+          "who": "u",
+          "spoken": "u",
+          "meaning": "you (formal)",
+          "forms": [
+            "was",
+            "had",
+            "werkte"
+          ]
+        },
+        {
+          "who": "hij / zij / het",
+          "spoken": "hij",
+          "meaning": "he / she / it",
+          "forms": [
+            "was",
+            "had",
+            "werkte"
+          ]
+        },
+        {
+          "who": "wij / we",
+          "spoken": "wij",
+          "meaning": "we",
+          "forms": [
+            "waren",
+            "hadden",
+            "werkten"
+          ]
+        },
+        {
+          "who": "jullie",
+          "spoken": "jullie",
+          "meaning": "you all",
+          "forms": [
+            "waren",
+            "hadden",
+            "werkten"
+          ]
+        },
+        {
+          "who": "zij / ze",
+          "spoken": "zij",
+          "meaning": "they",
+          "forms": [
+            "waren",
+            "hadden",
+            "werkten"
+          ]
+        }
+      ]
+    }
+  ],
+  "vowelGroups": [
+    {
+      "title": "Short: one letter, syllable closed by a consonant",
+      "sounds": [
+        {
+          "spelling": "a",
+          "soundsLike": "Like British “hut”, mouth more open",
+          "example": "man",
+          "meaning": "man",
+          "anchor": "hut"
+        },
+        {
+          "spelling": "e",
+          "soundsLike": "Like “bed”",
+          "example": "bed",
+          "meaning": "bed",
+          "anchor": "bed"
+        },
+        {
+          "spelling": "i",
+          "soundsLike": "Like “sit”",
+          "example": "zit",
+          "meaning": "sit",
+          "anchor": "sit"
+        },
+        {
+          "spelling": "o",
+          "soundsLike": "Like British “hot”",
+          "example": "pot",
+          "meaning": "pot",
+          "anchor": "hot"
+        },
+        {
+          "spelling": "u",
+          "soundsLike": "Like “her” said short, no r",
+          "example": "bus",
+          "meaning": "bus",
+          "anchor": "her"
+        }
+      ]
+    },
+    {
+      "title": "Long: doubled, or the syllable ends on the vowel",
+      "sounds": [
+        {
+          "spelling": "aa",
+          "soundsLike": "“aah” at the doctor",
+          "example": "maan",
+          "meaning": "moon",
+          "anchor": "aah"
+        },
+        {
+          "spelling": "ee",
+          "soundsLike": "Like “say”, stop before the y",
+          "example": "been",
+          "meaning": "leg",
+          "anchor": "say"
+        },
+        {
+          "spelling": "oo",
+          "soundsLike": "Like “go”, stop before the w",
+          "example": "boot",
+          "meaning": "boat",
+          "anchor": "go"
+        },
+        {
+          "spelling": "uu",
+          "soundsLike": "Say “ee” and round your lips. No English match",
+          "example": "muur",
+          "meaning": "wall",
+          "anchor": "see"
+        }
+      ]
+    },
+    {
+      "title": "Fixed combos: always the same sound",
+      "sounds": [
+        {
+          "spelling": "ie",
+          "soundsLike": "Like “see”",
+          "example": "niet",
+          "meaning": "not",
+          "anchor": "see"
+        },
+        {
+          "spelling": "oe",
+          "soundsLike": "Like “food”",
+          "example": "boek",
+          "meaning": "book",
+          "anchor": "food"
+        },
+        {
+          "spelling": "eu",
+          "soundsLike": "Like “her” held long, lips rounded",
+          "example": "leuk",
+          "meaning": "nice",
+          "anchor": "her"
+        },
+        {
+          "spelling": "ui",
+          "soundsLike": "Start from “how”, keep lips rounded. No English match",
+          "example": "huis",
+          "meaning": "house",
+          "anchor": "how"
+        },
+        {
+          "spelling": "ij / ei",
+          "soundsLike": "Like “day” with a wider mouth. Same sound, two spellings",
+          "example": "mijn, klein",
+          "meaning": "my, small",
+          "anchor": "day"
+        },
+        {
+          "spelling": "ou / au",
+          "soundsLike": "Like “how”. Same sound, two spellings",
+          "example": "koud, blauw",
+          "meaning": "cold, blue",
+          "anchor": "how"
+        }
+      ]
+    },
+    {
+      "title": "Vowel + j / w endings",
+      "sounds": [
+        {
+          "spelling": "aai",
+          "soundsLike": "Like “eye”, stretched",
+          "example": "haai",
+          "meaning": "shark",
+          "anchor": "eye"
+        },
+        {
+          "spelling": "ooi",
+          "soundsLike": "Like “oy”, stretched",
+          "example": "mooi",
+          "meaning": "beautiful",
+          "anchor": "boy"
+        },
+        {
+          "spelling": "oei",
+          "soundsLike": "Like “ooey”",
+          "example": "groei",
+          "meaning": "growth"
+        },
+        {
+          "spelling": "eeuw",
+          "soundsLike": "“ay” + “oo”",
+          "example": "leeuw",
+          "meaning": "lion"
+        },
+        {
+          "spelling": "ieuw",
+          "soundsLike": "“ee” + “oo”",
+          "example": "nieuw",
+          "meaning": "new"
+        }
+      ]
+    },
+    {
+      "title": "Not Dutch spellings",
+      "sounds": [
+        {
+          "spelling": "ii",
+          "soundsLike": "Doesn't exist. The long “ee” sound is written ie",
+          "example": "drie",
+          "meaning": "three"
+        },
+        {
+          "spelling": "ae",
+          "soundsLike": "Doesn't exist in normal words. Only in old names",
+          "example": null,
+          "meaning": null
+        },
+        {
+          "spelling": "ai",
+          "soundsLike": "Only inside aai",
+          "example": "haai",
+          "meaning": "shark"
+        }
+      ]
+    }
+  ]
+}

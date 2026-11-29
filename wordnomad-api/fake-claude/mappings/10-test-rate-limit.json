@@ -1,0 +1,24 @@
+{
+  "name": "Put [fake:429] in a message to see how the app handles rate limiting",
+  "priority": 4,
+  "request": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "bodyPatterns": [
+      {
+        "contains": "[fake:429]"
+      }
+    ]
+  },
+  "response": {
+    "status": 429,
+    "headers": {
+      "Content-Type": "application/json",
+      "retry-after": "20"
+    },
+    "body": "{\"type\": \"error\", \"error\": {\"type\": \"rate_limit_error\", \"message\": \"Number of request tokens has exceeded your per-minute rate limit\"}, \"request_id\": \"req_fake_{{randomValue length=24 type='ALPHANUMERIC'}}\"}",
+    "transformers": [
+      "response-template"
+    ]
+  }
+}

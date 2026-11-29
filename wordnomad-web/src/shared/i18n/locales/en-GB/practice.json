@@ -1,0 +1,70 @@
+{
+  "title": "Practice",
+  "subtitle": "Three ways to practise: write what you hear, understand what you hear, and say it yourself.",
+  "loading": "Loading practice…",
+  "empty": "Nothing to practise yet: the word bank has no words with example sentences.",
+  "modes": {
+    "label": "Practice type",
+    "DICTATION": {
+      "name": "Dictation",
+      "hint": "Hear {{language}} → type the {{language}}"
+    },
+    "COMPREHENSION": {
+      "name": "Comprehension",
+      "hint": "Hear {{language}} → type the English"
+    },
+    "SPEAKING": {
+      "name": "Speaking",
+      "hint": "Say it → check your pronunciation"
+    }
+  },
+  "levels": {
+    "label": "Level",
+    "WORDS": "Words",
+    "SENTENCES": "Sentences"
+  },
+  "playAgain": "Play again",
+  "slower": "Slower",
+  "check": "Check",
+  "showMe": "Show me",
+  "next": "Next",
+  "skip": "Skip",
+  "hearAgain": "Hear again",
+  "hearIt": "Hear it",
+  "letters_one": "{{count}} letter. Press Enter to check.",
+  "letters_other": "{{count}} letters. Press Enter to check.",
+  "words_one": "{{count}} word. Press Enter to check.",
+  "words_other": "{{count}} words. Press Enter to check.",
+  "right": "Right!",
+  "hereItIs": "Here it is:",
+  "wrong": "Not quite.",
+  "compare": "Compare:",
+  "almost_one": "Almost. {{count}} letter off.",
+  "almost_other": "Almost. {{count}} letters off.",
+  "youWrote": "You wrote: {{typed}}",
+  "dictation": {
+    "prompt": "Listen and type the {{language}}",
+    "label": "Type what you hear"
+  },
+  "comprehension": {
+    "prompt": "Listen. What does it mean in English?",
+    "label": "Type the English meaning",
+    "selfMark": "Meanings can be worded many ways. Were you right?",
+    "wasRight": "I was right",
+    "wasWrong": "I was wrong"
+  },
+  "speaking": {
+    "prompt": "Say this out loud",
+    "hearFirst": "Hear it first",
+    "tryAgain": "Try again",
+    "unsupported": "This browser can't listen to your voice. Open the app in Microsoft Edge or Google Chrome and allow the microphone."
+  },
+  "score": {
+    "title": "This session",
+    "right": "Right",
+    "wrong": "Wrong",
+    "streak": "Streak",
+    "note": "Every answer is saved: it counts toward your level, and the word moves in your list (right = +20, wrong = it comes back sooner)."
+  },
+  "saveFailed": "That answer wasn't saved. Check the server is running."
+}

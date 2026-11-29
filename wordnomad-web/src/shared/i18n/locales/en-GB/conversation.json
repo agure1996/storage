@@ -1,0 +1,136 @@
+{
+  "title": "Conversation partner",
+  "subtitle": "Short {{language}} conversations with a goal. Every message is marked, and you get a full review when it ends.",
+  "loading": "Loading…",
+  "settings": {
+    "label": "Conversation settings",
+    "scene": "Scene",
+    "mode": "How you answer",
+    "modes": {
+      "type": "Typing",
+      "voice": "Voice note"
+    },
+    "level": "Partner speaks at",
+    "levels": {
+      "A1": "A1 · simple",
+      "A2": "A2 · a bit more"
+    },
+    "style": "How they talk"
+  },
+  "claude": {
+    "title": "Marking",
+    "model": "Marking model",
+    "models": {
+      "haiku": "Haiku · cheapest",
+      "sonnet": "Sonnet · sharper"
+    },
+    "thisConversation": "This conversation",
+    "thisMonth": "This month",
+    "ofBudget": "{{spent}} of {{budget}}",
+    "note": "Estimates from token counts, in US dollars. The API key stays on your WordNomad server; its monthly budget applies.",
+    "notConfigured": "Claude isn't set up on the server. Start it with ANTHROPIC_API_KEY set, or with the fake-claude profile to practise for free."
+  },
+  "mistakes": {
+    "title": "Mistakes this conversation",
+    "none": "No mistakes so far. Well done!",
+    "nothingYet": "Nothing yet."
+  },
+  "history": {
+    "title": "Past conversations",
+    "voice": " · voice",
+    "empty": "Finished conversations appear here so you can replay them.",
+    "failed": "Couldn't load past conversations."
+  },
+  "types": {
+    "wordOrder": "Word order",
+    "verb": "Verb form",
+    "spelling": "Spelling",
+    "deHet": "de / het",
+    "gender": "Gender",
+    "wordChoice": "Word choice",
+    "english": "English slipping in",
+    "pronunciation": "Pronunciation",
+    "capital": "Capitals",
+    "other": "Other"
+  },
+  "chat": {
+    "label": "Conversation",
+    "new": "New conversation",
+    "goal": "Goal:",
+    "used": "{{used}} of {{max}} messages used",
+    "reading": "{{name}} is reading your {{language}}…",
+    "reviewing": "Writing your review…",
+    "reviewFailed": "The review didn't come through.",
+    "retryReview": "Try the review again",
+    "loadingPast": "Loading that conversation…",
+    "pastFailed": "Couldn't load that conversation.",
+    "styleNow": "Now speaking: {{style}}",
+    "styleNext": "Switching to {{style}} from the next reply"
+  },
+  "turn": {
+    "play": "▶ Play",
+    "slower": "Slower",
+    "showText": "Show text",
+    "english": "English",
+    "hideEnglish": "Hide English",
+    "hiddenLine": "Hidden line: tap to hear it",
+    "voiceNote": "Voice note · as it was heard",
+    "stars": "{{score}} out of 5",
+    "fixed": "Fixed",
+    "natural": "Natural",
+    "hearRight": "▶ Hear it said right",
+    "retry": "Try again"
+  },
+  "problems": {
+    "notConfigured": "Claude isn't set up on the server, so messages can't be marked.",
+    "rateLimited": "Claude is getting too many messages. Wait a minute, then try again.",
+    "budgetUsed": "This month's Claude budget is used up. Raise monthly-budget-usd in the server's application.yml to carry on.",
+    "keyRefused": "The server's Claude API key was refused. Check ANTHROPIC_API_KEY, then restart WordNomad.",
+    "noCredit": "The Anthropic account is out of credit. Top it up at console.anthropic.com, then try again.",
+    "rejected": "Claude won't take this request (a setting this model doesn't accept). The server window says why.",
+    "overloaded": "Claude is down or overloaded right now. Try again in a minute.",
+    "unreachable": "The WordNomad server can't reach Claude. Check the internet connection.",
+    "cutOff": "Claude's answer got too long and was cut off, so it couldn't be read. Try again, or try the other model.",
+    "tooFast": "That's a lot of Claude calls in a minute. Wait a moment, then try again.",
+    "upstream": "Claude had a hiccup. Try again.",
+    "offline": "Can't reach the WordNomad server.",
+    "garbled": "The answer came back garbled.",
+    "refused": "The server refused that message."
+  },
+  "review": {
+    "label": "Review",
+    "messages": "Messages {{count}}",
+    "mistakes": "Mistakes {{count}}",
+    "goalMet": "Goal reached",
+    "goalNotYet": "Goal not yet",
+    "soundedLike": "Sounded like {{level}}",
+    "playCorrected": "▶ Play conversation, corrected",
+    "playAsSaid": "▶ Play it as I said it",
+    "stop": "Stop",
+    "strengths": "Went well",
+    "patterns": "Practise these",
+    "hear": "Hear: {{text}}",
+    "again": "Try this situation again",
+    "another": "Pick another situation",
+    "back": "Back to current conversation"
+  },
+  "compose": {
+    "label": "Your message",
+    "placeholder": "Write in {{language}}… (or ask in English: how do I say …?)",
+    "voicePlaceholder": "Your voice note appears here as it was heard…",
+    "send": "Send",
+    "sendVoice": "Send voice note",
+    "typeHint": "Enter sends. To speak, switch to Voice note.",
+    "voiceHint": "Press the mic and speak {{language}}. It sends when you stop talking.",
+    "mic": "Start a voice note",
+    "noMic": "This browser can't take voice input. Use Microsoft Edge or Chrome.",
+    "end": "End & review",
+    "notConfigured": "Claude isn't set up on the WordNomad server yet, so messages can't be marked."
+  },
+  "locals": {
+    "title": "How locals say it",
+    "label": "How locals say it in {{dialect}}",
+    "habits": "How people talk",
+    "reply": "Reply"
+  }
+}

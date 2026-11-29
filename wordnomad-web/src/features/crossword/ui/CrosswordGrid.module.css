@@ -1,0 +1,98 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  gap: 3px;
+  width: 100%;
+  max-width: calc(var(--cols) * 40px);
+  margin: 0 auto;
+}
+
+.black {
+  aspect-ratio: 1;
+}
+
+.square {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 6px;
+  background: var(--well);
+  border: 1px solid var(--line);
+  transition: background 0.2s ease;
+}
+
+.square input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: none;
+  border-radius: inherit;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: clamp(14px, calc(2.2vw / var(--zoom, 1)), 20px);
+  font-weight: 700;
+  text-align: center;
+  text-transform: uppercase;
+  caret-color: transparent;
+  cursor: pointer;
+}
+
+.square input:focus-visible {
+  outline: none;
+}
+
+.num {
+  position: absolute;
+  top: 2px;
+  inset-inline-start: 4px; /* top-left, or top-right in a right-to-left grid */
+  font-family: var(--font-ui);
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--muted);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.inWord {
+  background: var(--known-soft);
+  border-color: var(--known-dim);
+}
+
+.ok {
+  color: var(--right);
+}
+
+.bad {
+  background: var(--fading-soft);
+  border-color: var(--fading);
+  color: var(--fading);
+}
+
+.locked {
+  background: var(--right-soft);
+  border-color: var(--right);
+}
+
+.locked input {
+  cursor: default;
+}
+
+.hinted {
+  background: var(--action-soft);
+  border-color: var(--action-soft-edge);
+}
+
+/* Last, so the square you're on always shows. */
+.current {
+  background: var(--action-soft);
+  border: 1.5px solid var(--action);
+}
+
+/* Arabic: the grid is mirrored by dir="rtl" (across words run right to left); the letters sit a little larger. */
+.rtl .square input {
+  font-size: clamp(16px, calc(2.6vw / var(--zoom, 1)), 24px);
+  text-transform: none;
+}
+

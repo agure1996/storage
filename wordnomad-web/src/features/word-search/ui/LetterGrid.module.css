@@ -1,0 +1,71 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(var(--size), minmax(0, 1fr));
+  gap: 3px;
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  touch-action: none; /* dragging selects letters instead of scrolling the page */
+  user-select: none;
+}
+
+.cell {
+  aspect-ratio: 1;
+  min-width: 0;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--well);
+  color: inherit;
+  font: inherit;
+  font-size: clamp(14px, calc(2.4vw / var(--zoom, 1)), 21px);
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.15s ease;
+}
+
+.cell:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+}
+
+.found {
+  background: var(--hue);
+  border-color: rgba(255, 255, 255, 0.4);
+  color: #10162a;
+}
+
+.hinted {
+  border-style: dashed;
+  border-color: #10162a;
+}
+
+.selected {
+  background: var(--action-soft);
+  border: 1.5px solid var(--action);
+  transform: scale(1.06);
+}
+
+.flash {
+  animation: flash 0.5s ease-in-out 5 alternate;
+}
+
+@keyframes flash {
+  to {
+    background: var(--action);
+    color: var(--action-ink);
+    transform: scale(1.15);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cell {
+    transition: none;
+  }
+  .flash {
+    animation: none;
+    background: var(--action);
+    color: var(--action-ink);
+  }
+}

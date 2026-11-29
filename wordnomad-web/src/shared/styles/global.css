@@ -1,0 +1,206 @@
+@import '@fontsource-variable/geist';
+@import '@fontsource-variable/jetbrains-mono';
+@import '@fontsource/instrument-serif/400-italic.css';
+@import '@fontsource-variable/noto-naskh-arabic';
+@import './tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+/*
+ * The app is one size container: layouts switch with @container app (…) instead of @media, so they follow the
+ * app's own zoom (Settings → Appearance → Size) as well as the window.
+ */
+#root {
+  container: app / inline-size;
+}
+
+/* Scrollbars: thin and see-through, a faint thumb on no track, so they don't sit over the photo as a grey bar. */
+html,
+:where(*) {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--text) 22%, transparent) transparent;
+}
+
+body {
+  margin: 0;
+  background: var(--ground);
+  transition: background-color 600ms var(--ease);
+  color: var(--text);
+  font-family: var(--font-ui);
+  font-size: var(--text-base);
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+/* A styled list (one with a class) starts flush: no browser indent or margins. Bullets, where wanted, set their own. */
+:where(ul, ol)[class] {
+  margin: 0;
+  padding-inline-start: 0;
+}
+
+a {
+  color: var(--action-text);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/*
+ * A panel: liquid glass. A translucent fill over the aurora, a bright inner top and start edge, a soft inner glow,
+ * a diagonal sheen and a hairline outside. Behind it the page is blurred; in Chromium it is also bent a little by an
+ * SVG displacement filter (#wn-bend, drawn once by the Backdrop), which is what makes it read as glass. Other
+ * browsers get the blur alone; "reduce transparency" (the system setting or Settings → Appearance) gets a solid panel.
+ * :where() gives it zero specificity, so a component's own class can still change padding or radius.
+ */
+:where(.glass) {
+  position: relative;
+  isolation: isolate;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  backdrop-filter: blur(14px) saturate(160%);
+  box-shadow:
+    inset 0 1px 0 var(--glass-hi),
+    inset 1px 0 0 var(--glass-hi),
+    inset 0 0 22px var(--glass-glow),
+    0 0 0 1px var(--border);
+}
+
+:where(.glass)::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(135deg, var(--glass-sheen), transparent 38%);
+}
+
+:where(:root[data-glass='bend']) :where(.glass) {
+  backdrop-filter: url(#wn-bend) blur(6px) saturate(160%);
+}
+
+:where(:root[data-glass='solid']) :where(.glass) {
+  background: var(--surface-solid);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+:where(:root[data-glass='solid']) :where(.glass)::after {
+  display: none;
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  :where(.glass) {
+    background: var(--surface-solid);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+/* Figures: scores, counts and times, in the mono face. */
+.figure {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Things you press answer the press. */
+.press {
+  transition: transform 0.12s var(--ease), background 0.15s var(--ease);
+}
+
+.press:active {
+  transform: scale(0.98);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/*
+ * A right-to-left interface language (Arabic as your mother tongue) mirrors the whole app: <html dir="rtl"> (set by
+ * LanguageProvider from the interface language, never from the course) runs every row, grid and bar from the right.
+ * Each block of text takes its own direction from its words, so a course word or a number inside it stays in order.
+ */
+:root[dir='rtl'] body {
+  text-align: right;
+}
+
+:where(:root[dir='rtl']) :where(p, h1, h2, h3, h4, li, label, legend, dt, dd, td, th, figcaption, button, a, span, strong, small, summary) {
+  unicode-bidi: plaintext;
+}
+
+/*
+ * Course text in Arabic. Any element marked as Arabic (lang="ar…", which every piece of course text gets) runs right to
+ * left inside whatever the interface's direction is, in an Arabic typeface, a little larger, with room for the vowel
+ * marks above and below the letters.
+ */
+:where([lang|='ar']) {
+  direction: rtl;
+  unicode-bidi: isolate;
+  font-family: 'Noto Naskh Arabic Variable', var(--font-ui);
+  font-size: 1.15em;
+  line-height: 1.75;
+  /* A block of course text lines up with the page (its start edge), not with its own direction: in an English page
+     an Arabic line sits under its English label instead of across the panel. Components can still centre it. */
+  text-align: var(--align-start);
+}
+
+/* Except where you type Arabic: the box writes from the right. */
+:where(input, textarea)[lang|='ar'] {
+  text-align: start;
+}
+
+/* Arabic inside Arabic (a word inside a sentence) shouldn't grow twice. */
+:where([lang|='ar']) :where([lang|='ar']) {
+  font-size: 1em;
+}
+
+/* An empty Arabic box shows its English placeholder left to right, in the interface font; typing flips it. */
+:where(input, textarea)[lang|='ar']:placeholder-shown {
+  direction: ltr;
+  font-family: var(--font-ui);
+  font-size: inherit;
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Word search",
+  "subtitle": "Find the {{language}} words hidden in the letters. Drag from the first letter to the last, or tap the first and then the last.",
+  "loading": "Loading the puzzle…",
+  "empty": "Not enough words with example sentences to make a puzzle.",
+  "newPuzzle": "New puzzle",
+  "hardMode": "Hard mode: English only",
+  "hint": "Hint",
+  "grid": {
+    "label": "Letter grid",
+    "cell": "{{letter}}, row {{row}}, column {{column}}"
+  },
+  "status": {
+    "ready": "{{count}} words hidden: across, down and diagonal.",
+    "tapLast": "Now tap the last letter.",
+    "miss": "Not a word from the list. Try again.",
+    "found": "Found {{word}}! {{left}} to go.",
+    "done": "Done! {{own}} on your own, {{hinted}} with hints. Press New puzzle for another.",
+    "hint": "Hint: {{word}} starts at the flashing letter."
+  },
+  "list": {
+    "title": "Find these words",
+    "label": "Words to find",
+    "progress": "{{found}} of {{total}} found",
+    "letters": "{{count}} letters"
+  },
+  "found": {
+    "title": "Found",
+    "empty": "Words you find appear here with an example sentence. They're also added to your words, so they come back in Words."
+  }
+}

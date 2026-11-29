@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<script>/*nl-theme*/(function(){var r=document.documentElement;function s(t){t?r.setAttribute("data-theme",t):r.removeAttribute("data-theme")}try{s(localStorage.getItem("nl.theme"))}catch(e){}addEventListener("message",function(e){if(e.data&&"nlTheme"in e.data)s(e.data.nlTheme)});addEventListener("storage",function(e){if(e.key==="nl.theme")s(e.newValue)})})()</script><script src="nlsync.js"></script><script src="nlsay.js" defer></script><script src="nlmic.js"></script></head><body>
+<title>Nederlands Luisteren</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* Layout: one narrow reading column; each dialogue line is a row with a play button; voice settings sit above. */
+:root {
+  --bg: #f3f5f9; --surface: #ffffff; --fg: #18202e; --muted: #5b6577;
+  --line: #d9dfea; --accent: #1f4fa3; --accent-ink: #ffffff; --speaking: #e6eefc;
+  --warn-bg: #fff4e0; --warn-fg: #7a4a00;
+  --verb: #c2410c; --verb-bg: #fdeee4; --subj: #1f4fa3; --subj-bg: #e6eefc; --good: #15803d; --bad: #b91c1c;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f141d; --surface: #171e2b; --fg: #e7ecf5; --muted: #9aa5b8;
+  --line: #2a3446; --accent: #7fa6ef; --accent-ink: #0f141d; --speaking: #1f2c45;
+  --warn-bg: #3a2a10; --warn-fg: #f5cf8f; --verb: #fb9a5c; --verb-bg: #3a2416; --subj: #7fa6ef; --subj-bg: #1f2c45; --good: #4ade80; --bad: #f87171; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f141d; --surface: #171e2b; --fg: #e7ecf5; --muted: #9aa5b8;
+  --line: #2a3446; --accent: #7fa6ef; --accent-ink: #0f141d; --speaking: #1f2c45;
+  --warn-bg: #3a2a10; --warn-fg: #f5cf8f; --verb: #fb9a5c; --verb-bg: #3a2416; --subj: #7fa6ef; --subj-bg: #1f2c45; --good: #4ade80; --bad: #f87171; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 17px/1.55 var(--body); }
+main { max-width: 640px; margin: 0 auto; padding-inline: 16px; padding-block: 28px 48px; display: grid; gap: 22px; }
+h1 { font: 800 2rem/1.1 var(--display); margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+.sub { color: var(--muted); margin: 4px 0 0; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 12px; }
+.row { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+label { font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); display: grid; gap: 4px; flex: 1 1 200px; min-width: 0; }
+select, input[type=range] { width: 100%; font: 15px var(--body); }
+select { padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); }
+.warn { background: var(--warn-bg); color: var(--warn-fg); border-radius: 8px; padding: 10px 12px; font-size: .92rem; }
+button { font: 700 15px var(--body); border: 0; border-radius: 999px; cursor: pointer; }
+button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.primary { background: var(--accent); color: var(--accent-ink); padding: 10px 18px; }
+.ghost { background: transparent; color: var(--accent); border: 1.5px solid var(--accent); padding: 8.5px 16px; }
+h2 { font: 600 1.15rem var(--display); margin: 0; }
+ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+li { display: grid; grid-template-columns: 40px 1fr; gap: 12px; align-items: start; padding: 8px 10px; border-radius: 8px; }
+li.on { background: var(--speaking); }
+li .who { font-size: .75rem; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+li .txt { font-size: 1.12rem; min-width: 0; }
+.play { width: 36px; height: 36px; background: var(--surface); color: var(--accent); border: 1.5px solid var(--line); display: grid; place-items: center; padding: 0; }
+.play svg { width: 14px; height: 14px; fill: currentColor; }
+.gt { font-size: .82rem; color: var(--accent); text-decoration: none; }
+.gt:hover { text-decoration: underline; }
+li.pair { display: grid; grid-template-columns: 1fr; gap: 4px; padding: 8px 0; border-top: 1px solid var(--line); border-radius: 0; }
+.pw { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.say { display: inline-flex; gap: 6px; align-items: center; }
+.say svg { width: 11px; height: 11px; fill: currentColor; }
+.vg { display: grid; gap: 6px; }
+.vg h3 { font: 600 1rem var(--display); margin: 8px 0 0; }
+.vg h3 span { font: 400 .85rem var(--body); color: var(--muted); margin-left: 6px; }
+.vr { display: grid; grid-template-columns: 4.2rem 1fr; gap: 4px 12px; padding: 8px 0; border-top: 1px solid var(--line); align-items: center; }
+.vk { font: 800 1.35rem var(--display); color: var(--accent); grid-row: span 2; }
+.vl { min-width: 0; }
+.vw { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.vw .primary { padding: 5px 12px; }
+.en { color: var(--muted); font-size: .88rem; }
+.meaning { color: var(--muted); font-size: .9rem; }
+.wo-ex { display: grid; gap: 6px; padding: 10px 0; border-top: 1px solid var(--line); }
+.wo-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.chip { padding: 4px 10px; border-radius: 6px; background: var(--bg); border: 1px solid var(--line); font-size: 1.02rem; }
+.chip.v { background: var(--verb-bg); color: var(--verb); border-color: var(--verb); font-weight: 700; }
+.chip.s { background: var(--subj-bg); color: var(--subj); border-color: var(--subj); font-weight: 700; }
+.chip.c { opacity: .8; }
+.slot { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 10px; font-size: .88rem; color: var(--muted); }
+.rule { margin: 0; }
+.rule b { color: var(--fg); }
+.build { display: grid; gap: 8px; padding: 10px 0; border-top: 1px solid var(--line); }
+.answer { min-height: 40px; border: 1.5px dashed var(--line); border-radius: 8px; padding: 6px; display: flex; flex-wrap: wrap; gap: 6px; }
+.bank { display: flex; flex-wrap: wrap; gap: 6px; }
+.bank .chip, .answer .chip { cursor: pointer; font: 15px var(--body); color: var(--fg); }
+.fb { font-weight: 700; font-size: .92rem; }
+.fb.ok { color: var(--good); } .fb.no { color: var(--bad); }
+.nr { display: grid; grid-template-columns: 2.2rem 6.5rem 1fr; gap: 4px 12px; align-items: center; padding: 7px 0; border-top: 1px solid var(--line); }
+.nr .n { font: 800 1.2rem var(--display); color: var(--muted); font-variant-numeric: tabular-nums; }
+.nr .yours { color: var(--muted); font-size: .9rem; }
+.nr .tip { grid-column: 2 / -1; font-size: .9rem; min-width: 0; }
+.nr .tip.fix { color: var(--verb); }
+.note { color: var(--muted); font-size: .9rem; margin: 0; }
+
+/* dialogue library */
+.dhead { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+.dhead h2 { font-size: 1.35rem; }
+.lvrow { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.lv { background: var(--bg); color: var(--fg); border: 1px solid var(--line); padding: 5px 12px; font: 600 14px var(--body); }
+.lv[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.tog { flex: 0 0 auto; display: flex; gap: 6px; align-items: center; text-transform: none; letter-spacing: 0; font-size: .9rem; color: var(--fg); cursor: pointer; }
+li .txt.veil { color: transparent; text-shadow: 0 0 10px var(--fg); user-select: none; }
+li .ten { color: var(--muted); font-size: .9rem; }
+.nw { text-decoration: underline dotted var(--accent) 2px; text-underline-offset: 4px; cursor: help; }
+.quiz { display: grid; gap: 14px; padding-top: 6px; border-top: 1px solid var(--line); }
+.qq { display: grid; gap: 8px; }
+.qq b { font-size: 1rem; }
+.qo { display: flex; flex-wrap: wrap; gap: 6px; }
+.qo button { background: var(--bg); color: var(--fg); border: 1.5px solid var(--line); padding: 7px 14px; font: 600 15px var(--body); }
+.qo button.right { border-color: var(--good); color: var(--good); background: color-mix(in srgb, var(--good) 10%, transparent); }
+.qo button.wrong { border-color: var(--bad); color: var(--bad); text-decoration: line-through; }
+.qo button:disabled { cursor: default; }
+.mrow { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+.mrow .mbtn { width: 30px; height: 30px; padding: 0; border-radius: 999px; border: 1.5px solid var(--line); background: var(--surface); color: var(--accent); }
+.mres:empty { display: none; }
+.mres { margin-top: 4px; }
+.qscore { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; font-weight: 700; }
+</style>
+
+<nav style="max-width:680px;margin:0 auto;padding:12px 16px 0;display:flex;gap:14px;flex-wrap:wrap;font:14px system-ui,sans-serif"><a style="color:var(--accent);font-weight:700;text-decoration:none" href="uitspraak.html">Uitspraak</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="woordenschat.html">Woordenschat</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="luisteren.html">Luisteren</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="kruiswoord.html">Kruiswoord</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="woordzoeker.html">Woordzoeker</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="oefenen.html">Oefenen</a></nav><script>if(self!==top)document.currentScript.previousElementSibling.style.display="none"</script>
+<style>
+/* wide layout: two columns when there is room */
+.cols, .col { display: contents; }
+@media (min-width: 980px) {
+  main { max-width: 1180px !important; }
+  body > nav { max-width: 1180px !important; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
+  .col { display: grid; gap: 20px; min-width: 0; align-content: start; }
+}
+</style>
+<main>
+  <header>
+    <h1>Luisteren</h1>
+    <p class="sub">New dialogues at your level. Listen first, answer the questions, then read along.</p>
+  </header>
+  <!--wide-layout-->
+  <div class="cols">
+    <div class="col">
+
+<section class="panel" aria-label="Dialogue">
+    <div class="dhead">
+      <div><h2 id="dTitle" data-nl="">Gesprek</h2><p class="note" id="dSub"></p></div>
+      <div class="row" style="flex:0 0 auto"><button class="ghost" id="playAll2" type="button">▶ Play all</button><button class="primary" id="newDlg" type="button">Nieuw gesprek</button></div>
+    </div>
+    <div class="lvrow" id="lvls"></div>
+    <div class="row">
+      <label class="tog"><input type="checkbox" id="hideText" checked> Listen first, text hidden</label>
+      <label class="tog"><input type="checkbox" id="showEn"> Show English</label>
+    </div>
+    <ol id="lines"></ol>
+    <div class="quiz" id="quiz"></div>
+  </section>
+<section class="panel" aria-label="Voice settings">
+    <div class="row">
+      <label for="vSanne">Woman's voice<select id="vSanne"></select></label>
+      <label for="vDaan">Man's voice<select id="vDaan"></select></label>
+    </div>
+    <div class="row">
+      <label for="rate">Speed <span id="rateOut">0.85×</span><input id="rate" type="range" min="0.5" max="1.2" step="0.05" value="0.85"></label>
+      <div class="row" style="flex:0 0 auto">
+        <button class="primary" id="playAll" type="button">Play all</button>
+        <button class="ghost" id="stop" type="button">Stop</button>
+      </div>
+    </div>
+    <div class="warn" id="warn" hidden></div>
+  </section>
+    </div>
+    <div class="col">
+<section class="panel" aria-label="Vowel pairs">
+    <h2>Kort of lang? Short or long vowels</h2>
+    <p class="note">Play each pair. Left is short and clipped, right is long and stretched.</p>
+    <ol id="pairs"></ol>
+  </section>
+<section class="panel" aria-label="Numbers">
+    <h2>Getallen: 1 to 10</h2>
+    <p class="note">Your version is how you wrote it from memory. Orange notes are the ones to fix.</p>
+    <div id="nums"></div>
+  </section>
+<section class="panel" aria-label="Word order">
+    <h2>Woordvolgorde: where the verb goes</h2>
+    <div class="legend"><span class="chip v">verb</span><span class="chip s">ik / subject</span><span class="chip c">rest</span></div>
+    <p class="rule"><b>Rule 1. The main verb is always in slot 2.</b> Not word 2, slot 2. If something other than "ik" fills slot 1, "ik" moves behind the verb.</p>
+    <p class="rule"><b>Rule 2. Words like toen (when), omdat (because), dat (that) kick the verb to the end</b> of their part of the sentence.</p>
+    <p class="rule"><b>Rule 3. A whole toen-part counts as slot 1.</b> So the next thing must be the verb, then "ik".</p>
+    <div id="woEx"></div>
+    <h2 style="margin-top:8px">Build it yourself</h2>
+    <p class="note">Tap the words in order. Tap a placed word to send it back.</p>
+    <div id="woBuild"></div>
+  </section>
+<section class="panel" aria-label="Vowel cheat sheet">
+    <h2>Klinkers: vowel cheat sheet</h2>
+    <p class="note">Tap EN for the English sound-alike, NL for the Dutch word, or Compare to hear them back to back. The English is only a starting point. Copy the Dutch.</p>
+    <div id="vowels"></div>
+  </section>
+    </div>
+  </div>
+<p class="note">The voice comes from your own browser, not a recording. Microsoft Edge has the most natural Dutch voices (Fenna, Colette, Maarten). Belgian (nl-BE) and non-Dutch voices are filtered out.</p>
+</main>
+
+<script src="words.js"></script>
+<script src="wordbank.js"></script>
+<script src="dialogues.js"></script>
+<script src="audio/index.js"></script>
+<script>
+/* Pre-saved audio: plays audio/*.mp3 when a phrase has one, otherwise uses the live browser voice. */
+(function () {
+  const S = window.speechSynthesis; if (!S) return;
+  const realSpeak = S.speak.bind(S), realCancel = S.cancel.bind(S);
+  let q = [], busy = false, cur = null, gen = 0;
+  function fileFor(u) {
+    const A = window.AUDIO || {}, t = (u.text || "").trim();
+    if (/^en/i.test(u.lang || "")) return A["en|" + t] || null;
+    const n = (u.voice && u.voice.name) || "";
+    const k = /maarten|frank|xander|male/i.test(n) ? "nl-m" : /colette/i.test(n) ? "nl-c" : "nl-f";
+    const tl = t.toLowerCase();
+    return A[k + "|" + t] || A[k + "|" + tl] || A["nl-f|" + t] || A["nl-f|" + tl] || null;
+  }
+  function next() {
+    if (busy || !q.length) return;
+    const u = q.shift(), my = gen; busy = true;
+    const userEnd = u.onend;
+    const done = () => { if (my !== gen) return; busy = false; cur = null; try { userEnd && userEnd.call(u, {}); } catch (e) {} next(); };
+    const live = () => { u.onend = done; u.onerror = done; realSpeak(u); };
+    const f = fileFor(u);
+    if (!f) { live(); return; }
+    const a = new Audio("audio/" + f); cur = a;
+    a.playbackRate = u.rate || 1; a.preservesPitch = true;
+    a.onended = done;
+    a.onerror = () => { cur = null; live(); };
+    try { u.onstart && u.onstart.call(u, {}); } catch (e) {}
+    a.play().catch(() => { cur = null; live(); });
+  }
+  S.speak = function (u) { q.push(u); next(); };
+  S.cancel = function () { gen++; q = []; busy = false; if (cur) { cur.pause(); cur = null; } realCancel(); };
+})();
+</script>
+<script>
+const synth = window.speechSynthesis;
+const $ = id => document.getElementById(id);
+const icon = '<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg>';
+let voices = [], queue = [], current = -1;
+
+const gt = t => "https://translate.google.com/?sl=nl&tl=en&op=translate&text=" + encodeURIComponent(t);
+
+
+const pairs = [["man","maan","man / moon"],["ram","raam","ram / window"],["makken","maken","tame / to make"],["vel","veel","skin / many"],["pot","poot","pot / paw"],["zon","zoon","sun / son"]];
+$("pairs").innerHTML = pairs.map(([s,l,m]) =>
+  `<li class="pair"><div class="pw">
+     <button class="ghost say" type="button" data-t="${s}">${icon} ${s}</button>
+     <button class="primary say" type="button" data-t="${l}">${icon} ${l}</button>
+     <a class="gt" href="${gt(s + ', ' + l)}" target="_blank" rel="noopener">Google ↗</a></div>
+     <div class="meaning">${m}</div></li>`).join("");
+// [dutch letters, hint, English anchor word (spoken in British English), Dutch example, meaning]
+const vowelGroups = [
+  ["Short", "Single letter, syllable closed by a consonant", [
+    ["a","Like British “hut”, mouth a bit more open","hut","man","man"],
+    ["e","Same as “bed”","bed","bed","bed"],
+    ["i","Same as “sit”","sit","ik","I"],
+    ["o","Same as British “hot”","hot","pot","pot"],
+    ["u","Like British “her”, but short and clipped","her","bus","bus"]]],
+  ["Long", "Double letter, or the syllable ends on the vowel", [
+    ["aa","Like British “car” with no r. The doctor's “aah”","aah","maan","moon"],
+    ["ee","Like “say”, but stop before the “y”","say","beek","stream"],
+    ["oo","Like “go”, but stop before the “w”","go","boot","boat"],
+    ["uu","No English match. Say “ee” as in “see” and round your lips","see","muur","wall"]]],
+  ["Combos", "Always the same sound", [
+    ["ie","Same as “see”","see","niet","not"],
+    ["oe","Same as “food”. The surprised “ooh”","ooh","boek","book"],
+    ["ou / au","Same as “how”","how","koud","cold"],
+    ["ij / ei","Like “day”, but open your mouth wider at the start","day","mijn","my"],
+    ["eu","Like British “her”, held long, lips rounded","her","leuk","nice"],
+    ["ui","No English match. Start from “how”, round your lips","how","huis","house"]]]
+];
+$("vowels").innerHTML = vowelGroups.map(([title, rule, rows]) =>
+  `<div class="vg"><h3>${title} <span>${rule}</span></h3>
+   <div class="vt">${rows.map(([v, like, anchor, w, en]) =>
+     `<div class="vr"><div class="vk" lang="nl-NL">${v}</div>
+      <div class="vl">${like}</div>
+      <div class="vw">
+        <button class="ghost say" type="button" data-t="${anchor}" data-lang="en" aria-label="English: ${anchor}">${icon} EN: ${anchor}</button>
+        <button class="primary say" type="button" data-t="${w}" data-lang="nl" aria-label="Dutch: ${w}">${icon} NL: ${w}</button>
+        <button class="ghost say" type="button" data-t="${w}" data-anchor="${anchor}" data-lang="both">Compare</button>
+        <span class="en">${en}</span>
+        <a class="gt" href="${gt(w)}" target="_blank" rel="noopener">Google ↗</a></div></div>`).join("")}</div></div>`).join("");
+let enVoice = null;
+function utter(text, lang, rate) {
+  const u = new SpeechSynthesisUtterance(text);
+  if (lang === "en") { u.lang = "en-GB"; if (enVoice) u.voice = enVoice; u.rate = 0.8; }
+  else { u.voice = voices[+$("vSanne").value] || voices[0]; u.lang = "nl-NL"; u.rate = rate || 0.7; }
+  return u;
+}
+$("vowels").addEventListener("click", e => {
+  const b = e.target.closest(".say"); if (!b || !synth) return;
+  stopAll();
+  const l = b.dataset.lang;
+  if (l === "en") { synth.speak(utter(b.dataset.t, "en")); return; }
+  if (!(voices.length || window.AUDIO)) return;
+  if (l === "both") {
+    synth.speak(utter(b.dataset.anchor, "en"));
+    synth.speak(utter(b.dataset.t, "nl"));
+    return;
+  }
+  synth.speak(utter(b.dataset.t, "nl"));
+});
+$("pairs").addEventListener("click", e => {
+  const b = e.target.closest(".say"); if (!b || !synth || !(voices.length || window.AUDIO)) return;
+  stopAll();
+  const u = new SpeechSynthesisUtterance(b.dataset.t);
+  u.voice = voices[+$("vSanne").value] || voices[0]; u.lang = "nl-NL"; u.rate = 0.75;
+  synth.speak(u);
+});
+
+// word order: [type, word] where v=verb, s=subject, c=rest; "|" marks slot label
+const woExamples = [
+  ["Normal sentence: verb in slot 2", "I moved to England.", [["s","Ik"],["v","verhuisde"],["c","naar Engeland."]], ["1","2","rest"]],
+  ["Something else in slot 1: ik jumps behind the verb", "In 2000 I moved to England.", [["c","In 2000"],["v","verhuisde"],["s","ik"],["c","naar Engeland."]], ["1","2","",""]],
+  ["Toen sends its verb to the end", "when I was ten years old", [["c","Toen"],["s","ik"],["c","tien jaar oud"],["v","was"]], ["","","","end"]],
+  ["Whole sentence: the toen-part is slot 1, so verb, then ik", "When I was ten years old, I lived in London.", [["c","Toen ik tien jaar oud was,"],["v","woonde"],["s","ik"],["c","in Londen."]], ["1","2","",""]]
+];
+$("woEx").innerHTML = woExamples.map(([title, en, parts, slots]) =>
+  `<div class="wo-ex"><div class="slot">${title}</div>
+   <div class="wo-row">${parts.map(([t,w]) => `<span class="chip ${t}" lang="nl-NL">${w}</span>`).join("")}
+   <button class="ghost say" type="button" data-t="${parts.map(p=>p[1]).join(" ")}">${icon} Play</button></div>
+   <div class="en">${en}</div></div>`).join("");
+$("woEx").addEventListener("click", e => {
+  const b = e.target.closest(".say"); if (!b || !synth || !(voices.length || window.AUDIO)) return;
+  stopAll(); synth.speak(utter(b.dataset.t, "nl", 0.85));
+});
+
+const woTasks = [
+  ["When I was ten years old, I lived in London.", ["Toen","ik","tien","jaar","oud","was,","woonde","ik","in","Londen."]],
+  ["When I was four years old, I moved to England.", ["Toen","ik","vier","jaar","oud","was,","verhuisde","ik","naar","Engeland."]],
+  ["Now I live in England.", ["Nu","woon","ik","in","Engeland."]]
+];
+function shuffle(a) { const r = a.slice(); for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; }
+$("woBuild").innerHTML = woTasks.map(([en], i) =>
+  `<div class="build" data-k="${i}"><div class="en">${en}</div>
+   <div class="answer" id="ans${i}" aria-label="Your sentence"></div>
+   <div class="bank" id="bank${i}"></div>
+   <div class="wo-row"><button class="primary chk" type="button" data-k="${i}">Check</button>
+   <button class="ghost rst" type="button" data-k="${i}">Reset</button><span class="fb" id="fb${i}"></span></div></div>`).join("");
+function resetTask(i) {
+  $("ans"+i).innerHTML = ""; $("fb"+i).textContent = ""; $("fb"+i).className = "fb";
+  $("bank"+i).innerHTML = shuffle(woTasks[i][1]).map(w => `<button class="chip" type="button">${w}</button>`).join("");
+}
+woTasks.forEach((_, i) => resetTask(i));
+$("woBuild").addEventListener("click", e => {
+  const box = e.target.closest(".build"); if (!box) return;
+  const i = +box.dataset.k;
+  const chip = e.target.closest(".chip");
+  if (chip) {
+    const from = chip.parentElement;
+    (from.id === "bank"+i ? $("ans"+i) : $("bank"+i)).appendChild(chip);
+    $("fb"+i).textContent = ""; return;
+  }
+  if (e.target.closest(".rst")) { resetTask(i); return; }
+  if (e.target.closest(".chk")) {
+    const got = [...$("ans"+i).children].map(c => c.textContent);
+    const want = woTasks[i][1];
+    const fb = $("fb"+i);
+    if (got.length < want.length) { fb.className = "fb no"; fb.textContent = "Use all the words."; return; }
+    const ok = got.join(" ") === want.join(" ");
+    fb.className = "fb " + (ok ? "ok" : "no");
+    if (ok) { fb.textContent = "Goed zo!"; if (synth && voices.length) { stopAll(); synth.speak(utter(want.join(" "), "nl", 0.85)); } }
+    else {
+      const vi = want.findIndex((w, k) => k > 0 && /^(was,|woon|woonde|verhuisde)$/.test(w) && want[k+1] === "ik");
+      fb.textContent = "Not yet. Check where the verb sits, and whether ik comes after it.";
+    }
+  }
+});
+
+const nums = [
+  [1,"een","ein",0,"Good. ee = “ay”."],
+  [2,"twee","twei",0,"Good. Same ee = “ay”, no y at the end."],
+  [3,"drie","dree",0,"Spot on. ie = English “ee”."],
+  [4,"vier","veir",0,"Close. Sounds like “veer”."],
+  [5,"vijf","vief",1,"Fix: ij is not “ee”. Sounds like “vayf”, mouth wide."],
+  [6,"zes","sez",1,"Fix: starts with z, ends with s. “zess”."],
+  [7,"zeven","seiben",1,"Fix: v, not b. And the end goes lazy: “ZAY-vuh”."],
+  [8,"acht","aght",0,"Good instinct. ch is the throaty sound, like clearing your throat."],
+  [9,"negen","neigen",1,"Close. g is throaty too, end goes lazy: “NAY-ghuh”."],
+  [10,"tien","tien",0,"Perfect."]
+];
+$("nums").innerHTML = nums.map(([n, w, y, fix, tip]) =>
+  `<div class="nr"><div class="n">${n}</div>
+   <button class="primary say" type="button" data-t="${w}">${icon} ${w}</button>
+   <div class="yours">you: ${y}</div>
+   <div class="tip ${fix ? "fix" : ""}">${tip}</div></div>`).join("") +
+  `<div class="wo-row" style="margin-top:8px"><button class="ghost say" type="button" data-t="een, twee, drie, vier, vijf, zes, zeven, acht, negen, tien">${icon} Play 1 to 10</button></div>`;
+$("nums").addEventListener("click", e => {
+  const b = e.target.closest(".say"); if (!b || !synth || !(voices.length || window.AUDIO)) return;
+  stopAll(); synth.speak(utter(b.dataset.t, "nl", 0.7));
+});
+
+function score(v) {
+  const n = v.name.toLowerCase(); let s = 0;
+  if (/natural|online|neural/.test(n)) s += 3;
+  if (/google/.test(n)) s += 1;
+  return s;
+}
+function loadVoices() {
+  if (!synth) return;
+  const all = synth.getVoices();
+  enVoice = all.filter(v => v.lang.replace("_","-").toLowerCase() === "en-gb").sort((a,b) => score(b) - score(a))[0]
+         || all.find(v => /^en/i.test(v.lang)) || null;
+  voices = synth.getVoices().filter(v => v.lang.replace("_","-").toLowerCase() === "nl-nl")
+                            .sort((a,b) => score(b) - score(a));
+  const w = $("warn");
+  if (!(voices.length || window.AUDIO)) {
+    w.hidden = false;
+    w.textContent = "No Netherlands Dutch voice found in this browser. Open this page in Microsoft Edge, or install the Dutch (Netherlands) voice in your device's speech settings, then reload.";
+    $("vSanne").innerHTML = $("vDaan").innerHTML = "<option>None available</option>";
+    return;
+  }
+  w.hidden = true;
+  const opts = voices.map((v,i) => `<option value="${i}">${v.name}</option>`).join("");
+  $("vSanne").innerHTML = opts; $("vDaan").innerHTML = opts;
+  const male = voices.findIndex(v => /maarten|frank|xander|male|man/i.test(v.name));
+  const female = voices.findIndex(v => /fenna|colette|female|vrouw/i.test(v.name));
+  $("vSanne").value = female >= 0 ? female : 0;
+  $("vDaan").value = male >= 0 ? male : (voices.length > 1 ? 1 : 0);
+}
+if (!synth) {
+  $("warn").hidden = false;
+  $("warn").textContent = "This browser can't speak text aloud. Try Microsoft Edge or Chrome.";
+} else {
+  loadVoices(); synth.onvoiceschanged = loadVoices;
+}
+
+function mark(i) {
+  document.querySelectorAll("li.on").forEach(el => el.classList.remove("on"));
+  if (i >= 0) $("l"+i).classList.add("on");
+}
+function speak(i, onDone) {
+  if (!synth || !(voices.length || window.AUDIO)) return;
+  const [who, txt] = D.lines[i];
+  const u = new SpeechSynthesisUtterance(txt);
+  u.voice = voices[+$(who === 0 ? "vSanne" : "vDaan").value] || voices[0];
+  u.lang = "nl-NL";
+  u.rate = +$("rate").value;
+  u.onstart = () => mark(i);
+  u.onend = () => { mark(-1); onDone && onDone(); };
+  synth.speak(u);
+}
+function stopAll() { queue = []; if (synth) synth.cancel(); mark(-1); }
+
+$("lines").addEventListener("click", e => {
+  const b = e.target.closest(".play"); if (!b) return;
+  stopAll(); speak(+b.dataset.i);
+});
+$("playAll").onclick = () => {
+  stopAll();
+  queue = D.lines.map((_, i) => i);
+  const next = () => { if (!queue.length) return; speak(queue.shift(), () => setTimeout(next, 450)); };
+  next();
+};
+$("stop").onclick = stopAll;
+$("rate").oninput = e => $("rateOut").textContent = (+e.target.value).toFixed(2).replace(/0$/,"") + "×";
+
+// ---------- dialogue library ----------
+const LVL_MAP = { "A0": "A0", "A1.1": "A1", "A1.2": "A1", "A1": "A2", "A2.1": "A2", "A2": "A2" };
+const ls = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } };
+const lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+let autoLvl = LVL_MAP[ls("nl.level", "")] || "A1";
+let lvlChoice = ls("luister.lvl", "auto");
+let seen = {}; try { seen = JSON.parse(ls("luister.seen", "{}")) || {}; } catch (e) {}
+let D = null, picks = {};
+const lvlNow = () => lvlChoice === "auto" ? autoLvl : lvlChoice;
+
+// words you already know (score 50+ in Woordenschat) and meanings from the word bank
+const known = new Set(), gloss = {};
+(function () {
+  const bare = s => String(s || "").toLowerCase().replace(/\(.*?\)/g, "").replace(/^(de|het|een) /, "").trim();
+  let local = {}; try { local = JSON.parse(localStorage.getItem("woordenschat.local") || "{}"); } catch (e) {}
+  const all = (window.WORDS || []).map(w => ({ ...w, ...(local[w.id] || {}) }));
+  Object.keys(local).forEach(id => { if (!all.find(w => w.id === id)) all.push(local[id]); });
+  all.forEach(w => { const s = (w.score || 0) * Math.pow(0.85, Math.max(0, (Date.now() - Date.parse(w.lastUsed)) / 864e5)); if (s >= 50) known.add(bare(w.nl)); });
+  (window.WORDBANK || []).forEach(([nl, en], i) => { if (i >= 80) { const k = bare(nl); if (!gloss[k]) gloss[k] = en; } });
+})();
+function markNew(txt) {
+  return txt.replace(/[A-Za-zÀ-ÿ'-]+/g, w => { const k = w.toLowerCase(); return gloss[k] && !known.has(k) ? `<span class="nw" data-nl="${w}" data-en="${esc(gloss[k])}">${w}</span>` : w; });
+}
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
+
+function pick() {
+  const pool = (window.DIALOGUES || []).filter(d => d.level === lvlNow());
+  if (!pool.length) return null;
+  const unseen = pool.filter(d => !seen[d.id] && (!D || d.id !== D.id));
+  const cand = unseen.length ? unseen : pool.filter(d => !D || d.id !== D.id).sort((a, b) => (seen[a.id] || 0) - (seen[b.id] || 0)).slice(0, Math.max(1, Math.ceil(pool.length / 2)));
+  return cand[Math.floor(Math.random() * cand.length)] || pool[0];
+}
+function load(d) { stopAll(); D = d; picks = {}; lsSet("luister.cur", d.id); renderDialogue(); }
+
+function renderLevels() {
+  const opts = [["auto", `Mijn niveau (${autoLvl})`], ["A0", "A0"], ["A1", "A1"], ["A2", "A2"]];
+  $("lvls").innerHTML = opts.map(([v, t]) => `<button class="lv" type="button" data-lv="${v}" aria-pressed="${v === lvlChoice}">${t}</button>`).join("") +
+    `<span class="note" style="margin-left:6px">${(window.DIALOGUES || []).filter(d => d.level === lvlNow() && seen[d.id]).length} of ${(window.DIALOGUES || []).filter(d => d.level === lvlNow()).length} heard at ${lvlNow()}</span>`;
+}
+function renderDialogue() {
+  renderLevels();
+  if (!D) { $("lines").innerHTML = ""; $("quiz").innerHTML = ""; return; }
+  const names = [D.a, D.b], done = Object.keys(picks).length === D.q.length;
+  const veil = $("hideText").checked && !done, en = $("showEn").checked;
+  $("dTitle").textContent = D.title; $("dTitle").dataset.en = D.en;
+  $("dSub").textContent = `${D.en} · ${D.level} · ${D.a} & ${D.b}`;
+  $("lines").innerHTML = D.lines.map(([who, txt, tr], i) =>
+    `<li id="l${i}"><button class="play" type="button" data-i="${i}" aria-label="Play line ${i + 1}">${icon}</button>
+     <div><div class="who">${esc(names[who])}</div><div class="txt ${veil ? "veil" : ""}" lang="nl-NL">${veil ? esc(txt) : markNew(txt)}</div>
+     ${en && !veil ? `<div class="ten">${esc(tr)}</div>` : ""}${veil ? "" : `<div class="mrow"><button class="mbtn nlmic" type="button" data-mic="${i}" aria-label="Say line ${i + 1} back">${NLMic.icon}</button><span class="note">Say it back</span></div><div class="mres" id="mr${i}"></div>`}</div></li>`).join("");
+  const right = D.q.filter((q, i) => picks[i] === q[2]).length;
+  $("quiz").innerHTML = `<div class="qscore"><span>${done ? `${right} of ${D.q.length} right` : "Listen, then answer"}</span>${done ? `<button class="primary" type="button" id="nextDlg">Next dialogue</button>` : `<span class="note">Text appears when you've answered</span>`}</div>` +
+    D.q.map(([q, opts, ans], qi) => `<div class="qq"><b>${qi + 1}. ${esc(q)}</b><div class="qo">${opts.map((o, oi) => {
+      const p = picks[qi], cls = p == null ? "" : oi === ans ? "right" : oi === p ? "wrong" : "";
+      return `<button type="button" data-q="${qi}" data-o="${oi}" class="${cls}" ${p != null ? "disabled" : ""}>${esc(o)}</button>`; }).join("")}</div></div>`).join("");
+}
+$("quiz").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.id === "nextDlg") { const n = pick(); if (n) load(n); return; }
+  const qi = +b.dataset.q, oi = +b.dataset.o; if (picks[qi] != null) return;
+  picks[qi] = oi;
+  try { const L = JSON.parse(localStorage.getItem("oef.log") || "[]"); L.push({ t: Date.now(), m: "luister", l: D.level, ok: oi === D.q[qi][2] }); localStorage.setItem("oef.log", JSON.stringify(L.slice(-800))); } catch (er) {}
+  if (Object.keys(picks).length === D.q.length) { seen[D.id] = Date.now(); lsSet("luister.seen", JSON.stringify(seen)); }
+  renderDialogue();
+});
+$("lvls").addEventListener("click", e => { const b = e.target.closest("[data-lv]"); if (!b) return; lvlChoice = b.dataset.lv; lsSet("luister.lvl", lvlChoice); const n = pick(); if (n) load(n); });
+$("lines").addEventListener("click", e => { const b = e.target.closest("[data-mic]"); if (!b || !D) return; stopAll(); const i = +b.dataset.mic; NLMic.listen(D.lines[i][1], document.getElementById("mr" + i), b); });
+$("playAll2").onclick = () => $("playAll").click();
+$("newDlg").onclick = () => { const n = pick(); if (n) load(n); };
+$("hideText").onchange = $("showEn").onchange = renderDialogue;
+(function () { const cur = (window.DIALOGUES || []).find(d => d.id === ls("luister.cur", "")); const d = cur && cur.level === lvlNow() ? cur : pick(); if (d) load(d); })();
+</script>
+
+</body></html>

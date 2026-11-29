@@ -1,0 +1,2040 @@
+[
+ {
+  "id": "a0-kennis",
+  "level": "A0",
+  "title": "Kennismaken",
+  "translation": "Meeting someone",
+  "speakers": [
+   {
+    "name": "Lisa",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Tom",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "Hallo! Ik ben Lisa.",
+    "translation": "Hello! I'm Lisa."
+   },
+   {
+    "speaker": 1,
+    "text": "Hoi Lisa. Ik ben Tom.",
+    "translation": "Hi Lisa. I'm Tom."
+   },
+   {
+    "speaker": 0,
+    "text": "Waar kom je vandaan, Tom?",
+    "translation": "Where are you from, Tom?"
+   },
+   {
+    "speaker": 1,
+    "text": "Ik kom uit Engeland. En jij?",
+    "translation": "I'm from England. And you?"
+   },
+   {
+    "speaker": 0,
+    "text": "Ik kom uit Utrecht. Woon je hier?",
+    "translation": "I'm from Utrecht. Do you live here?"
+   },
+   {
+    "speaker": 1,
+    "text": "Ja, ik woon in Delft.",
+    "translation": "Yes, I live in Delft."
+   },
+   {
+    "speaker": 0,
+    "text": "Leuk! Tot ziens, Tom.",
+    "translation": "Nice! See you, Tom."
+   },
+   {
+    "speaker": 1,
+    "text": "Dag Lisa!",
+    "translation": "Bye Lisa!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Where is Tom from?",
+    "options": [
+     "Utrecht",
+     "England",
+     "Delft"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Where does Tom live now?",
+    "options": [
+     "Delft",
+     "Utrecht",
+     "Amsterdam"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Where is Lisa from?",
+    "options": [
+     "England",
+     "Delft",
+     "Utrecht"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "a0-super",
+  "level": "A0",
+  "title": "In de supermarkt",
+  "translation": "At the supermarket",
+  "speakers": [
+   {
+    "name": "Anna",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Klant",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 1,
+    "text": "Goedemorgen. Hoeveel kost de melk?",
+    "translation": "Good morning. How much is the milk?"
+   },
+   {
+    "speaker": 0,
+    "text": "De melk kost één euro.",
+    "translation": "The milk costs one euro."
+   },
+   {
+    "speaker": 1,
+    "text": "En het brood?",
+    "translation": "And the bread?"
+   },
+   {
+    "speaker": 0,
+    "text": "Het brood kost twee euro vijftig.",
+    "translation": "The bread costs two euros fifty."
+   },
+   {
+    "speaker": 1,
+    "text": "Dan neem ik de melk en het brood.",
+    "translation": "Then I'll take the milk and the bread."
+   },
+   {
+    "speaker": 0,
+    "text": "Dat is drie euro vijftig, alstublieft.",
+    "translation": "That's three euros fifty, please."
+   },
+   {
+    "speaker": 1,
+    "text": "Kan ik met de kaart betalen?",
+    "translation": "Can I pay by card?"
+   },
+   {
+    "speaker": 0,
+    "text": "Ja, natuurlijk. Dank u wel!",
+    "translation": "Yes, of course. Thank you!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "How much is the bread?",
+    "options": [
+     "€1.00",
+     "€2.50",
+     "€3.50"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What does the customer buy?",
+    "options": [
+     "Milk and bread",
+     "Only bread",
+     "Milk and cheese"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "How does he pay?",
+    "options": [
+     "Cash",
+     "By card",
+     "He doesn't pay"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a0-tijd",
+  "level": "A0",
+  "title": "Hoe laat is het?",
+  "translation": "What time is it?",
+  "speakers": [
+   {
+    "name": "Eva",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Lucas",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 1,
+    "text": "Eva, hoe laat is het?",
+    "translation": "Eva, what time is it?"
+   },
+   {
+    "speaker": 0,
+    "text": "Het is acht uur.",
+    "translation": "It's eight o'clock."
+   },
+   {
+    "speaker": 1,
+    "text": "Acht uur? Ik ben laat!",
+    "translation": "Eight o'clock? I'm late!"
+   },
+   {
+    "speaker": 0,
+    "text": "Waarom? Hoe laat begin je?",
+    "translation": "Why? What time do you start?"
+   },
+   {
+    "speaker": 1,
+    "text": "Ik begin om half negen.",
+    "translation": "I start at half past eight."
+   },
+   {
+    "speaker": 0,
+    "text": "Dan heb je nog een half uur.",
+    "translation": "Then you still have half an hour."
+   },
+   {
+    "speaker": 1,
+    "text": "Ja, maar de bus komt om tien over acht.",
+    "translation": "Yes, but the bus comes at ten past eight."
+   },
+   {
+    "speaker": 0,
+    "text": "Snel, ga dan!",
+    "translation": "Quick, go then!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "What time is it?",
+    "options": [
+     "7:30",
+     "8:00",
+     "8:30"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "When does Lucas start?",
+    "options": [
+     "8:00",
+     "8:10",
+     "8:30"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "When does the bus come?",
+    "options": [
+     "8:10",
+     "8:30",
+     "9:00"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "a0-station",
+  "level": "A0",
+  "title": "Op het station",
+  "translation": "At the station",
+  "speakers": [
+   {
+    "name": "Medewerker",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Reiziger",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 1,
+    "text": "Goedemiddag. Een kaartje naar Utrecht, alstublieft.",
+    "translation": "Good afternoon. A ticket to Utrecht, please."
+   },
+   {
+    "speaker": 0,
+    "text": "Enkele reis of retour?",
+    "translation": "Single or return?"
+   },
+   {
+    "speaker": 1,
+    "text": "Retour, graag.",
+    "translation": "Return, please."
+   },
+   {
+    "speaker": 0,
+    "text": "Dat is achttien euro.",
+    "translation": "That's eighteen euros."
+   },
+   {
+    "speaker": 1,
+    "text": "Van welk spoor gaat de trein?",
+    "translation": "Which platform does the train leave from?"
+   },
+   {
+    "speaker": 0,
+    "text": "Spoor vijf. De trein gaat om twee uur.",
+    "translation": "Platform five. The train leaves at two o'clock."
+   },
+   {
+    "speaker": 1,
+    "text": "Dank u wel.",
+    "translation": "Thank you."
+   },
+   {
+    "speaker": 0,
+    "text": "Goede reis!",
+    "translation": "Have a good trip!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Where is he going?",
+    "options": [
+     "Utrecht",
+     "Rotterdam",
+     "Leiden"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Which platform?",
+    "options": [
+     "2",
+     "5",
+     "18"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What kind of ticket?",
+    "options": [
+     "Single",
+     "Return",
+     "Day ticket"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a0-familie",
+  "level": "A0",
+  "title": "Mijn familie",
+  "translation": "My family",
+  "speakers": [
+   {
+    "name": "Sara",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Bram",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 1,
+    "text": "Sara, heb je broers of zussen?",
+    "translation": "Sara, do you have brothers or sisters?"
+   },
+   {
+    "speaker": 0,
+    "text": "Ja, ik heb één broer en twee zussen.",
+    "translation": "Yes, I have one brother and two sisters."
+   },
+   {
+    "speaker": 1,
+    "text": "Wat leuk! Hoe oud is je broer?",
+    "translation": "How nice! How old is your brother?"
+   },
+   {
+    "speaker": 0,
+    "text": "Hij is twintig. En jij?",
+    "translation": "He's twenty. And you?"
+   },
+   {
+    "speaker": 1,
+    "text": "Ik heb geen broers. Ik heb één zus.",
+    "translation": "I have no brothers. I have one sister."
+   },
+   {
+    "speaker": 0,
+    "text": "Woont ze ook in Nederland?",
+    "translation": "Does she also live in the Netherlands?"
+   },
+   {
+    "speaker": 1,
+    "text": "Nee, ze woont in Londen.",
+    "translation": "No, she lives in London."
+   }
+  ],
+  "questions": [
+   {
+    "question": "How many sisters does Sara have?",
+    "options": [
+     "One",
+     "Two",
+     "None"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "How old is Sara's brother?",
+    "options": [
+     "Twelve",
+     "Twenty",
+     "Twenty-two"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Where does Bram's sister live?",
+    "options": [
+     "London",
+     "Delft",
+     "Utrecht"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "a0-weer",
+  "level": "A0",
+  "title": "Het weer",
+  "translation": "The weather",
+  "speakers": [
+   {
+    "name": "Fleur",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Jan",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "Wat een mooi weer vandaag!",
+    "translation": "What lovely weather today!"
+   },
+   {
+    "speaker": 1,
+    "text": "Ja, de zon schijnt. Het is warm.",
+    "translation": "Yes, the sun is shining. It's warm."
+   },
+   {
+    "speaker": 0,
+    "text": "Morgen gaat het regenen.",
+    "translation": "Tomorrow it's going to rain."
+   },
+   {
+    "speaker": 1,
+    "text": "Echt? Dan blijf ik thuis.",
+    "translation": "Really? Then I'll stay home."
+   },
+   {
+    "speaker": 0,
+    "text": "Ik ook. Vandaag gaan we naar het strand!",
+    "translation": "Me too. Today we're going to the beach!"
+   },
+   {
+    "speaker": 1,
+    "text": "Goed idee. Ik neem water mee.",
+    "translation": "Good idea. I'll bring water."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What's the weather today?",
+    "options": [
+     "Rain",
+     "Sunny and warm",
+     "Cold and windy"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What happens tomorrow?",
+    "options": [
+     "It will rain",
+     "It will snow",
+     "It will be hot"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Where are they going today?",
+    "options": [
+     "To the beach",
+     "Home",
+     "To the shop"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "a0-bakker",
+  "level": "A0",
+  "title": "Bij de bakker",
+  "translation": "At the bakery",
+  "speakers": [
+   {
+    "name": "Bakker",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Klant",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "Goedemorgen! Wat mag het zijn?",
+    "translation": "Good morning! What would you like?"
+   },
+   {
+    "speaker": 1,
+    "text": "Een bruin brood, alstublieft.",
+    "translation": "A brown loaf, please."
+   },
+   {
+    "speaker": 0,
+    "text": "Heel of half?",
+    "translation": "Whole or half?"
+   },
+   {
+    "speaker": 1,
+    "text": "Half. En twee croissants.",
+    "translation": "Half. And two croissants."
+   },
+   {
+    "speaker": 0,
+    "text": "Verder nog iets?",
+    "translation": "Anything else?"
+   },
+   {
+    "speaker": 1,
+    "text": "Nee, dat was het.",
+    "translation": "No, that's all."
+   },
+   {
+    "speaker": 0,
+    "text": "Dat is vier euro twintig.",
+    "translation": "That's four euros twenty."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What kind of bread?",
+    "options": [
+     "White",
+     "Brown",
+     "Rye"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "How many croissants?",
+    "options": [
+     "One",
+     "Two",
+     "Four"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "How much does it cost?",
+    "options": [
+     "€4.20",
+     "€2.40",
+     "€4.00"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "a0-taxi",
+  "level": "A0",
+  "title": "In de taxi",
+  "translation": "In the taxi",
+  "speakers": [
+   {
+    "name": "Reiziger",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Chauffeur",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 1,
+    "text": "Goedenavond. Waar wilt u naartoe?",
+    "translation": "Good evening. Where would you like to go?"
+   },
+   {
+    "speaker": 0,
+    "text": "Naar de Kerkstraat, nummer veertien.",
+    "translation": "To Kerkstraat, number fourteen."
+   },
+   {
+    "speaker": 1,
+    "text": "Is dat in het centrum?",
+    "translation": "Is that in the centre?"
+   },
+   {
+    "speaker": 0,
+    "text": "Ja, bij de grote kerk.",
+    "translation": "Yes, near the big church."
+   },
+   {
+    "speaker": 1,
+    "text": "Goed. Het is tien minuten.",
+    "translation": "Fine. It's ten minutes."
+   },
+   {
+    "speaker": 0,
+    "text": "Hoeveel kost het?",
+    "translation": "How much does it cost?"
+   },
+   {
+    "speaker": 1,
+    "text": "Ongeveer vijftien euro.",
+    "translation": "About fifteen euros."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What house number?",
+    "options": [
+     "4",
+     "14",
+     "40"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "How long is the ride?",
+    "options": [
+     "5 minutes",
+     "10 minutes",
+     "15 minutes"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "How much is it roughly?",
+    "options": [
+     "€10",
+     "€14",
+     "€15"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "a1-afspreken",
+  "level": "A1",
+  "title": "Afspreken",
+  "translation": "Making plans",
+  "speakers": [
+   {
+    "name": "Noor",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Daan",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "Hé Daan, heb je zaterdag tijd?",
+    "translation": "Hey Daan, are you free on Saturday?"
+   },
+   {
+    "speaker": 1,
+    "text": "Zaterdagochtend moet ik werken, maar 's middags kan ik wel.",
+    "translation": "Saturday morning I have to work, but in the afternoon I can."
+   },
+   {
+    "speaker": 0,
+    "text": "Zullen we naar de markt gaan?",
+    "translation": "Shall we go to the market?"
+   },
+   {
+    "speaker": 1,
+    "text": "Goed idee! Hoe laat?",
+    "translation": "Good idea! What time?"
+   },
+   {
+    "speaker": 0,
+    "text": "Om twee uur bij het station?",
+    "translation": "At two o'clock at the station?"
+   },
+   {
+    "speaker": 1,
+    "text": "Prima. Daarna kunnen we koffie drinken.",
+    "translation": "Fine. After that we can have coffee."
+   },
+   {
+    "speaker": 0,
+    "text": "Leuk. Ik stuur je een berichtje als ik er ben.",
+    "translation": "Nice. I'll send you a message when I'm there."
+   },
+   {
+    "speaker": 1,
+    "text": "Top, tot zaterdag!",
+    "translation": "Great, see you Saturday!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Why can't Daan meet in the morning?",
+    "options": [
+     "He has to work",
+     "He's sleeping",
+     "He's at the market"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Where do they meet?",
+    "options": [
+     "At the market",
+     "At the station",
+     "At a café"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What will they do afterwards?",
+    "options": [
+     "Have coffee",
+     "Go home",
+     "Go to the cinema"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "a1-huisarts",
+  "level": "A1",
+  "title": "Bij de huisarts",
+  "translation": "At the GP",
+  "speakers": [
+   {
+    "name": "Dokter",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Patiënt",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "Goedemorgen. Wat kan ik voor u doen?",
+    "translation": "Good morning. What can I do for you?"
+   },
+   {
+    "speaker": 1,
+    "text": "Ik heb al drie dagen hoofdpijn.",
+    "translation": "I've had a headache for three days."
+   },
+   {
+    "speaker": 0,
+    "text": "Heeft u ook koorts?",
+    "translation": "Do you also have a fever?"
+   },
+   {
+    "speaker": 1,
+    "text": "Nee, maar ik ben heel moe.",
+    "translation": "No, but I'm very tired."
+   },
+   {
+    "speaker": 0,
+    "text": "Slaapt u goed?",
+    "translation": "Do you sleep well?"
+   },
+   {
+    "speaker": 1,
+    "text": "Niet zo goed. Ik werk veel achter de computer.",
+    "translation": "Not very well. I work at the computer a lot."
+   },
+   {
+    "speaker": 0,
+    "text": "Neem af en toe pauze en drink genoeg water.",
+    "translation": "Take a break now and then and drink enough water."
+   },
+   {
+    "speaker": 0,
+    "text": "Komt u terug als het over een week niet beter is.",
+    "translation": "Come back if it isn't better in a week."
+   }
+  ],
+  "questions": [
+   {
+    "question": "How long has he had a headache?",
+    "options": [
+     "One day",
+     "Three days",
+     "A week"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Does he have a fever?",
+    "options": [
+     "Yes",
+     "No",
+     "He doesn't know"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What is the doctor's advice?",
+    "options": [
+     "Take medicine",
+     "Take breaks and drink water",
+     "Stay in bed"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a1-kantoor",
+  "level": "A1",
+  "title": "Een nieuwe collega",
+  "translation": "A new colleague",
+  "speakers": [
+   {
+    "name": "Femke",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Ruben",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "Hoi, ben jij de nieuwe collega?",
+    "translation": "Hi, are you the new colleague?"
+   },
+   {
+    "speaker": 1,
+    "text": "Ja, ik ben Ruben. Ik ben gisteren begonnen.",
+    "translation": "Yes, I'm Ruben. I started yesterday."
+   },
+   {
+    "speaker": 0,
+    "text": "Welkom! In welk team werk je?",
+    "translation": "Welcome! Which team do you work in?"
+   },
+   {
+    "speaker": 1,
+    "text": "In het softwareteam, op de derde verdieping.",
+    "translation": "In the software team, on the third floor."
+   },
+   {
+    "speaker": 0,
+    "text": "O, dan zie ik je vaak. Ik werk daar ook.",
+    "translation": "Oh, then I'll see you often. I work there too."
+   },
+   {
+    "speaker": 1,
+    "text": "Waar kan ik hier lunchen?",
+    "translation": "Where can I have lunch here?"
+   },
+   {
+    "speaker": 0,
+    "text": "Er is een kantine beneden. Zullen we om twaalf uur samen gaan?",
+    "translation": "There's a canteen downstairs. Shall we go together at twelve?"
+   },
+   {
+    "speaker": 1,
+    "text": "Graag!",
+    "translation": "I'd love to!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "When did Ruben start?",
+    "options": [
+     "Today",
+     "Yesterday",
+     "Last week"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Which floor does he work on?",
+    "options": [
+     "First",
+     "Second",
+     "Third"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "What do they plan at twelve?",
+    "options": [
+     "A meeting",
+     "Lunch together",
+     "Coffee outside"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a1-restaurant",
+  "level": "A1",
+  "title": "In het restaurant",
+  "translation": "In the restaurant",
+  "speakers": [
+   {
+    "name": "Serveerster",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Gast",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "Goedenavond. Heeft u gereserveerd?",
+    "translation": "Good evening. Do you have a reservation?"
+   },
+   {
+    "speaker": 1,
+    "text": "Ja, op naam van De Vries, voor twee personen.",
+    "translation": "Yes, under the name De Vries, for two people."
+   },
+   {
+    "speaker": 0,
+    "text": "Komt u maar mee. Wat wilt u drinken?",
+    "translation": "Come with me. What would you like to drink?"
+   },
+   {
+    "speaker": 1,
+    "text": "Een glas rode wijn en een spa rood, alstublieft.",
+    "translation": "A glass of red wine and a sparkling water, please."
+   },
+   {
+    "speaker": 0,
+    "text": "Weet u al wat u wilt eten?",
+    "translation": "Do you know what you'd like to eat?"
+   },
+   {
+    "speaker": 1,
+    "text": "Ik neem de vis. Zit daar noten in? Ik ben allergisch.",
+    "translation": "I'll have the fish. Are there nuts in it? I'm allergic."
+   },
+   {
+    "speaker": 0,
+    "text": "Nee, er zitten geen noten in.",
+    "translation": "No, there are no nuts in it."
+   },
+   {
+    "speaker": 1,
+    "text": "Mooi, dan neem ik die.",
+    "translation": "Great, then I'll have that."
+   }
+  ],
+  "questions": [
+   {
+    "question": "How many people?",
+    "options": [
+     "One",
+     "Two",
+     "Four"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What does he order to eat?",
+    "options": [
+     "Meat",
+     "Fish",
+     "Pasta"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What is he allergic to?",
+    "options": [
+     "Milk",
+     "Nuts",
+     "Fish"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a1-weg",
+  "level": "A1",
+  "title": "De weg vragen",
+  "translation": "Asking the way",
+  "speakers": [
+   {
+    "name": "Voorbijganger",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Toerist",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 1,
+    "text": "Pardon, mag ik u iets vragen? Waar is het museum?",
+    "translation": "Excuse me, may I ask you something? Where is the museum?"
+   },
+   {
+    "speaker": 0,
+    "text": "Het museum? Dat is niet ver. Ga hier rechtdoor.",
+    "translation": "The museum? It isn't far. Go straight on here."
+   },
+   {
+    "speaker": 0,
+    "text": "Bij de brug gaat u linksaf.",
+    "translation": "At the bridge you turn left."
+   },
+   {
+    "speaker": 1,
+    "text": "Rechtdoor en bij de brug links. En dan?",
+    "translation": "Straight on and left at the bridge. And then?"
+   },
+   {
+    "speaker": 0,
+    "text": "Dan ziet u het museum aan de rechterkant, naast de bank.",
+    "translation": "Then you'll see the museum on the right, next to the bank."
+   },
+   {
+    "speaker": 1,
+    "text": "Hoe lang is het lopen?",
+    "translation": "How long is the walk?"
+   },
+   {
+    "speaker": 0,
+    "text": "Ongeveer vijf minuten.",
+    "translation": "About five minutes."
+   },
+   {
+    "speaker": 1,
+    "text": "Heel erg bedankt!",
+    "translation": "Thanks very much!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Where should he turn left?",
+    "options": [
+     "At the church",
+     "At the bridge",
+     "At the bank"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What is next to the museum?",
+    "options": [
+     "A bank",
+     "A park",
+     "A station"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "How far is it?",
+    "options": [
+     "About 5 minutes",
+     "About 15 minutes",
+     "Half an hour"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "a1-kamer",
+  "level": "A1",
+  "title": "Een kamer huren",
+  "translation": "Renting a room",
+  "speakers": [
+   {
+    "name": "Verhuurster",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Huurder",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 1,
+    "text": "Hallo, ik bel over de kamer. Is die nog vrij?",
+    "translation": "Hello, I'm calling about the room. Is it still available?"
+   },
+   {
+    "speaker": 0,
+    "text": "Ja, die is nog vrij. Hij is twintig vierkante meter.",
+    "translation": "Yes, it's still available. It's twenty square metres."
+   },
+   {
+    "speaker": 1,
+    "text": "Wat kost de huur per maand?",
+    "translation": "What's the rent per month?"
+   },
+   {
+    "speaker": 0,
+    "text": "Zeshonderd euro, inclusief gas en licht.",
+    "translation": "Six hundred euros, including gas and electricity."
+   },
+   {
+    "speaker": 1,
+    "text": "Is er een keuken?",
+    "translation": "Is there a kitchen?"
+   },
+   {
+    "speaker": 0,
+    "text": "Je deelt de keuken en de badkamer met twee anderen.",
+    "translation": "You share the kitchen and bathroom with two others."
+   },
+   {
+    "speaker": 1,
+    "text": "Kan ik morgen komen kijken?",
+    "translation": "Can I come and have a look tomorrow?"
+   },
+   {
+    "speaker": 0,
+    "text": "Natuurlijk. Om zes uur?",
+    "translation": "Of course. At six o'clock?"
+   }
+  ],
+  "questions": [
+   {
+    "question": "How big is the room?",
+    "options": [
+     "12 m²",
+     "20 m²",
+     "60 m²"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What's the rent?",
+    "options": [
+     "€500",
+     "€600",
+     "€620"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "When will he come to look?",
+    "options": [
+     "Today at six",
+     "Tomorrow at six",
+     "Saturday"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a1-koken",
+  "level": "A1",
+  "title": "Wat eten we vanavond?",
+  "translation": "What's for dinner tonight?",
+  "speakers": [
+   {
+    "name": "Ilse",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Mark",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "Wat eten we vanavond?",
+    "translation": "What are we eating tonight?"
+   },
+   {
+    "speaker": 1,
+    "text": "Ik wil pasta maken. Hebben we tomaten?",
+    "translation": "I want to make pasta. Do we have tomatoes?"
+   },
+   {
+    "speaker": 0,
+    "text": "Nee, de tomaten zijn op. En we hebben ook geen kaas meer.",
+    "translation": "No, the tomatoes are finished. And we've run out of cheese too."
+   },
+   {
+    "speaker": 1,
+    "text": "Dan ga ik even naar de supermarkt.",
+    "translation": "Then I'll just pop to the supermarket."
+   },
+   {
+    "speaker": 0,
+    "text": "Kun je ook brood meenemen voor morgen?",
+    "translation": "Can you also bring bread for tomorrow?"
+   },
+   {
+    "speaker": 1,
+    "text": "Ja hoor. Nog iets anders?",
+    "translation": "Sure. Anything else?"
+   },
+   {
+    "speaker": 0,
+    "text": "Nee, dat is alles. Neem je fiets, dat is sneller.",
+    "translation": "No, that's all. Take your bike, it's quicker."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What does Mark want to cook?",
+    "options": [
+     "Soup",
+     "Pasta",
+     "Rice"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What have they run out of?",
+    "options": [
+     "Tomatoes and cheese",
+     "Bread and milk",
+     "Pasta"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "How should he go to the shop?",
+    "options": [
+     "By car",
+     "On foot",
+     "By bike"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "a1-weekend",
+  "level": "A1",
+  "title": "Hoe was je weekend?",
+  "translation": "How was your weekend?",
+  "speakers": [
+   {
+    "name": "Lotte",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Sem",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "Hoi Sem! Hoe was je weekend?",
+    "translation": "Hi Sem! How was your weekend?"
+   },
+   {
+    "speaker": 1,
+    "text": "Heel leuk! Ik heb gefietst langs de zee.",
+    "translation": "Really nice! I cycled along the sea."
+   },
+   {
+    "speaker": 0,
+    "text": "Lekker! Was het niet koud?",
+    "translation": "Lovely! Wasn't it cold?"
+   },
+   {
+    "speaker": 1,
+    "text": "Een beetje, maar de zon scheen. En jij?",
+    "translation": "A bit, but the sun was shining. And you?"
+   },
+   {
+    "speaker": 0,
+    "text": "Ik ben thuis gebleven. Ik heb een film gekeken.",
+    "translation": "I stayed home. I watched a film."
+   },
+   {
+    "speaker": 1,
+    "text": "Welke film?",
+    "translation": "Which film?"
+   },
+   {
+    "speaker": 0,
+    "text": "Een Nederlandse film, met ondertiteling. Goed voor mijn Nederlands!",
+    "translation": "A Dutch film, with subtitles. Good for my Dutch!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "What did Sem do?",
+    "options": [
+     "He cycled along the sea",
+     "He watched a film",
+     "He worked"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "What was the weather like?",
+    "options": [
+     "Rainy",
+     "Cold but sunny",
+     "Very hot"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What did Lotte watch?",
+    "options": [
+     "An English series",
+     "A Dutch film",
+     "The news"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a2-sollicitatie",
+  "level": "A2",
+  "title": "Het sollicitatiegesprek",
+  "translation": "The job interview",
+  "speakers": [
+   {
+    "name": "Manager",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Kandidaat",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "Welkom. Kunt u iets over uzelf vertellen?",
+    "translation": "Welcome. Can you tell me something about yourself?"
+   },
+   {
+    "speaker": 1,
+    "text": "Natuurlijk. Ik werk al tien jaar als software engineer, vooral met Java.",
+    "translation": "Of course. I've been working as a software engineer for ten years, mainly with Java."
+   },
+   {
+    "speaker": 0,
+    "text": "Waarom wilt u bij ons werken?",
+    "translation": "Why do you want to work for us?"
+   },
+   {
+    "speaker": 1,
+    "text": "Uw bedrijf maakt interessante producten, en ik wil graag in Nederland wonen.",
+    "translation": "Your company makes interesting products, and I'd like to live in the Netherlands."
+   },
+   {
+    "speaker": 0,
+    "text": "Spreekt u Nederlands?",
+    "translation": "Do you speak Dutch?"
+   },
+   {
+    "speaker": 1,
+    "text": "Een beetje. Ik leer het nu, en ik begrijp al meer dan ik kan zeggen.",
+    "translation": "A little. I'm learning it now, and I already understand more than I can say."
+   },
+   {
+    "speaker": 0,
+    "text": "Dat is een goed begin. Wanneer zou u kunnen beginnen?",
+    "translation": "That's a good start. When could you start?"
+   },
+   {
+    "speaker": 1,
+    "text": "Over twee maanden, na mijn opzegtermijn.",
+    "translation": "In two months, after my notice period."
+   }
+  ],
+  "questions": [
+   {
+    "question": "How long has he worked as a software engineer?",
+    "options": [
+     "Two years",
+     "Five years",
+     "Ten years"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "How is his Dutch?",
+    "options": [
+     "Fluent",
+     "He understands more than he can say",
+     "None at all"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "When can he start?",
+    "options": [
+     "Next week",
+     "In two months",
+     "In a year"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a2-verhuizen",
+  "level": "A2",
+  "title": "Verhuizen",
+  "translation": "Moving house",
+  "speakers": [
+   {
+    "name": "Emma",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Thijs",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 1,
+    "text": "Ik heb gehoord dat je gaat verhuizen!",
+    "translation": "I heard you're moving!"
+   },
+   {
+    "speaker": 0,
+    "text": "Ja, volgende maand verhuis ik naar Rotterdam.",
+    "translation": "Yes, next month I'm moving to Rotterdam."
+   },
+   {
+    "speaker": 1,
+    "text": "Waarom Rotterdam?",
+    "translation": "Why Rotterdam?"
+   },
+   {
+    "speaker": 0,
+    "text": "Mijn nieuwe baan is daar, en de huizen zijn er goedkoper dan in Amsterdam.",
+    "translation": "My new job is there, and the houses are cheaper there than in Amsterdam."
+   },
+   {
+    "speaker": 1,
+    "text": "Heb je hulp nodig met de dozen?",
+    "translation": "Do you need help with the boxes?"
+   },
+   {
+    "speaker": 0,
+    "text": "Graag! Ik heb een busje gehuurd voor zaterdag de twaalfde.",
+    "translation": "Yes please! I've hired a van for Saturday the twelfth."
+   },
+   {
+    "speaker": 1,
+    "text": "Dan kom ik om negen uur. Ik neem koffie mee.",
+    "translation": "Then I'll come at nine. I'll bring coffee."
+   },
+   {
+    "speaker": 0,
+    "text": "Je bent een held!",
+    "translation": "You're a hero!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Where is Emma moving to?",
+    "options": [
+     "Amsterdam",
+     "Rotterdam",
+     "Utrecht"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Why there? (two reasons)",
+    "options": [
+     "Family and the sea",
+     "New job and cheaper houses",
+     "University and friends"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "When is the move?",
+    "options": [
+     "Saturday the 12th",
+     "Sunday the 9th",
+     "Next Friday"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "a2-klacht",
+  "level": "A2",
+  "title": "Iets terugbrengen",
+  "translation": "Returning something",
+  "speakers": [
+   {
+    "name": "Verkoopster",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Klant",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 1,
+    "text": "Goedemiddag. Ik heb vorige week deze koptelefoon gekocht, maar hij doet het niet.",
+    "translation": "Good afternoon. I bought these headphones last week, but they don't work."
+   },
+   {
+    "speaker": 0,
+    "text": "Wat vervelend. Wat is het probleem precies?",
+    "translation": "How annoying. What exactly is the problem?"
+   },
+   {
+    "speaker": 1,
+    "text": "Het linkeroor geeft geen geluid.",
+    "translation": "The left ear gives no sound."
+   },
+   {
+    "speaker": 0,
+    "text": "Heeft u de kassabon nog?",
+    "translation": "Do you still have the receipt?"
+   },
+   {
+    "speaker": 1,
+    "text": "Ja, hier is hij.",
+    "translation": "Yes, here it is."
+   },
+   {
+    "speaker": 0,
+    "text": "Wilt u uw geld terug of een nieuwe koptelefoon?",
+    "translation": "Would you like your money back or new headphones?"
+   },
+   {
+    "speaker": 1,
+    "text": "Liever een nieuwe, als die op voorraad is.",
+    "translation": "A new pair, preferably, if it's in stock."
+   },
+   {
+    "speaker": 0,
+    "text": "Ik kijk even in het magazijn. Een momentje.",
+    "translation": "I'll just check the stockroom. One moment."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What's wrong with the headphones?",
+    "options": [
+     "They're broken on the left",
+     "Wrong colour",
+     "Too small"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "What does the shop ask for?",
+    "options": [
+     "ID",
+     "The receipt",
+     "The box"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What does the customer want?",
+    "options": [
+     "Money back",
+     "A new pair",
+     "A discount"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a2-vakantie",
+  "level": "A2",
+  "title": "Vakantieplannen",
+  "translation": "Holiday plans",
+  "speakers": [
+   {
+    "name": "Sanne",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Joost",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "Waar ga je deze zomer naartoe?",
+    "translation": "Where are you going this summer?"
+   },
+   {
+    "speaker": 1,
+    "text": "We gaan twee weken kamperen in Frankrijk.",
+    "translation": "We're going camping in France for two weeks."
+   },
+   {
+    "speaker": 0,
+    "text": "Met de auto?",
+    "translation": "By car?"
+   },
+   {
+    "speaker": 1,
+    "text": "Ja, het is ongeveer tien uur rijden. We vertrekken heel vroeg.",
+    "translation": "Yes, it's about ten hours' drive. We're leaving very early."
+   },
+   {
+    "speaker": 0,
+    "text": "Ik zou dat niet kunnen. Ik neem liever het vliegtuig.",
+    "translation": "I couldn't do that. I'd rather take the plane."
+   },
+   {
+    "speaker": 1,
+    "text": "En jij? Heb je al plannen?",
+    "translation": "And you? Do you have plans yet?"
+   },
+   {
+    "speaker": 0,
+    "text": "Ik ga naar mijn familie in Spanje. Ik blijf er een maand.",
+    "translation": "I'm going to my family in Spain. I'm staying a month."
+   },
+   {
+    "speaker": 1,
+    "text": "Een maand! Wat heerlijk.",
+    "translation": "A month! How lovely."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Where is Joost going?",
+    "options": [
+     "Spain",
+     "France",
+     "Germany"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "How long is the drive?",
+    "options": [
+     "About 5 hours",
+     "About 10 hours",
+     "Two days"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "How long will Sanne stay in Spain?",
+    "options": [
+     "Two weeks",
+     "A month",
+     "A weekend"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a2-gemeente",
+  "level": "A2",
+  "title": "Bij de gemeente",
+  "translation": "At the town hall",
+  "speakers": [
+   {
+    "name": "Medewerkster",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Bezoeker",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "Goedemorgen. Heeft u een afspraak?",
+    "translation": "Good morning. Do you have an appointment?"
+   },
+   {
+    "speaker": 1,
+    "text": "Ja, om half tien. Ik wil me inschrijven op mijn nieuwe adres.",
+    "translation": "Yes, at half past nine. I want to register at my new address."
+   },
+   {
+    "speaker": 0,
+    "text": "Mag ik uw paspoort en uw huurcontract zien?",
+    "translation": "May I see your passport and your rental contract?"
+   },
+   {
+    "speaker": 1,
+    "text": "Alstublieft. Ik woon er sinds vorige week.",
+    "translation": "Here you are. I've lived there since last week."
+   },
+   {
+    "speaker": 0,
+    "text": "Dank u. U krijgt over een paar dagen een brief met uw gegevens.",
+    "translation": "Thank you. In a few days you'll get a letter with your details."
+   },
+   {
+    "speaker": 1,
+    "text": "Moet ik nog iets anders doen?",
+    "translation": "Do I need to do anything else?"
+   },
+   {
+    "speaker": 0,
+    "text": "Nee, dat was het. Vergeet niet uw nieuwe adres aan uw bank door te geven.",
+    "translation": "No, that's it. Don't forget to give your new address to your bank."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Why is he there?",
+    "options": [
+     "To get a passport",
+     "To register a new address",
+     "To pay a fine"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What documents are needed?",
+    "options": [
+     "Passport and rental contract",
+     "Bank card and payslip",
+     "Driving licence"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "What will arrive in a few days?",
+    "options": [
+     "A letter",
+     "A phone call",
+     "A new card"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "a2-fiets",
+  "level": "A2",
+  "title": "Een tweedehands fiets",
+  "translation": "A second-hand bike",
+  "speakers": [
+   {
+    "name": "Verkoopster",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Koper",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 1,
+    "text": "Hallo, ik kom voor de fiets uit de advertentie.",
+    "translation": "Hello, I've come about the bike from the ad."
+   },
+   {
+    "speaker": 0,
+    "text": "Kom binnen. Hier is hij. Hij is drie jaar oud.",
+    "translation": "Come in. Here it is. It's three years old."
+   },
+   {
+    "speaker": 1,
+    "text": "Hij ziet er goed uit. Werken de remmen nog goed?",
+    "translation": "It looks good. Do the brakes still work well?"
+   },
+   {
+    "speaker": 0,
+    "text": "Ja, ik heb ze vorige maand laten repareren.",
+    "translation": "Yes, I had them repaired last month."
+   },
+   {
+    "speaker": 1,
+    "text": "U vraagt honderdtwintig euro. Is honderd ook goed?",
+    "translation": "You're asking a hundred and twenty euros. Is a hundred OK too?"
+   },
+   {
+    "speaker": 0,
+    "text": "Honderdtien, en je krijgt het slot erbij.",
+    "translation": "A hundred and ten, and you get the lock with it."
+   },
+   {
+    "speaker": 1,
+    "text": "Afgesproken!",
+    "translation": "Deal!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "How old is the bike?",
+    "options": [
+     "One year",
+     "Three years",
+     "Ten years"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What was repaired last month?",
+    "options": [
+     "The brakes",
+     "The tyres",
+     "The light"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "What's the final price?",
+    "options": [
+     "€100",
+     "€110",
+     "€120"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a2-verjaardag",
+  "level": "A2",
+  "title": "Op een verjaardag",
+  "translation": "At a birthday",
+  "speakers": [
+   {
+    "name": "Marieke",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Pieter",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "Gefeliciteerd met je zoon! Hoe oud is hij geworden?",
+    "translation": "Congratulations on your son! How old is he now?"
+   },
+   {
+    "speaker": 1,
+    "text": "Dank je! Hij is vandaag zes geworden.",
+    "translation": "Thanks! He turned six today."
+   },
+   {
+    "speaker": 0,
+    "text": "Wat gaat de tijd snel. Wil je dit cadeautje aan hem geven?",
+    "translation": "Time flies. Would you give him this little present?"
+   },
+   {
+    "speaker": 1,
+    "text": "Wat lief! Pak een stoel, dan haal ik koffie en taart.",
+    "translation": "How kind! Grab a chair, I'll get coffee and cake."
+   },
+   {
+    "speaker": 0,
+    "text": "Lekker. Wie zijn al die mensen?",
+    "translation": "Lovely. Who are all those people?"
+   },
+   {
+    "speaker": 1,
+    "text": "Dat zijn mijn ouders, en daarnaast zit mijn schoonzus.",
+    "translation": "Those are my parents, and next to them is my sister-in-law."
+   },
+   {
+    "speaker": 0,
+    "text": "Dan ga ik me even voorstellen.",
+    "translation": "Then I'll go and introduce myself."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Whose birthday is it?",
+    "options": [
+     "Pieter's",
+     "Pieter's son's",
+     "Marieke's"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "How old is he now?",
+    "options": [
+     "Five",
+     "Six",
+     "Seven"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What does Pieter offer?",
+    "options": [
+     "Coffee and cake",
+     "Wine",
+     "Dinner"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "a2-huisbaas",
+  "level": "A2",
+  "title": "De verwarming is kapot",
+  "translation": "The heating is broken",
+  "speakers": [
+   {
+    "name": "Huurster",
+    "voice": "FEMALE"
+   },
+   {
+    "name": "Huisbaas",
+    "voice": "MALE"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "text": "Goedemiddag, u spreekt met Anouk van de Hoogstraat. De verwarming doet het niet.",
+    "translation": "Good afternoon, this is Anouk from Hoogstraat. The heating isn't working."
+   },
+   {
+    "speaker": 1,
+    "text": "O jee. Sinds wanneer?",
+    "translation": "Oh dear. Since when?"
+   },
+   {
+    "speaker": 0,
+    "text": "Sinds gisteravond. Het is erg koud in huis.",
+    "translation": "Since last night. It's very cold in the house."
+   },
+   {
+    "speaker": 1,
+    "text": "Heeft u al gekeken of er genoeg water in de ketel zit?",
+    "translation": "Have you checked whether there's enough water in the boiler?"
+   },
+   {
+    "speaker": 0,
+    "text": "Ja, dat heb ik gedaan, maar dat helpt niet.",
+    "translation": "Yes, I did, but it doesn't help."
+   },
+   {
+    "speaker": 1,
+    "text": "Dan stuur ik morgenochtend een monteur. Bent u thuis?",
+    "translation": "Then I'll send an engineer tomorrow morning. Will you be home?"
+   },
+   {
+    "speaker": 0,
+    "text": "Ik werk morgen thuis, dus dat is goed.",
+    "translation": "I'm working from home tomorrow, so that's fine."
+   },
+   {
+    "speaker": 1,
+    "text": "Prima. Hij komt tussen acht en tien uur.",
+    "translation": "Great. He'll come between eight and ten."
+   }
+  ],
+  "questions": [
+   {
+    "question": "What's the problem?",
+    "options": [
+     "No hot water",
+     "The heating doesn't work",
+     "A broken window"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Since when?",
+    "options": [
+     "Last night",
+     "Last week",
+     "This morning"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "When will the engineer come?",
+    "options": [
+     "Today",
+     "Tomorrow between 8 and 10",
+     "Next Monday"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+]

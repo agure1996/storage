@@ -1,0 +1,49 @@
+{
+  "title": "Crossword",
+  "subtitle": "Fill in the {{language}} word for each English clue. A new puzzle every time you press New puzzle.",
+  "loading": "Loading the puzzle…",
+  "empty": "Not enough words with example sentences to make a crossword.",
+  "newPuzzle": "New puzzle",
+  "hints": {
+    "label": "Hints",
+    "article": "Hint: de/het",
+    "letter": "Hint: letter",
+    "hear": "Hint: hear it"
+  },
+  "check": "Check",
+  "grid": {
+    "label": "Crossword grid",
+    "square": "Row {{row}}, column {{column}}"
+  },
+  "clue": {
+    "across": "{{num}} across:",
+    "down": "{{num}} down:",
+    "letters": "({{count}} letters)"
+  },
+  "status": {
+    "ready": "{{count}} words. Click a square or a clue to start.",
+    "progress": "{{done}} of {{total}} words done.",
+    "done": "Done! {{own}} on your own, {{hinted}} with hints. The ones with hints come back sooner in Today.",
+    "checked_zero": "No wrong letters so far.",
+    "checked_one": "1 wrong letter (in red).",
+    "checked_other": "{{count}} wrong letters (in red).",
+    "article": {
+      "DE": "It's a de-word.",
+      "HET": "It's a het-word.",
+      "PLURAL": "It's a plural, so de.",
+      "NONE": "Not a noun, so no de/het. Try another hint."
+    }
+  },
+  "clues": {
+    "label": "Clues",
+    "across": "Across",
+    "down": "Down"
+  },
+  "answers": {
+    "show": "Show answers and meanings"
+  },
+  "solved": {
+    "title": "Solved",
+    "empty": "Complete a word and it appears here with an example sentence. It's also added to your words, so it comes back in Words."
+  }
+}

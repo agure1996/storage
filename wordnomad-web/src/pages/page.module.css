@@ -1,0 +1,106 @@
+/* The frame every page shares: the title on the page ground, then a 12-column grid of panels. */
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-7);
+}
+
+.loading {
+  color: var(--soft);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.title:lang(ar) {
+  letter-spacing: 0;
+}
+
+.title {
+  font-weight: 600;
+  font-size: var(--text-display);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-align: var(--align-start);
+}
+
+.subtitle {
+  font-size: var(--text-lg);
+  color: var(--soft);
+  max-width: 680px;
+  text-align: var(--align-start);
+}
+
+/* The interface-language line under a subtitle in the language being learnt. */
+.gloss {
+  margin-top: calc(-1 * var(--space-2));
+  font-size: var(--text-sm);
+  color: var(--muted);
+  max-width: 680px;
+  text-align: var(--align-start);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--gap);
+  align-items: start;
+}
+
+.wide {
+  grid-column: span 8;
+}
+
+.narrow {
+  grid-column: span 4;
+}
+
+.half {
+  grid-column: span 6;
+}
+
+.full {
+  grid-column: span 12;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+
+/*
+ * A pinned column: the block you work in (the dialogue) stays in view while the column beside it scrolls, so the
+ * shorter column leaves no hole beside the longer one. Wide screens only; taller than the window, it scrolls inside.
+ */
+@container app (min-width: 1101px) {
+  .pinned {
+    position: sticky;
+    /* just below the top bar, not under it */
+    top: calc(var(--top-bar-height) + var(--space-3));
+    max-height: calc(100vh / var(--zoom, 1) - var(--top-bar-height) - 2 * var(--space-3));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+  }
+}
+
+@container app (max-width: 1100px) {
+  .wide,
+  .narrow,
+  .half {
+    grid-column: span 12;
+  }
+}
+
+/* Over a photo, the page title and subtitle (which sit on the photo itself, not on glass) get a soft halo of the page
+   colour, so they read on a busy picture. */
+:global(:root[data-backdrop='photo']) .header {
+  text-shadow:
+    0 0 2px var(--ground),
+    0 0 14px var(--ground),
+    0 0 28px var(--ground);
+}

@@ -1,0 +1,53 @@
+.wrap {
+  display: inline-flex;
+  flex-direction: column;
+  /* each line only as wide as its text, so Arabic and its Khaleeji line line up on the same side */
+  align-items: flex-start;
+  gap: 2px;
+  min-width: 0;
+}
+
+.translit {
+  font-family: var(--font-ui);
+  font-size: var(--text-sm);
+  font-style: italic;
+  color: var(--muted);
+  direction: ltr;
+}
+
+.dialect {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px var(--space-2);
+  font-size: 0.85em;
+  color: var(--soft);
+}
+
+.dialectName {
+  font-family: var(--font-ui);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--known);
+}
+
+.play {
+  width: 24px;
+  height: 24px;
+  display: inline-grid;
+  place-items: center;
+  align-self: center;
+  border-radius: 50%;
+  border: 1px solid var(--glass-edge);
+  background: var(--well);
+  color: inherit;
+  cursor: pointer;
+}
+
+.play svg {
+  width: 8px;
+  height: 8px;
+  fill: currentColor;
+}

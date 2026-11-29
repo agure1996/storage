@@ -1,0 +1,20 @@
+# Settings for tests. Integration tests get a real PostgreSQL from Testcontainers (see support/TestDatabase);
+# its URL replaces the datasource below automatically. Nothing here can reach a real service:
+#  - datasource: a closed local port, so a test without a test database fails fast instead of
+#    writing into your own local database;
+#  - Claude: no API key and a closed port. Tests that need Claude use WireMock (see claude/ClaudeProxyIT).
+# DatabaseTestSafetyIT and ClaudeTestSafetyIT fail the build if these protections ever break.
+spring:
+  datasource:
+    url: jdbc:postgresql://127.0.0.1:9/no-database-in-tests
+  flyway:
+    # Tests wipe and rebuild the schema at the start of each run (see support/TestDatabase).
+    # Only allowed here: in the app, clean stays disabled so it can never wipe real data.
+    clean-disabled: false
+
+wordnomad:
+  audio:
+    dir: target/test-audio
+  claude:
+    api-key: ""
+    base-url: http://127.0.0.1:9

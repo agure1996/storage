@@ -1,0 +1,24 @@
+{
+  "name": "Any other valid request: a short Dutch reply",
+  "priority": 9,
+  "request": {
+    "method": "POST",
+    "url": "/v1/messages"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "request-id": "req_fake_{{randomValue length=24 type='ALPHANUMERIC'}}"
+    },
+    "bodyFileName": "fallback-response.hbs",
+    "transformers": [
+      "response-template"
+    ],
+    "delayDistribution": {
+      "type": "uniform",
+      "lower": 600,
+      "upper": 1600
+    }
+  }
+}

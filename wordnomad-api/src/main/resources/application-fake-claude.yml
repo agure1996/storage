@@ -1,0 +1,22 @@
+# Profile "fake-claude": talk to the local fake Claude (WireMock, see fake-claude/README.md) instead of Anthropic.
+# Nothing leaves your machine and nothing is billed. Turn it on with --spring.profiles.active=fake-claude,
+# the "Active profiles" field of the IntelliJ run configuration, or WordNomad.bat fake.
+spring:
+  docker:
+    compose:
+      profiles:
+        active: fake-claude       # from IntelliJ, Spring starts the fake alongside the database
+
+wordnomad:
+  claude:
+    base-url: http://localhost:8089
+    api-key: fake-local-key       # any non-empty value works; this replaces a real ANTHROPIC_API_KEY if one is set
+    count-usage: false            # fake calls aren't recorded: they don't add to this month's calls or spend,
+                                  # and the real budget never blocks them
+    models:                       # and they cost nothing
+      claude-haiku-4-5-20251001:
+        input-per-million: 0
+        output-per-million: 0
+      claude-sonnet-5-5:
+        input-per-million: 0
+        output-per-million: 0

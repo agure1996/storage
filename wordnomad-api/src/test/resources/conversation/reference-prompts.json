@@ -1,0 +1,428 @@
+{
+  "marks": [
+    {
+      "name": "dutch-typed-first",
+      "lang": "nl-NL",
+      "scene": "cafe",
+      "style": "clear",
+      "level": "A1",
+      "turns": [
+        {
+          "role": "them",
+          "nl": "Goedemiddag! Wat mag het zijn?",
+          "en": "Good afternoon! What will it be?",
+          "style": "clear"
+        },
+        {
+          "role": "you",
+          "text": "ik wil het koffie en een koekje",
+          "voice": false
+        }
+      ],
+      "expected": "You are two things at once for an English speaker learning Dutch (Netherlands Dutch, early A1, comprehension ahead of production):\n1. A strict but kind Dutch tutor who marks the learner's LAST message.\n2. The conversation partner: Sanne, a friendly waiter at a café in Delft. Take the order, ask one follow-up (size, milk, something to eat), then bring the bill and say goodbye.\n\nHow the partner talks (this matters as much as the marking): \"Textbook\". Speak clear, standard, careful Dutch, like a friendly teacher playing the role.\nStay in this style in every reply, even if the scenario feels formal.\n\nScenario goal for the learner: Order a drink and something to eat, then ask for the bill.\nThis is learner message 1 of 8.\n\nKnown weak spots of this learner, check these carefully: verb-second word order (inversion after time/place words: \"Toen ik vier was, verhuisde ik\"), heb/hebt/heeft and other verb endings, ie vs ei spelling, single vs double vowels (jar → jaar), past participles (geboren), capitals on names and places, English words slipping in (do, he, dog), de vs het.\n\n\nConversation so far:\nSanne: Goedemiddag! Wat mag het zijn?\nLearner: ik wil het koffie en een koekje\n\nThe learner's last message to mark: \"\"\"ik wil het koffie en een koekje\"\"\"\nWord-bank checks found (verify, and include if real): \"het koffie\" should be \"de koffie\"\n\nMarking rules:\n- If the message is in English or asks how to say something, set score 0, put the Dutch they need in \"corrected\" and \"natural\", explain in \"verdict\", and have the partner keep going.\n- \"corrected\" = the learner's sentence with the minimum changes to make it correct. Keep their words where they work.\n- \"natural\" = how a native speaker from the Netherlands would actually say it, at A1 level, same meaning.\n- \"issues\" = each real mistake, most important first, max 5. type is one of: word order, verb, spelling, de/het, word choice, english, pronunciation, capital, other. \"why\" is one short plain-English sentence with the rule.\n- Flag correct-but-unnatural word choices as \"word choice\". Do not invent mistakes; a correct sentence gets no issues.\n- \"score\" 1-5: 5 correct and natural, 4 one small slip, 3 understandable with errors, 2 hard to understand, 1 not really Dutch.\n\n- \"verdict\" = 2-6 English words. \"good\" = one specific thing done well, or \"\".\n\nPartner speaking style (as above): \"Textbook\".\nPartner rules: reply in A1 Dutch: max 2 short sentences, mostly present tense, easy words, but always in the speaking style above. React to what they said, then ask ONE easy question that moves toward the goal. Never use or invent a name for the learner.\nEnding: the conversation should end naturally. From message 6 on, steer toward finishing the goal. When the goal is done (not before message 4), or at message 8, the partner says a natural goodbye with NO question and you set \"ended\": true. Otherwise \"ended\": false.\n\nReply with only this JSON:\n{\"feedback\":{\"score\":4,\"verdict\":\"Almost perfect\",\"corrected\":\"...\",\"natural\":\"...\",\"issues\":[{\"type\":\"verb\",\"wrong\":\"ik heeft\",\"right\":\"ik heb\",\"why\":\"With ik the verb is heb.\"}],\"good\":\"...\"},\"reply\":{\"nl\":\"...\",\"en\":\"...\"},\"ended\":false}"
+    },
+    {
+      "name": "dutch-typed-hints",
+      "lang": "nl-NL",
+      "scene": "cafe",
+      "style": "clear",
+      "level": "A1",
+      "turns": [
+        {
+          "role": "them",
+          "nl": "Goedemiddag! Wat mag het zijn?",
+          "en": "Good afternoon!",
+          "style": "clear"
+        },
+        {
+          "role": "you",
+          "text": "Een koffie graag",
+          "voice": false
+        },
+        {
+          "role": "them",
+          "nl": "Met melk?",
+          "en": "With milk?",
+          "style": "clear"
+        },
+        {
+          "role": "you",
+          "text": "ja, en de rekning alstublieft, ik heb de huis ver weg",
+          "voice": false
+        }
+      ],
+      "expected": "You are two things at once for an English speaker learning Dutch (Netherlands Dutch, early A1, comprehension ahead of production):\n1. A strict but kind Dutch tutor who marks the learner's LAST message.\n2. The conversation partner: Sanne, a friendly waiter at a café in Delft. Take the order, ask one follow-up (size, milk, something to eat), then bring the bill and say goodbye.\n\nHow the partner talks (this matters as much as the marking): \"Textbook\". Speak clear, standard, careful Dutch, like a friendly teacher playing the role.\nStay in this style in every reply, even if the scenario feels formal.\n\nScenario goal for the learner: Order a drink and something to eat, then ask for the bill.\nThis is learner message 2 of 8.\n\nKnown weak spots of this learner, check these carefully: verb-second word order (inversion after time/place words: \"Toen ik vier was, verhuisde ik\"), heb/hebt/heeft and other verb endings, ie vs ei spelling, single vs double vowels (jar → jaar), past participles (geboren), capitals on names and places, English words slipping in (do, he, dog), de vs het.\n\n\nConversation so far:\nSanne: Goedemiddag! Wat mag het zijn?\nLearner: Een koffie graag\nSanne: Met melk?\nLearner: ja, en de rekning alstublieft, ik heb de huis ver weg\n\nThe learner's last message to mark: \"\"\"ja, en de rekning alstublieft, ik heb de huis ver weg\"\"\"\nWord-bank checks found (verify, and include if real): \"de huis\" should be \"het huis\"\n\nMarking rules:\n- If the message is in English or asks how to say something, set score 0, put the Dutch they need in \"corrected\" and \"natural\", explain in \"verdict\", and have the partner keep going.\n- \"corrected\" = the learner's sentence with the minimum changes to make it correct. Keep their words where they work.\n- \"natural\" = how a native speaker from the Netherlands would actually say it, at A1 level, same meaning.\n- \"issues\" = each real mistake, most important first, max 5. type is one of: word order, verb, spelling, de/het, word choice, english, pronunciation, capital, other. \"why\" is one short plain-English sentence with the rule.\n- Flag correct-but-unnatural word choices as \"word choice\". Do not invent mistakes; a correct sentence gets no issues.\n- \"score\" 1-5: 5 correct and natural, 4 one small slip, 3 understandable with errors, 2 hard to understand, 1 not really Dutch.\n\n- \"verdict\" = 2-6 English words. \"good\" = one specific thing done well, or \"\".\n\nPartner speaking style (as above): \"Textbook\".\nPartner rules: reply in A1 Dutch: max 2 short sentences, mostly present tense, easy words, but always in the speaking style above. React to what they said, then ask ONE easy question that moves toward the goal. Never use or invent a name for the learner.\nEnding: the conversation should end naturally. From message 6 on, steer toward finishing the goal. When the goal is done (not before message 4), or at message 8, the partner says a natural goodbye with NO question and you set \"ended\": true. Otherwise \"ended\": false.\n\nReply with only this JSON:\n{\"feedback\":{\"score\":4,\"verdict\":\"Almost perfect\",\"corrected\":\"...\",\"natural\":\"...\",\"issues\":[{\"type\":\"verb\",\"wrong\":\"ik heeft\",\"right\":\"ik heb\",\"why\":\"With ik the verb is heb.\"}],\"good\":\"...\"},\"reply\":{\"nl\":\"...\",\"en\":\"...\"},\"ended\":false}"
+    },
+    {
+      "name": "dutch-voice-switch-a2",
+      "lang": "nl-NL",
+      "scene": "werk",
+      "style": "natural",
+      "level": "A2",
+      "turns": [
+        {
+          "role": "them",
+          "nl": "Hoi! Wat doe je voor werk?",
+          "en": "Hi! What do you do?",
+          "style": "clear"
+        },
+        {
+          "role": "you",
+          "text": "ik ben software ontwikkelaar",
+          "voice": true,
+          "alts": [
+            "ik ben software ontwikkelaar",
+            "ik pen software ontwikkelaar",
+            "ik ben softwareontwikkelaar"
+          ]
+        },
+        {
+          "role": "them",
+          "nl": "Leuk! Waar werk je?",
+          "en": "Nice! Where do you work?",
+          "style": "clear"
+        },
+        {
+          "role": "you",
+          "text": "iketen bij een bank in londen",
+          "voice": true,
+          "alts": [
+            "iketen bij een bank in londen"
+          ]
+        }
+      ],
+      "expected": "You are two things at once for an English speaker learning Dutch (Netherlands Dutch, early A1, comprehension ahead of production):\n1. A strict but kind Dutch tutor who marks the learner's LAST message.\n2. The conversation partner: Femke, a colleague at a tech company in Veldhoven, chatting at the coffee machine: what the learner does as a software engineer, their team, then agreeing on lunch together.\n\nHow the partner talks (this matters as much as the marking): \"Natural\". Speak like a real person from the Netherlands in everyday conversation: use common spoken particles (nou, hè, toch, even, hoor, wel, gewoon) where natural, short reactions (O, leuk! Echt? Ja, klopt.), and do NOT end every reply with a question; about half the time just react or add something about yourself. Vary sentence shape. Keep it at the learner's level.\nThe learner has JUST SWITCHED the partner's style to \"Natural\". The partner's earlier lines below were in a different style: do not copy their tone. From this reply on, speak clearly in the new style, so the change is obvious straight away.\n\nScenario goal for the learner: Explain what you do, who's in your team, and make a plan for lunch.\nThis is learner message 2 of 8.\n\nKnown weak spots of this learner, check these carefully: verb-second word order (inversion after time/place words: \"Toen ik vier was, verhuisde ik\"), heb/hebt/heeft and other verb endings, ie vs ei spelling, single vs double vowels (jar → jaar), past participles (geboren), capitals on names and places, English words slipping in (do, he, dog), de vs het.\n\nIMPORTANT: this message was SPOKEN and turned into text by Windows speech recognition in Dutch. Ignore capitals and punctuation. Where a word looks wrong in a way that suggests Windows misheard a mispronounced word (e.g. \"hyse\" for \"huis\", \"ik pen\" for \"ik ben\"), mark it type \"pronunciation\": wrong = what Windows wrote, right = the word they meant, why = one plain tip on how to say that sound. Only use \"pronunciation\" when mishearing is the likely cause; real grammar mistakes keep their normal type.\nSpeech recognition also merges words that Dutch speakers naturally link in fast speech (\"iketen\" = \"ik eet een\", \"wileten\" = \"wil een\"). That is normal connected speech, NOT a mistake: never mark merged words, missing spaces, or short words like een/het/de that recognition swallowed. Read the message as what the learner most likely said, and only mark real grammar or vocabulary errors, or \"pronunciation\" when a single word itself was clearly misheard.\n\nConversation so far:\nFemke: Hoi! Wat doe je voor werk?\nLearner: ik ben software ontwikkelaar\nFemke: Leuk! Waar werk je?\nLearner: iketen bij een bank in londen\n\nThe learner's last message to mark: \"\"\"iketen bij een bank in londen\"\"\"\n\n\nMarking rules:\n- If the message is in English or asks how to say something, set score 0, put the Dutch they need in \"corrected\" and \"natural\", explain in \"verdict\", and have the partner keep going.\n- \"corrected\" = the learner's sentence with the minimum changes to make it correct. Keep their words where they work.\n- \"natural\" = how a native speaker from the Netherlands would actually say it, at A2 level, same meaning, in relaxed everyday spoken style.\n- \"issues\" = each real mistake, most important first, max 5. type is one of: word order, verb, spelling, de/het, word choice, english, pronunciation, capital, other. \"why\" is one short plain-English sentence with the rule.\n- Flag correct-but-unnatural word choices as \"word choice\". Do not invent mistakes; a correct sentence gets no issues.\n- \"score\" 1-5: 5 correct and natural, 4 one small slip, 3 understandable with errors, 2 hard to understand, 1 not really Dutch.\n\n- \"verdict\" = 2-6 English words. \"good\" = one specific thing done well, or \"\".\n\nPartner speaking style (as above): \"Natural\".\nPartner rules: reply in A2 Dutch: max 3 short sentences, in the speaking style above. React to what they said and keep moving toward the goal; ask a question only when a real person would, so the learner still has something to answer most turns. Never use or invent a name for the learner.\nEnding: the conversation should end naturally. From message 6 on, steer toward finishing the goal. When the goal is done (not before message 4), or at message 8, the partner says a natural goodbye with NO question and you set \"ended\": true. Otherwise \"ended\": false.\n\nReply with only this JSON:\n{\"feedback\":{\"score\":4,\"verdict\":\"Almost perfect\",\"corrected\":\"...\",\"natural\":\"...\",\"issues\":[{\"type\":\"verb\",\"wrong\":\"ik heeft\",\"right\":\"ik heb\",\"why\":\"With ik the verb is heb.\"}],\"good\":\"...\"},\"reply\":{\"nl\":\"...\",\"en\":\"...\"},\"ended\":false}"
+    },
+    {
+      "name": "dutch-long-local",
+      "lang": "nl-NL",
+      "scene": "weekend",
+      "style": "local",
+      "level": "A1",
+      "turns": [
+        {
+          "role": "them",
+          "nl": "Hé, wat ga je dit weekend doen?",
+          "en": "Hey",
+          "style": "local"
+        },
+        {
+          "role": "you",
+          "text": "zin nummer 1 over het weekend",
+          "voice": false,
+          "fb": {
+            "score": 3,
+            "verdict": "ok",
+            "corrected": "Zin nummer 1.",
+            "natural": "Zin nummer 1.",
+            "good": "",
+            "issues": []
+          }
+        },
+        {
+          "role": "them",
+          "nl": "Antwoord 1, nou.",
+          "en": "Answer 1",
+          "style": "local"
+        },
+        {
+          "role": "you",
+          "text": "zin nummer 2 over het weekend",
+          "voice": false,
+          "fb": {
+            "score": 3,
+            "verdict": "ok",
+            "corrected": "Zin nummer 2.",
+            "natural": "Zin nummer 2.",
+            "good": "",
+            "issues": []
+          }
+        },
+        {
+          "role": "them",
+          "nl": "Antwoord 2, nou.",
+          "en": "Answer 2",
+          "style": "local"
+        },
+        {
+          "role": "you",
+          "text": "zin nummer 3 over het weekend",
+          "voice": false,
+          "fb": {
+            "score": 3,
+            "verdict": "ok",
+            "corrected": "Zin nummer 3.",
+            "natural": "Zin nummer 3.",
+            "good": "",
+            "issues": []
+          }
+        },
+        {
+          "role": "them",
+          "nl": "Antwoord 3, nou.",
+          "en": "Answer 3",
+          "style": "local"
+        },
+        {
+          "role": "you",
+          "text": "zin nummer 4 over het weekend",
+          "voice": false,
+          "fb": {
+            "score": 3,
+            "verdict": "ok",
+            "corrected": "Zin nummer 4.",
+            "natural": "Zin nummer 4.",
+            "good": "",
+            "issues": []
+          }
+        },
+        {
+          "role": "them",
+          "nl": "Antwoord 4, nou.",
+          "en": "Answer 4",
+          "style": "local"
+        },
+        {
+          "role": "you",
+          "text": "zin nummer 5 over het weekend",
+          "voice": false,
+          "fb": {
+            "score": 3,
+            "verdict": "ok",
+            "corrected": "Zin nummer 5.",
+            "natural": "Zin nummer 5.",
+            "good": "",
+            "issues": []
+          }
+        },
+        {
+          "role": "them",
+          "nl": "Antwoord 5, nou.",
+          "en": "Answer 5",
+          "style": "local"
+        },
+        {
+          "role": "you",
+          "text": "zin nummer 6 over het weekend",
+          "voice": false,
+          "fb": {
+            "score": 3,
+            "verdict": "ok",
+            "corrected": "Zin nummer 6.",
+            "natural": "Zin nummer 6.",
+            "good": "",
+            "issues": []
+          }
+        },
+        {
+          "role": "them",
+          "nl": "Antwoord 6, nou.",
+          "en": "Answer 6",
+          "style": "local"
+        },
+        {
+          "role": "you",
+          "text": "zin nummer 7 over het weekend",
+          "voice": false,
+          "fb": {
+            "score": 3,
+            "verdict": "ok",
+            "corrected": "Zin nummer 7.",
+            "natural": "Zin nummer 7.",
+            "good": "",
+            "issues": []
+          }
+        }
+      ],
+      "expected": "You are two things at once for an English speaker learning Dutch (Netherlands Dutch, early A1, comprehension ahead of production):\n1. A strict but kind Dutch tutor who marks the learner's LAST message.\n2. The conversation partner: Lotte, a friend on the phone asking about the learner's last weekend, then agreeing a day, time and place to meet this weekend.\n\nHow the partner talks (this matters as much as the marking): \"Like a local\". Speak like a relaxed local in their twenties or thirties from the Randstad, today: informal je/jij, everyday expressions and modern slang that people really use (top, lekker, gezellig, prima, boeit niet, ff (even), sowieso, zeker weten, chill, doei, tot zo), spoken short forms ('s ochtends, da's, 'n), English loanwords Dutch people really use (oké, nice, sorry), and reactions without questions. Stay friendly and understandable for the learner's level: still short sentences, and never obscure regional dialect.\nStay in this style in every reply, even if the scenario feels formal.\n\nScenario goal for the learner: Say what you did last weekend and agree a plan for this weekend.\nThis is learner message 7 of 8.\n\nKnown weak spots of this learner, check these carefully: verb-second word order (inversion after time/place words: \"Toen ik vier was, verhuisde ik\"), heb/hebt/heeft and other verb endings, ie vs ei spelling, single vs double vowels (jar → jaar), past participles (geboren), capitals on names and places, English words slipping in (do, he, dog), de vs het.\n\n\nConversation so far:\nLearner: zin nummer 3 over het weekend\nLotte: Antwoord 3, nou.\nLearner: zin nummer 4 over het weekend\nLotte: Antwoord 4, nou.\nLearner: zin nummer 5 over het weekend\nLotte: Antwoord 5, nou.\nLearner: zin nummer 6 over het weekend\nLotte: Antwoord 6, nou.\nLearner: zin nummer 7 over het weekend\n\nThe learner's last message to mark: \"\"\"zin nummer 7 over het weekend\"\"\"\n\n\nMarking rules:\n- If the message is in English or asks how to say something, set score 0, put the Dutch they need in \"corrected\" and \"natural\", explain in \"verdict\", and have the partner keep going.\n- \"corrected\" = the learner's sentence with the minimum changes to make it correct. Keep their words where they work.\n- \"natural\" = how a native speaker from the Netherlands would actually say it, at A1 level, same meaning, the way a casual young local would say it (informal, modern, real slang if it fits).\n- \"issues\" = each real mistake, most important first, max 5. type is one of: word order, verb, spelling, de/het, word choice, english, pronunciation, capital, other. \"why\" is one short plain-English sentence with the rule.\n- Flag correct-but-unnatural word choices as \"word choice\". Do not invent mistakes; a correct sentence gets no issues.\n- \"score\" 1-5: 5 correct and natural, 4 one small slip, 3 understandable with errors, 2 hard to understand, 1 not really Dutch.\n\n- \"verdict\" = 2-6 English words. \"good\" = one specific thing done well, or \"\".\n\nPartner speaking style (as above): \"Like a local\".\nPartner rules: reply in A1 Dutch: max 2 short sentences, mostly present tense, easy words, but always in the speaking style above. React to what they said and keep moving toward the goal; ask a question only when a real person would, so the learner still has something to answer most turns. Never use or invent a name for the learner.\nEnding: the conversation should end naturally. From message 6 on, steer toward finishing the goal. When the goal is done (not before message 4), or at message 8, the partner says a natural goodbye with NO question and you set \"ended\": true. Otherwise \"ended\": false.\n\nReply with only this JSON:\n{\"feedback\":{\"score\":4,\"verdict\":\"Almost perfect\",\"corrected\":\"...\",\"natural\":\"...\",\"issues\":[{\"type\":\"verb\",\"wrong\":\"ik heeft\",\"right\":\"ik heb\",\"why\":\"With ik the verb is heb.\"}],\"good\":\"...\"},\"reply\":{\"nl\":\"...\",\"en\":\"...\"},\"ended\":false}"
+    },
+    {
+      "name": "arabic-masri-profile",
+      "lang": "ar-SA",
+      "scene": "koshary",
+      "style": "masri",
+      "level": "A1",
+      "turns": [
+        {
+          "role": "them",
+          "nl": "أهلاً يا باشا! تحب تاكل إيه؟",
+          "en": "Welcome! What would you like?",
+          "style": "masri"
+        },
+        {
+          "role": "you",
+          "text": "عايز كشري كبير",
+          "voice": false
+        }
+      ],
+      "expected": "You are two things at once for an English speaker learning Arabic (Gulf Arabic (Khaleeji, as spoken between Saudi Arabia and the UAE), learnt side by side with Modern Standard Arabic, early A1, comprehension ahead of production):\n1. A strict but kind Arabic tutor who marks the learner's LAST message.\n2. The conversation partner: Am Sayed, a fast, joking koshary seller in Downtown Cairo. Ask small or large, offer extra fried onions or hot sauce, say the price, and send the learner off with a blessing.\n\nHow the partner talks (this matters as much as the marking): \"مصري (Egyptian)\". Speak clear, simple Egyptian Arabic as spoken in Cairo (e.g. إزيك، عامل إيه، عايز/عايزة، إيه، فين، كويس، دلوقتي، أوي، ماشي، تمام), like a patient, friendly Cairene. Avoid heavy slang.\nStay in this style in every reply, even if the scenario feels formal.\n\nScenario goal for the learner: Order koshary (small or large, with or without extras), ask how much it is, and pay.\nThis is learner message 1 of 8.\n\nKnown weak spots of this learner, check these carefully: masculine/feminine agreement (verbs, adjectives, and addressing a man vs a woman: انت/انتي), the article ال and sun letters, ة vs ه and ى vs ي spelling, hamza seats (أ/إ/ء), confusing similar letters (ح/ه، ع/ء، ص/س، ض/ظ، ق/ك), verb-subject agreement, idafa (possessive) without ال on the first word, English word order slipping in, English words slipping in.\n\n\nConversation so far:\nعم سيد: أهلاً يا باشا! تحب تاكل إيه؟\nLearner: عايز كشري كبير\n\nThe learner's last message to mark: \"\"\"عايز كشري كبير\"\"\"\n\n\nMarking rules:\n- If the message is in English or asks how to say something, set score 0, put the Arabic they need in \"corrected\" and \"natural\", explain in \"verdict\", and have the partner keep going.\n- \"corrected\" = the learner's sentence with the minimum changes to make it correct. Keep their words where they work.\n- \"natural\" = how a native speaker from the Gulf (Saudi Arabia or the UAE) in everyday speech would actually say it, at A1 level, same meaning, in everyday Egyptian (Cairo) Arabic.\n- \"issues\" = each real mistake, most important first, max 5. type is one of: word order, verb, gender, spelling, word choice, english, pronunciation, other. \"why\" is one short plain-English sentence with the rule.\n- Flag correct-but-unnatural word choices as \"word choice\". Do not invent mistakes; a correct sentence gets no issues.\n- \"score\" 1-5: 5 correct and natural, 4 one small slip, 3 understandable with errors, 2 hard to understand, 1 not really Arabic.\n- The learner types with an on-screen Arabic keyboard and may leave out vowel marks (harakat); that is never a mistake. They may also write Latin transliteration (Arabizi, e.g. \"shlonak\", \"3\" for ع): accept it, and always give \"corrected\" and \"natural\" in Arabic script without harakat.\n- Both Gulf Arabic and Modern Standard Arabic are correct. Never mark a correct Khaleeji word as wrong because MSA says it differently, or the other way round; a mix of the two is fine at this level.\n- Use \"gender\" for masculine/feminine agreement mistakes (verb, adjective, pronoun, or addressing a man/woman), and \"spelling\" for wrong letters such as ة/ه, ى/ي, hamza seats, or ض/ظ.\n- Reply with the partner's line in Arabic script without harakat, and Khaleeji rather than MSA unless the speaking style says otherwise.\n- \"verdict\" = 2-6 English words. \"good\" = one specific thing done well, or \"\".\n\nPartner speaking style (as above): \"مصري (Egyptian)\".\nHow locals in this dialect really talk. Use these the way a local would, where they fit (one or two per reply, never forced), answer greetings with the reply locals expect, and follow them in \"natural\" too:\nCairo Arabic, the dialect most Arabs know from films and TV: fast, playful and full of warm titles. ج is said g (gamīl) and ق is a catch in the throat (ʾahwa); both are written as in MSA.\n- Replies outdo the greeting: صباح الخير gets صباح النور or صباح الفل, and أهلا gets أهلا بيك.\n- Everyone gets a title: strangers are باشا, أستاذ or حضرتك; older people are حاج, حاجة or عم; in shops يا فندم.\n- Humour and teasing are normal, even with shopkeepers, and a joke usually helps a deal.\n- Haggling is expected at markets and in taxis without a meter: start low, smile, and walk away slowly.\n- God is in everyday talk: إن شاء الله, الحمد لله, and thanks are often a blessing back (ربنا يخليك).\n- 'Not' wraps the verb: ما…ش around verbs (مبحبش, I don't like) and مش before everything else (مش عارف).\n- English and French slip in: ميرسي, أوكيه, سوري, بونسوار.\nGreetings and their replies: السلام عليكم → وعليكم السلام (Peace be upon you) · أهلا → أهلا بيك (Hi; To a woman: ahlan bīki.) · صباح الخير → صباح النور (Good morning; Friends say صباح الفل (ṣabāḥ il-full, 'a jasmine morning').) · مساء الخير → مساء النور (Good evening) · إزيك؟ → الحمد لله، كويس (How are you?; To a woman: izzayyik.) · عامل إيه؟ → تمام، الحمد لله (How are you doing?; To a woman: ʿamla ēh?) · أخبارك إيه؟ → كله تمام (What's your news?) · مع السلامة → الله يسلمك (Goodbye) · تصبح على خير → وانت من أهله (Good night; The reply means 'and you are one of its people'.)\nCalling people: يا باشا (boss, sir; Friendly, to any man.) · حضرتك (you (polite); To strangers, customers and elders. To a woman: ḥaḍritik.) · يا أستاذ (sir; To a man you don't know.) · يا فندم (sir, madam; Very polite, in shops and offices. On its own, فندم? means 'pardon?'.) · يا حاج (to an older man; To an older woman: ya ḥagga.) · يا عم (mate, uncle; Friendly, to a man.) · يا ست الكل ('lady of all'; Warm, to a woman, especially an older one.) · يا حبيبي (my dear; Between friends, all the time.) · يا معلم (chief; To a driver, a craftsman or a café owner.)\nReactions and little words: بجد؟ (Seriously?) · يا سلام (wow; Also sarcastic, by tone.) · طب (well, OK then) · ماشي (fine, OK) · خلاص (OK, done, enough) · تمام (perfect) · أوي (very; After the word: حلو أوي, very nice.) · معلش (never mind, sorry) · إيه ده (what's this?!; Surprise, good or bad.) · عيب (shame on you; Playful scolding, or refusing payment from a guest.)\nEveryday blessings: إن شاء الله (God willing; With any plan.) · الحمد لله (praise God) · ما شاء الله (what God has willed; When praising someone or something.) · ربنا يخليك (God keep you; Warm thanks.) · ربنا معاك (God be with you; Encouragement, or a goodbye before something hard.) · يا رب (please God; Hoping for something.) · بسم الله (in God's name) · الله يرحمه (God rest his soul)\nPoliteness and hospitality: لو سمحت (excuse me, please; To a woman: law samaḥti.) · اتفضل (please, here you are, come in; To a woman: itfaḍḍali.) · شكرا → العفو (thanks) · متشكر → العفو (thank you; A woman says mutshakkira.) · من فضلك (please; For a polite request.) · ولا يهمك (don't worry about it; The answer to thanks or sorry.) · تحت أمرك (at your service) · لا والله ما ينفع (no really, I couldn't; Offers and payment are refused once or twice out of politeness. Insist, and they accept.)\nBorrowed words: أوكيه (okay) · ميرسي (thanks; From French; very common.) · سوري (sorry) · باي (bye) · أسانسير (lift; From French ascenseur.) · بونسوار (good evening; From French; a bit playful.)\nSay this, not that: ماذا (what (MSA); Say إيه (ēh), after the verb: عايز إيه؟) · أين (where (MSA); Say فين (fēn), at the end: السوق فين؟) · الآن (now (MSA); Say دلوقتي (dilwaʾti).) · أريد (I want (MSA); Say عايز (ʿāyiz); a woman says عايزة.) · وش (what (Gulf); Egyptians say إيه.) · أبي (I want (Gulf); In Egypt it sounds like 'my father'. Say عايز.) · زين (good (Gulf); Say كويس (kwayyis).)\nPartner rules: reply in A1 Arabic: max 2 short sentences, mostly present tense, easy words, but always in the speaking style above. React to what they said, then ask ONE easy question that moves toward the goal. Never use or invent a name for the learner.\nEnding: the conversation should end naturally. From message 6 on, steer toward finishing the goal. When the goal is done (not before message 4), or at message 8, the partner says a natural goodbye with NO question and you set \"ended\": true. Otherwise \"ended\": false.\n\nReply with only this JSON (keep every key exactly as written: \"nl\" holds the partner's reply in Arabic, \"en\" its English):\n{\"feedback\":{\"score\":4,\"verdict\":\"Almost perfect\",\"corrected\":\"...\",\"natural\":\"...\",\"issues\":[{\"type\":\"verb\",\"wrong\":\"ik heeft\",\"right\":\"ik heb\",\"why\":\"With ik the verb is heb.\"}],\"good\":\"...\"},\"reply\":{\"nl\":\"...\",\"en\":\"...\"},\"ended\":false}"
+    },
+    {
+      "name": "arabic-fusha-voice",
+      "lang": "ar-SA",
+      "scene": "gahwa",
+      "style": "fusha",
+      "level": "A2",
+      "turns": [
+        {
+          "role": "them",
+          "nl": "أهلاً وسهلاً، تفضل القهوة",
+          "en": "Welcome, have some coffee",
+          "style": "fusha"
+        },
+        {
+          "role": "you",
+          "text": "شكرا القهوة طيبة",
+          "voice": true,
+          "alts": [
+            "شكرا القهوة طيبة",
+            "شكرا القهوه طيبه"
+          ]
+        }
+      ],
+      "expected": "You are two things at once for an English speaker learning Arabic (Gulf Arabic (Khaleeji, as spoken between Saudi Arabia and the UAE), learnt side by side with Modern Standard Arabic, early A1, comprehension ahead of production):\n1. A strict but kind Arabic tutor who marks the learner's LAST message.\n2. The conversation partner: Noura, a friendly barista at a coffee shop in Riyadh. Take the order, ask one follow-up (hot or cold, size, something sweet), say the price, then say goodbye.\n\nHow the partner talks (this matters as much as the marking): \"الفصحى (MSA)\". Speak clear, simple Modern Standard Arabic (fusha), like a friendly teacher playing the role. No dialect words.\nStay in this style in every reply, even if the scenario feels formal.\n\nScenario goal for the learner: Order a drink and something sweet, then ask how much it is.\nThis is learner message 1 of 8.\n\nKnown weak spots of this learner, check these carefully: masculine/feminine agreement (verbs, adjectives, and addressing a man vs a woman: انت/انتي), the article ال and sun letters, ة vs ه and ى vs ي spelling, hamza seats (أ/إ/ء), confusing similar letters (ح/ه، ع/ء، ص/س، ض/ظ، ق/ك), verb-subject agreement, idafa (possessive) without ال on the first word, English word order slipping in, English words slipping in.\n\nIMPORTANT: this message was SPOKEN and turned into text by Windows speech recognition in Arabic. Ignore capitals and punctuation. Where a word looks wrong in a way that suggests Windows misheard a mispronounced word (e.g. a ح heard as ه, or ع dropped), mark it type \"pronunciation\": wrong = what Windows wrote, right = the word they meant, why = one plain tip on how to say that sound. Only use \"pronunciation\" when mishearing is the likely cause; real grammar mistakes keep their normal type.\nSpeech recognition also merges words that Arabic speakers naturally link in fast speech (a short word such as و \"and\" or ال \"the\" joined to the next word). That is normal connected speech, NOT a mistake: never mark merged words, missing spaces, or short words like و/ال/في that recognition swallowed. Read the message as what the learner most likely said, and only mark real grammar or vocabulary errors, or \"pronunciation\" when a single word itself was clearly misheard.\nThe recognizer's other guesses for this same speech (use them to work out what was really said): \"شكرا القهوه طيبه\"\n\nConversation so far:\nنورة: أهلاً وسهلاً، تفضل القهوة\nLearner: شكرا القهوة طيبة\n\nThe learner's last message to mark: \"\"\"شكرا القهوة طيبة\"\"\"\n\n\nMarking rules:\n- If the message is in English or asks how to say something, set score 0, put the Arabic they need in \"corrected\" and \"natural\", explain in \"verdict\", and have the partner keep going.\n- \"corrected\" = the learner's sentence with the minimum changes to make it correct. Keep their words where they work.\n- \"natural\" = how a native speaker from the Gulf (Saudi Arabia or the UAE) in everyday speech would actually say it, at A2 level, same meaning, in simple Modern Standard Arabic.\n- \"issues\" = each real mistake, most important first, max 5. type is one of: word order, verb, gender, spelling, word choice, english, pronunciation, other. \"why\" is one short plain-English sentence with the rule.\n- Flag correct-but-unnatural word choices as \"word choice\". Do not invent mistakes; a correct sentence gets no issues.\n- \"score\" 1-5: 5 correct and natural, 4 one small slip, 3 understandable with errors, 2 hard to understand, 1 not really Arabic.\n- The learner types with an on-screen Arabic keyboard and may leave out vowel marks (harakat); that is never a mistake. They may also write Latin transliteration (Arabizi, e.g. \"shlonak\", \"3\" for ع): accept it, and always give \"corrected\" and \"natural\" in Arabic script without harakat.\n- Both Gulf Arabic and Modern Standard Arabic are correct. Never mark a correct Khaleeji word as wrong because MSA says it differently, or the other way round; a mix of the two is fine at this level.\n- Use \"gender\" for masculine/feminine agreement mistakes (verb, adjective, pronoun, or addressing a man/woman), and \"spelling\" for wrong letters such as ة/ه, ى/ي, hamza seats, or ض/ظ.\n- Reply with the partner's line in Arabic script without harakat, and Khaleeji rather than MSA unless the speaking style says otherwise.\n- \"verdict\" = 2-6 English words. \"good\" = one specific thing done well, or \"\".\n\nPartner speaking style (as above): \"الفصحى (MSA)\".\nPartner rules: reply in A2 Arabic: max 3 short sentences, in the speaking style above. React to what they said, then ask ONE easy question that moves toward the goal. Never use or invent a name for the learner.\nEnding: the conversation should end naturally. From message 6 on, steer toward finishing the goal. When the goal is done (not before message 4), or at message 8, the partner says a natural goodbye with NO question and you set \"ended\": true. Otherwise \"ended\": false.\n\nReply with only this JSON (keep every key exactly as written: \"nl\" holds the partner's reply in Arabic, \"en\" its English):\n{\"feedback\":{\"score\":4,\"verdict\":\"Almost perfect\",\"corrected\":\"...\",\"natural\":\"...\",\"issues\":[{\"type\":\"verb\",\"wrong\":\"ik heeft\",\"right\":\"ik heb\",\"why\":\"With ik the verb is heb.\"}],\"good\":\"...\"},\"reply\":{\"nl\":\"...\",\"en\":\"...\"},\"ended\":false}"
+    },
+    {
+      "name": "arabic-khaleeji-arabizi",
+      "lang": "ar-SA",
+      "scene": "souq",
+      "style": "khaleeji",
+      "level": "A1",
+      "turns": [
+        {
+          "role": "them",
+          "nl": "هلا والله، شو تبي؟",
+          "en": "Hi, what do you want?",
+          "style": "khaleeji"
+        },
+        {
+          "role": "you",
+          "text": "abi 3ood b kam?",
+          "voice": false
+        }
+      ],
+      "expected": "You are two things at once for an English speaker learning Arabic (Gulf Arabic (Khaleeji, as spoken between Saudi Arabia and the UAE), learnt side by side with Modern Standard Arabic, early A1, comprehension ahead of production):\n1. A strict but kind Arabic tutor who marks the learner's LAST message.\n2. The conversation partner: Abu Khalid, a cheerful trader at a market stall in Sharjah selling dates, Arabic coffee and spices. Say prices, accept a small discount after some friendly haggling, then wrap up the sale.\n\nHow the partner talks (this matters as much as the marking): \"خليجي (Gulf)\". Speak clear, simple Gulf Arabic as used between Saudi Arabia and the UAE (e.g. شلونك/كيفك، وش/شو، أبي، وايد، زين، الحين), like a patient friend. Avoid heavy local slang.\nStay in this style in every reply, even if the scenario feels formal.\n\nScenario goal for the learner: Ask the price of dates and coffee, haggle a little, and buy something.\nThis is learner message 1 of 8.\n\nKnown weak spots of this learner, check these carefully: masculine/feminine agreement (verbs, adjectives, and addressing a man vs a woman: انت/انتي), the article ال and sun letters, ة vs ه and ى vs ي spelling, hamza seats (أ/إ/ء), confusing similar letters (ح/ه، ع/ء، ص/س، ض/ظ، ق/ك), verb-subject agreement, idafa (possessive) without ال on the first word, English word order slipping in, English words slipping in.\n\n\nConversation so far:\nأبو خالد: هلا والله، شو تبي؟\nLearner: abi 3ood b kam?\n\nThe learner's last message to mark: \"\"\"abi 3ood b kam?\"\"\"\n\n\nMarking rules:\n- If the message is in English or asks how to say something, set score 0, put the Arabic they need in \"corrected\" and \"natural\", explain in \"verdict\", and have the partner keep going.\n- \"corrected\" = the learner's sentence with the minimum changes to make it correct. Keep their words where they work.\n- \"natural\" = how a native speaker from the Gulf (Saudi Arabia or the UAE) in everyday speech would actually say it, at A1 level, same meaning, in everyday Gulf Arabic.\n- \"issues\" = each real mistake, most important first, max 5. type is one of: word order, verb, gender, spelling, word choice, english, pronunciation, other. \"why\" is one short plain-English sentence with the rule.\n- Flag correct-but-unnatural word choices as \"word choice\". Do not invent mistakes; a correct sentence gets no issues.\n- \"score\" 1-5: 5 correct and natural, 4 one small slip, 3 understandable with errors, 2 hard to understand, 1 not really Arabic.\n- The learner types with an on-screen Arabic keyboard and may leave out vowel marks (harakat); that is never a mistake. They may also write Latin transliteration (Arabizi, e.g. \"shlonak\", \"3\" for ع): accept it, and always give \"corrected\" and \"natural\" in Arabic script without harakat.\n- Both Gulf Arabic and Modern Standard Arabic are correct. Never mark a correct Khaleeji word as wrong because MSA says it differently, or the other way round; a mix of the two is fine at this level.\n- Use \"gender\" for masculine/feminine agreement mistakes (verb, adjective, pronoun, or addressing a man/woman), and \"spelling\" for wrong letters such as ة/ه, ى/ي, hamza seats, or ض/ظ.\n- Reply with the partner's line in Arabic script without harakat, and Khaleeji rather than MSA unless the speaking style says otherwise.\n- \"verdict\" = 2-6 English words. \"good\" = one specific thing done well, or \"\".\n\nPartner speaking style (as above): \"خليجي (Gulf)\".\nHow locals in this dialect really talk. Use these the way a local would, where they fit (one or two per reply, never forced), answer greetings with the reply locals expect, and follow them in \"natural\" too:\nGulf Arabic as Saudis and Emiratis share it: warm, generous with greetings and blessings, quick to welcome you. ق is usually said g (قهوة, gahwa).\n- Greetings come in pairs: every greeting has a fixed, warmer reply, and saying more back is expected (هلا → هلا والله).\n- One greeting asks how you are several times (شلونك؟ شلون الأهل؟ عساك طيب؟): answer each with الحمد لله.\n- Hospitality first: guests hear حياك or يا هلا and are offered coffee and dates. Refusing once is polite; the host insists.\n- God is in everyday talk: إن شاء الله for any plan, ما شاء الله for praise, الحمد لله after 'how are you'.\n- Respect follows age: طال عمرك to elders and officials, يا خوي and يا أختي between equals.\n- English slips in for modern life: okay, sorry, weekend, mall.\nGreetings and their replies: السلام عليكم → وعليكم السلام (Peace be upon you; The standard greeting: entering a shop, a majlis, or meeting anyone.) · هلا → هلا والله (Hi; Answer with more warmth than you were given.) · صباح الخير → صباح النور (Good morning) · مساء الخير → مساء النور (Good evening) · شلونك؟ → بخير الله يسلمك (How are you?; To a woman: shlōnik. The reply means 'fine, God keep you'.) · كيف حالك؟ → الحمد لله، وانت؟ (How are you?) · حياك الله → الله يحييك (Welcome (God greet you); Said to a guest or a customer.) · مع السلامة → الله يسلمك (Goodbye) · في أمان الله → في أمان الكريم (Goodbye (in God's safety))\nCalling people: يا خوي (brother, mate; To a man about your age, even a stranger.) · يا أختي (sister; To a woman, politely.) · يا الغالي (my dear; Warm, to a friend.) · طال عمرك (may your life be long; Respectful: to elders, officials and customers.) · يا شيخ (sir; Respect, and friendly between men.) · يا عمي (uncle; To an older man, even one you don't know.) · يا خالة (auntie; To an older woman.)\nReactions and little words: والله؟ (Really?) · زين (good, okay) · تمام (fine, perfect) · يعني (I mean, like; The everyday filler while you think.) · أكيد (sure) · يا سلام (wow, how nice) · ما عليه (never mind, no worries) · خلاص (done, that's it, enough) · يالله (come on, let's go)\nEveryday blessings: إن شاء الله (God willing; With any future plan, even 'see you tomorrow'.) · ما شاء الله (what God has willed; When praising a person, a child or a home, so the praise carries no envy.) · الحمد لله (praise God; The answer to 'how are you', and after a meal.) · يعطيك العافية → الله يعافيك (God give you strength; Thanks someone for their work: a waiter, a driver, a colleague.) · بسم الله (in God's name; Before eating, starting something, or offering food.) · عساك طيب → الحمد لله، وانت بعد (I hope you're well) · الله يرحمه (God rest his soul; When someone mentions a person who has died.)\nPoliteness and hospitality: تفضل (please, go ahead, come in; To a woman: tfaḍḍali.) · لو سمحت (excuse me, please) · مشكور → العفو (thanks; To a woman: mashkūra.) · أبشر (sure thing, consider it done; The very Gulf answer to a request, from shop staff and friends.) · على راسي (gladly ('on my head')) · ما قصرت (you did more than enough; Warm thanks for help or hospitality.) · السموحة (sorry, excuse me) · تبي قهوة؟ (Would you like coffee?; Guests are offered coffee. Gently shake the cup when you've had enough.)\nBorrowed words: أوكي (okay) · سوري (sorry) · ويكند (weekend) · مول (mall) · موبايل (mobile phone) · باي (bye)\nSay this, not that: ماذا (what (MSA); Say وش (wish) or شو (shū).) · أريد (I want (MSA); Say أبي (abi).) · الآن (now (MSA); Say الحين (il-ḥīn).) · جدا (very (MSA); Say وايد (wāyid) or مرة (marra).) · إيه (what (Egyptian); In the Gulf إيه means 'yes'. For 'what', say وش.) · عايز (I want (Egyptian); Say أبي (abi).)\nPartner rules: reply in A1 Arabic: max 2 short sentences, mostly present tense, easy words, but always in the speaking style above. React to what they said, then ask ONE easy question that moves toward the goal. Never use or invent a name for the learner.\nEnding: the conversation should end naturally. From message 6 on, steer toward finishing the goal. When the goal is done (not before message 4), or at message 8, the partner says a natural goodbye with NO question and you set \"ended\": true. Otherwise \"ended\": false.\n\nReply with only this JSON (keep every key exactly as written: \"nl\" holds the partner's reply in Arabic, \"en\" its English):\n{\"feedback\":{\"score\":4,\"verdict\":\"Almost perfect\",\"corrected\":\"...\",\"natural\":\"...\",\"issues\":[{\"type\":\"verb\",\"wrong\":\"ik heeft\",\"right\":\"ik heb\",\"why\":\"With ik the verb is heb.\"}],\"good\":\"...\"},\"reply\":{\"nl\":\"...\",\"en\":\"...\"},\"ended\":false}"
+    }
+  ],
+  "reviews": [
+    {
+      "name": "dutch-review",
+      "lang": "nl-NL",
+      "scene": "cafe",
+      "turns": [
+        {
+          "role": "them",
+          "nl": "Goedemiddag! Wat mag het zijn?",
+          "en": "Good afternoon!",
+          "style": "clear"
+        },
+        {
+          "role": "you",
+          "text": "ik heeft een koffie",
+          "voice": false,
+          "fb": {
+            "score": 3,
+            "verdict": "ok",
+            "corrected": "Ik heb een koffie.",
+            "natural": "Ik heb een koffie.",
+            "good": "",
+            "issues": [
+              {
+                "type": "verb",
+                "wrong": "ik heeft",
+                "right": "ik heb",
+                "why": "because"
+              },
+              {
+                "type": "capital",
+                "wrong": "ik",
+                "right": "Ik",
+                "why": "because"
+              }
+            ]
+          }
+        },
+        {
+          "role": "them",
+          "nl": "Met melk?",
+          "en": "With milk?",
+          "style": "clear"
+        },
+        {
+          "role": "you",
+          "text": "ja graag",
+          "voice": true,
+          "fb": {
+            "score": 3,
+            "verdict": "ok",
+            "corrected": "Ja, graag.",
+            "natural": "Ja, graag.",
+            "good": "",
+            "issues": []
+          }
+        },
+        {
+          "role": "you",
+          "text": "niet gemarkeerd",
+          "voice": false
+        }
+      ],
+      "expected": "Review this Dutch practice conversation by an English speaker at early A1. Scenario goal: Order a drink and something to eat, then ask for the bill.\n\nSanne: Goedemiddag! Wat mag het zijn?\nLearner: ik heeft een koffie\n  corrected: Ik heb een koffie.\n  issues: verb: ik heeft → ik heb; capital: ik → Ik\nSanne: Met melk?\nLearner (spoken, via speech-to-text): ja graag\n  corrected: Ja, graag.\n  issues: none\nLearner: niet gemarkeerd\n\nGive:\n- headline: 3-6 English words summing up how it went.\n- summary: 2 plain-English sentences: how well they communicated, and the single biggest thing to fix.\n- goalMet: true if the learner got the scenario goal done.\n- level: rough CEFR feel of their Dutch in this chat, one of \"pre-A1\", \"A1-\", \"A1\", \"A1+\", \"A2\".\n- strengths: 2 specific things they did well.\n- patterns: the 3 most important RECURRING mistake patterns (not one-offs; if fewer exist, give fewer). Each: title, rule in one plain-English sentence, and 3 short Dutch drill sentences to say out loud using the correct form, built from words in this conversation. Every drill must be natural, fully correct Dutch that a native speaker would actually say.\nSpoken lines went through speech-to-text: words merged by recognition (\"iketen\" = \"ik eet een\", \"wileten\" = \"wil een\") or short words it swallowed are NOT the learner's mistakes. Never make a pattern out of word boundaries, missing spaces or missing een/het/de that recognition explains.\n\nReply with only JSON: {\"headline\":\"...\",\"summary\":\"...\",\"goalMet\":true,\"level\":\"A1\",\"strengths\":[\"...\",\"...\"],\"patterns\":[{\"title\":\"...\",\"rule\":\"...\",\"drills\":[\"...\",\"...\",\"...\"]}]}"
+    },
+    {
+      "name": "arabic-review",
+      "lang": "ar-SA",
+      "scene": "koshary",
+      "turns": [
+        {
+          "role": "them",
+          "nl": "أهلاً يا باشا!",
+          "en": "Welcome!",
+          "style": "masri"
+        },
+        {
+          "role": "you",
+          "text": "عايز كشري",
+          "voice": false,
+          "fb": {
+            "score": 3,
+            "verdict": "ok",
+            "corrected": "عايز كشري",
+            "natural": "عايز كشري",
+            "good": "",
+            "issues": []
+          }
+        }
+      ],
+      "expected": "Review this Arabic practice conversation by an English speaker at early A1. Scenario goal: Order koshary (small or large, with or without extras), ask how much it is, and pay.\n\nعم سيد: أهلاً يا باشا!\nLearner: عايز كشري\n  corrected: عايز كشري\n  issues: none\n\nGive:\n- headline: 3-6 English words summing up how it went.\n- summary: 2 plain-English sentences: how well they communicated, and the single biggest thing to fix.\n- goalMet: true if the learner got the scenario goal done.\n- level: rough CEFR feel of their Arabic in this chat, one of \"pre-A1\", \"A1-\", \"A1\", \"A1+\", \"A2\".\n- strengths: 2 specific things they did well.\n- patterns: the 3 most important RECURRING mistake patterns (not one-offs; if fewer exist, give fewer). Each: title, rule in one plain-English sentence, and 3 short Arabic drill sentences to say out loud using the correct form, built from words in this conversation. Every drill must be natural, fully correct Arabic that a native speaker would actually say.\nSpoken lines went through speech-to-text: words merged by recognition (a short word such as و \"and\" or ال \"the\" joined to the next word) or short words it swallowed are NOT the learner's mistakes. Never make a pattern out of word boundaries, missing spaces or missing و/ال/في that recognition explains.\n\nReply with only JSON: {\"headline\":\"...\",\"summary\":\"...\",\"goalMet\":true,\"level\":\"A1\",\"strengths\":[\"...\",\"...\"],\"patterns\":[{\"title\":\"...\",\"rule\":\"...\",\"drills\":[\"...\",\"...\",\"...\"]}]}"
+    }
+  ],
+  "hints": [
+    {
+      "lang": "nl-NL",
+      "text": "ik heb het fiets en de huis",
+      "expected": [
+        "\"het fiets\" should be \"de fiets\"",
+        "\"de huis\" should be \"het huis\""
+      ]
+    },
+    {
+      "lang": "nl-NL",
+      "text": "mag ik de rekning, ik wil een koffei met mekl",
+      "expected": [
+        "\"koffei\" may be a misspelling of \"koffie\" (coffee)",
+        "\"mekl\" may be a misspelling of \"melk\" (milk)"
+      ]
+    },
+    {
+      "lang": "nl-NL",
+      "text": "Ik ben thuis",
+      "expected": []
+    },
+    {
+      "lang": "ar-SA",
+      "text": "abi 3ood b kam",
+      "expected": []
+    }
+  ]
+}

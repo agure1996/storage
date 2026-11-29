@@ -1,0 +1,82 @@
+### Example requests. In IntelliJ: open this file and press the ▶ next to a request.
+@base = http://localhost:8765
+### The language pair: source = the language you speak, target = the one you learn.
+@pair = {{base}}/api/pairs/en-GB/nl-NL
+
+### Which languages and pairs the server supports
+GET {{base}}/api/languages
+
+### Words, weakest first
+GET {{pair}}/words
+
+### How many words in each band
+GET {{pair}}/words/stats
+
+### Record a right answer (text/translation only needed the first time)
+POST {{pair}}/words/de-fiets/answers
+Content-Type: application/json
+
+{"correct": true, "text": "de fiets", "translation": "bike"}
+
+### Record an exercise answer
+POST {{pair}}/attempts
+Content-Type: application/json
+
+{"mode": "DICTATION", "level": "WORDS", "correct": true}
+
+### Current level in this pair
+GET {{pair}}/progress
+
+### A pair the server doesn't offer → 404
+GET {{base}}/api/pairs/en-GB/es-ES/progress
+
+### Gesprek: mark a message (needs ANTHROPIC_API_KEY on the server; the server builds the prompt)
+POST {{pair}}/conversation-marks
+Content-Type: application/json
+
+{"scene": "cafe", "style": "clear", "level": "A1", "turns": [
+  {"role": "them", "nl": "Goedemiddag! Wat mag het zijn?", "style": "clear"},
+  {"role": "you", "text": "ik wil een koffie", "voice": false}]}
+
+### Uitspraak: check a sentence
+POST {{pair}}/sentence-checks
+Content-Type: application/json
+
+{"text": "ik ben toe aan koffie"}
+
+### This month's Claude spend
+GET {{base}}/api/claude/usage
+
+
+### Course content: the word bank (send the ETag back as If-None-Match to get 304)
+GET {{base}}/api/pairs/en-GB/nl-NL/content/word-bank
+
+### Course content: example sentences
+GET {{base}}/api/pairs/en-GB/nl-NL/content/sentences
+
+### Course content: listening dialogues
+GET {{base}}/api/pairs/en-GB/nl-NL/content/dialogues
+
+### Course content: listening drills (vowel pairs, numbers 1-10, word order)
+GET {{base}}/api/pairs/en-GB/nl-NL/content/listening
+
+### Course content: conversation scenes and speaking styles (Gesprek)
+GET {{base}}/api/pairs/en-GB/nl-NL/content/conversation
+
+### Course content: pronunciation guide (phrases, verb tables, vowels)
+GET {{base}}/api/pairs/en-GB/nl-NL/content/pronunciation
+
+### Arabic (right to left, with Khaleeji): words carry transliteration and the Gulf form
+GET {{base}}/api/pairs/en-GB/ar-SA/content/word-bank
+
+### Arabic dialogues
+GET {{base}}/api/pairs/en-GB/ar-SA/content/dialogues
+
+### Arabic has no listening drills yet: 404
+GET {{base}}/api/pairs/en-GB/ar-SA/content/listening
+
+### A recording made on request (Khaleeji, woman's voice): returns its URL under /audio
+POST {{base}}/api/speech
+Content-Type: application/json
+
+{ "text": "شلونك؟", "voice": "ar-g" }

@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script>/*nl-theme*/(function(){var r=document.documentElement;function s(t){t?r.setAttribute("data-theme",t):r.removeAttribute("data-theme")}try{s(localStorage.getItem("nl.theme"))}catch(e){}addEventListener("message",function(e){if(e.data&&"nlTheme"in e.data)s(e.data.nlTheme)});addEventListener("storage",function(e){if(e.key==="nl.theme")s(e.newValue)})})()</script><script src="nlsync.js"></script><script src="nlsay.js" defer></script>
+</head><body>
+<title>Gesprekspartner</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Layout: conversation column (partner left, you right, a correction card under each of your messages, review card at the end) beside a narrow control rail; rail stacks on top on phones. */
+:root {
+  --bg: #eef2f8; --surface: #ffffff; --fg: #142033; --muted: #56627a; --line: #d4dbe8;
+  --delft: #1e4a9c; --delft-ink: #ffffff; --delft-soft: #e3eafa;
+  --oranje: #d9590b; --good: #17803d; --warn: #b4580a; --bad: #b4232c; --pron: #7a3fb0;
+  --you: #1e4a9c; --you-ink: #ffffff; --playing: #f6b23c;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0e1420; --surface: #172032; --fg: #e6ecf6; --muted: #9aa7bd; --line: #29344a;
+  --delft: #86a8f0; --delft-ink: #0e1420; --delft-soft: #1d2a45;
+  --oranje: #ff9a52; --good: #4fd17e; --warn: #f2a65a; --bad: #f47a80; --pron: #c49af0;
+  --you: #2d5bb8; --you-ink: #ffffff; --playing: #f6b23c; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0e1420; --surface: #172032; --fg: #e6ecf6; --muted: #9aa7bd; --line: #29344a;
+  --delft: #86a8f0; --delft-ink: #0e1420; --delft-soft: #1d2a45;
+  --oranje: #ff9a52; --good: #4fd17e; --warn: #f2a65a; --bad: #f47a80; --pron: #c49af0;
+  --you: #2d5bb8; --you-ink: #ffffff; --playing: #f6b23c; color-scheme: dark }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--fg); font: 16px/1.5 var(--body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 40px; }
+.page { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 20px; align-items: start; }
+h1 { font: 800 1.9rem/1.05 var(--display); margin: 0; text-wrap: balance; }
+h2 { font: 600 1.15rem var(--display); margin: 0; }
+h3 { font: 600 1rem var(--display); margin: 0; }
+.sub { color: var(--muted); margin: 6px 0 0; font-size: .92rem; }
+.rail { display: grid; gap: 14px; position: sticky; top: calc(16px + env(safe-area-inset-top, 0px)); }
+.box { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.label { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 999px; padding: 5px 11px; font: 14px var(--body); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--delft); color: var(--delft-ink); border-color: var(--delft); }
+.chip:disabled { opacity: .5; cursor: default; }
+button { font: inherit; }
+.btn { background: var(--delft); color: var(--delft-ink); border: 0; border-radius: 999px; padding: 9px 16px; font-weight: 700; cursor: pointer; }
+.btn.ghost { background: transparent; color: var(--fg); border: 1px solid var(--line); }
+.btn:disabled { opacity: .5; cursor: default; }
+:focus-visible { outline: 3px solid var(--oranje); outline-offset: 2px; }
+.lever { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 3px; position: relative; }
+.lever button { border: 0; background: transparent; color: var(--muted); font: 700 13px var(--body); padding: 7px 4px; border-radius: 999px; cursor: pointer; position: relative; z-index: 1; transition: color .2s; }
+.lever button[aria-checked="true"] { color: var(--delft-ink); }
+.lever::before { content: ""; position: absolute; top: 3px; bottom: 3px; left: calc(3px + var(--i, 0) * (100% - 6px) / 3); width: calc((100% - 6px) / 3); border-radius: 999px; background: var(--delft); transition: left .25s cubic-bezier(.2,.7,.2,1); }
+@media (prefers-reduced-motion: reduce) { .lever::before { transition: none; } }
+.tally { display: grid; gap: 6px; font-size: .9rem; }
+.tally div { display: grid; grid-template-columns: 1fr auto; gap: 4px 8px; align-items: center; }
+.tally .bar { grid-column: 1 / -1; height: 5px; background: var(--bg); border-radius: 3px; overflow: hidden; }
+.tally .bar i { display: block; height: 100%; background: var(--c); }
+.tally b { font-variant-numeric: tabular-nums; }
+.empty { color: var(--muted); font-size: .88rem; margin: 0; }
+.hist { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; max-height: 260px; overflow-y: auto; }
+.hist button { width: 100%; text-align: left; background: none; border: 0; border-radius: 8px; padding: 6px 8px; cursor: pointer; color: var(--fg); display: grid; grid-template-columns: 1fr auto; gap: 0 8px; }
+.hist button:hover, .hist button[aria-current="true"] { background: var(--bg); }
+.hist small { color: var(--muted); font-size: .78rem; grid-column: 1; }
+.hist .sc { font-weight: 700; font-variant-numeric: tabular-nums; grid-row: span 2; align-self: center; }
+
+.chat { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; display: grid; grid-template-rows: auto auto 1fr auto; min-height: 72vh; min-width: 0; }
+.chathead { padding: 14px 18px; border-bottom: 1px solid var(--line); display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.avatar { width: 38px; height: 38px; border-radius: 50%; background: var(--delft-soft); color: var(--delft); display: grid; place-items: center; font: 800 1rem var(--display); }
+.chathead .who { min-width: 0; flex: 1; }
+.chathead .who b { display: block; font: 600 1rem var(--display); }
+.chathead .who span { color: var(--muted); font-size: .85rem; }
+.goal { padding: 10px 18px; border-bottom: 1px solid var(--line); display: flex; gap: 12px; align-items: center; flex-wrap: wrap; font-size: .9rem; background: var(--bg); }
+.goal .g { flex: 1; min-width: 200px; }
+.dots { display: flex; gap: 4px; }
+.dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--line); }
+.dots i.on { background: var(--delft); }
+.log { padding: 18px; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; max-height: 64vh; min-width: 0; }
+.msg { max-width: 82%; display: grid; gap: 4px; min-width: 0; }
+.msg .bubble { padding: 10px 14px; border-radius: 16px; overflow-wrap: anywhere; cursor: pointer; transition: box-shadow .15s; }
+.msg .bubble.playing { box-shadow: 0 0 0 3px var(--playing); }
+.them { align-self: flex-start; }
+.them .bubble { background: var(--delft-soft); border-bottom-left-radius: 4px; font-size: 1.08rem; }
+.rail, .rail .box, .rail .box > div { min-width: 0; }
+#keyIn { width: 100%; }
+.nw { text-decoration: underline dotted var(--delft) 2px; text-underline-offset: 4px; }
+.them .bubble.veiled { color: transparent; text-shadow: 0 0 9px var(--fg); user-select: none; }
+.them .en { color: var(--muted); font-size: .88rem; font-style: italic; padding-left: 14px; }
+.tools { display: flex; gap: 4px; padding-left: 8px; flex-wrap: wrap; }
+.tools button { background: none; border: 0; color: var(--delft); font-size: .82rem; font-weight: 700; cursor: pointer; padding: 2px 6px; border-radius: 6px; }
+.you { align-self: flex-end; }
+.you .bubble { background: var(--you); color: var(--you-ink); border-bottom-right-radius: 4px; }
+.you .vn { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; opacity: .8; display: block; font-weight: 700; }
+.fb { align-self: stretch; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: grid; gap: 8px; background: var(--bg); border-left: 5px solid var(--c, var(--line)); }
+.fb .top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.stars { font: 800 1.05rem var(--display); color: var(--c); letter-spacing: 1px; }
+.verdict { font-weight: 700; }
+.row { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 8px; font-size: .95rem; }
+.row .k { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; padding-top: 3px; }
+.row .v { overflow-wrap: anywhere; }
+.row .v.nl { font-weight: 700; }
+ul.issues { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+ul.issues li { display: grid; gap: 2px; font-size: .92rem; }
+.tag { display: inline-block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding: 1px 7px; border-radius: 999px; background: color-mix(in srgb, var(--c) 16%, transparent); color: var(--c); margin-right: 6px; }
+del { color: var(--bad); text-decoration-thickness: 2px; }
+ins { color: var(--good); text-decoration: none; font-weight: 700; }
+.why { color: var(--muted); }
+.good { color: var(--good); font-size: .9rem; }
+.thinking { color: var(--muted); font-style: italic; align-self: flex-start; }
+
+.review { align-self: stretch; border: 2px solid var(--delft); border-radius: 14px; padding: 16px; display: grid; gap: 14px; background: var(--surface); }
+.review .head { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.big { font: 800 2.4rem/1 var(--display); color: var(--c); font-variant-numeric: tabular-nums; }
+.big small { font-size: 1rem; color: var(--muted); }
+.kv { display: flex; gap: 18px; flex-wrap: wrap; font-size: .9rem; color: var(--muted); }
+.kv b { color: var(--fg); font-variant-numeric: tabular-nums; }
+.review ol { margin: 0; padding-left: 20px; display: grid; gap: 10px; }
+.review .drill { display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
+.playbar { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.compose { border-top: 1px solid var(--line); padding: 12px; display: grid; gap: 8px; }
+.compose form { display: flex; gap: 8px; align-items: flex-end; }
+textarea { flex: 1; min-width: 0; resize: none; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; background: var(--bg); color: var(--fg); font: 16px/1.4 var(--body); min-height: 48px; max-height: 160px; }
+.voicebox { display: grid; gap: 8px; justify-items: center; text-align: center; padding: 6px 0; }
+.mic { width: 72px; height: 72px; border-radius: 50%; border: 0; background: var(--oranje); color: #fff; cursor: pointer; display: grid; place-items: center; box-shadow: 0 0 0 0 color-mix(in srgb, var(--oranje) 50%, transparent); }
+.mic.live { animation: pulse 1.4s infinite; }
+@keyframes pulse { 70% { box-shadow: 0 0 0 16px transparent; } }
+.mic svg { width: 30px; height: 30px; }
+.hint { color: var(--muted); font-size: .82rem; margin: 0; }
+kbd { font: 700 .75rem var(--body); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; background: var(--surface); color: var(--fg); }
+.notice { border: 1px solid var(--line); border-left: 5px solid var(--oranje); border-radius: 10px; padding: 10px 12px; font-size: .92rem; background: var(--surface); margin: 0; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: space-between; align-items: center; }
+@media (max-width: 800px) {
+  .page { grid-template-columns: 1fr; }
+  .rail { position: static; }
+  .msg { max-width: 92%; }
+  .row { grid-template-columns: 1fr; gap: 0; }
+  .log { max-height: none; }
+}
+@media (prefers-reduced-motion: reduce) { .mic.live { animation: none; } }
+@media (prefers-reduced-motion: no-preference) { .msg, .fb, .review { animation: in .25s ease-out; } @keyframes in { from { transform: translateY(4px); opacity: .4; } } }
+</style>
+
+<div class="page">
+  <aside class="rail" aria-label="Settings">
+    <header>
+      <h1>Gesprekspartner</h1>
+      <p class="sub">Short Dutch conversations with a goal. Every message is marked, and you get a full review when it ends.</p>
+    </header>
+    <div class="box">
+      <span class="label">Situatie</span>
+      <div class="chips" id="scenes"></div>
+    </div>
+    <div class="box">
+      <span class="label">How you answer</span>
+      <div class="chips" id="modes">
+        <button class="chip" type="button" data-mode="type" aria-pressed="true">Typing</button>
+        <button class="chip" type="button" data-mode="voice" aria-pressed="false">Voice note</button>
+      </div>
+      <span class="label">Partner speaks at</span>
+      <div class="chips" id="levels">
+        <button class="chip" type="button" data-lv="A1" aria-pressed="true">A1 · simple</button>
+        <button class="chip" type="button" data-lv="A2" aria-pressed="false">A2 · a bit more</button>
+      </div>
+      <span class="label">How they talk</span>
+      <div class="lever" id="talk" role="radiogroup" aria-label="How they talk">
+        <button type="button" role="radio" data-talk="clear" aria-checked="true">Textbook</button>
+        <button type="button" role="radio" data-talk="natural" aria-checked="false">Natural</button>
+        <button type="button" role="radio" data-talk="local" aria-checked="false">Like a local</button>
+      </div>
+      <p class="empty" id="talkNote" style="margin:0"></p>
+    </div>
+    <div class="box" id="keyBox">
+      <span class="label">Claude API key</span>
+      <p class="empty" id="keyState">Paste a key from console.anthropic.com. It stays on this computer.</p>
+      <div style="display:flex;gap:6px"><input id="keyIn" type="password" autocomplete="off" placeholder="sk-ant-…" style="flex:1;min-width:0;border:1px solid var(--line);border-radius:8px;padding:7px 9px;background:var(--bg);color:var(--fg);font:14px var(--body)"><button class="btn" type="button" id="keySave">Save</button></div>
+      <span class="label">Marking model</span>
+      <div class="chips" id="models">
+        <button class="chip" type="button" data-model="claude-haiku-4-5-20251001" aria-pressed="true">Haiku · cheapest</button>
+        <button class="chip" type="button" data-model="claude-sonnet-5-5" aria-pressed="false">Sonnet · sharper</button>
+      </div>
+      <div class="tally" id="spend"></div>
+    </div>
+    <div class="box">
+      <span class="label">Mistakes this conversation</span>
+      <div class="tally" id="tally"></div>
+    </div>
+    <div class="box">
+      <span class="label">Past conversations</span>
+      <ul class="hist" id="hist"></ul>
+    </div>
+  </aside>
+
+  <section class="chat" aria-label="Conversation">
+    <div class="chathead">
+      <div class="avatar" id="avatar" aria-hidden="true">S</div>
+      <div class="who"><b id="who">Sanne</b><span id="where">Café De Kade, Delft</span></div>
+      <button class="btn ghost" id="newBtn" type="button">New conversation</button>
+    </div>
+    <div class="goal"><span class="g"><b>Goal:</b> <span id="goalTxt"></span></span><span class="dots" id="dots" aria-label="Messages used"></span></div>
+    <div class="log" id="log" aria-live="polite"></div>
+    <div class="compose" id="compose">
+      <p class="notice" id="noSample" hidden>Add your Claude API key on the left to start. Each message costs a fraction of a penny with Haiku.</p>
+      <div class="voicebox" id="voicebox" hidden>
+        <button class="mic" id="mic" type="button" aria-label="Start a voice note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+        <p class="hint" id="voiceHint">Press the mic and speak Dutch. It sends when you stop talking.</p>
+      </div>
+      <form id="form">
+        <label for="input" hidden>Your message</label>
+        <textarea id="input" rows="1" placeholder="Typ in het Nederlands… (or ask in English: how do I say …?)"></textarea>
+        <button class="btn" id="send" type="submit">Send</button>
+      </form>
+      <div class="actions">
+        <p class="hint" id="typeHint"><kbd>Enter</kbd> sends. To speak, switch to Voice note.</p>
+        <button class="btn ghost" id="endBtn" type="button">End &amp; review</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script src="words.js"></script>
+<script src="wordbank.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const MAX = 8;
+const TALK = {
+  clear: { note: "Clear, careful Dutch. Best when a topic is new.",
+    rule: "Speak clear, standard, careful Dutch, like a friendly teacher playing the role." },
+  natural: { note: "How people really talk: little words like nou, hè, toch, and not always a question.",
+    rule: "Speak like a real person from the Netherlands in everyday conversation: use common spoken particles (nou, hè, toch, even, hoor, wel, gewoon) where natural, short reactions (O, leuk! Echt? Ja, klopt.), and do NOT end every reply with a question; about half the time just react or add something about yourself. Vary sentence shape. Keep it at the learner's level." },
+  local: { note: "Casual, modern Randstad Dutch with everyday slang. Hardest to follow.",
+    rule: "Speak like a relaxed local in their twenties or thirties from the Randstad, today: informal je/jij, everyday expressions and modern slang that people really use (top, lekker, gezellig, prima, boeit niet, ff (even), sowieso, zeker weten, chill, doei, tot zo), spoken short forms ('s ochtends, da's, 'n), English loanwords Dutch people really use (oké, nice, sorry), and reactions without questions. Stay friendly and understandable for the learner's level: still short sentences, and never obscure regional dialect." }
+};
+let talk = "clear"; try { talk = localStorage.getItem("gesprek.talk") || "clear"; } catch (e) {}
+
+const SCENES = {
+  cafe:   { label: "Café", who: "Sanne", f: true, where: "Café De Kade, Delft", goal: "Order a drink and something to eat, then ask for the bill.",
+            role: "Sanne, a friendly waiter at a café in Delft. Take the order, ask one follow-up (size, milk, something to eat), then bring the bill and say goodbye.",
+            open: ["Goedemiddag! Welkom bij De Kade. Wat wilt u drinken?", "Good afternoon! Welcome to De Kade. What would you like to drink?"] },
+  intro:  { label: "Jezelf voorstellen", who: "Jeroen", f: false, where: "New neighbour, Rotterdam", goal: "Say your name, where you were born, where you live and what work you do.",
+            role: "Jeroen, a new neighbour in Rotterdam getting to know the learner: name, where they were born, where they live, their work, then a friendly goodbye.",
+            open: ["Hoi! Ik ben Jeroen, je nieuwe buurman. Hoe heet jij?", "Hi! I'm Jeroen, your new neighbour. What's your name?"] },
+  werk:   { label: "Op het werk", who: "Femke", f: true, where: "Coffee machine at work", goal: "Explain what you do, who's in your team, and make a plan for lunch.",
+            role: "Femke, a colleague at a tech company in Veldhoven, chatting at the coffee machine: what the learner does as a software engineer, their team, then agreeing on lunch together.",
+            open: ["Hé, goedemorgen! Jij bent nieuw hier, toch? Wat doe je precies?", "Hey, good morning! You're new here, right? What exactly do you do?"] },
+  dokter: { label: "Bij de huisarts", who: "Dokter Visser", f: false, where: "GP practice", goal: "Explain what hurts, since when, and understand the advice.",
+            role: "Dokter Visser, a calm GP. Ask what the problem is, where it hurts and since when, give simple advice, then end the appointment.",
+            open: ["Goedemorgen, gaat u zitten. Wat kan ik voor u doen?", "Good morning, have a seat. What can I do for you?"] },
+  weekend:{ label: "Het weekend", who: "Lotte", f: true, where: "Friend, on the phone", goal: "Say what you did last weekend and agree a plan for this weekend.",
+            role: "Lotte, a friend on the phone asking about the learner's last weekend, then agreeing a day, time and place to meet this weekend.",
+            open: ["Hoi! Hoe was je weekend? Wat heb je gedaan?", "Hi! How was your weekend? What did you do?"] },
+  vrij:   { label: "Vrij gesprek", who: "Daan", f: false, where: "Language buddy", goal: "Keep a conversation going for 8 messages about anything.",
+            role: "Daan, a patient language buddy. Follow the learner's lead and keep asking one easy question.",
+            open: ["Hallo! Waar wil je vandaag over praten?", "Hello! What do you want to talk about today?"] }
+};
+const TYPES = { "word order": "var(--bad)", "verb": "var(--bad)", "spelling": "var(--warn)", "de/het": "var(--warn)", "word choice": "var(--delft)", "english": "var(--oranje)", "pronunciation": "var(--pron)", "capital": "var(--muted)", "other": "var(--muted)" };
+const TYPE_NAMES = { "word order": "Word order", "verb": "Verb form", "spelling": "Spelling", "de/het": "de / het", "word choice": "Word choice", "english": "English slipping in", "pronunciation": "Pronunciation", "capital": "Capitals", "other": "Other" };
+
+// ---------- state ----------
+const blank = (scene, level, mode) => ({ id: "c" + Date.now(), date: Date.now(), scene, level, mode, turns: [], tally: {}, ended: false, review: null });
+let state = blank("cafe", "A1", "type"), history = [], viewing = null;
+try { const s = JSON.parse(localStorage.getItem("gesprek.state") || "null"); if (s && SCENES[s.scene] && s.turns) state = { ...blank(s.scene, s.level || "A1", s.mode || "type"), ...s }; } catch (e) {}
+try { history = JSON.parse(localStorage.getItem("gesprek.history") || "[]"); } catch (e) {}
+const save = () => { try { localStorage.setItem("gesprek.state", JSON.stringify(state)); localStorage.setItem("gesprek.history", JSON.stringify(history.slice(0, 40))); } catch (e) {} };
+const conv = () => viewing || state;
+let sample = null, busy = false, reviewing = false;
+
+// ---------- Claude API (your own key, called straight from this page) ----------
+const PRICES = { "claude-haiku-4-5-20251001": [1, 5], "claude-sonnet-5-5": [3, 15] }; // $ per million tokens in/out, approximate
+let apiKey = ""; try { apiKey = localStorage.getItem("gesprek.key") || ""; } catch (e) {}
+let model = "claude-haiku-4-5-20251001"; try { model = localStorage.getItem("gesprek.model") || model; } catch (e) {}
+function usage() { try { const u = JSON.parse(localStorage.getItem("gesprek.usage") || "{}"); const m = new Date().toISOString().slice(0, 7); return u.month === m ? u : { month: m, inT: 0, outT: 0, usd: 0, chat: {} }; } catch (e) { return { month: "", inT: 0, outT: 0, usd: 0, chat: {} }; } }
+function addUsage(u) {
+  const x = usage(), p = PRICES[model] || [3, 15], usd = (u.input_tokens * p[0] + u.output_tokens * p[1]) / 1e6;
+  x.inT += u.input_tokens; x.outT += u.output_tokens; x.usd += usd; x.chat = x.chat || {}; x.chat[state.id] = (x.chat[state.id] || 0) + usd;
+  try { localStorage.setItem("gesprek.usage", JSON.stringify(x)); } catch (e) {}
+}
+function renderSpend() {
+  const x = usage(), here = (x.chat || {})[state.id] || 0, gbp = d => "£" + (d * 0.79).toFixed(d * 0.79 < 0.1 ? 3 : 2);
+  $("spend").innerHTML = `<div><span>This conversation</span><b>${gbp(here)}</b></div><div><span>This month</span><b>${gbp(x.usd)}</b></div><p class="empty" style="margin:0">Estimate from token counts. Your exact bill is in the Anthropic console.</p>`;
+  $("keyIn").parentElement.hidden = serverClaude;
+  if (serverClaude) { $("keyState").textContent = "Using the API key on your nederlands-api server. Its monthly cap applies."; document.querySelectorAll("#models .chip").forEach(b => b.setAttribute("aria-pressed", b.dataset.model === model)); return; }
+  $("keyState").textContent = apiKey ? "Key saved on this computer. Set a monthly spend limit in the console to be safe." : "Paste a key from console.anthropic.com. It stays on this computer.";
+  $("keyIn").placeholder = apiKey ? "•••• saved (paste to replace)" : "sk-ant-…";
+  document.querySelectorAll("#models .chip").forEach(b => b.setAttribute("aria-pressed", b.dataset.model === model));
+}
+let serverClaude = false; // true when nederlands-api is running with an API key: the key stays on the server
+async function callServer(prompt, maxTokens) {
+  let res;
+  try {
+    res = await fetch("/api/claude/messages", { method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ prompt, maxTokens: maxTokens || 600, model, purpose: /Review this Dutch/.test(prompt) ? "review" : "mark" }) });
+  } catch (e) { throw { code: "offline" }; }
+  if (res.status === 503) throw { code: "bad_key" };
+  if (res.status === 429) throw { code: "rate_limited" };
+  if (!res.ok) throw { code: "upstream_error" };
+  const data = await res.json();
+  addUsage({ input_tokens: data.inputTokens, output_tokens: data.outputTokens });
+  const a = data.text.indexOf("{"), b = data.text.lastIndexOf("}");
+  try { return JSON.parse(data.text.slice(a, b + 1)); } catch (e) { throw { code: "invalid_json" }; }
+}
+async function callClaude(prompt, maxTokens) {
+  if (serverClaude) return callServer(prompt, maxTokens);
+  let res;
+  try {
+    res = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
+      headers: { "content-type": "application/json", "x-api-key": apiKey, "anthropic-version": "2023-06-01", "anthropic-dangerous-direct-browser-access": "true" },
+      body: JSON.stringify({ model, max_tokens: maxTokens || 600, temperature: 0.3, messages: [{ role: "user", content: prompt }] }) });
+  } catch (e) { throw { code: "offline" }; }
+  if (res.status === 401 || res.status === 403) throw { code: "bad_key" };
+  if (res.status === 429) throw { code: "rate_limited" };
+  if (res.status === 400) { const t = await res.text(); throw { code: /credit|balance|billing/i.test(t) ? "no_credit" : "upstream_error" }; }
+  if (!res.ok) throw { code: "upstream_error" };
+  const data = await res.json();
+  if (data.usage) addUsage(data.usage);
+  const text = (data.content || []).map(c => c.text || "").join("");
+  const a = text.indexOf("{"), b = text.lastIndexOf("}");
+  try { return JSON.parse(text.slice(a, b + 1)); } catch (e) { throw { code: "invalid_json" }; }
+}
+const makeSample = () => (apiKey || serverClaude) ? { json: (prompt) => callClaude(prompt, /Review this Dutch/.test(prompt) ? 800 : 600) } : null;
+
+// ---------- free checks from your word bank (sent to Claude as hints, so it misses less) ----------
+const WB = {}; (window.WORDBANK || []).forEach(([nl, en, art]) => { const k = nl.toLowerCase(); if (!WB[k]) WB[k] = { en, art }; });
+const WBkeys = Object.keys(WB);
+function lev1(a, b) { if (Math.abs(a.length - b.length) > 1) return false; let i = 0, j = 0, e = 0; while (i < a.length && j < b.length) { if (a[i] === b[j]) { i++; j++; continue; } if (++e > 1) return false; if (a.length > b.length) i++; else if (b.length > a.length) j++; else { if (a[i] === b[j + 1] && a[i + 1] === b[j]) { i += 2; j += 2; continue; } i++; j++; } } return e + (a.length - i) + (b.length - j) <= 1; }
+function localHints(text) {
+  const hints = [], words = text.toLowerCase().match(/[a-zà-ÿ']+/g) || [];
+  for (let i = 0; i < words.length; i++) {
+    const w = words[i];
+    if ((w === "de" || w === "het") && words[i + 1] && WB[words[i + 1]] && (WB[words[i + 1]].art === "de" || WB[words[i + 1]].art === "het") && WB[words[i + 1]].art !== w)
+      hints.push(`"${w} ${words[i + 1]}" should be "${WB[words[i + 1]].art} ${words[i + 1]}"`);
+    if (w.length >= 4 && !WB[w]) { const near = WBkeys.find(k => k.length >= 4 && lev1(w, k)); if (near) hints.push(`"${w}" may be a misspelling of "${near}" (${WB[near].en})`); }
+  }
+  return [...new Set(hints)].slice(0, 6);
+}
+const knownSet = new Set(); (function () { let local = {}; try { local = JSON.parse(localStorage.getItem("woordenschat.local") || "{}"); } catch (e) {}
+  const all = (window.WORDS || []).map(w => ({ ...w, ...(local[w.id] || {}) })); Object.keys(local).forEach(id => { if (!all.find(w => w.id === id)) all.push(local[id]); });
+  all.forEach(w => { const sc = (w.score || 0) * Math.pow(0.85, Math.max(0, (Date.now() - Date.parse(w.lastUsed)) / 864e5)); if (sc >= 50) knownSet.add(String(w.nl || "").toLowerCase().replace(/\(.*?\)/g, "").replace(/^(de|het|een) /, "").trim()); }); })();
+const RANK = {}; (window.WORDBANK || []).forEach(([nl], i) => { const k = nl.toLowerCase(); if (RANK[k] == null) RANK[k] = i; });
+function markNew(txt) { return esc(txt).replace(/[A-Za-zÀ-ÿ'-]+/g, w => { const k = w.toLowerCase(); return WB[k] && RANK[k] >= 80 && !knownSet.has(k) ? `<span class="nw" data-nl="${w}" data-en="${esc(WB[k].en)}">${w}</span>` : w; }); }
+
+// ---------- real microphone (app mode) ----------
+const SRC = window.SpeechRecognition || window.webkitSpeechRecognition; let recog = null;
+function listenVoice() {
+  if (!SRC) { $("voiceHint").textContent = "This browser can't take voice input. Use Microsoft Edge."; return; }
+  if (recog) { try { recog.abort(); } catch (e) {} recog = null; $("mic").classList.remove("live"); return; }
+  stopAudio(); recog = new SRC(); recog.lang = "nl-NL"; recog.interimResults = true; recog.continuous = false; recog.maxAlternatives = 3; window.__alts = null;
+  $("mic").classList.add("live"); $("voiceHint").textContent = "Listening… speak Dutch, then pause.";
+  let finalText = "";
+  recog.onresult = e => { let t = ""; for (const r of e.results) t += r[0].transcript; $("input").value = t; autosize(); if (e.results[e.results.length - 1].isFinal) { finalText = t; const R = [...e.results]; window.__alts = [0, 1, 2].map(k => R.map(r => (r[k] || r[0]).transcript).join("").trim()).filter((v, i, x) => v && x.indexOf(v) === i); } };
+  recog.onerror = e => { $("voiceHint").innerHTML = e.error === "not-allowed" || e.error === "service-not-allowed" ? (location.protocol === "file:" ? "Microphone blocked for files. Open the pages with <b>WordNomad.bat</b> (app mode)." : "Microphone blocked. Allow it from the lock icon in the address bar.") : e.error === "no-speech" ? "Didn't hear anything. Press the mic and try again." : "Couldn't listen (" + e.error + ")."; };
+  recog.onend = () => { $("mic").classList.remove("live"); recog = null;
+    const t = (finalText || $("input").value).trim();
+    if (t && sample && !busy) { $("voiceHint").textContent = "Press the mic and speak Dutch. It sends when you stop talking."; $("form").requestSubmit(); } };
+  try { recog.start(); } catch (e) { $("mic").classList.remove("live"); recog = null; }
+}
+
+
+// ---------- voices ----------
+let voices = { her: null, him: null, any: null };
+function pickVoices() {
+  let v = []; try { v = speechSynthesis.getVoices().filter(x => /^nl[-_]NL/i.test(x.lang)); } catch (e) {}
+  const find = re => v.find(x => re.test(x.name));
+  voices.her = find(/Fenna|Colette/i) || null;
+  voices.him = find(/Maarten/i) || null;
+  voices.any = find(/Natural|Online/i) || v[0] || null;
+  voices.her = voices.her || voices.any; voices.him = voices.him || v.find(x => x !== voices.her) || voices.any;
+}
+try { pickVoices(); speechSynthesis.onvoiceschanged = () => { pickVoices(); render(); }; } catch (e) {}
+const canSpeak = () => !!voices.any;
+function partnerVoice(c) { return SCENES[c.scene].f ? voices.her : voices.him; }
+function youVoice(c) { const p = partnerVoice(c); return p === voices.her ? voices.him : voices.her; }
+
+let queue = [], playToken = 0;
+function stopAudio() { playToken++; queue = []; try { speechSynthesis.cancel(); } catch (e) {} markPlaying(null); }
+function speakList(items) {
+  stopAudio(); if (!canSpeak()) return;
+  const token = playToken; queue = items.slice();
+  const next = () => {
+    if (token !== playToken) return;
+    const it = queue.shift(); if (!it) { markPlaying(null); return; }
+    markPlaying(it.key);
+    try {
+      const u = new SpeechSynthesisUtterance(it.text); u.voice = it.voice || voices.any; u.lang = (u.voice || {}).lang || "nl-NL"; u.rate = it.rate || 0.95;
+      u.onend = u.onerror = () => setTimeout(next, 350);
+      speechSynthesis.speak(u);
+    } catch (e) { markPlaying(null); }
+  };
+  next();
+}
+function markPlaying(key) { document.querySelectorAll(".bubble.playing").forEach(b => b.classList.remove("playing")); if (key != null) document.querySelector(`.bubble[data-key="${key}"]`)?.classList.add("playing"); }
+function youLine(t, corrected) { return corrected && t.fb ? (t.fb.natural || t.fb.corrected || t.text) : t.text; }
+function playConversation(corrected) {
+  const c = conv();
+  speakList(c.turns.map((t, i) => t.role === "them" ? { key: i, text: t.nl, voice: partnerVoice(c) } : { key: i, text: youLine(t, corrected), voice: youVoice(c) }));
+}
+
+// ---------- rendering ----------
+function diffWords(a, b) {
+  const A = a.split(/\s+/).filter(Boolean), B = b.split(/\s+/).filter(Boolean);
+  const n = A.length, m = B.length, L = Array.from({ length: n + 1 }, () => Array(m + 1).fill(0));
+  const k = w => w.toLowerCase().replace(/[.,!?;:]/g, "");
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) L[i][j] = k(A[i]) === k(B[j]) ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  let i = 0, j = 0, out = [];
+  while (i < n && j < m) {
+    if (k(A[i]) === k(B[j])) { out.push(esc(B[j])); i++; j++; }
+    else if (L[i + 1][j] >= L[i][j + 1]) out.push(`<del>${esc(A[i++])}</del>`);
+    else out.push(`<ins>${esc(B[j++])}</ins>`);
+  }
+  while (i < n) out.push(`<del>${esc(A[i++])}</del>`);
+  while (j < m) out.push(`<ins>${esc(B[j++])}</ins>`);
+  return out.join(" ");
+}
+const scoreColor = s => s >= 4 ? "var(--good)" : s >= 3 ? "var(--warn)" : "var(--bad)";
+const stars = s => `${"★".repeat(s)}${"☆".repeat(5 - s)}`;
+const yourCount = c => c.turns.filter(t => t.role === "you").length;
+function avgScore(c) { const s = c.turns.filter(t => t.fb && t.fb.score > 0).map(t => t.fb.score); return s.length ? s.reduce((a, b) => a + b, 0) / s.length : 0; }
+const fmtDate = t => new Date(t).toLocaleDateString(undefined, { day: "numeric", month: "short" }) + " " + new Date(t).toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" });
+
+function renderTurns(c) {
+  const sayBtns = (text, key, voiceRole) => canSpeak() ? `<button type="button" data-say="${esc(text)}" data-key="${key}" data-v="${voiceRole}">▶ Play</button><button type="button" data-say="${esc(text)}" data-key="${key}" data-v="${voiceRole}" data-slow="1">Slower</button>` : "";
+  let html = "";
+  c.turns.forEach((t, i) => {
+    if (t.role === "them") {
+      const veil = c.mode === "voice" && !t.shown && !c.ended;
+      html += `<div class="msg them"><div class="bubble ${veil ? "veiled" : ""}" lang="nl" data-key="${i}" data-say="${esc(t.nl)}" data-v="them" title="Click to listen">${veil ? esc(t.nl) : markNew(t.nl)}</div>
+        <div class="en" ${t.showEn ? "" : "hidden"}>${esc(t.en)}</div>
+        <div class="tools">${sayBtns(t.nl, i, "them")}${veil ? `<button type="button" data-show="${i}">Show text</button>` : ""}<button type="button" data-en="${i}">${t.showEn ? "Hide English" : "English"}</button></div></div>`;
+    } else {
+      html += `<div class="msg you"><div class="bubble" lang="nl" data-key="${i}" data-say="${esc(t.text)}" data-v="you" title="Click to listen">${t.voice ? `<span class="vn">Voice note · Windows heard</span>` : ""}${esc(t.text)}</div></div>`;
+      const f = t.fb;
+      if (f) {
+        const c2 = f.score ? scoreColor(f.score) : "var(--delft)";
+        const nz = x => String(x || "").toLowerCase().replace(/[.,!?;:'"]/g, "").replace(/\s+/g, " ").trim();
+        const changed = f.corrected && (t.voice ? nz(f.corrected) !== nz(t.text) : f.corrected.trim() !== t.text.trim());
+        html += `<div class="fb" style="--c:${c2}">
+          <div class="top">${f.score ? `<span class="stars" aria-label="${f.score} out of 5">${stars(f.score)}</span>` : ""}<span class="verdict">${esc(f.verdict)}</span></div>
+          ${changed ? `<div class="row"><span class="k">Fixed</span><span class="v">${diffWords(t.text, f.corrected)}</span></div>` : ""}
+          ${f.natural && f.natural.trim() !== (f.corrected || "").trim() ? `<div class="row"><span class="k">Natural</span><span class="v nl" lang="nl">${esc(f.natural)}</span></div>` : ""}
+          ${canSpeak() && (f.natural || f.corrected) ? `<div class="tools"><button type="button" data-say="${esc(f.natural || f.corrected)}" data-v="you">▶ Hear it said right</button></div>` : ""}
+          ${f.issues?.length ? `<ul class="issues">${f.issues.map(x => `<li style="--c:${TYPES[x.type] || TYPES.other}"><span><span class="tag">${esc(TYPE_NAMES[x.type] || x.type)}</span><del>${esc(x.wrong)}</del> → <ins>${esc(x.right)}</ins></span><span class="why">${esc(x.why)}</span></li>`).join("")}</ul>` : ""}
+          ${f.good ? `<div class="good">✓ ${esc(f.good)}</div>` : ""}
+        </div>`;
+      } else if (t.error && c === state) {
+        html += `<div class="fb" style="--c:var(--bad)"><span>${esc(t.error)}</span><button class="btn ghost" type="button" data-retry="${i}">Try again</button></div>`;
+      }
+    }
+  });
+  if (busy && c === state) html += `<div class="thinking">${esc(SCENES[c.scene].who)} is reading your Dutch…</div>`;
+  if (reviewing && c === state) html += `<div class="thinking">Writing your review…</div>`;
+  if (c.review) html += renderReview(c);
+  else if (c.ended && c === state && !reviewing) html += `<div class="fb" style="--c:var(--bad)"><span>The review didn't come through.</span><button class="btn ghost" type="button" id="reRev">Try the review again</button></div>`;
+  return html;
+}
+
+function renderReview(c) {
+  const r = c.review, avg = avgScore(c), col = scoreColor(Math.round(avg));
+  const n = yourCount(c), mistakes = Object.values(c.tally).reduce((a, b) => a + b, 0);
+  const sayD = d => canSpeak() ? `<span class="tools"><button type="button" data-say="${esc(d)}" data-v="you">▶</button></span>` : "";
+  return `<section class="review" aria-label="Review">
+    <div class="head"><div class="big" style="--c:${col}">${avg ? avg.toFixed(1) : "–"}<small> / 5</small></div>
+      <div><h2>${esc(r.headline || "Review")}</h2><div class="kv"><span>Messages <b>${n}</b></span><span>Mistakes <b>${mistakes}</b></span><span>Goal <b>${r.goalMet ? "reached" : "not yet"}</b></span>${r.level ? `<span>Sounded like <b>${esc(r.level)}</b></span>` : ""}</div></div></div>
+    ${r.summary ? `<p style="margin:0">${esc(r.summary)}</p>` : ""}
+    ${canSpeak() ? `<div class="playbar"><button class="btn" type="button" data-play="fixed">▶ Play conversation, corrected</button><button class="btn ghost" type="button" data-play="raw">▶ Play it as I said it</button><button class="btn ghost" type="button" data-stop="1">Stop</button></div>` : ""}
+    ${r.strengths?.length ? `<div><h3>Went well</h3><ul style="margin:6px 0 0;padding-left:20px">${r.strengths.map(s => `<li>${esc(s)}</li>`).join("")}</ul></div>` : ""}
+    ${r.patterns?.length ? `<div><h3>Practise these</h3><ol style="margin-top:6px">${r.patterns.map(p => `<li><b>${esc(p.title)}</b><br><span class="why">${esc(p.rule)}</span>${(p.drills || []).map(d => `<div class="drill"><span lang="nl">${esc(d)}</span>${sayD(d)}</div>`).join("")}</li>`).join("")}</ol></div>` : ""}
+    ${c === state ? `<div class="playbar"><button class="btn" type="button" data-again="1">Try this situation again</button><button class="btn ghost" type="button" data-newscene="1">Pick another situation</button></div>` : `<div class="playbar"><button class="btn ghost" type="button" data-back="1">Back to current conversation</button></div>`}
+  </section>`;
+}
+
+function render() {
+  const c = conv(), sc = SCENES[c.scene];
+  $("scenes").innerHTML = Object.entries(SCENES).map(([k, v]) => `<button class="chip" type="button" data-sc="${k}" aria-pressed="${k === state.scene}" ${busy || reviewing ? "disabled" : ""}>${esc(v.label)}</button>`).join("");
+  document.querySelectorAll("#levels .chip").forEach(b => b.setAttribute("aria-pressed", b.dataset.lv === state.level));
+  document.querySelectorAll("#talk button").forEach((b, i) => { const on = b.dataset.talk === talk; b.setAttribute("aria-checked", on); if (on) $("talk").style.setProperty("--i", i); });
+  $("talkNote").textContent = TALK[talk].note;
+  document.querySelectorAll("#modes .chip").forEach(b => b.setAttribute("aria-pressed", b.dataset.mode === state.mode));
+  $("who").textContent = sc.who; $("where").textContent = viewing ? `${sc.where} · ${fmtDate(c.date)}` : sc.where; $("avatar").textContent = sc.who.replace("Dokter ", "")[0];
+  $("goalTxt").textContent = sc.goal;
+  const n = yourCount(c);
+  $("dots").innerHTML = Array.from({ length: MAX }, (_, i) => `<i class="${i < n ? "on" : ""}"></i>`).join("");
+  $("dots").setAttribute("aria-label", `${n} of ${MAX} messages used`);
+  $("log").innerHTML = renderTurns(c);
+  $("log").scrollTop = $("log").scrollHeight;
+
+  const live = !viewing && !state.ended;
+  $("compose").hidden = !live;
+  const voice = state.mode === "voice";
+  $("voicebox").hidden = !voice; $("typeHint").hidden = voice;
+  $("input").placeholder = voice ? "Your voice note appears here as Windows hears it…" : "Typ in het Nederlands… (or ask in English: how do I say …?)";
+  $("send").textContent = voice ? "Send voice note" : "Send";
+  $("send").disabled = busy || !sample;
+  $("endBtn").disabled = busy || !sample || n < 2;
+
+  const entries = Object.entries(c.tally || {}).sort((a, b) => b[1] - a[1]), max = Math.max(1, ...entries.map(e => e[1]));
+  $("tally").innerHTML = entries.length ? entries.map(([k, v]) => `<div style="--c:${TYPES[k] || TYPES.other}"><span>${esc(TYPE_NAMES[k] || k)}</span><b>${v}</b><span class="bar"><i style="width:${v / max * 100}%"></i></span></div>`).join("")
+    : `<p class="empty">${c.turns.some(t => t.fb) ? "No mistakes so far. Goed!" : "Nothing yet."}</p>`;
+
+  $("hist").innerHTML = history.length ? history.map(h => `<li><button type="button" data-hist="${h.id}" aria-current="${viewing && viewing.id === h.id}"><span>${esc(SCENES[h.scene]?.label || h.scene)}${h.mode === "voice" ? " · voice" : ""}</span><span class="sc" style="color:${scoreColor(Math.round(avgScore(h)))}">${avgScore(h) ? avgScore(h).toFixed(1) : "–"}</span><small>${fmtDate(h.date)}</small></button></li>`).join("")
+    : `<li class="empty">Finished conversations appear here so you can replay them.</li>`;
+}
+
+// ---------- conversation ----------
+function start(scene) {
+  stopAudio(); viewing = null;
+  state = blank(scene, state.level, state.mode);
+  const o = SCENES[scene].open;
+  state.turns.push({ role: "them", nl: o[0], en: o[1] });
+  save(); render();
+  if (state.mode === "voice") setTimeout(() => speakList([{ key: 0, text: o[0], voice: partnerVoice(state) }]), 300);
+}
+
+function markPrompt() {
+  const sc = SCENES[state.scene], n = yourCount(state), voice = state.turns[state.turns.length - 1].voice;
+  const recent = state.turns.slice(-9).map(t => t.role === "them" ? `${sc.who}: ${t.nl}` : `Learner: ${t.text}`).join("\n");
+  const last = state.turns[state.turns.length - 1].text;
+  return `You are two things at once for an English speaker learning Dutch (Netherlands Dutch, early A1, comprehension ahead of production):
+1. A strict but kind Dutch tutor who marks the learner's LAST message.
+2. The conversation partner: ${sc.role}
+
+Scenario goal for the learner: ${sc.goal}
+This is learner message ${n} of ${MAX}.
+
+Known weak spots of this learner, check these carefully: verb-second word order (inversion after time/place words: "Toen ik vier was, verhuisde ik"), heb/hebt/heeft and other verb endings, ie vs ei spelling, single vs double vowels (jar → jaar), past participles (geboren), capitals on names and places, English words slipping in (do, he, dog), de vs het.
+${voice ? `
+IMPORTANT: this message was SPOKEN and turned into text by Windows speech recognition in Dutch. Ignore capitals and punctuation. Where a word looks wrong in a way that suggests Windows misheard a mispronounced word (e.g. "hyse" for "huis", "ik pen" for "ik ben"), mark it type "pronunciation": wrong = what Windows wrote, right = the word they meant, why = one plain tip on how to say that sound. Only use "pronunciation" when mishearing is the likely cause; real grammar mistakes keep their normal type.
+Speech recognition also merges words that Dutch speakers naturally link in fast speech ("iketen" = "ik eet een", "wileten" = "wil een"). That is normal connected speech, NOT a mistake: never mark merged words, missing spaces, or short words like een/het/de that recognition swallowed. Read the message as what the learner most likely said, and only mark real grammar or vocabulary errors, or "pronunciation" when a single word itself was clearly misheard.${(state.turns[state.turns.length - 1].alts || []).length > 1 ? "\nThe recognizer's other guesses for this same speech (use them to work out what was really said): " + state.turns[state.turns.length - 1].alts.slice(1).map(a => '"' + a + '"').join(", ") : ""}` : ""}
+
+Conversation so far:
+${recent}
+
+The learner's last message to mark: """${last}"""
+${localHints(last).length ? "Word-bank checks found (verify, and include if real): " + localHints(last).join("; ") : ""}
+
+Marking rules:
+- If the message is in English or asks how to say something, set score 0, put the Dutch they need in "corrected" and "natural", explain in "verdict", and have the partner keep going.
+- "corrected" = the learner's sentence with the minimum changes to make it correct. Keep their words where they work.
+- "natural" = how a native speaker from the Netherlands would actually say it, at ${state.level} level, same meaning${talk === "clear" ? "" : talk === "natural" ? ", in relaxed everyday spoken style" : ", the way a casual young local would say it (informal, modern, real slang if it fits)"}.
+- "issues" = each real mistake, most important first, max 5. type is one of: word order, verb, spelling, de/het, word choice, english, pronunciation, capital, other. "why" is one short plain-English sentence with the rule.
+- Flag correct-but-unnatural word choices as "word choice". Do not invent mistakes; a correct sentence gets no issues.
+- "score" 1-5: 5 correct and natural, 4 one small slip, 3 understandable with errors, 2 hard to understand, 1 not really Dutch.
+- "verdict" = 2-6 English words. "good" = one specific thing done well, or "".
+
+Partner speaking style: ${TALK[talk].rule}
+Partner rules: reply in ${state.level === "A1" ? "very simple A1 Dutch: max 2 short sentences, mostly present tense, common words" : "simple A2 Dutch: max 3 short sentences"}. ${talk === "clear" ? "React to what they said, then ask ONE easy question that moves toward the goal." : "React to what they said and keep moving toward the goal; ask a question only when a real person would, so the learner still has something to answer most turns."} Never use or invent a name for the learner.
+Ending: the conversation should end naturally. From message ${MAX - 2} on, steer toward finishing the goal. When the goal is done (not before message 4), or at message ${MAX}, the partner says a natural goodbye with NO question and you set "ended": true. Otherwise "ended": false.
+
+Reply with only this JSON:
+{"feedback":{"score":4,"verdict":"Almost perfect","corrected":"...","natural":"...","issues":[{"type":"verb","wrong":"ik heeft","right":"ik heb","why":"With ik the verb is heb."}],"good":"..."},"reply":{"nl":"...","en":"..."},"ended":false}`;
+}
+
+async function ask(idx) {
+  busy = true; render();
+  const turn = state.turns[idx];
+  try {
+    const r = await sample.json(markPrompt(), { cache: false });
+    const f = r && r.feedback, rep = r && r.reply;
+    if (!f || !rep || !rep.nl) throw { code: "invalid_json" };
+    f.score = Math.max(0, Math.min(5, Math.round(Number(f.score) || 0)));
+    f.issues = Array.isArray(f.issues) ? f.issues.slice(0, 5).map(x => ({ type: String(x.type || "other").toLowerCase(), wrong: String(x.wrong || ""), right: String(x.right || ""), why: String(x.why || "") })) : [];
+    turn.fb = f; delete turn.error;
+    f.issues.forEach(x => { state.tally[x.type] = (state.tally[x.type] || 0) + 1; });
+    state.turns.push({ role: "them", nl: String(rep.nl), en: String(rep.en || "") });
+    const done = r.ended === true || yourCount(state) >= MAX;
+    busy = false; save(); render();
+    speakList([{ key: state.turns.length - 1, text: String(rep.nl), voice: partnerVoice(state) }]);
+    if (done) finish();
+  } catch (e) {
+    busy = false;
+    const msg = { bad_key: "The API key was refused. Check it on the left.", no_credit: "Your Anthropic account is out of credit. Top up in the console.", offline: "No internet connection.", upstream_error: "Claude had a hiccup. Try again.", not_granted: "Claude wasn't allowed for this page, so messages can't be marked.", sampling_disabled: "Claude isn't available on this account.", rate_limited: "Too many messages too fast. Wait a minute, then try again.", session_expired: "You've been signed out of claude.ai. Sign in and reload.", invalid_json: "The answer came back garbled." }[e && e.code] || "Couldn't reach Claude.";
+    if (e && e.code === "bad_key") { $("noSample").hidden = false; }
+    turn.error = msg; save(); render();
+  }
+}
+
+async function finish() {
+  if (!state.ended) { state.ended = true; }
+  reviewing = true; save(); render();
+  const sc = SCENES[state.scene];
+  const lines = state.turns.map(t => t.role === "them" ? `${sc.who}: ${t.nl}` : `Learner${t.voice ? " (spoken, via speech-to-text)" : ""}: ${t.text}${t.fb ? `\n  corrected: ${t.fb.corrected}\n  issues: ${t.fb.issues.map(x => `${x.type}: ${x.wrong} → ${x.right}`).join("; ") || "none"}` : ""}`).join("\n");
+  try {
+    const r = await sample.json(`Review this Dutch practice conversation by an English speaker at early A1. Scenario goal: ${sc.goal}
+
+${lines}
+
+Give:
+- headline: 3-6 English words summing up how it went.
+- summary: 2 plain-English sentences: how well they communicated, and the single biggest thing to fix.
+- goalMet: true if the learner got the scenario goal done.
+- level: rough CEFR feel of their Dutch in this chat, one of "pre-A1", "A1-", "A1", "A1+", "A2".
+- strengths: 2 specific things they did well.
+- patterns: the 3 most important RECURRING mistake patterns (not one-offs; if fewer exist, give fewer). Each: title, rule in one plain-English sentence, and 3 short Dutch drill sentences to say out loud using the correct form, built from words in this conversation. Every drill must be natural, fully correct Dutch that a native speaker would actually say.
+Spoken lines went through speech-to-text: words merged by recognition ("iketen" = "ik eet een") or short words it swallowed are NOT the learner's mistakes. Never make a pattern out of word boundaries, missing spaces or missing een/het/de that recognition explains.
+
+Reply with only JSON: {"headline":"...","summary":"...","goalMet":true,"level":"A1","strengths":["...","..."],"patterns":[{"title":"...","rule":"...","drills":["...","...","..."]}]}`, { cache: false });
+    if (!r || typeof r !== "object") throw 0;
+    state.review = r;
+    history.unshift(JSON.parse(JSON.stringify(state)));
+  } catch (e) { state.review = null; }
+  reviewing = false; save(); render();
+}
+
+// ---------- events ----------
+$("form").addEventListener("submit", e => {
+  e.preventDefault();
+  const text = $("input").value.trim(); if (!text || busy || !sample || state.ended) return;
+  stopAudio();
+  state.turns.push({ role: "you", text, voice: state.mode === "voice", alts: state.mode === "voice" && window.__alts && window.__alts[0] && window.__alts[0].trim() === text ? window.__alts : null }); window.__alts = null;
+  $("input").value = ""; autosize(); $("mic").classList.remove("live");
+  ask(state.turns.length - 1);
+});
+$("input").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey && state.mode !== "voice") { e.preventDefault(); $("form").requestSubmit(); } });
+function autosize() { const t = $("input"); t.style.height = "auto"; t.style.height = Math.min(160, t.scrollHeight) + "px"; }
+$("input").addEventListener("input", autosize);
+$("mic").addEventListener("click", listenVoice);
+
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-say],[data-en],[data-show],[data-retry],[data-play],[data-stop],[data-again],[data-newscene],[data-back],[data-hist],#reRev");
+  if (!b) return;
+  const c = conv();
+  if (b.dataset.say) { const v = b.dataset.v === "them" ? partnerVoice(c) : youVoice(c); speakList([{ key: b.dataset.key ?? null, text: b.dataset.say, voice: v, rate: b.dataset.slow ? 0.7 : 0.95 }]); }
+  else if (b.dataset.en) { const t = c.turns[+b.dataset.en]; t.showEn = !t.showEn; if (c === state) save(); render(); }
+  else if (b.dataset.show) { c.turns[+b.dataset.show].shown = true; if (c === state) save(); render(); }
+  else if (b.dataset.retry) { if (sample) ask(+b.dataset.retry); }
+  else if (b.dataset.play) playConversation(b.dataset.play === "fixed");
+  else if (b.dataset.stop) stopAudio();
+  else if (b.dataset.again) start(state.scene);
+  else if (b.dataset.newscene) { $("scenes").querySelector("button")?.focus(); }
+  else if (b.dataset.back) { stopAudio(); viewing = null; render(); }
+  else if (b.dataset.hist) { stopAudio(); const h = history.find(x => x.id === b.dataset.hist); if (h) { viewing = (viewing && viewing.id === h.id) ? null : h; render(); } }
+  else if (b.id === "reRev") { if (sample) finish(); }
+});
+$("scenes").addEventListener("click", e => { const b = e.target.closest("[data-sc]"); if (b && !busy && !reviewing) start(b.dataset.sc); });
+$("talk").addEventListener("click", e => { const b = e.target.closest("[data-talk]"); if (!b) return; talk = b.dataset.talk; try { localStorage.setItem("gesprek.talk", talk); } catch (er) {} render(); });
+$("levels").addEventListener("click", e => { const b = e.target.closest("[data-lv]"); if (b) { state.level = b.dataset.lv; save(); render(); } });
+$("modes").addEventListener("click", e => { const b = e.target.closest("[data-mode]"); if (b) { state.mode = b.dataset.mode; save(); render(); } });
+$("keySave").addEventListener("click", () => { const v = $("keyIn").value.trim(); if (!v) return; apiKey = v; $("keyIn").value = ""; try { localStorage.setItem("gesprek.key", v); } catch (e) {} sample = makeSample(); $("noSample").hidden = true; renderSpend(); render(); });
+$("models").addEventListener("click", e => { const b = e.target.closest("[data-model]"); if (!b) return; model = b.dataset.model; try { localStorage.setItem("gesprek.model", model); } catch (er) {} renderSpend(); });
+const _render0 = render; render = function () { _render0(); try { renderSpend(); } catch (e) {} };
+$("newBtn").addEventListener("click", () => { if (!busy && !reviewing) start(state.scene); });
+$("endBtn").addEventListener("click", () => { if (!busy && !reviewing && sample && yourCount(state) >= 2) finish(); });
+
+if (!state.turns.length) start(state.scene); else render();
+(async () => {
+  sample = makeSample();
+  $("noSample").hidden = !!sample;
+  renderSpend();
+  try { const u = await (await fetch("/api/claude/usage", { cache: "no-store" })).json(); if (u && u.configured) { serverClaude = true; sample = makeSample(); $("noSample").hidden = true; renderSpend(); render(); } } catch (e) {}
+  render();
+})();
+</script>
+
+
+</body></html>

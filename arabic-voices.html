@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arabic voice test</title>
+<style>
+  :root { --bg:#141018; --card:#1f1926; --line:#3a2f45; --text:#f5efe8; --muted:#b9adbf; --accent:#f2b35e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.5 system-ui, sans-serif; padding:32px 16px; }
+  main { max-width:1100px; margin:0 auto; display:flex; flex-direction:column; gap:20px; }
+  h1 { margin:0; font-size:32px; }
+  p { margin:0; color:var(--muted); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; display:flex; flex-direction:column; gap:12px; }
+  .warn { border-color:#b5453e; }
+  .row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  button { font:inherit; color:var(--text); background:#2c2435; border:1px solid var(--line); border-radius:8px; min-height:36px; padding:0 12px; cursor:pointer; }
+  button:hover { border-color:var(--accent); }
+  button.on { background:var(--accent); color:#2a1606; border-color:var(--accent); }
+  table { width:100%; border-collapse:collapse; }
+  th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); }
+  .ar { font-size:26px; line-height:1.6; direction:rtl; text-align:right; font-family:"Segoe UI", "Noto Naskh Arabic", serif; }
+  .tr { color:var(--muted); font-size:14px; }
+  textarea { width:100%; font-size:24px; direction:rtl; background:#2c2435; color:var(--text); border:1px solid var(--line); border-radius:8px; padding:10px; }
+  label { color:var(--muted); font-size:14px; }
+  .voice { display:inline-flex; gap:6px; align-items:center; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Arabic voice test</h1>
+  <p>Open this page in <b>Microsoft Edge</b>: these are the same neural voices <code>generate_audio.py</code> records with, so what you hear here is what the app will play. Pick a voice at the top, then play any sentence. Compare the Standard (MSA) and Khaleeji columns.</p>
+
+  <div class="card" id="noVoices" hidden>
+    <b>No Arabic voices found.</b>
+    <p>This browser has no Arabic voices. Open the page in Microsoft Edge (Chrome doesn't have Microsoft's natural voices).</p>
+  </div>
+
+  <section class="card">
+    <b>Voices</b>
+    <div id="voices" class="row"></div>
+    <div class="row">
+      <label for="rate">Speed <span id="rateOut">0.85×</span></label>
+      <input id="rate" type="range" min="0.5" max="1.2" step="0.05" value="0.85">
+      <button type="button" id="all">Play the selected sentence in every voice</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <table>
+      <thead><tr><th>English</th><th>Standard Arabic (MSA)</th><th>Khaleeji (Saudi)</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <b>Try your own</b>
+    <textarea id="own" rows="2">مَرْحَبًا، كَيْفَ حَالُكَ الْيَوْمَ؟</textarea>
+    <div class="row"><button type="button" id="playOwn">Play with the selected voice</button></div>
+  </section>
+</main>
+<script>
+const SENTENCES = [
+  ["How are you?",          "كَيْفَ حَالُكَ؟",               "kayfa ḥāluka?",              "شْلُونَكْ؟",               "shlōnak?"],
+  ["What do you want?",     "مَاذَا تُرِيدُ؟",               "mādhā turīd?",               "وِشْ تَبِي؟",              "wish tabi?"],
+  ["I want to go now.",     "أُرِيدُ أَنْ أَذْهَبَ الْآنَ.",   "urīdu an adhhaba al-ān.",    "أَبِي أَرُوحْ الْحِينْ.",   "abi arūḥ al-ḥīn."],
+  ["I don't know.",         "لَا أَعْرِفُ.",                 "lā aʿrif.",                  "مَا أَدْرِي.",             "mā adri."],
+  ["Very good!",            "جَيِّدٌ جِدًّا!",                "jayyidun jiddan!",           "مَرَّة زِينْ!",            "marra zēn!"],
+  ["Where are you going?",  "إِلَى أَيْنَ تَذْهَبُ؟",          "ilā ayna tadhhab?",          "وِينْ رَايِحْ؟",           "wēn rāyiḥ?"],
+];
+let voices = [], chosen = null, selectedRow = 0;
+const $ = id => document.getElementById(id);
+const label = v => v.name.replace(/^Microsoft /, "").replace(/ Online \(Natural\)/, "").replace(/ - Arabic/, " ·");
+
+function loadVoices() {
+  voices = speechSynthesis.getVoices().filter(v => /^ar[-_]/i.test(v.lang))
+    .sort((a, b) => a.lang.localeCompare(b.lang) || a.name.localeCompare(b.name));
+  $("noVoices").hidden = voices.length > 0;
+  if (!chosen || !voices.includes(chosen)) chosen = voices.find(v => /ar-SA/i.test(v.lang)) || voices[0] || null;
+  $("voices").innerHTML = "";
+  voices.forEach(v => {
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = `${label(v)} (${v.lang})`;
+    b.className = v === chosen ? "on" : "";
+    b.onclick = () => { chosen = v; loadVoices(); say("مَرْحَبًا", v); };
+    $("voices").appendChild(b);
+  });
+}
+function say(text, voice = chosen) {
+  return new Promise(resolve => {
+    const u = new SpeechSynthesisUtterance(text);
+    if (voice) { u.voice = voice; u.lang = voice.lang; } else u.lang = "ar-SA";
+    u.rate = +$("rate").value;
+    u.onend = u.onerror = resolve;
+    speechSynthesis.speak(u);
+  });
+}
+function renderRows() {
+  $("rows").innerHTML = "";
+  SENTENCES.forEach(([en, msa, msaTr, kh, khTr], i) => {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td>${en}</td>
+      <td><div class="ar" lang="ar">${msa}</div><div class="tr">${msaTr}</div><button type="button" data-i="${i}" data-k="msa">▶ MSA</button></td>
+      <td><div class="ar" lang="ar">${kh}</div><div class="tr">${khTr}</div><button type="button" data-i="${i}" data-k="kh">▶ Khaleeji</button></td>`;
+    $("rows").appendChild(tr);
+  });
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-i]"); if (!b) return;
+  selectedRow = +b.dataset.i;
+  speechSynthesis.cancel();
+  const s = SENTENCES[selectedRow];
+  say(b.dataset.k === "msa" ? s[1] : s[3]);
+});
+$("all").onclick = async () => {
+  speechSynthesis.cancel();
+  const s = SENTENCES[selectedRow];
+  for (const v of voices) { await say(s[3], v); await new Promise(r => setTimeout(r, 400)); }
+};
+$("playOwn").onclick = () => { speechSynthesis.cancel(); say($("own").value); };
+$("rate").oninput = e => $("rateOut").textContent = (+e.target.value).toFixed(2).replace(/0$/, "") + "×";
+renderRows(); loadVoices(); speechSynthesis.onvoiceschanged = loadVoices;
+</script>
+</body>
+</html>

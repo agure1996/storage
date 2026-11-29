@@ -1,0 +1,20 @@
+{{!--
+  Fake Claude: marks the learner's last Gesprek message and plays the conversation partner.
+  Mirrors the JSON the Gesprek page asks for in markPrompt(): feedback + reply + ended.
+  Scene lines come from the mapping's transformerParameters (one mapping per scene).
+
+  Rules (simple, but honest: nothing is invented about what the learner wrote):
+   - English in the message  -> score 0, the Dutch they need, as the real prompt instructs.
+   - Typed and starts lower-case -> score 4 with one "capital" issue (skipped for spoken messages).
+   - Otherwise -> score 5, no issues.
+   - The partner says goodbye and "ended" becomes true from learner message 6 on.
+--}}
+{{#assign 'prompt'}}{{jsonPath request.body '$.messages[0].content'}}{{/assign}}
+{{regexExtract prompt 'last message to mark: """([\s\S]*?)"""' 'said'}}
+{{regexExtract prompt 'This is learner message (\d+) of (\d+)' 'turn'}}
+{{regexExtract said.0 '^(\S+)([\s\S]*)$' 'words'}}
+{{#assign 'capitalised'}}{{capitalize words.0}}{{words.1}}{{/assign}}
+{{#assign 'ended'}}{{#if (gte (math turn.0 '+' 0) 6)}}true{{else}}false{{/if}}{{/assign}}
+{{#assign 'line'}}{{#if (gte (math turn.0 '+' 0) 6)}}5{{else}}{{math turn.0 '-' 1}}{{/if}}{{/assign}}
+{{#assign 'inner'}}{"feedback":{{#if (matches said.0 '(?is).*\b(the|and|please|want|have|how do you say|what is|thank you|i am|i want|i would like)\b.*')}}{"score":0,"verdict":"Try it in Dutch","corrected":{{toJson parameters.dutchHelp}},"natural":{{toJson parameters.dutchHelp}},"issues":[{"type":"english","wrong":{{toJson said.0}},"right":{{toJson parameters.dutchHelp}},"why":"Say it in Dutch, even if it's simple."}],"good":""}{{else}}{{#if (and (matches said.0 '^[a-z][\s\S]*') (not (contains prompt 'this message was SPOKEN')))}}{"score":4,"verdict":"Good, one small slip","corrected":{{toJson capitalised}},"natural":{{toJson capitalised}},"issues":[{"type":"capital","wrong":{{toJson words.0}},"right":{{toJson (capitalize words.0)}},"why":"Start a sentence with a capital letter."}],"good":"Clear and easy to understand."}{{else}}{"score":5,"verdict":"Correct and natural","corrected":{{toJson said.0}},"natural":{{toJson said.0}},"issues":[],"good":"Clear and easy to understand."}{{/if}}{{/if}},"reply":{"nl":{{toJson (lookup (lookup parameters.replies (math line '+' 0)) 0)}},"en":{{toJson (lookup (lookup parameters.replies (math line '+' 0)) 1)}} },"ended":{{ended}} }{{/assign}}
+{"id":"msg_fake_{{randomValue length=24 type='ALPHANUMERIC'}}","type":"message","role":"assistant","model":{{toJson (jsonPath request.body '$.model')}},"content":[{"type":"text","text":{{toJson inner}} }],"stop_reason":"end_turn","stop_sequence":null,"usage":{"input_tokens":{{math (size prompt) '/' 4}},"output_tokens":{{math (size inner) '/' 3}} }}

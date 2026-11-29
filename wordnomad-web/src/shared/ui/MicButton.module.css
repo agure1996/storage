@@ -1,0 +1,145 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* Round when idle; a pill while listening (the width eases out, the press squashes it a little). */
+.mic {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  border: none;
+  border-radius: var(--radius-pill);
+  background: var(--action);
+  color: var(--action-ink);
+  cursor: pointer;
+  overflow: hidden;
+  transition:
+    width 260ms var(--ease),
+    padding 260ms var(--ease),
+    transform 160ms var(--ease);
+}
+
+.mic:hover {
+  background: var(--action-hover);
+}
+
+.mic:active {
+  transform: scale(0.95);
+}
+
+.mic svg {
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.md {
+  width: 48px;
+  height: 48px;
+}
+
+.md svg {
+  width: 20px;
+  height: 20px;
+}
+
+.lg {
+  width: 68px;
+  height: 68px;
+}
+
+.lg svg {
+  width: 26px;
+  height: 26px;
+}
+
+.md.live {
+  width: 200px;
+  padding: 0 var(--space-4);
+}
+
+.lg.live {
+  width: 248px;
+  padding: 0 var(--space-6);
+}
+
+.eq {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 28px;
+}
+
+.eq span {
+  width: 3px;
+  height: 5px;
+  border-radius: 3px;
+  background: currentColor;
+  animation: eq 900ms ease-in-out infinite;
+}
+
+@keyframes eq {
+  0%,
+  100% {
+    height: 5px;
+  }
+  50% {
+    height: 24px;
+  }
+}
+
+.time {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+}
+
+.stop {
+  width: 12px;
+  height: 12px;
+  flex: none;
+  border-radius: 3px;
+  background: #e8473a;
+}
+
+.note {
+  min-height: 1.4em;
+  font-size: var(--text-sm);
+  color: var(--muted);
+  text-align: center;
+  max-width: 420px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eq span {
+    height: 14px;
+  }
+}
+
+/* Getting ready: a soft ring pulses out from the button until the recogniser is hearing. */
+.starting {
+  animation: mic-ready 900ms var(--ease) infinite;
+}
+
+@keyframes mic-ready {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--action) 35%, transparent);
+  }
+
+  100% {
+    box-shadow: 0 0 0 12px color-mix(in srgb, var(--action) 0%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .starting {
+    animation: none;
+    opacity: 0.8;
+  }
+}

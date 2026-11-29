@@ -1,0 +1,4 @@
+{{!-- Fake Claude: any other valid prompt. A short Dutch reply, so new features still get a well-formed answer. --}}
+{{#assign 'prompt'}}{{jsonPath request.body '$.messages[0].content'}}{{/assign}}
+{{#assign 'inner'}}Dit is een nep-antwoord van de lokale test-Claude. (This is a fake reply from the local test Claude: no real model was called.){{/assign}}
+{"id":"msg_fake_{{randomValue length=24 type='ALPHANUMERIC'}}","type":"message","role":"assistant","model":{{toJson (jsonPath request.body '$.model')}},"content":[{"type":"text","text":{{toJson inner}} }],"stop_reason":"end_turn","stop_sequence":null,"usage":{"input_tokens":{{math (size prompt) '/' 4}},"output_tokens":{{math (size inner) '/' 3}} }}

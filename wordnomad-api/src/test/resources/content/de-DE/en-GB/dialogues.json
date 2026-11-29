@@ -1,0 +1,11 @@
+[
+ {
+  "id": "broken",
+  "level": "A0",
+  "title": "Kaputt",
+  "translation": "Broken",
+  "speakers": [{ "name": "Anna", "voice": "FEMALE" }, { "name": "Ben", "voice": "MALE" }],
+  "lines": [{ "speaker": 0, "text": "Hallo.", "translation": "Hello." }],
+  "questions": [{ "question": "Who is it?", "options": ["Anna", "Ben"], "answer": 3 }]
+ }
+]

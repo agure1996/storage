@@ -1,0 +1,218 @@
+/*
+ * WordNomad design tokens. Every colour, size and space in the app comes from here; components use the semantic
+ * names (--surface, --action, --muted …), never raw hex values.
+ *
+ * The system: liquid glass on a bento grid, with small Health-style charts inside the tiles.
+ * - The page is an aurora: a pale ground, two big blurred colour fields and, faintly, your own weakest words in a
+ *   large italic serif (see app/layout/Backdrop.tsx). Those four values (--ground, --aurora-1, --aurora-2,
+ *   --aurora-words) are the mood, set by shared/lib/moods.ts from the time of day, the course and its holidays.
+ * - Panels are glass (global.css → .glass): a translucent fill, a bright inner edge and a sheen. Text never sits on
+ *   bare glass below AA: the fill is strong enough that every text token passes on it.
+ * - Colour means one thing everywhere and never changes with the mood: fading red, words/known blue, tonight orange,
+ *   level teal, listening/right green. Strong words are ink, lost words grey.
+ * - The primary action is an ink pill. Geist for everything, JetBrains Mono for figures, Instrument Serif only for
+ *   the background words.
+ *
+ * Light by default; <html data-theme="dark"> is the night. Older names (--glass-bg, --well …) stay as aliases.
+ */
+:root,
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  /* The mood (moods.ts overrides these four on <html>); evening is the default. */
+  --ground: #eef1f5;
+  --aurora-1: #b9d1f1;
+  --aurora-2: #f5d2b6;
+  --aurora-words: rgba(29, 79, 168, 0.12);
+
+  /* Surfaces: glass panel, a well or row inside it, the chosen item (a white pill). */
+  --surface: rgba(255, 255, 255, 0.5);
+  --surface-solid: #f8f9fb;
+  --raised: rgba(255, 255, 255, 0.55);
+  --active: rgba(255, 255, 255, 0.92);
+  --hover: rgba(255, 255, 255, 0.68);
+  /* The chosen pill's edge, so a white pill reads on white glass. */
+  --active-edge: rgba(17, 24, 39, 0.1);
+  /* Glass light: the inner edge, the inner glow, the sheen, the outer hairline. */
+  --glass-hi: rgba(255, 255, 255, 0.95);
+  --glass-glow: rgba(255, 255, 255, 0.35);
+  --glass-sheen: rgba(255, 255, 255, 0.5);
+  --border: rgba(17, 24, 39, 0.07);
+  --rule: rgba(17, 24, 39, 0.07);
+  --control: rgba(17, 24, 39, 0.2);
+
+  /* Text, each at least 4.5:1 on a glass panel over the palest ground. */
+  --text: #16181d;
+  --soft: #2f343e;
+  --muted: #4b5161;
+  --faint: #5f6575;
+
+  /* The primary action: an ink pill. Links are the words blue. */
+  --action: #16181d;
+  --action-hover: #2b2f38;
+  --action-ink: #ffffff;
+  --action-text: #1f5fb8;
+  --action-soft: rgba(255, 255, 255, 0.8);
+  --action-soft-edge: rgba(17, 24, 39, 0.18);
+
+  /* Meaning on data: the same in every mood. */
+  --fading: #c4352a;
+  --fading-soft: rgba(211, 58, 44, 0.1);
+  --known: #1f5fb8;
+  --known-dim: #8fb0e3;
+  --known-soft: rgba(31, 111, 209, 0.1);
+  --right: #237a3e;
+  --right-ink: #ffffff;
+  --right-soft: rgba(47, 158, 68, 0.12);
+  --tonight: #a94f04;
+  --tonight-mark: #e8730c;
+  --tonight-soft: rgba(232, 115, 12, 0.2);
+  --level: #0b7b70;
+  --level-soft: rgba(15, 138, 126, 0.2);
+  --strong: #16181d;
+  --lost: #8b90a0;
+
+  --focus: #1f5fb8;
+  --track: rgba(17, 24, 39, 0.08);
+  --overlay-shadow: 0 24px 60px -24px rgba(29, 79, 168, 0.35), 0 0 0 1px rgba(17, 24, 39, 0.06);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --ground: #0b0e14;
+  --aurora-1: #1d3a72;
+  --aurora-2: #3d2458;
+  --aurora-words: rgba(150, 180, 255, 0.08);
+
+  --surface: rgba(22, 27, 38, 0.62);
+  --surface-solid: #151a24;
+  --raised: rgba(255, 255, 255, 0.06);
+  --active: rgba(255, 255, 255, 0.16);
+  --hover: rgba(255, 255, 255, 0.09);
+  --active-edge: rgba(255, 255, 255, 0.1);
+  --glass-hi: rgba(255, 255, 255, 0.2);
+  --glass-glow: rgba(255, 255, 255, 0.03);
+  --glass-sheen: rgba(255, 255, 255, 0.08);
+  --border: rgba(255, 255, 255, 0.08);
+  --rule: rgba(255, 255, 255, 0.07);
+  --control: rgba(255, 255, 255, 0.24);
+
+  --text: #eef1f7;
+  --soft: #d3d8e2;
+  --muted: #a9b0c0;
+  --faint: #959cad;
+
+  --action: #eef1f7;
+  --action-hover: #ffffff;
+  --action-ink: #0b0e14;
+  --action-text: #8db8ff;
+  --action-soft: rgba(255, 255, 255, 0.14);
+  --action-soft-edge: rgba(255, 255, 255, 0.3);
+
+  --fading: #ff8072;
+  --fading-soft: rgba(255, 128, 114, 0.14);
+  --known: #8db8ff;
+  --known-dim: #4a6aa3;
+  --known-soft: rgba(141, 184, 255, 0.14);
+  --right: #6fd896;
+  --right-ink: #07210f;
+  --right-soft: rgba(111, 216, 150, 0.14);
+  --tonight: #ffa24d;
+  --tonight-mark: #ff9a3d;
+  --tonight-soft: rgba(255, 154, 61, 0.24);
+  --level: #4fd6c3;
+  --level-soft: rgba(79, 214, 195, 0.22);
+  --strong: #eef1f7;
+  --lost: #7d8496;
+
+  --focus: #8db8ff;
+  --track: rgba(255, 255, 255, 0.1);
+  --overlay-shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+:root {
+  /* Older names, mapped onto the glass system. New code uses the names above. */
+  --glass-bg: var(--surface);
+  --glass-edge: var(--border);
+  --well: var(--raised);
+  --selected: var(--active);
+  --lens: var(--surface);
+  --line: var(--border);
+  --action-fill: var(--action);
+  --action-edge: var(--action);
+  --title-shadow: none;
+
+  /* Type. Geist has no flag glyphs, so flags fall through to the flags-only font (Windows, see main.tsx). */
+  --font-ui: 'Geist Variable', 'Twemoji Country Flags', system-ui, sans-serif;
+  --font-human: var(--font-ui);
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 15px;
+  --text-lg: 16px;
+  --text-xl: 20px;
+  --text-2xl: 26px;
+  --text-display: 44px;
+  --text-figure: 52px;
+
+  /*
+   * Layers. Glass is only for panels that scroll with the page (they never overlap each other). Anything that stays
+   * put while the page scrolls under it (the top bar, the phone's tab bar, the chat composer) is "chrome": the page
+   * colour, almost opaque, with a strong blur, so nothing readable shows through. Popups are solid.
+   */
+  --chrome: color-mix(in srgb, var(--ground) 94%, transparent);
+  --chrome-blur: blur(24px) saturate(140%);
+  /* How tall the top bar is, so pinned panels stop below it instead of under it. */
+  --top-bar-height: 76px;
+  /* The app's zoom (appearance.ts sets it with the zoom itself), for lengths measured against the window. */
+  --zoom: 1;
+
+  /* Space: one 4px scale. */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 48px;
+
+  /* Shape: soft, stepping down as things nest (panel 28, row 16, control 12, chip 8, pill). */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-row: 16px;
+  --radius-lg: 28px;
+  --radius-hero: 34px;
+  --radius-pill: 999px;
+
+  /* Size */
+  --control-height: 40px;
+  --content-max: 1184px;
+  --gap: 16px;
+
+  /* Text alignment that follows the page's direction (the interface language's: see LanguageProvider). */
+  --align-start: left;
+  --align-end: right;
+
+  /* Motion: feedback only (press, hover, focus, a card turning over). */
+  --ease: cubic-bezier(0.23, 1, 0.32, 1);
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Over a photo the glass is a little more solid, so text on it reads as well as over the aurora. */
+:root[data-backdrop='photo'] {
+  --surface: rgba(255, 255, 255, 0.66);
+  --raised: rgba(255, 255, 255, 0.6);
+}
+
+:root[data-backdrop='photo'][data-theme='dark'] {
+  --surface: rgba(16, 20, 28, 0.7);
+  --raised: rgba(255, 255, 255, 0.07);
+}
+
+:root[dir='rtl'] {
+  --align-start: right;
+  --align-end: left;
+}

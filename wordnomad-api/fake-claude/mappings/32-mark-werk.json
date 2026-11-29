@@ -1,0 +1,61 @@
+{
+  "name": "Gesprek: mark a message in the werk scene (Femke) and reply as Femke",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "bodyPatterns": [
+      {
+        "contains": "marks the learner's LAST message"
+      },
+      {
+        "contains": "2. The conversation partner: Femke"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "request-id": "req_fake_{{randomValue length=24 type='ALPHANUMERIC'}}"
+    },
+    "bodyFileName": "mark-response.hbs",
+    "transformers": [
+      "response-template"
+    ],
+    "transformerParameters": {
+      "dutchHelp": "Ik ben software engineer.",
+      "replies": [
+        [
+          "Cool! In welk team zit je?",
+          "Cool! Which team are you in?"
+        ],
+        [
+          "Leuk team. Hoe lang werk je hier al?",
+          "Nice team. How long have you worked here?"
+        ],
+        [
+          "En wat doe je meestal op een dag?",
+          "And what do you usually do in a day?"
+        ],
+        [
+          "Zullen we samen lunchen?",
+          "Shall we have lunch together?"
+        ],
+        [
+          "Om twaalf uur in de kantine?",
+          "At twelve in the canteen?"
+        ],
+        [
+          "Top, tot straks bij de lunch!",
+          "Great, see you at lunch!"
+        ]
+      ]
+    },
+    "delayDistribution": {
+      "type": "uniform",
+      "lower": 600,
+      "upper": 1600
+    }
+  }
+}

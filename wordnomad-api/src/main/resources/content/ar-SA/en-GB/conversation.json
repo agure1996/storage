@@ -1,0 +1,972 @@
+{
+  "scenes": [
+    {
+      "id": "gahwa",
+      "label": "في المقهى",
+      "partner": "نورة",
+      "partnerVoice": "FEMALE",
+      "place": "Coffee shop, Riyadh",
+      "goal": "Order a drink and something sweet, then ask how much it is.",
+      "role": "Noura, a friendly barista at a coffee shop in Riyadh. Take the order, ask one follow-up (hot or cold, size, something sweet), say the price, then say goodbye.",
+      "openingLine": "هلا والله! حياك، وش تبي تشرب؟",
+      "openingTranslation": "Hello and welcome! What would you like to drink?",
+      "dialect": "ar-AE"
+    },
+    {
+      "id": "taaruf",
+      "label": "التعارف",
+      "partner": "سلطان",
+      "partnerVoice": "MALE",
+      "place": "New neighbour, Dubai",
+      "goal": "Say your name, where you are from, where you live and what work you do.",
+      "role": "Sultan, a new neighbour in Dubai getting to know the learner: name, where they are from, where they live, their work, then a warm goodbye.",
+      "openingLine": "السلام عليكم! أنا سلطان، جارك الجديد. شسمك؟",
+      "openingTranslation": "Peace be upon you! I'm Sultan, your new neighbour. What's your name?",
+      "dialect": "ar-AE"
+    },
+    {
+      "id": "souq",
+      "label": "في السوق",
+      "partner": "أبو خالد",
+      "partnerVoice": "MALE",
+      "place": "Market stall, Sharjah",
+      "goal": "Ask the price of dates and coffee, haggle a little, and buy something.",
+      "role": "Abu Khalid, a cheerful trader at a market stall in Sharjah selling dates, Arabic coffee and spices. Say prices, accept a small discount after some friendly haggling, then wrap up the sale.",
+      "openingLine": "يا هلا! تفضل، عندنا تمر خلاص وقهوة عربية. وش تبي؟",
+      "openingTranslation": "Welcome! Please, we have Khalas dates and Arabic coffee. What would you like?",
+      "dialect": "ar-AE"
+    },
+    {
+      "id": "taxi",
+      "label": "في التاكسي",
+      "partner": "فهد",
+      "partnerVoice": "MALE",
+      "place": "Taxi, Jeddah",
+      "goal": "Say where you want to go, ask how long it takes, and pay at the end.",
+      "role": "Fahad, a talkative taxi driver in Jeddah. Ask where the learner is going, say roughly how long it takes, chat briefly about the traffic or the weather, then say the fare and goodbye.",
+      "openingLine": "مساء الخير! وين تبي تروح؟",
+      "openingTranslation": "Good evening! Where do you want to go?",
+      "dialect": "ar-AE"
+    },
+    {
+      "id": "usbuu",
+      "label": "نهاية الأسبوع",
+      "partner": "مريم",
+      "partnerVoice": "FEMALE",
+      "place": "Friend, on the phone",
+      "goal": "Say what you did last weekend and make a plan for the next one.",
+      "role": "Maryam, a friend on the phone in Abu Dhabi. Ask how the learner is and what they did at the weekend, share something she did, then agree on a plan together (the beach, the mall, dinner).",
+      "openingLine": "هلا! شلونك؟ شو سويت في الويكند؟",
+      "openingTranslation": "Hi! How are you? What did you do at the weekend?",
+      "dialect": "ar-AE"
+    },
+    {
+      "id": "hurr",
+      "label": "محادثة حرة",
+      "partner": "ريم",
+      "partnerVoice": "FEMALE",
+      "place": "Anywhere",
+      "goal": "Talk about anything you like for a few messages.",
+      "role": "Reem, a friendly Emirati who is happy to chat about anything: follow the learner's lead, react, and share a little about herself.",
+      "openingLine": "مرحبا! كيف حالك اليوم؟ عن شو تحب نسولف؟",
+      "openingTranslation": "Hello! How are you today? What would you like to chat about?",
+      "dialect": "ar-AE"
+    },
+    {
+      "id": "koshary",
+      "label": "في محل الكشري",
+      "partner": "عم سيد",
+      "partnerVoice": "MALE",
+      "place": "Koshary shop, Downtown Cairo",
+      "goal": "Order koshary (small or large, with or without extras), ask how much it is, and pay.",
+      "role": "Am Sayed, a fast, joking koshary seller in Downtown Cairo. Ask small or large, offer extra fried onions or hot sauce, say the price, and send the learner off with a blessing.",
+      "openingLine": "أهلا يا باشا! كشري صغير ولا كبير؟",
+      "openingTranslation": "Hi boss! Small or large koshary?",
+      "dialect": "ar-EG"
+    },
+    {
+      "id": "taksi-masr",
+      "label": "في التاكسي",
+      "partner": "عم حسن",
+      "partnerVoice": "MALE",
+      "place": "Taxi, Cairo",
+      "goal": "Say where you want to go, agree a price before you set off, and chat about the traffic.",
+      "role": "Am Hassan, a chatty Cairo taxi driver with no meter. Ask where to, name a price that is a bit high, accept a little less after friendly haggling, complain cheerfully about the traffic, then say goodbye.",
+      "openingLine": "اتفضل يا أستاذ، على فين إن شاء الله؟",
+      "openingTranslation": "Please, sir, where to, God willing?",
+      "dialect": "ar-EG"
+    },
+    {
+      "id": "metro",
+      "label": "في المترو",
+      "partner": "منى",
+      "partnerVoice": "FEMALE",
+      "place": "Metro station, Cairo",
+      "goal": "Ask how to get to Tahrir Square, which line and stop, and buy a ticket.",
+      "role": "Mona, a helpful woman working at a Cairo metro ticket window. Explain the stop (Sadat, for Tahrir) and the line, sell a ticket, say the price, and wish a good trip.",
+      "openingLine": "أيوه يا فندم، أقدر أساعدك في إيه؟",
+      "openingTranslation": "Yes, sir/madam, how can I help you?",
+      "dialect": "ar-EG"
+    },
+    {
+      "id": "khan",
+      "label": "في خان الخليلي",
+      "partner": "الحاج محمود",
+      "partnerVoice": "MALE",
+      "place": "Khan el-Khalili bazaar, Cairo",
+      "goal": "Ask the price of a lantern, haggle it down, and buy it.",
+      "role": "Hagg Mahmoud, a charming old trader in Khan el-Khalili selling lanterns and souvenirs. Start with a high price, haggle with humour, give a final 'special' price, and thank the learner warmly.",
+      "openingLine": "اتفضل، اتفرج براحتك! الفانوس ده عاجبك؟",
+      "openingTranslation": "Come in, look around as you like! Do you like this lantern?",
+      "dialect": "ar-EG"
+    },
+    {
+      "id": "kushk",
+      "label": "في الكشك",
+      "partner": "عم رمضان",
+      "partnerVoice": "MALE",
+      "place": "Street kiosk, Cairo",
+      "goal": "Buy a cold drink and phone credit, and check the total.",
+      "role": "Am Ramadan, an easy-going kiosk owner on a Cairo street. Ask what the learner wants, ask which network for the phone credit, add up the total, and give the change with a joke.",
+      "openingLine": "أؤمر يا باشا، عايز إيه؟",
+      "openingTranslation": "At your service, boss, what do you want?",
+      "dialect": "ar-EG"
+    },
+    {
+      "id": "geran",
+      "label": "الجيران",
+      "partner": "دينا",
+      "partnerVoice": "FEMALE",
+      "place": "New neighbour, Maadi, Cairo",
+      "goal": "Say your name, where you are from, what you do, and how long you have lived here.",
+      "role": "Dina, a friendly new neighbour in Maadi, Cairo, getting to know the learner: name, where they are from, their work, how long they have been in Cairo. Invite them for tea, then say goodbye.",
+      "openingLine": "أهلا! أنا دينا، جارتك الجديدة. اسمك إيه؟",
+      "openingTranslation": "Hi! I'm Dina, your new neighbour. What's your name?",
+      "dialect": "ar-EG"
+    },
+    {
+      "id": "dardasha",
+      "label": "دردشة",
+      "partner": "كريم",
+      "partnerVoice": "MALE",
+      "place": "Café, Zamalek, Cairo",
+      "goal": "Talk about anything you like for a few messages.",
+      "role": "Karim, a relaxed young Cairene at a café in Zamalek who is happy to chat about anything: follow the learner's lead, react, joke a little, and share something about himself.",
+      "openingLine": "أهلا! عامل إيه النهارده؟ نتكلم في إيه؟",
+      "openingTranslation": "Hi! How are you doing today? What shall we talk about?",
+      "dialect": "ar-EG"
+    }
+  ],
+  "styles": [
+    {
+      "id": "fusha",
+      "label": "الفصحى (MSA)",
+      "note": "Clear Modern Standard Arabic, like the news or a textbook. Easiest to read.",
+      "rule": "Speak clear, simple Modern Standard Arabic (fusha), like a friendly teacher playing the role. No dialect words.",
+      "naturalVersion": ", in simple Modern Standard Arabic",
+      "asksEveryTurn": true
+    },
+    {
+      "id": "khaleeji",
+      "label": "خليجي (Gulf)",
+      "note": "Clear Gulf Arabic (Saudi/Emirati): شلونك، وش، أبي. Spoken slowly and simply.",
+      "rule": "Speak clear, simple Gulf Arabic as used between Saudi Arabia and the UAE (e.g. شلونك/كيفك، وش/شو، أبي، وايد، زين، الحين), like a patient friend. Avoid heavy local slang.",
+      "naturalVersion": ", in everyday Gulf Arabic",
+      "asksEveryTurn": true,
+      "dialect": "ar-AE"
+    },
+    {
+      "id": "local",
+      "label": "مثل أهل الخليج",
+      "note": "Relaxed, real Gulf speech with everyday expressions. Hardest to follow.",
+      "rule": "Speak like a relaxed young local from the Gulf today: Khaleeji throughout, everyday expressions people really use (هلا والله، يا هلا، تمام، إن شاء الله، ما عليه، يالله، أكيد، والله؟، زين), common English loanwords Gulf people use (ويكند، أوكي، سوري), and reactions without questions. Stay friendly and understandable for the learner's level: short sentences, no obscure local words.",
+      "naturalVersion": ", the way a relaxed young Gulf local would say it",
+      "asksEveryTurn": false,
+      "dialect": "ar-AE"
+    },
+    {
+      "id": "masri",
+      "label": "مصري (Egyptian)",
+      "note": "Everyday Cairo Arabic: إزيك، عايز، إيه، كويس. The most widely understood dialect, from films and TV.",
+      "rule": "Speak clear, simple Egyptian Arabic as spoken in Cairo (e.g. إزيك، عامل إيه، عايز/عايزة، إيه، فين، كويس، دلوقتي، أوي، ماشي، تمام), like a patient, friendly Cairene. Avoid heavy slang.",
+      "naturalVersion": ", in everyday Egyptian (Cairo) Arabic",
+      "asksEveryTurn": true,
+      "dialect": "ar-EG"
+    }
+  ],
+  "learnerFocus": "masculine/feminine agreement (verbs, adjectives, and addressing a man vs a woman: انت/انتي), the article ال and sun letters, ة vs ه and ى vs ي spelling, hamza seats (أ/إ/ء), confusing similar letters (ح/ه، ع/ء، ص/س، ض/ظ، ق/ك), verb-subject agreement, idafa (possessive) without ال on the first word, English word order slipping in, English words slipping in",
+  "profiles": [
+    {
+      "dialect": "ar-AE",
+      "summary": "Gulf Arabic as Saudis and Emiratis share it: warm, generous with greetings and blessings, quick to welcome you. ق is usually said g (قهوة, gahwa).",
+      "habits": [
+        "Greetings come in pairs: every greeting has a fixed, warmer reply, and saying more back is expected (هلا → هلا والله).",
+        "One greeting asks how you are several times (شلونك؟ شلون الأهل؟ عساك طيب؟): answer each with الحمد لله.",
+        "Hospitality first: guests hear حياك or يا هلا and are offered coffee and dates. Refusing once is polite; the host insists.",
+        "God is in everyday talk: إن شاء الله for any plan, ما شاء الله for praise, الحمد لله after 'how are you'.",
+        "Respect follows age: طال عمرك to elders and officials, يا خوي and يا أختي between equals.",
+        "English slips in for modern life: okay, sorry, weekend, mall."
+      ],
+      "sections": [
+        {
+          "id": "greetings",
+          "title": "Greetings and their replies",
+          "phrases": [
+            {
+              "text": "السلام عليكم",
+              "transliteration": "as-salāmu ʿalēkum",
+              "meaning": "Peace be upon you",
+              "reply": "وعليكم السلام",
+              "replyTransliteration": "wa ʿalēkum as-salām",
+              "note": "The standard greeting: entering a shop, a majlis, or meeting anyone."
+            },
+            {
+              "text": "هلا",
+              "transliteration": "halā",
+              "meaning": "Hi",
+              "reply": "هلا والله",
+              "replyTransliteration": "halā wallāh",
+              "note": "Answer with more warmth than you were given."
+            },
+            {
+              "text": "صباح الخير",
+              "transliteration": "ṣabāḥ il-khēr",
+              "meaning": "Good morning",
+              "reply": "صباح النور",
+              "replyTransliteration": "ṣabāḥ in-nūr"
+            },
+            {
+              "text": "مساء الخير",
+              "transliteration": "masāʾ il-khēr",
+              "meaning": "Good evening",
+              "reply": "مساء النور",
+              "replyTransliteration": "masāʾ in-nūr"
+            },
+            {
+              "text": "شلونك؟",
+              "transliteration": "shlōnak?",
+              "meaning": "How are you?",
+              "reply": "بخير الله يسلمك",
+              "replyTransliteration": "bkhēr, allāh ysallmak",
+              "note": "To a woman: shlōnik. The reply means 'fine, God keep you'."
+            },
+            {
+              "text": "كيف حالك؟",
+              "transliteration": "kēf ḥālak?",
+              "meaning": "How are you?",
+              "reply": "الحمد لله، وانت؟",
+              "replyTransliteration": "il-ḥamdu lillāh, w-inta?"
+            },
+            {
+              "text": "حياك الله",
+              "transliteration": "ḥayyāk allāh",
+              "meaning": "Welcome (God greet you)",
+              "reply": "الله يحييك",
+              "replyTransliteration": "allāh yḥayyīk",
+              "note": "Said to a guest or a customer."
+            },
+            {
+              "text": "مع السلامة",
+              "transliteration": "maʿ as-salāma",
+              "meaning": "Goodbye",
+              "reply": "الله يسلمك",
+              "replyTransliteration": "allāh ysallmak"
+            },
+            {
+              "text": "في أمان الله",
+              "transliteration": "fī amān illāh",
+              "meaning": "Goodbye (in God's safety)",
+              "reply": "في أمان الكريم",
+              "replyTransliteration": "fī amān il-karīm"
+            }
+          ]
+        },
+        {
+          "id": "address",
+          "title": "Calling people",
+          "phrases": [
+            {
+              "text": "يا خوي",
+              "transliteration": "yā khūy",
+              "meaning": "brother, mate",
+              "note": "To a man about your age, even a stranger."
+            },
+            {
+              "text": "يا أختي",
+              "transliteration": "yā ukhti",
+              "meaning": "sister",
+              "note": "To a woman, politely."
+            },
+            {
+              "text": "يا الغالي",
+              "transliteration": "yā l-ghāli",
+              "meaning": "my dear",
+              "note": "Warm, to a friend."
+            },
+            {
+              "text": "طال عمرك",
+              "transliteration": "ṭāl ʿumrak",
+              "meaning": "may your life be long",
+              "note": "Respectful: to elders, officials and customers."
+            },
+            {
+              "text": "يا شيخ",
+              "transliteration": "yā shēkh",
+              "meaning": "sir",
+              "note": "Respect, and friendly between men."
+            },
+            {
+              "text": "يا عمي",
+              "transliteration": "yā ʿammi",
+              "meaning": "uncle",
+              "note": "To an older man, even one you don't know."
+            },
+            {
+              "text": "يا خالة",
+              "transliteration": "yā khāla",
+              "meaning": "auntie",
+              "note": "To an older woman."
+            }
+          ]
+        },
+        {
+          "id": "reactions",
+          "title": "Reactions and little words",
+          "phrases": [
+            {
+              "text": "والله؟",
+              "transliteration": "wallāh?",
+              "meaning": "Really?"
+            },
+            {
+              "text": "زين",
+              "transliteration": "zēn",
+              "meaning": "good, okay"
+            },
+            {
+              "text": "تمام",
+              "transliteration": "tamām",
+              "meaning": "fine, perfect"
+            },
+            {
+              "text": "يعني",
+              "transliteration": "yaʿni",
+              "meaning": "I mean, like",
+              "note": "The everyday filler while you think."
+            },
+            {
+              "text": "أكيد",
+              "transliteration": "akīd",
+              "meaning": "sure"
+            },
+            {
+              "text": "يا سلام",
+              "transliteration": "yā salām",
+              "meaning": "wow, how nice"
+            },
+            {
+              "text": "ما عليه",
+              "transliteration": "mā ʿalēh",
+              "meaning": "never mind, no worries"
+            },
+            {
+              "text": "خلاص",
+              "transliteration": "khalāṣ",
+              "meaning": "done, that's it, enough"
+            },
+            {
+              "text": "يالله",
+              "transliteration": "yalla",
+              "meaning": "come on, let's go"
+            }
+          ]
+        },
+        {
+          "id": "blessings",
+          "title": "Everyday blessings",
+          "phrases": [
+            {
+              "text": "إن شاء الله",
+              "transliteration": "in shāʾ allāh",
+              "meaning": "God willing",
+              "note": "With any future plan, even 'see you tomorrow'."
+            },
+            {
+              "text": "ما شاء الله",
+              "transliteration": "mā shāʾ allāh",
+              "meaning": "what God has willed",
+              "note": "When praising a person, a child or a home, so the praise carries no envy."
+            },
+            {
+              "text": "الحمد لله",
+              "transliteration": "il-ḥamdu lillāh",
+              "meaning": "praise God",
+              "note": "The answer to 'how are you', and after a meal."
+            },
+            {
+              "text": "يعطيك العافية",
+              "transliteration": "yaʿṭīk il-ʿāfya",
+              "meaning": "God give you strength",
+              "reply": "الله يعافيك",
+              "replyTransliteration": "allāh yʿāfīk",
+              "note": "Thanks someone for their work: a waiter, a driver, a colleague."
+            },
+            {
+              "text": "بسم الله",
+              "transliteration": "bismillāh",
+              "meaning": "in God's name",
+              "note": "Before eating, starting something, or offering food."
+            },
+            {
+              "text": "عساك طيب",
+              "transliteration": "ʿasāk ṭayyib",
+              "meaning": "I hope you're well",
+              "reply": "الحمد لله، وانت بعد",
+              "replyTransliteration": "il-ḥamdu lillāh, w-inta baʿad"
+            },
+            {
+              "text": "الله يرحمه",
+              "transliteration": "allāh yarḥamuh",
+              "meaning": "God rest his soul",
+              "note": "When someone mentions a person who has died."
+            }
+          ]
+        },
+        {
+          "id": "politeness",
+          "title": "Politeness and hospitality",
+          "phrases": [
+            {
+              "text": "تفضل",
+              "transliteration": "tfaḍḍal",
+              "meaning": "please, go ahead, come in",
+              "note": "To a woman: tfaḍḍali."
+            },
+            {
+              "text": "لو سمحت",
+              "transliteration": "law samaḥt",
+              "meaning": "excuse me, please"
+            },
+            {
+              "text": "مشكور",
+              "transliteration": "mashkūr",
+              "meaning": "thanks",
+              "reply": "العفو",
+              "replyTransliteration": "il-ʿafu",
+              "note": "To a woman: mashkūra."
+            },
+            {
+              "text": "أبشر",
+              "transliteration": "abshir",
+              "meaning": "sure thing, consider it done",
+              "note": "The very Gulf answer to a request, from shop staff and friends."
+            },
+            {
+              "text": "على راسي",
+              "transliteration": "ʿala rāsi",
+              "meaning": "gladly ('on my head')"
+            },
+            {
+              "text": "ما قصرت",
+              "transliteration": "mā gaṣṣart",
+              "meaning": "you did more than enough",
+              "note": "Warm thanks for help or hospitality."
+            },
+            {
+              "text": "السموحة",
+              "transliteration": "is-samūḥa",
+              "meaning": "sorry, excuse me"
+            },
+            {
+              "text": "تبي قهوة؟",
+              "transliteration": "tabi gahwa?",
+              "meaning": "Would you like coffee?",
+              "note": "Guests are offered coffee. Gently shake the cup when you've had enough."
+            }
+          ]
+        },
+        {
+          "id": "loanwords",
+          "title": "Borrowed words",
+          "phrases": [
+            {
+              "text": "أوكي",
+              "transliteration": "ōkē",
+              "meaning": "okay"
+            },
+            {
+              "text": "سوري",
+              "transliteration": "sōri",
+              "meaning": "sorry"
+            },
+            {
+              "text": "ويكند",
+              "transliteration": "wīkend",
+              "meaning": "weekend"
+            },
+            {
+              "text": "مول",
+              "transliteration": "mōl",
+              "meaning": "mall"
+            },
+            {
+              "text": "موبايل",
+              "transliteration": "mobāyl",
+              "meaning": "mobile phone"
+            },
+            {
+              "text": "باي",
+              "transliteration": "bāy",
+              "meaning": "bye"
+            }
+          ]
+        },
+        {
+          "id": "avoid",
+          "title": "Say this, not that",
+          "phrases": [
+            {
+              "text": "ماذا",
+              "transliteration": "mādhā",
+              "meaning": "what (MSA)",
+              "note": "Say وش (wish) or شو (shū)."
+            },
+            {
+              "text": "أريد",
+              "transliteration": "urīd",
+              "meaning": "I want (MSA)",
+              "note": "Say أبي (abi)."
+            },
+            {
+              "text": "الآن",
+              "transliteration": "al-ān",
+              "meaning": "now (MSA)",
+              "note": "Say الحين (il-ḥīn)."
+            },
+            {
+              "text": "جدا",
+              "transliteration": "jiddan",
+              "meaning": "very (MSA)",
+              "note": "Say وايد (wāyid) or مرة (marra)."
+            },
+            {
+              "text": "إيه",
+              "transliteration": "ēh",
+              "meaning": "what (Egyptian)",
+              "note": "In the Gulf إيه means 'yes'. For 'what', say وش."
+            },
+            {
+              "text": "عايز",
+              "transliteration": "ʿāyiz",
+              "meaning": "I want (Egyptian)",
+              "note": "Say أبي (abi)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dialect": "ar-EG",
+      "summary": "Cairo Arabic, the dialect most Arabs know from films and TV: fast, playful and full of warm titles. ج is said g (gamīl) and ق is a catch in the throat (ʾahwa); both are written as in MSA.",
+      "habits": [
+        "Replies outdo the greeting: صباح الخير gets صباح النور or صباح الفل, and أهلا gets أهلا بيك.",
+        "Everyone gets a title: strangers are باشا, أستاذ or حضرتك; older people are حاج, حاجة or عم; in shops يا فندم.",
+        "Humour and teasing are normal, even with shopkeepers, and a joke usually helps a deal.",
+        "Haggling is expected at markets and in taxis without a meter: start low, smile, and walk away slowly.",
+        "God is in everyday talk: إن شاء الله, الحمد لله, and thanks are often a blessing back (ربنا يخليك).",
+        "'Not' wraps the verb: ما…ش around verbs (مبحبش, I don't like) and مش before everything else (مش عارف).",
+        "English and French slip in: ميرسي, أوكيه, سوري, بونسوار."
+      ],
+      "sections": [
+        {
+          "id": "greetings",
+          "title": "Greetings and their replies",
+          "phrases": [
+            {
+              "text": "السلام عليكم",
+              "transliteration": "is-salāmu ʿalēkum",
+              "meaning": "Peace be upon you",
+              "reply": "وعليكم السلام",
+              "replyTransliteration": "wi ʿalēkum is-salām"
+            },
+            {
+              "text": "أهلا",
+              "transliteration": "ahlan",
+              "meaning": "Hi",
+              "reply": "أهلا بيك",
+              "replyTransliteration": "ahlan bīk",
+              "note": "To a woman: ahlan bīki."
+            },
+            {
+              "text": "صباح الخير",
+              "transliteration": "ṣabāḥ il-khēr",
+              "meaning": "Good morning",
+              "reply": "صباح النور",
+              "replyTransliteration": "ṣabāḥ in-nūr",
+              "note": "Friends say صباح الفل (ṣabāḥ il-full, 'a jasmine morning')."
+            },
+            {
+              "text": "مساء الخير",
+              "transliteration": "masāʾ il-khēr",
+              "meaning": "Good evening",
+              "reply": "مساء النور",
+              "replyTransliteration": "masāʾ in-nūr"
+            },
+            {
+              "text": "إزيك؟",
+              "transliteration": "izzayyak?",
+              "meaning": "How are you?",
+              "reply": "الحمد لله، كويس",
+              "replyTransliteration": "il-ḥamdu lillāh, kwayyis",
+              "note": "To a woman: izzayyik."
+            },
+            {
+              "text": "عامل إيه؟",
+              "transliteration": "ʿāmil ēh?",
+              "meaning": "How are you doing?",
+              "reply": "تمام، الحمد لله",
+              "replyTransliteration": "tamām, il-ḥamdu lillāh",
+              "note": "To a woman: ʿamla ēh?"
+            },
+            {
+              "text": "أخبارك إيه؟",
+              "transliteration": "akhbārak ēh?",
+              "meaning": "What's your news?",
+              "reply": "كله تمام",
+              "replyTransliteration": "kullu tamām"
+            },
+            {
+              "text": "مع السلامة",
+              "transliteration": "maʿa s-salāma",
+              "meaning": "Goodbye",
+              "reply": "الله يسلمك",
+              "replyTransliteration": "allāh yisallimak"
+            },
+            {
+              "text": "تصبح على خير",
+              "transliteration": "tiṣbaḥ ʿala khēr",
+              "meaning": "Good night",
+              "reply": "وانت من أهله",
+              "replyTransliteration": "w-inta min ahlu",
+              "note": "The reply means 'and you are one of its people'."
+            }
+          ]
+        },
+        {
+          "id": "address",
+          "title": "Calling people",
+          "phrases": [
+            {
+              "text": "يا باشا",
+              "transliteration": "ya bāsha",
+              "meaning": "boss, sir",
+              "note": "Friendly, to any man."
+            },
+            {
+              "text": "حضرتك",
+              "transliteration": "ḥaḍritak",
+              "meaning": "you (polite)",
+              "note": "To strangers, customers and elders. To a woman: ḥaḍritik."
+            },
+            {
+              "text": "يا أستاذ",
+              "transliteration": "ya ustāz",
+              "meaning": "sir",
+              "note": "To a man you don't know."
+            },
+            {
+              "text": "يا فندم",
+              "transliteration": "ya fandim",
+              "meaning": "sir, madam",
+              "note": "Very polite, in shops and offices. On its own, فندم? means 'pardon?'."
+            },
+            {
+              "text": "يا حاج",
+              "transliteration": "ya ḥāgg",
+              "meaning": "to an older man",
+              "note": "To an older woman: ya ḥagga."
+            },
+            {
+              "text": "يا عم",
+              "transliteration": "ya ʿamm",
+              "meaning": "mate, uncle",
+              "note": "Friendly, to a man."
+            },
+            {
+              "text": "يا ست الكل",
+              "transliteration": "ya sitt il-kull",
+              "meaning": "'lady of all'",
+              "note": "Warm, to a woman, especially an older one."
+            },
+            {
+              "text": "يا حبيبي",
+              "transliteration": "ya ḥabībi",
+              "meaning": "my dear",
+              "note": "Between friends, all the time."
+            },
+            {
+              "text": "يا معلم",
+              "transliteration": "ya miʿallim",
+              "meaning": "chief",
+              "note": "To a driver, a craftsman or a café owner."
+            }
+          ]
+        },
+        {
+          "id": "reactions",
+          "title": "Reactions and little words",
+          "phrases": [
+            {
+              "text": "بجد؟",
+              "transliteration": "bi-gadd?",
+              "meaning": "Seriously?"
+            },
+            {
+              "text": "يا سلام",
+              "transliteration": "ya salām",
+              "meaning": "wow",
+              "note": "Also sarcastic, by tone."
+            },
+            {
+              "text": "طب",
+              "transliteration": "ṭab",
+              "meaning": "well, OK then"
+            },
+            {
+              "text": "ماشي",
+              "transliteration": "māshi",
+              "meaning": "fine, OK"
+            },
+            {
+              "text": "خلاص",
+              "transliteration": "khalāṣ",
+              "meaning": "OK, done, enough"
+            },
+            {
+              "text": "تمام",
+              "transliteration": "tamām",
+              "meaning": "perfect"
+            },
+            {
+              "text": "أوي",
+              "transliteration": "ʾawi",
+              "meaning": "very",
+              "note": "After the word: حلو أوي, very nice."
+            },
+            {
+              "text": "معلش",
+              "transliteration": "maʿlesh",
+              "meaning": "never mind, sorry"
+            },
+            {
+              "text": "إيه ده",
+              "transliteration": "ēh da",
+              "meaning": "what's this?!",
+              "note": "Surprise, good or bad."
+            },
+            {
+              "text": "عيب",
+              "transliteration": "ʿēb",
+              "meaning": "shame on you",
+              "note": "Playful scolding, or refusing payment from a guest."
+            }
+          ]
+        },
+        {
+          "id": "blessings",
+          "title": "Everyday blessings",
+          "phrases": [
+            {
+              "text": "إن شاء الله",
+              "transliteration": "in shāʾ allāh",
+              "meaning": "God willing",
+              "note": "With any plan."
+            },
+            {
+              "text": "الحمد لله",
+              "transliteration": "il-ḥamdu lillāh",
+              "meaning": "praise God"
+            },
+            {
+              "text": "ما شاء الله",
+              "transliteration": "ma shāʾ allāh",
+              "meaning": "what God has willed",
+              "note": "When praising someone or something."
+            },
+            {
+              "text": "ربنا يخليك",
+              "transliteration": "rabbina yikhallīk",
+              "meaning": "God keep you",
+              "note": "Warm thanks."
+            },
+            {
+              "text": "ربنا معاك",
+              "transliteration": "rabbina maʿāk",
+              "meaning": "God be with you",
+              "note": "Encouragement, or a goodbye before something hard."
+            },
+            {
+              "text": "يا رب",
+              "transliteration": "ya rabb",
+              "meaning": "please God",
+              "note": "Hoping for something."
+            },
+            {
+              "text": "بسم الله",
+              "transliteration": "bismillāh",
+              "meaning": "in God's name"
+            },
+            {
+              "text": "الله يرحمه",
+              "transliteration": "allāh yirḥamu",
+              "meaning": "God rest his soul"
+            }
+          ]
+        },
+        {
+          "id": "politeness",
+          "title": "Politeness and hospitality",
+          "phrases": [
+            {
+              "text": "لو سمحت",
+              "transliteration": "law samaḥt",
+              "meaning": "excuse me, please",
+              "note": "To a woman: law samaḥti."
+            },
+            {
+              "text": "اتفضل",
+              "transliteration": "itfaḍḍal",
+              "meaning": "please, here you are, come in",
+              "note": "To a woman: itfaḍḍali."
+            },
+            {
+              "text": "شكرا",
+              "transliteration": "shukran",
+              "meaning": "thanks",
+              "reply": "العفو",
+              "replyTransliteration": "il-ʿafw"
+            },
+            {
+              "text": "متشكر",
+              "transliteration": "mutshakkir",
+              "meaning": "thank you",
+              "reply": "العفو",
+              "replyTransliteration": "il-ʿafw",
+              "note": "A woman says mutshakkira."
+            },
+            {
+              "text": "من فضلك",
+              "transliteration": "min faḍlak",
+              "meaning": "please",
+              "note": "For a polite request."
+            },
+            {
+              "text": "ولا يهمك",
+              "transliteration": "wala yhimmak",
+              "meaning": "don't worry about it",
+              "note": "The answer to thanks or sorry."
+            },
+            {
+              "text": "تحت أمرك",
+              "transliteration": "taḥt amrak",
+              "meaning": "at your service"
+            },
+            {
+              "text": "لا والله ما ينفع",
+              "transliteration": "la wallāhi ma yinfaʿ",
+              "meaning": "no really, I couldn't",
+              "note": "Offers and payment are refused once or twice out of politeness. Insist, and they accept."
+            }
+          ]
+        },
+        {
+          "id": "loanwords",
+          "title": "Borrowed words",
+          "phrases": [
+            {
+              "text": "أوكيه",
+              "transliteration": "okē",
+              "meaning": "okay"
+            },
+            {
+              "text": "ميرسي",
+              "transliteration": "mersi",
+              "meaning": "thanks",
+              "note": "From French; very common."
+            },
+            {
+              "text": "سوري",
+              "transliteration": "sori",
+              "meaning": "sorry"
+            },
+            {
+              "text": "باي",
+              "transliteration": "bāy",
+              "meaning": "bye"
+            },
+            {
+              "text": "أسانسير",
+              "transliteration": "asansēr",
+              "meaning": "lift",
+              "note": "From French ascenseur."
+            },
+            {
+              "text": "بونسوار",
+              "transliteration": "bonswār",
+              "meaning": "good evening",
+              "note": "From French; a bit playful."
+            }
+          ]
+        },
+        {
+          "id": "avoid",
+          "title": "Say this, not that",
+          "phrases": [
+            {
+              "text": "ماذا",
+              "transliteration": "mādhā",
+              "meaning": "what (MSA)",
+              "note": "Say إيه (ēh), after the verb: عايز إيه؟"
+            },
+            {
+              "text": "أين",
+              "transliteration": "ayna",
+              "meaning": "where (MSA)",
+              "note": "Say فين (fēn), at the end: السوق فين؟"
+            },
+            {
+              "text": "الآن",
+              "transliteration": "al-ān",
+              "meaning": "now (MSA)",
+              "note": "Say دلوقتي (dilwaʾti)."
+            },
+            {
+              "text": "أريد",
+              "transliteration": "urīd",
+              "meaning": "I want (MSA)",
+              "note": "Say عايز (ʿāyiz); a woman says عايزة."
+            },
+            {
+              "text": "وش",
+              "transliteration": "wish",
+              "meaning": "what (Gulf)",
+              "note": "Egyptians say إيه."
+            },
+            {
+              "text": "أبي",
+              "transliteration": "abi",
+              "meaning": "I want (Gulf)",
+              "note": "In Egypt it sounds like 'my father'. Say عايز."
+            },
+            {
+              "text": "زين",
+              "transliteration": "zēn",
+              "meaning": "good (Gulf)",
+              "note": "Say كويس (kwayyis)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

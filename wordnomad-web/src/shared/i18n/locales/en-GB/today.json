@@ -1,0 +1,122 @@
+{
+  "loading": "Loading today…",
+  "summary": {
+    "nothingDue": "Nothing is waiting. A good evening to learn something new.",
+    "session": "Tonight's session takes about {{minutes}} minutes.",
+    "fading_one": "{{count}} word needs you first.",
+    "fading_other": "{{count}} words need you first."
+  },
+  "level": {
+    "label": "Level {{level}}, {{percent}}% to {{next}}",
+    "theTop": "the top",
+    "next": "Next: {{level}}, {{name}}",
+    "allReached": "Every milestone reached",
+    "streak_one": "{{count}} day in a row",
+    "streak_other": "{{count}} days in a row",
+    "noStreak": "Start a streak today",
+    "title": "Level {{level}}",
+    "toNext": "{{percent}}% to {{next}}",
+    "needs": "What {{level}} needs",
+    "met": "Done",
+    "week": "This week",
+    "weekLabel": "Answers per day, the last 7 days: {{days}}",
+    "weekEmpty": "No answers yet this week.",
+    "weekMax_one": "{{count}} answer",
+    "weekMax_other": "{{count}} answers"
+  },
+  "startSession": "Start session",
+  "goals": {
+    "title": "Today's goals",
+    "xpToday": "{{xp}} XP today",
+    "claim": "Claim {{xp}} XP",
+    "claimed": "+{{xp}} XP",
+    "answers": {
+      "title": "Answer {{target}} questions",
+      "status": "{{done}} of {{target}}"
+    },
+    "fading": {
+      "title": "Leave no word fading",
+      "done": "All fresh",
+      "status": "{{count}} still fading"
+    },
+    "listen": {
+      "title": "Listen to one dialogue",
+      "done": "Done",
+      "status": "Not yet"
+    }
+  },
+  "session": {
+    "title": "Tonight's session",
+    "empty": "Nothing is due. Your words are fresh and no milestone is waiting on practice.",
+    "minutes": "{{minutes}} min",
+    "rescue": {
+      "title_one": "Rescue {{count}} fading word",
+      "title_other": "Rescue {{count}} fading words",
+      "andMore": "and {{rest}} more"
+    },
+    "skill": {
+      "towardLevel": "Counts toward {{level}}. Now: {{value}}"
+    },
+    "newWords": {
+      "title": "Learn new words",
+      "towardLevel": "{{value}} toward {{level}}"
+    },
+    "listen": {
+      "title": "Listen to a dialogue",
+      "detail": "A dialogue at your level, then a few questions"
+    },
+    "strip": "Tonight's {{minutes}} minutes, step by step",
+    "start": "0 min",
+    "open": "Open",
+    "steps_one": "in {{count}} step",
+    "steps_other": "in {{count}} steps",
+    "minutesUnit": "min"
+  },
+  "greeting": {
+    "morning": "Good morning",
+    "afternoon": "Good afternoon",
+    "evening": "Good evening",
+    "night": "Good evening"
+  },
+  "words": {
+    "practise": "Practise"
+  },
+  "holiday": {
+    "koningsdag": "Happy King's Day",
+    "sinterklaas": "Happy Sinterklaas evening",
+    "oudjaar": "Happy New Year",
+    "ramadan": "Have a generous Ramadan",
+    "eid": "Blessed Eid"
+  },
+  "slipping": {
+    "title": "Slipping",
+    "line_one": "{{count}} more by {{day}} if you skip the week",
+    "line_other": "{{count}} more by {{day}} if you skip the week",
+    "lineSteady": "Holding steady this week",
+    "chart": "Fading words if you skip practice: {{days}}",
+    "today": "Today",
+    "lostIn_one": "lost in {{count}} day",
+    "lostIn_other": "lost in {{count}} days",
+    "lostToday": "lost",
+    "none": "Nothing fading. Every word is fresh."
+  },
+  "wordsTile": {
+    "title": "Words",
+    "unit": "in use",
+    "line": "{{known}} known, {{fading}} fading",
+    "chart": "{{total}} words: {{strong}} strong, {{ok}} known, {{fading}} fading, {{lost}} lost",
+    "strong": "strong",
+    "ok": "known",
+    "fading": "fading",
+    "lost": "lost"
+  },
+  "levelTile": {
+    "title": "Level {{level}}",
+    "line": "of the way to {{next}}"
+  },
+  "sayIt": {
+    "title": "Say it",
+    "line": "Practise speaking: say a sentence, hear how close you were",
+    "caption": "Uses your microphone"
+  }
+}

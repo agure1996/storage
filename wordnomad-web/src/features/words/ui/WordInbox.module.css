@@ -1,0 +1,478 @@
+/* The words inbox: filter pills, then a list pane and a detail pane (or a grid of cards). */
+.inbox {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+
+/* Category colour: a dot, a label, a line. The same in every mood. */
+[data-tone='fading'] {
+  --tone: var(--fading);
+  --tone-soft: var(--fading-soft);
+}
+
+[data-tone='known'] {
+  --tone: var(--known);
+  --tone-soft: var(--known-soft);
+}
+
+[data-tone='strong'] {
+  --tone: var(--strong);
+  --tone-soft: var(--track);
+}
+
+[data-tone='lost'] {
+  --tone: var(--lost);
+  --tone-soft: var(--track);
+}
+
+[data-tone='right'] {
+  --tone: var(--right);
+}
+
+[data-tone='tonight'] {
+  --tone: var(--tonight);
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.title {
+  margin-inline-end: auto;
+  font-size: var(--text-xl);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 4px;
+  border-radius: var(--radius-pill);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--muted);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 150ms var(--ease), color 150ms var(--ease);
+}
+
+.pill:hover {
+  color: var(--text);
+}
+
+.pill[aria-pressed='true'] {
+  background: var(--active);
+  outline: 1px solid var(--active-edge);
+  outline-offset: -1px;
+  color: var(--text);
+}
+
+.pill :global(.figure) {
+  opacity: 0.7;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--tone);
+}
+
+.empty {
+  padding: var(--space-6);
+  color: var(--soft);
+}
+
+/* List + detail. */
+.panes {
+  display: grid;
+  grid-template-columns: minmax(300px, 400px) minmax(0, 1fr);
+  gap: var(--gap);
+  align-items: stretch;
+}
+
+/* The list is as tall as the chosen word beside it (its own size doesn't count) and scrolls inside. */
+.list {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-4) var(--space-2) var(--space-2);
+  contain: size;
+}
+
+.listHead {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  padding: 0 var(--space-3) var(--space-3);
+  border-block-end: 1px solid var(--rule);
+  margin-block-end: var(--space-2);
+}
+
+.listCount {
+  font-weight: 500;
+  color: var(--tone, var(--text));
+}
+
+.listN {
+  font-size: var(--text-2xl);
+  font-weight: 300;
+}
+
+.listNote {
+  margin-inline-start: auto;
+  font-size: var(--text-xs);
+  color: var(--muted);
+}
+
+.rows {
+  flex: 1;
+  min-height: 0;
+  list-style: none;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 56px 44px;
+  gap: var(--space-3);
+  align-items: center;
+  width: 100%;
+  padding: 9px var(--space-3);
+  border: 0;
+  border-radius: var(--radius-row);
+  background: transparent;
+  text-align: start;
+  cursor: pointer;
+  transition: background-color 150ms var(--ease);
+}
+
+.row:hover {
+  background: var(--hover);
+}
+
+.row[aria-pressed='true'] {
+  background: var(--active);
+  outline: 1px solid var(--active-edge);
+  outline-offset: -1px;
+}
+
+.rowText {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rowWord {
+  font-weight: 500;
+}
+
+.rowMeaning {
+  color: var(--muted);
+}
+
+.spark {
+  width: 56px;
+  height: 18px;
+  overflow: visible;
+}
+
+.spark polyline {
+  fill: none;
+  stroke: var(--tone);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+.rowScore {
+  text-align: end;
+  font-size: var(--text-sm);
+  color: var(--tone);
+}
+
+/* The chosen word. */
+.detail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding: var(--space-6);
+}
+
+.detailHead {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.hero {
+  flex: 1;
+  height: 150px;
+}
+
+.heroBand {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--tone);
+}
+
+.heroWord {
+  font-size: var(--text-display);
+  font-weight: 300;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+}
+
+.heroWord:lang(ar) {
+  letter-spacing: 0;
+}
+
+.heroHint {
+  font-size: var(--text-xs);
+  color: var(--muted);
+}
+
+.backWord {
+  font-size: var(--text-sm);
+  opacity: 0.7;
+}
+
+.heroMeaning {
+  font-size: var(--text-2xl);
+  font-weight: 400;
+}
+
+.figures {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-3);
+  margin: 0;
+}
+
+.figures div {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-row);
+  background: var(--raised);
+}
+
+.figures dt {
+  font-size: var(--text-sm);
+  color: var(--tone);
+}
+
+.figures dd {
+  margin: 0;
+  font-size: var(--text-2xl);
+  font-weight: 300;
+}
+
+.chart {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.chartHead {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--soft);
+}
+
+.chartNote {
+  color: var(--muted);
+}
+
+.chart svg {
+  width: 100%;
+  height: 140px;
+}
+
+.threshold {
+  stroke: var(--control);
+  stroke-dasharray: 4 4;
+  vector-effect: non-scaling-stroke;
+}
+
+.area {
+  fill: var(--tone-soft);
+}
+
+.stroke {
+  fill: none;
+  stroke: var(--tone);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+
+.sentence {
+  padding-block-start: var(--space-3);
+  border-block-start: 1px solid var(--rule);
+}
+
+.sentenceHead {
+  font-size: var(--text-sm);
+  color: var(--soft);
+}
+
+.sentence p {
+  display: flex;
+  flex-direction: column;
+  margin-block-start: var(--space-1);
+}
+
+.sentenceText {
+  font-size: var(--text-lg);
+}
+
+.sentenceMeaning {
+  font-size: var(--text-sm);
+  color: var(--muted);
+}
+
+.answer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--soft);
+}
+
+.answer span {
+  margin-inline-end: auto;
+}
+
+.yes,
+.no {
+  height: 36px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 120ms var(--ease);
+}
+
+.yes:active,
+.no:active {
+  transform: scale(0.96);
+}
+
+.yes {
+  background: var(--right-soft);
+  color: var(--right);
+}
+
+.no {
+  background: var(--fading-soft);
+  color: var(--fading);
+}
+
+/* Cards: every word as a card you turn over. */
+.cards {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.card {
+  height: 150px;
+}
+
+.cardHead {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--text-xs);
+  color: var(--tone);
+}
+
+.cardWord {
+  margin-block: auto;
+  font-size: var(--text-2xl);
+  letter-spacing: -0.02em;
+}
+
+.meter {
+  display: block;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--track);
+}
+
+.meter span {
+  display: block;
+  height: 100%;
+  border-radius: 2px;
+  background: var(--tone);
+}
+
+.backMeaning {
+  font-size: var(--text-xl);
+  font-weight: 400;
+}
+
+@container app (max-width: 1100px) {
+  .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@container app (max-width: 900px) {
+  .panes {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .list {
+    contain: none;
+    max-height: 420px;
+  }
+}
+
+@container app (max-width: 560px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .figures {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .detail {
+    padding: var(--space-4);
+  }
+
+  .heroWord {
+    font-size: var(--text-2xl);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pill,
+  .row,
+  .yes,
+  .no {
+    transition: none;
+  }
+}

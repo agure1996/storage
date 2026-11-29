@@ -1,0 +1,39 @@
+.numbers {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.numbers div {
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--well);
+}
+
+.numbers dt {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.numbers dd {
+  margin: 0;
+  font-size: var(--text-2xl);
+  font-weight: 750;
+}
+
+.right {
+  color: var(--right);
+}
+
+.wrong {
+  color: var(--fading);
+}
+
+.note {
+  font-size: var(--text-sm);
+  color: var(--muted);
+}

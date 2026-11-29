@@ -1,0 +1,25 @@
+/* Colours shared by mistake types and scores. Each sets --tone; components use var(--tone). */
+.grammar {
+  --tone: var(--fading);
+}
+
+.spelling {
+  --tone: var(--action-text);
+}
+
+.choice,
+.sound {
+  --tone: var(--known);
+}
+
+.english {
+  --tone: var(--action);
+}
+
+.quiet {
+  --tone: var(--muted);
+}
+
+.good {
+  --tone: var(--right);
+}

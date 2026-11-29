@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Woordzoeker</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* Layout: toolbar, letter grid, word list, then found words with sentences. */
+:root {
+  --bg: #f3f5f9; --surface: #ffffff; --fg: #18202e; --muted: #5b6577; --line: #d9dfea;
+  --accent: #1f4fa3; --accent-ink: #ffffff; --drag: #ffe9a8; --good: #15803d; --hint: #c2410c;
+  --de: #1f4fa3; --het: #c2410c;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif; color-scheme: light;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f141d; --surface: #171e2b; --fg: #e7ecf5; --muted: #9aa5b8; --line: #2a3446;
+  --accent: #7fa6ef; --accent-ink: #0f141d; --drag: #5a4a14; --good: #4ade80; --hint: #fb9a5c;
+  --de: #7fa6ef; --het: #fb9a5c; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f141d; --surface: #171e2b; --fg: #e7ecf5; --muted: #9aa5b8; --line: #2a3446;
+  --accent: #7fa6ef; --accent-ink: #0f141d; --drag: #5a4a14; --good: #4ade80; --hint: #fb9a5c;
+  --de: #7fa6ef; --het: #fb9a5c; color-scheme: dark }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 var(--body); }
+main { max-width: 720px; margin: 0 auto; padding-inline: 16px; padding-block: 20px 48px; display: grid; gap: 16px; }
+h1 { font: 800 2rem/1.1 var(--display); margin: 0; letter-spacing: -0.01em; }
+h2 { font: 600 1.05rem var(--display); margin: 0; }
+.sub { color: var(--muted); margin: 4px 0 0; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 10px; }
+.bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.btn { border-radius: 999px; padding: 8px 14px; font: 700 14px var(--body); cursor: pointer; border: 1.5px solid var(--accent); background: transparent; color: var(--accent); }
+.btn.solid { background: var(--accent); color: var(--accent-ink); }
+.btn[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+.btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.gridwrap { overflow-x: auto; padding: 4px 0; }
+.grid { width: max-content; margin: 0 auto; display: grid; touch-action: none; user-select: none; -webkit-user-select: none; position: relative; }
+.l { width: var(--cs); height: var(--cs); display: grid; place-items: center; font: 700 calc(var(--cs) * .5) var(--body); text-transform: uppercase; border-radius: 6px; cursor: pointer; }
+.l.drag { background: var(--drag); }
+.l.found { color: var(--good); background: color-mix(in srgb, var(--good) 14%, transparent); }
+.l.found.hinted { color: var(--hint); background: color-mix(in srgb, var(--hint) 18%, transparent); }
+.l.flash { outline: 3px solid var(--hint); outline-offset: -3px; }
+.status { color: var(--muted); font-size: .92rem; min-height: 1.4em; }
+ul.list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 4px 12px; }
+ul.list li { padding: 3px 0; }
+ul.list li.done { color: var(--good); text-decoration: line-through; }
+ul.list li.done.hinted { color: var(--hint); }
+ul.list .en { color: var(--muted); font-size: .85rem; }
+ul.solved { list-style: none; margin: 0; padding: 0; display: grid; }
+ul.solved li { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; padding: 10px 0; border-top: 1px solid var(--line); align-items: center; }
+.sp { width: 34px; height: 34px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--surface); color: var(--accent); cursor: pointer; font-size: 13px; }
+.sw { font: 700 1.1rem var(--body); } .sw .m { font: 400 .9rem var(--body); color: var(--muted); margin-left: 6px; }
+.ss { font-size: 1rem; } .se { grid-column: 2; color: var(--muted); font-size: .9rem; }
+.tag { font-weight: 700; } .tag.de { color: var(--de); } .tag.het { color: var(--het); }
+.hintTag { font: 700 .72rem var(--body); color: var(--hint); border: 1.5px solid var(--hint); border-radius: 999px; padding: 0 7px; margin-left: 6px; vertical-align: 2px; }
+.note { color: var(--muted); font-size: .9rem; margin: 0; }
+</style>
+<script>/*nl-theme*/(function(){var r=document.documentElement;function s(t){t?r.setAttribute("data-theme",t):r.removeAttribute("data-theme")}try{s(localStorage.getItem("nl.theme"))}catch(e){}addEventListener("message",function(e){if(e.data&&"nlTheme"in e.data)s(e.data.nlTheme)});addEventListener("storage",function(e){if(e.key==="nl.theme")s(e.newValue)})})()</script><script src="nlsync.js"></script><script src="nlsay.js" defer></script></head><body>
+<nav style="max-width:680px;margin:0 auto;padding:12px 16px 0;display:flex;gap:14px;flex-wrap:wrap;font:14px system-ui,sans-serif"><a style="color:var(--accent);font-weight:700;text-decoration:none" href="uitspraak.html">Uitspraak</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="woordenschat.html">Woordenschat</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="luisteren.html">Luisteren</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="kruiswoord.html">Kruiswoord</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="woordzoeker.html">Woordzoeker</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="oefenen.html">Oefenen</a></nav><script>if(self!==top)document.currentScript.previousElementSibling.style.display="none"</script>
+<style>
+/* wide layout: two columns when there is room */
+.cols, .col { display: contents; }
+@media (min-width: 980px) {
+  main { max-width: 1180px !important; }
+  body > nav { max-width: 1180px !important; }
+  .cols { display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: 20px; align-items: start; }
+  .col { display: grid; gap: 20px; min-width: 0; align-content: start; }
+}
+</style>
+<main>
+  <header>
+    <h1>Woordzoeker</h1>
+    <p class="sub">Find the Dutch words hidden in the letters. Drag from the first letter to the last, or tap the first and then the last.</p>
+  </header>
+  <!--wide-layout-->
+  <div class="cols">
+    <div class="col">
+<section class="panel">
+    <div class="bar">
+      <button class="btn solid" id="newBtn" type="button">New puzzle</button>
+      <button class="btn" id="modeBtn" type="button" aria-pressed="false">Hard mode: English only</button>
+      <button class="btn" id="hintBtn" type="button">Hint</button>
+    </div>
+    <div class="gridwrap"><div class="grid" id="grid"></div></div>
+    <div class="status" id="status"></div>
+  </section>
+    </div>
+    <div class="col">
+<section class="panel">
+    <h2>Zoek deze woorden</h2>
+    <ul class="list" id="list"></ul>
+  </section>
+<section class="panel">
+    <h2>Gevonden (found)</h2>
+    <p class="note" id="foundEmpty">Words you find appear here with an example sentence. They're also added to your Woordenschat practice.</p>
+    <ul class="solved" id="solved"></ul>
+  </section>
+    </div>
+  </div>
+
+</main>
+<script src="wordbank.js"></script>
+<script src="words.js"></script>
+<script src="sentences.js"></script>
+<script src="audio/index.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+const SENT = window.SENTENCES || {};
+const BANK = (window.WORDBANK || []).map((w, i) => ({ nl: w[0], en: w[1], a: w[2] || "", rank: i })).filter(w => SENT[w.nl] && /^[a-z]{3,9}$/.test(w.nl));
+const N = 12, COUNT = 10;
+// directions: right, down, down-right, up-right (all read forwards)
+const DIRS = [[0, 1], [1, 0], [1, 1], [-1, 1]];
+// filler letters weighted roughly like Dutch text
+const FILL = "eeeeeeeeeennnnnnaaaaaatttttiiiiirrrrrooooodddddsssslllllggghhhkkkmmmuuuvvvwwbbppjjzzcf";
+let P = null, start = null, dragging = false, hard = false;
+
+function mine() { return new Set((window.WORDS || []).map(w => w.nl.toLowerCase().replace(/\(.*\)/, "").replace(/^(de|het|een) /, "").trim())); }
+function build() {
+  const m = mine();
+  const pick = [...shuffle(BANK.filter(w => m.has(w.nl))).slice(0, 4), ...shuffle(BANK.filter(w => !m.has(w.nl)))];
+  let best = null;
+  for (let attempt = 0; attempt < 20; attempt++) {
+    const g = Array.from({ length: N }, () => Array(N).fill(""));
+    const placed = [];
+    for (const w of (attempt ? shuffle(pick.slice()) : pick)) {
+      if (placed.length >= COUNT) break;
+      if (placed.some(p => p.nl === w.nl || p.nl.includes(w.nl) || w.nl.includes(p.nl))) continue;
+      const spot = findSpot(g, w.nl);
+      if (spot) { for (let k = 0; k < w.nl.length; k++) g[spot.r + spot.dr * k][spot.c + spot.dc * k] = w.nl[k]; placed.push({ ...w, ...spot }); }
+    }
+    if (!best || placed.length > best.placed.length) best = { g, placed };
+    if (placed.length >= COUNT) break;
+  }
+  const { g, placed } = best;
+  for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) if (!g[r][c]) g[r][c] = FILL[Math.floor(Math.random() * FILL.length)];
+  P = { g, words: placed.sort((a, b) => a.nl.localeCompare(b.nl)), found: new Set(), hinted: new Set() };
+  render();
+  $("status").textContent = `${P.words.length} words hidden: across, down and diagonal.`;
+}
+function findSpot(g, s) {
+  const opts = [];
+  for (const [dr, dc] of DIRS) for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) {
+    const er = r + dr * (s.length - 1), ec = c + dc * (s.length - 1);
+    if (er < 0 || er >= N || ec < 0 || ec >= N) continue;
+    let ok = true, overlap = 0;
+    for (let k = 0; k < s.length; k++) { const ch = g[r + dr * k][c + dc * k]; if (ch && ch !== s[k]) { ok = false; break; } if (ch) overlap++; }
+    if (ok && overlap < s.length) opts.push({ r, c, dr, dc, overlap });
+  }
+  if (!opts.length) return null;
+  // prefer a little overlap so words share letters
+  shuffle(opts); opts.sort((a, b) => Math.min(b.overlap, 1) - Math.min(a.overlap, 1));
+  return Math.random() < .35 ? opts[0] : opts[Math.floor(Math.random() * opts.length)];
+}
+function render() {
+  const cs = Math.max(26, Math.min(42, Math.floor((Math.min(window.innerWidth, 720) - 64) / N)));
+  const grid = $("grid");
+  grid.style.setProperty("--cs", cs + "px");
+  grid.style.gridTemplateColumns = `repeat(${N}, ${cs}px)`;
+  grid.innerHTML = P.g.map((row, r) => row.map((ch, c) => `<div class="l" data-r="${r}" data-c="${c}">${ch}</div>`).join("")).join("");
+  for (const w of P.words) if (P.found.has(w.nl)) markCells(w, true);
+  renderList();
+}
+function renderList() {
+  $("list").innerHTML = P.words.map(w => {
+    const f = P.found.has(w.nl), h = P.hinted.has(w.nl);
+    const label = hard && !f ? `<span>${esc(w.en)}</span> <span class="en">(${w.nl.length})</span>` : `<span lang="nl-NL">${esc(w.nl)}</span> <span class="en">${esc(w.en)}</span>`;
+    return `<li class="${f ? "done" : ""} ${f && h ? "hinted" : ""}">${label}</li>`;
+  }).join("");
+}
+function cell(r, c) { return document.querySelector(`.l[data-r="${r}"][data-c="${c}"]`); }
+function cellsOf(w) { const out = []; for (let k = 0; k < w.nl.length; k++) out.push([w.r + w.dr * k, w.c + w.dc * k]); return out; }
+function markCells(w) { for (const [r, c] of cellsOf(w)) { const e = cell(r, c); e.classList.add("found"); if (P.hinted.has(w.nl)) e.classList.add("hinted"); } }
+function line(a, b) {
+  const dr = Math.sign(b.r - a.r), dc = Math.sign(b.c - a.c);
+  const lr = Math.abs(b.r - a.r), lc = Math.abs(b.c - a.c);
+  if (!(lr === 0 || lc === 0 || lr === lc)) return null;
+  const n = Math.max(lr, lc) + 1, out = [];
+  for (let k = 0; k < n; k++) out.push([a.r + dr * k, a.c + dc * k]);
+  return out;
+}
+function paint(cells) { document.querySelectorAll(".l.drag").forEach(e => e.classList.remove("drag")); (cells || []).forEach(([r, c]) => cell(r, c).classList.add("drag")); }
+function tryWord(cells) {
+  if (!cells || cells.length < 2) return false;
+  const s = cells.map(([r, c]) => P.g[r][c]).join(""), rev = [...s].reverse().join("");
+  const w = P.words.find(x => !P.found.has(x.nl) && (x.nl === s || x.nl === rev) &&
+    cellsOf(x).every(([r, c]) => cells.some(([a, b]) => a === r && b === c)));
+  if (!w) return false;
+  P.found.add(w.nl); markCells(w); renderList(); addFound(w);
+  const left = P.words.length - P.found.size;
+  if (!left) { const h = P.words.filter(x => P.hinted.has(x.nl)).length;
+    $("status").innerHTML = `Klaar! <b style="color:var(--good)">${P.words.length - h} on your own</b>, <b style="color:var(--hint)">${h} with hints</b>. Press New puzzle for another.`; }
+  else $("status").textContent = `Found ${w.nl}! ${left} to go.`;
+  return true;
+}
+function at(e) { const el = document.elementFromPoint(e.clientX, e.clientY); const l = el && el.closest(".l"); return l ? { r: +l.dataset.r, c: +l.dataset.c } : null; }
+$("grid").addEventListener("pointerdown", e => {
+  const p = at(e); if (!p) return; e.preventDefault();
+  if (start && !dragging) { // second tap of tap-tap mode
+    const cells = line(start, p); start = null; paint(null);
+    if (!tryWord(cells)) $("status").textContent = "Not a word from the list. Try again.";
+    return;
+  }
+  start = p; dragging = true; paint([[p.r, p.c]]);
+});
+$("grid").addEventListener("pointermove", e => { if (!dragging || !start) return; const p = at(e); if (p) paint(line(start, p) || [[start.r, start.c]]); });
+window.addEventListener("pointerup", e => {
+  if (!dragging) return; dragging = false;
+  const p = at(e);
+  if (!p || (p.r === start.r && p.c === start.c)) { $("status").textContent = "Now tap the last letter."; return; } // tap-tap mode: keep start
+  const cells = line(start, p); start = null; paint(null);
+  if (!tryWord(cells)) $("status").textContent = "Not a word from the list. Try again.";
+});
+$("hintBtn").onclick = () => {
+  const left = P.words.filter(w => !P.found.has(w.nl)); if (!left.length) return;
+  const w = left.find(x => P.hinted.has(x.nl)) || left[Math.floor(Math.random() * left.length)];
+  P.hinted.add(w.nl);
+  const e = cell(w.r, w.c); e.classList.add("flash"); setTimeout(() => e.classList.remove("flash"), 2500);
+  $("status").textContent = hard ? `Hint: "${w.en}" starts at the flashing letter.` : `Hint: ${w.nl} starts at the flashing letter.`;
+};
+$("modeBtn").onclick = () => { hard = !hard; $("modeBtn").setAttribute("aria-pressed", hard); renderList(); };
+$("newBtn").onclick = () => { start = null; build(); };
+
+// ---------- found words: sentence + audio + tracker ----------
+function speak(text) {
+  const A = window.AUDIO || {}, f = A["nl-f|" + text];
+  if (f) { new Audio("audio/" + f).play().catch(() => {}); return; }
+  const S = window.speechSynthesis; if (!S) return;
+  const v = S.getVoices().filter(v => v.lang.replace("_", "-").toLowerCase() === "nl-nl").sort((a, b) => /natural|online/i.test(b.name) - /natural|online/i.test(a.name))[0];
+  S.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = "nl-NL"; if (v) u.voice = v; u.rate = 0.85; S.speak(u);
+}
+function artWord(w) { return w.a === "de" || w.a === "het" ? w.a + " " + w.nl : w.nl; }
+function addFound(w) {
+  const sent = SENT[w.nl] || ["", ""], h = P.hinted.has(w.nl);
+  $("foundEmpty").hidden = true;
+  const li = document.createElement("li");
+  li.innerHTML = `<button class="sp" type="button" data-t="${esc(artWord(w))}" aria-label="Hear ${esc(artWord(w))}">▶</button>
+    <div class="sw" lang="nl-NL">${w.a === "de" || w.a === "het" ? `<span class="tag ${w.a}">${w.a}</span> ` : ""}${esc(w.nl)}<span class="m">${esc(w.en)}</span>${h ? `<span class="hintTag">with hint</span>` : ""}</div>
+    ${sent[0] ? `<button class="sp" type="button" data-t="${esc(sent[0])}" aria-label="Hear the sentence">▶</button>
+    <div class="ss" lang="nl-NL">${esc(sent[0])}</div><div class="se">${esc(sent[1])}</div>` : ""}`;
+  $("solved").prepend(li);
+  speak(artWord(w));
+  track(w, h);
+}
+$("solved").addEventListener("click", e => { const b = e.target.closest(".sp"); if (b) speak(b.dataset.t); });
+function track(w, hinted) {
+  try {
+    const LS = "woordenschat.local", DAY = 864e5;
+    const local = JSON.parse(localStorage.getItem(LS) || "{}");
+    const bare = s => s.toLowerCase().replace(/\(.*\)/, "").replace(/^(de|het|een) /, "").trim();
+    const base = (window.WORDS || []).map(x => ({ ...x, ...(local[x.id] || {}) }));
+    Object.keys(local).forEach(id => { if (!base.find(x => x.id === id)) base.push({ id, ...local[id] }); });
+    const hit = base.find(x => x.nl && bare(x.nl) === w.nl);
+    const now = new Date().toISOString();
+    if (hit) {
+      const cur = (hit.score || 0) * Math.pow(0.85, Math.max(0, (Date.now() - Date.parse(hit.lastUsed)) / DAY));
+      local[hit.id] = { ...(local[hit.id] || {}), nl: hit.nl, en: hit.en, score: Math.round(Math.max(0, Math.min(100, hinted ? cur - 15 : cur + 20))), lastUsed: now,
+        uses: (hit.uses || 0) + (hinted ? 0 : 1), misses: (hit.misses || 0) + (hinted ? 1 : 0) };
+    } else {
+      const nl = artWord(w); local[nl.replace(/ /g, "-")] = { nl, en: w.en, score: hinted ? 15 : 50, lastUsed: now, uses: hinted ? 0 : 1, misses: hinted ? 1 : 0 };
+    }
+    localStorage.setItem(LS, JSON.stringify(local));
+  } catch (e) {}
+}
+window.addEventListener("resize", () => { if (P) render(); });
+build();
+</script>
+</body></html>

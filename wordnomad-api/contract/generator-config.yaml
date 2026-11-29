@@ -1,0 +1,20 @@
+# Options for openapi-generator's "spring" generator, used by the Maven build (see pom.xml).
+# All options: https://openapi-generator.tech/docs/generators/spring
+#
+# What we generate: only Java *interfaces* (one per tag, e.g. WordsApi) and *models* (WordDto …).
+# Our controllers implement the interfaces; the generator never writes a controller for us.
+
+apiPackage: dev.wordnomad.api.generated.api        # interfaces: WordsApi, PracticeApi, ClaudeApi …
+modelPackage: dev.wordnomad.api.generated.model    # request/response classes
+modelNameSuffix: Dto                                # Word -> WordDto, so it never clashes with entities
+
+interfaceOnly: true          # interfaces only; controllers are hand-written and implement them
+skipDefaultInterface: true   # no "not implemented" default bodies: the compiler forces every method to be implemented
+useTags: true                # one interface per tag (Words, Practice, …)
+useSpringBoot3: true         # jakarta.* imports
+useBeanValidation: true      # @NotNull, @Size, @Pattern … from the contract's rules
+openApiNullable: false       # plain Java types; no jackson-databind-nullable dependency
+documentationProvider: none  # the contract file itself is the documentation (served to Swagger UI)
+annotationLibrary: none      # keep generated code free of Swagger annotations
+dateLibrary: java8           # date-time -> java.time.OffsetDateTime
+hideGenerationTimestamp: true

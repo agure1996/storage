@@ -1,0 +1,316 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.label {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.select {
+  min-height: 44px;
+  padding: 0 var(--space-4);
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--active);
+  color: inherit;
+  font: inherit;
+}
+
+.select option {
+  color: #111;
+}
+
+.switches {
+  display: flex;
+  flex-direction: column;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.meter {
+  flex: 1;
+  min-width: 160px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--track);
+  overflow: hidden;
+}
+
+.meter span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--right);
+  transition: width 80ms linear;
+}
+
+.hint {
+  color: var(--muted);
+  font-size: var(--text-sm);
+}
+
+.heard {
+  font-size: var(--text-lg);
+}
+
+.warn {
+  color: var(--fading);
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+.preview {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-row);
+  background: var(--raised);
+}
+
+.swatch {
+  position: relative;
+  width: 56px;
+  height: 40px;
+  flex: none;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--ground);
+  box-shadow: inset 0 0 0 1px var(--border);
+}
+
+.swatch::before,
+.swatch::after {
+  content: '';
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  filter: blur(8px);
+}
+
+.swatch::before {
+  inset-inline-start: -8px;
+  top: -10px;
+  background: var(--aurora-1);
+}
+
+.swatch::after {
+  inset-inline-end: -8px;
+  bottom: -12px;
+  background: var(--aurora-2);
+}
+
+/* Colours: a row of swatches, each with its name; the chosen one is outlined. */
+.palettes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.paletteChoice {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 2px 12px 2px 2px;
+  border: 2px solid transparent;
+  border-radius: var(--radius-pill);
+  background: var(--raised);
+  color: var(--soft);
+  font-size: var(--text-sm);
+  cursor: pointer;
+}
+
+.paletteChoice .swatch {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.paletteChoice[aria-checked='true'] {
+  border-color: var(--text);
+  color: var(--text);
+}
+
+.creditList {
+  margin: var(--space-2) 0 0;
+  padding-inline-start: var(--space-4);
+  color: var(--muted);
+}
+
+/* One setting: text on the start side, control on the end side, a hairline between rows. */
+.setting {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-2) var(--space-5);
+  padding: var(--space-4) 0;
+  border-block-start: 1px solid var(--rule);
+}
+
+.setting:first-child,
+:global(header) + .setting,
+.groupTitle + .setting {
+  border-block-start: 0;
+  padding-block-start: 0;
+}
+
+.setting.wide {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.settingText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.settingLabel {
+  font-size: var(--text-base);
+  font-weight: 500;
+  color: var(--text);
+}
+
+.control {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.control .select {
+  min-width: 260px;
+  max-width: 100%;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  margin-block-start: var(--space-3);
+}
+
+.groupTitle {
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.more {
+  font-size: var(--text-sm);
+  color: var(--soft);
+}
+
+.more summary {
+  cursor: pointer;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.more p {
+  margin-block-start: var(--space-2);
+}
+
+@container app (max-width: 640px) {
+  .setting {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .control .select {
+    min-width: 0;
+    width: 100%;
+  }
+}
+
+/* Background looks: a picture of each, its name and one line; the chosen one is outlined. */
+.looks {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.lookChoice {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4px 4px var(--space-2);
+  border: 2px solid transparent;
+  border-radius: var(--radius-row);
+  background: var(--raised);
+  color: var(--text);
+  text-align: start;
+  cursor: pointer;
+}
+
+.lookChoice[aria-checked='true'] {
+  border-color: var(--text);
+}
+
+.lookChoice:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.lookThumb {
+  position: relative;
+  display: block;
+  height: 72px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--ground);
+}
+
+.lookThumb img,
+.lookThumb .swatch {
+  position: absolute;
+  inset: -6px;
+  width: calc(100% + 12px);
+  height: calc(100% + 12px);
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.lookDepth {
+  filter: blur(5px);
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, transparent 25%, #000 50%);
+  mask-image: linear-gradient(180deg, transparent 0, transparent 25%, #000 50%);
+}
+
+.lookGlass {
+  position: absolute;
+  inset: 40% 16% 12%;
+  border-radius: 6px;
+  background: var(--surface);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  box-shadow: inset 0 1px 0 var(--glass-hi);
+}
+
+.lookName {
+  padding-inline: 6px;
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+.lookLine {
+  padding-inline: 6px;
+  font-size: var(--text-xs);
+  color: var(--muted);
+}
+
+@container app (max-width: 640px) {
+  .looks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

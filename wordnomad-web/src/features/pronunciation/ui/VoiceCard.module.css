@@ -1,0 +1,16 @@
+.card {
+  gap: var(--space-4);
+}
+
+.speed {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--soft);
+}
+
+.speed input {
+  width: 100%;
+  accent-color: var(--action);
+}

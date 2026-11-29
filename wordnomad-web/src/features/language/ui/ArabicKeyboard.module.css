@@ -1,0 +1,104 @@
+.wrap {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--soft);
+}
+
+.toggle {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-edge);
+  background: var(--well);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.option {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+/* Laid out left to right like the physical keys, so ض sits where Q is. */
+.board {
+  /* The keys sit where they are on the physical keyboard, whatever the page's direction. */
+  direction: ltr;
+  display: grid;
+  gap: 4px;
+  padding: var(--space-2);
+  border-radius: var(--radius-md);
+  background: var(--well);
+  direction: ltr;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+}
+
+.key {
+  position: relative;
+  min-width: 34px;
+  height: 40px;
+  padding: 0 6px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 8px;
+  border: 1px solid var(--glass-edge);
+  background: var(--glass-bg);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.key:hover {
+  border-color: var(--action-edge);
+}
+
+.key:active {
+  transform: translateY(1px);
+}
+
+.char {
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.latin {
+  position: absolute;
+  top: 2px;
+  left: 4px;
+  font-size: 9px;
+  color: var(--muted);
+}
+
+.space {
+  flex: 1 1 12rem;
+  max-width: 18rem;
+  font-size: var(--text-sm);
+  color: var(--soft);
+}
+
+.wide {
+  min-width: 56px;
+}
+
+@container app (max-width: 480px) {
+  .key {
+    min-width: 26px;
+    height: 36px;
+    padding: 0 3px;
+  }
+}

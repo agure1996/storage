@@ -1,0 +1,61 @@
+{
+  "name": "Gesprek: mark a message in the cafe scene (Sanne) and reply as Sanne",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "bodyPatterns": [
+      {
+        "contains": "marks the learner's LAST message"
+      },
+      {
+        "contains": "2. The conversation partner: Sanne"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "request-id": "req_fake_{{randomValue length=24 type='ALPHANUMERIC'}}"
+    },
+    "bodyFileName": "mark-response.hbs",
+    "transformers": [
+      "response-template"
+    ],
+    "transformerParameters": {
+      "dutchHelp": "Ik wil graag een koffie, alstublieft.",
+      "replies": [
+        [
+          "Prima! Wilt u er iets bij eten?",
+          "Great! Would you like something to eat with it?"
+        ],
+        [
+          "Lekker. Wilt u een grote of een kleine?",
+          "Nice. Would you like a large or a small one?"
+        ],
+        [
+          "Komt eraan! Verder nog iets?",
+          "Coming right up! Anything else?"
+        ],
+        [
+          "Alstublieft. Eet smakelijk!",
+          "Here you are. Enjoy your meal!"
+        ],
+        [
+          "Wilt u de rekening?",
+          "Would you like the bill?"
+        ],
+        [
+          "Dat is dan zeven euro vijftig. Dank u wel en tot ziens!",
+          "That's seven fifty. Thank you and goodbye!"
+        ]
+      ]
+    },
+    "delayDistribution": {
+      "type": "uniform",
+      "lower": 600,
+      "upper": 1600
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Put [fake:529] in a message to see how the app handles Claude being overloaded",
+  "priority": 4,
+  "request": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "bodyPatterns": [
+      {
+        "contains": "[fake:529]"
+      }
+    ]
+  },
+  "response": {
+    "status": 529,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": "{\"type\": \"error\", \"error\": {\"type\": \"overloaded_error\", \"message\": \"Overloaded\"}, \"request_id\": \"req_fake_{{randomValue length=24 type='ALPHANUMERIC'}}\"}",
+    "transformers": [
+      "response-template"
+    ]
+  }
+}

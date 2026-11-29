@@ -1,0 +1,65 @@
+{
+  "title": "Settings",
+  "subtitle": "How WordNomad looks and sounds on this computer, and your microphone. Saved in this browser.",
+  "systemDefault": "System default",
+  "mic": {
+    "title": "Microphone",
+    "device": "Microphone to use",
+    "unnamed": "Microphone {{n}}",
+    "showNames": "Show microphone names",
+    "namesHint": "The browser shows the names once you allow the microphone.",
+    "blocked": "The microphone is blocked. Click the lock or mic icon in the address bar, allow it, and try again.",
+    "noiseSuppression": {
+      "label": "Noise suppression",
+      "hint": "Filters out background noise: fans, traffic, a TV."
+    },
+    "echoCancellation": {
+      "label": "Echo cancellation",
+      "hint": "Stops the app's own voice coming back in from your speakers."
+    },
+    "autoGainControl": {
+      "label": "Automatic volume",
+      "hint": "Turns a quiet or distant voice up. Switch off if it makes noise loud too."
+    },
+    "test": "Test microphone",
+    "stopTest": "Stop test",
+    "level": "Microphone level",
+    "testHint": "Press Test and speak normally: the bar should reach about half way. Barely moving? Pick another microphone or turn Automatic volume on.",
+    "sayIt": "Say something in {{language}}",
+    "sayItHint": "Press the mic and say something in {{language}}: what it heard appears beside it.",
+    "browserNote": "Not hearing you in Practice or Conversation even though the bar moves? Older browsers check speech with their own microphone setting: in Edge, open Settings → Cookies and site permissions → Microphone and choose the same microphone there.",
+    "browserDefault": "Your browser's default microphone is {{name}}. Speech checking listens to this one if your browser can't use the microphone chosen above.",
+    "differs": "Your browser's default microphone isn't the one chosen here. Speech checking may listen to the default: make them the same (see \"Not hearing you\" below).",
+    "callModeDefault": "Your default microphone is a Bluetooth headset in call mode (Hands-Free). Speech checking will listen to the headset, not your USB microphone. Set the USB microphone as default in Windows (Settings → System → Sound → Input) and in Edge (see below).",
+    "deviceHint": "The one WordNomad listens to when you speak.",
+    "namesLabel": "Microphone names",
+    "check": "Check it",
+    "hears": "Does it hear you?",
+    "understands": "Does it understand {{language}}?",
+    "cleanUp": "Sound clean-up",
+    "trouble": "Not hearing you in Practice or Conversation?"
+  },
+  "speakers": {
+    "title": "Sound",
+    "device": "Play voices through",
+    "unnamed": "Speakers {{n}}",
+    "notHere": "This browser always plays through your system's default speakers. Change them in Windows sound settings, or use Edge or Chrome to choose here.",
+    "test": "Play a test",
+    "hint": "Recorded voices play here. If one is missing, your browser's own voice reads it through the system default.",
+    "callMode": "This is the headset's call mode: phone-call sound quality, and it switches the headset's microphone on. Pick the plain \"Headphones (…)\" entry instead.",
+    "keepAwake": {
+      "label": "Keep headphones awake",
+      "hint": "Stops Bluetooth headphones dozing off between sounds, so the first word isn't cut. Plays an inaudible signal while the app is open."
+    },
+    "testLabel": "Test the voice"
+  },
+  "sections": {
+    "label": "Settings sections",
+    "appearance": "Appearance",
+    "appearanceHint": "Theme, colours, photos",
+    "sound": "Sound",
+    "soundHint": "Speakers and voices",
+    "microphone": "Microphone",
+    "microphoneHint": "Pick it, check it hears you"
+  }
+}

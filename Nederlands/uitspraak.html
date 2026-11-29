@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<script>/*nl-theme*/(function(){var r=document.documentElement;function s(t){t?r.setAttribute("data-theme",t):r.removeAttribute("data-theme")}try{s(localStorage.getItem("nl.theme"))}catch(e){}addEventListener("message",function(e){if(e.data&&"nlTheme"in e.data)s(e.data.nlTheme)});addEventListener("storage",function(e){if(e.key==="nl.theme")s(e.newValue)})})()</script><script src="nlsync.js"></script><script src="nlsay.js" defer></script><script src="nlmic.js"></script></head><body>
+<title>Uitspraak</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* Layout: one column. Big input on top, play controls under it, tappable words, then saved phrases. */
+:root {
+  --bg: #f3f5f9; --surface: #ffffff; --fg: #18202e; --muted: #5b6577;
+  --line: #d9dfea; --accent: #1f4fa3; --accent-ink: #ffffff; --speaking: #e6eefc;
+  --warn-bg: #fff4e0; --warn-fg: #7a4a00;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f141d; --surface: #171e2b; --fg: #e7ecf5; --muted: #9aa5b8;
+  --line: #2a3446; --accent: #7fa6ef; --accent-ink: #0f141d; --speaking: #1f2c45;
+  --warn-bg: #3a2a10; --warn-fg: #f5cf8f; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f141d; --surface: #171e2b; --fg: #e7ecf5; --muted: #9aa5b8;
+  --line: #2a3446; --accent: #7fa6ef; --accent-ink: #0f141d; --speaking: #1f2c45;
+  --warn-bg: #3a2a10; --warn-fg: #f5cf8f; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 17px/1.55 var(--body); }
+main { max-width: 640px; margin: 0 auto; padding-inline: 16px; padding-block: 28px 48px; display: grid; gap: 18px; }
+h1 { font: 800 2rem/1.1 var(--display); margin: 0; letter-spacing: -0.01em; }
+h2 { font: 600 1.1rem var(--display); margin: 0; }
+.sub { color: var(--muted); margin: 4px 0 0; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 12px; }
+textarea { width: 100%; box-sizing: border-box; min-height: 96px; resize: vertical; font: 1.25rem/1.4 var(--body); padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--fg); }
+.row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+label { font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); display: grid; gap: 4px; flex: 1 1 180px; min-width: 0; }
+select, input[type=range] { width: 100%; font: 15px var(--body); }
+select { padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); }
+button { font: 700 15px var(--body); border: 0; border-radius: 999px; cursor: pointer; }
+button:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.primary { background: var(--accent); color: var(--accent-ink); padding: 11px 20px; }
+.ghost { background: transparent; color: var(--accent); border: 1.5px solid var(--accent); padding: 9.5px 16px; }
+.words { display: flex; flex-wrap: wrap; gap: 6px; }
+.word { background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px; font: 1.05rem var(--body); }
+.word.on { background: var(--speaking); border-color: var(--accent); }
+.warn { background: var(--warn-bg); color: var(--warn-fg); border-radius: 8px; padding: 10px 12px; font-size: .92rem; }
+.note { color: var(--muted); font-size: .9rem; margin: 0; }
+a.gt { color: var(--accent); font-size: .9rem; text-decoration: none; }
+a.gt:hover { text-decoration: underline; }
+ul.saved { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+ul.saved li { display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center; padding: 6px 0; border-top: 1px solid var(--line); }
+ul.saved .p { background: none; border: 0; color: var(--fg); text-align: left; font: 1.02rem var(--body); padding: 2px 0; min-width: 0; overflow-wrap: anywhere; }
+ul.saved .x { background: none; color: var(--muted); padding: 4px 8px; font-size: .85rem; }
+.tabs { display: flex; gap: 6px; }
+.tabs button { background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 999px; padding: 6px 16px; font: 700 14px var(--body); }
+.tabs button[aria-selected="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.tw { overflow-x: auto; }
+table.vt { border-collapse: collapse; width: 100%; font-size: .95rem; }
+table.vt th { text-align: left; font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); padding: 6px 8px; border-bottom: 1.5px solid var(--line); white-space: nowrap; }
+table.vt td { padding: 4px 6px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+table.vt tr.grp td { font: 600 .95rem var(--display); color: var(--muted); padding-top: 12px; border-bottom: 0; }
+table.vt .who { white-space: nowrap; color: var(--muted); font-size: .88rem; }
+table.vt .sp { font: 800 1.15rem var(--display); color: var(--accent); white-space: nowrap; }
+table.vt .like { min-width: 11rem; }
+table.vt .en { color: var(--muted); font-size: .88rem; }
+.cellbtn { background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px; font: 700 15px var(--body); white-space: nowrap; }
+.cellbtn:hover { border-color: var(--accent); }
+.cellbtn.odd { border-color: var(--accent); color: var(--accent); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; font: 14px var(--body); }
+</style>
+
+<nav style="max-width:680px;margin:0 auto;padding:12px 16px 0;display:flex;gap:14px;flex-wrap:wrap;font:14px system-ui,sans-serif"><a style="color:var(--accent);font-weight:700;text-decoration:none" href="uitspraak.html">Uitspraak</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="woordenschat.html">Woordenschat</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="luisteren.html">Luisteren</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="kruiswoord.html">Kruiswoord</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="woordzoeker.html">Woordzoeker</a><a style="color:var(--accent);font-weight:700;text-decoration:none" href="oefenen.html">Oefenen</a></nav><script>if(self!==top)document.currentScript.previousElementSibling.style.display="none"</script>
+<style>
+/* wide layout: two columns when there is room */
+.cols, .col { display: contents; }
+@media (min-width: 980px) {
+  main { max-width: 1180px !important; }
+  body > nav { max-width: 1180px !important; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
+  .col { display: grid; gap: 20px; min-width: 0; align-content: start; }
+}
+</style>
+<main>
+  <header>
+    <h1>Uitspraak</h1>
+    <p class="sub">Type any Dutch. Hear it in a Netherlands (nl-NL) voice.</p>
+  </header>
+  <!--wide-layout-->
+  <div class="cols">
+    <div class="col">
+<section class="panel" aria-label="Speak">
+    <textarea id="txt" lang="nl-NL" spellcheck="false" aria-label="Dutch text">Waar werk je? Morgen werk ik in Londen.</textarea>
+    <div class="row">
+      <button class="primary" id="play" type="button">Play</button>
+      <button class="ghost" id="slow" type="button">Slow</button>
+      <button class="ghost" id="repeat" type="button">Repeat ×3</button>
+      <button class="ghost" id="stop" type="button">Stop</button>
+      <button class="ghost" id="save" type="button">Save</button>
+      <button class="ghost nlmic" id="sayIt" type="button" aria-label="Say it and check">Say it</button>
+    </div>
+    <div id="sayOut" aria-live="polite"></div>
+    <div>
+      <p class="note" style="margin-bottom:6px">Tap a single word to hear it alone:</p>
+      <div class="words" id="words"></div>
+    </div>
+    <div class="row">
+      <a class="gt" id="gtLink" href="#" target="_blank" rel="noopener">Check meaning and hear Google's voice ↗</a>
+    </div>
+    <div class="warn" id="warn" hidden></div>
+  </section>
+<section class="panel" aria-label="Voice settings">
+    <div class="row">
+      <label for="voice">Voice<select id="voice"></select></label>
+      <label for="rate">Speed <span id="rateOut">0.9×</span><input id="rate" type="range" min="0.4" max="1.3" step="0.05" value="0.9"></label>
+    </div>
+  </section>
+<section class="panel" aria-label="Quick phrases">
+    <h2>From your lessons</h2>
+    <div class="chips" id="chips"></div>
+  </section>
+<section class="panel" aria-label="Saved phrases">
+    <h2>Saved</h2>
+    <ul class="saved" id="saved"></ul>
+    <p class="note" id="savedEmpty">Nothing saved yet. Type a phrase and press Save to keep it here on this device.</p>
+  </section>
+    </div>
+    <div class="col">
+<section class="panel" aria-label="Verb tables">
+    <h2>Werkwoorden: zijn, hebben, werken</h2>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" id="tPres" aria-selected="true">Present</button>
+      <button type="button" role="tab" id="tPast" aria-selected="false">Past</button>
+    </div>
+    <div class="tw"><table class="vt" id="verbTable"></table></div>
+    <p class="note" id="verbNote"></p>
+  </section>
+<section class="panel" aria-label="Vowel table">
+    <h2>Klinkers: every vowel sound</h2>
+    <p class="note">Tap the Dutch word to hear the sound in a real word. A single letter on its own gets read as its alphabet name, so each sound comes with a word.</p>
+    <div class="tw"><table class="vt" id="vowelTable"></table></div>
+  </section>
+<section class="panel" aria-label="Word bank">
+    <h2>Woordenbank: the 1,000 most common words</h2>
+    <p class="note">Most frequent first. Search in Dutch or English, then tap a word to hear it.</p>
+    <input id="wbSearch" type="search" placeholder="Search, e.g. huis or house" aria-label="Search the word bank" style="width:100%;box-sizing:border-box;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);font:16px var(--body)">
+    <div class="tw"><table class="vt" id="wbTable"></table></div>
+    <div class="row"><button class="ghost" id="wbMore" type="button">Show more</button><span class="note" id="wbCount"></span></div>
+  </section>
+    </div>
+  </div>
+<p class="note">The voice comes from your browser. Open this page in Microsoft Edge for the most natural Dutch voices (Fenna, Colette, Maarten). Belgian and non-Dutch voices are filtered out.</p>
+</main>
+
+<script src="audio/index.js"></script>
+<script src="wordbank.js"></script>
+<script>
+/* Pre-saved audio: plays audio/*.mp3 when a phrase has one, otherwise uses the live browser voice. */
+(function () {
+  const S = window.speechSynthesis; if (!S) return;
+  const realSpeak = S.speak.bind(S), realCancel = S.cancel.bind(S);
+  let q = [], busy = false, cur = null, gen = 0;
+  function fileFor(u) {
+    const A = window.AUDIO || {}, t = (u.text || "").trim();
+    if (/^en/i.test(u.lang || "")) return A["en|" + t] || null;
+    const n = (u.voice && u.voice.name) || "";
+    const k = /maarten|frank|xander|male/i.test(n) ? "nl-m" : /colette/i.test(n) ? "nl-c" : "nl-f";
+    const tl = t.toLowerCase();
+    return A[k + "|" + t] || A[k + "|" + tl] || A["nl-f|" + t] || A["nl-f|" + tl] || null;
+  }
+  function next() {
+    if (busy || !q.length) return;
+    const u = q.shift(), my = gen; busy = true;
+    const userEnd = u.onend;
+    const done = () => { if (my !== gen) return; busy = false; cur = null; try { userEnd && userEnd.call(u, {}); } catch (e) {} next(); };
+    const live = () => { u.onend = done; u.onerror = done; realSpeak(u); };
+    const f = fileFor(u);
+    if (!f) { live(); return; }
+    const a = new Audio("audio/" + f); cur = a;
+    a.playbackRate = u.rate || 1; a.preservesPitch = true;
+    a.onended = done;
+    a.onerror = () => { cur = null; live(); };
+    try { u.onstart && u.onstart.call(u, {}); } catch (e) {}
+    a.play().catch(() => { cur = null; live(); });
+  }
+  S.speak = function (u) { q.push(u); next(); };
+  S.cancel = function () { gen++; q = []; busy = false; if (cur) { cur.pause(); cur = null; } realCancel(); };
+})();
+</script>
+<script>
+const $ = id => document.getElementById(id);
+const synth = window.speechSynthesis;
+let voices = [];
+
+const lessons = [
+  "ik werk, jij werkt, hij werkt, wij werken",
+  "Waar werk je?",
+  "Morgen ga ik naar Amsterdam.",
+  "Toen ik tien jaar oud was, woonde ik in Londen.",
+  "Heeft u een menu?",
+  "Ik begrijp een beetje Nederlands.",
+  "Kunt u langzamer praten?",
+  "Woon je in Amsterdam? Nee, ik woon in Londen.",
+  "het kind, het meisje, het huis, de vrouw, de boterham",
+  "een, twee, drie, vier, vijf, zes, zeven, acht, negen, tien",
+  "man, maan. bek, beek. pot, poot. zon, zoon.",
+  "vlieg, vliegtuig, handschoen, ziekenhuis",
+  "huis, hout. tuin, touw. muis, mouw.",
+  "vrouw, koud, hout, oud",
+  "huis, tuin, muis, ui",
+  "gisteren, vandaag, morgen",
+  "Vandaag werk ik in Londen.",
+  "Gisteren was ik in Londen."
+];
+$("chips").innerHTML = lessons.map((p, i) => `<button class="chip" type="button" data-i="${i}" lang="nl-NL">${p}</button>`).join("");
+$("chips").addEventListener("click", e => {
+  const b = e.target.closest(".chip"); if (!b) return;
+  $("txt").value = lessons[+b.dataset.i]; refresh(); speak($("txt").value);
+});
+
+function score(v) { const n = v.name.toLowerCase(); let s = 0; if (/natural|online|neural/.test(n)) s += 3; if (/google/.test(n)) s += 1; return s; }
+function loadVoices() {
+  if (!synth) return;
+  voices = synth.getVoices().filter(v => v.lang.replace("_","-").toLowerCase() === "nl-nl").sort((a,b) => score(b) - score(a));
+  const w = $("warn");
+  if (!(voices.length || window.AUDIO)) {
+    w.hidden = false;
+    w.textContent = "No Netherlands Dutch voice found in this browser. Open this page in Microsoft Edge, or use the Google link above.";
+    $("voice").innerHTML = "<option>None available</option>";
+    return;
+  }
+  w.hidden = true;
+  let keep = null; try { keep = localStorage.getItem("uitspraak.voice"); } catch (e) {}
+  $("voice").innerHTML = voices.map((v, i) => `<option value="${i}">${v.name}</option>`).join("");
+  const k = voices.findIndex(v => v.name === keep);
+  if (k >= 0) $("voice").value = k;
+}
+if (!synth) { $("warn").hidden = false; $("warn").textContent = "This browser can't speak text aloud. Try Microsoft Edge."; }
+else { loadVoices(); synth.onvoiceschanged = loadVoices; }
+$("voice").onchange = () => { try { localStorage.setItem("uitspraak.voice", voices[+$("voice").value].name); } catch (e) {} };
+
+function utter(text, rate) {
+  const u = new SpeechSynthesisUtterance(text);
+  u.voice = voices[+$("voice").value] || voices[0]; u.lang = "nl-NL";
+  u.rate = rate || +$("rate").value;
+  return u;
+}
+function stopAll() { if (synth) synth.cancel(); document.querySelectorAll(".word.on").forEach(w => w.classList.remove("on")); }
+function speak(text, rate) {
+  if (!synth || !(voices.length || window.AUDIO) || !text.trim()) return;
+  stopAll(); synth.speak(utter(text, rate));
+}
+
+function tokens(t) { return t.split(/\s+/).map(w => w.replace(/^[^\p{L}\p{N}']+|[^\p{L}\p{N}']+$/gu, "")).filter(Boolean); }
+function refresh() {
+  const t = $("txt").value;
+  $("words").innerHTML = tokens(t).map(w => `<button class="word" type="button" lang="nl-NL">${w}</button>`).join("");
+  $("gtLink").href = "https://translate.google.com/?sl=nl&tl=en&op=translate&text=" + encodeURIComponent(t);
+}
+$("txt").addEventListener("input", refresh);
+$("words").addEventListener("click", e => {
+  const b = e.target.closest(".word"); if (!b || !synth || !(voices.length || window.AUDIO)) return;
+  stopAll(); b.classList.add("on");
+  const u = utter(b.textContent, Math.min(+$("rate").value, 0.75));
+  u.onend = () => b.classList.remove("on");
+  synth.speak(u);
+});
+
+$("play").onclick = () => speak($("txt").value);
+$("slow").onclick = () => speak($("txt").value, 0.55);
+$("stop").onclick = stopAll;
+$("repeat").onclick = () => {
+  const t = $("txt").value; if (!synth || !(voices.length || window.AUDIO) || !t.trim()) return;
+  stopAll();
+  let n = 0;
+  const go = () => { if (n++ >= 3) return; const u = utter(t); u.onend = () => setTimeout(go, 1800); synth.speak(u); };
+  go();
+};
+$("rate").oninput = e => $("rateOut").textContent = (+e.target.value).toFixed(2).replace(/0$/, "") + "×";
+$("txt").addEventListener("keydown", e => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); speak($("txt").value); } });
+
+function getSaved() { try { return JSON.parse(localStorage.getItem("uitspraak.saved") || "[]"); } catch (e) { return []; } }
+function setSaved(a) { try { localStorage.setItem("uitspraak.saved", JSON.stringify(a)); } catch (e) {} }
+function renderSaved() {
+  const a = getSaved();
+  $("savedEmpty").hidden = a.length > 0;
+  $("saved").innerHTML = a.map((p, i) => `<li><button class="p" type="button" data-i="${i}" lang="nl-NL">${p.replace(/</g, "&lt;")}</button><button class="x" type="button" data-x="${i}" aria-label="Remove">Remove</button></li>`).join("");
+}
+$("save").onclick = () => {
+  const t = $("txt").value.trim(); if (!t) return;
+  const a = getSaved().filter(p => p !== t); a.unshift(t); setSaved(a.slice(0, 50)); renderSaved();
+};
+$("saved").addEventListener("click", e => {
+  const a = getSaved();
+  const p = e.target.closest(".p"), x = e.target.closest(".x");
+  if (p) { $("txt").value = a[+p.dataset.i]; refresh(); speak($("txt").value); }
+  if (x) { a.splice(+x.dataset.x, 1); setSaved(a); renderSaved(); }
+});
+
+// ---------- verb tables ----------
+// [pronoun label, pronoun to speak, english, zijn, hebben, werken, irregular flags]
+const verbs = {
+  pres: [
+    ["ik", "ik", "I", "ben", "heb", "werk"],
+    ["jij / je", "jij", "you", "bent", "hebt", "werkt"],
+    ["u", "u", "you (formal)", "bent", "heeft", "werkt"],
+    ["hij / zij / het", "hij", "he / she / it", "is", "heeft", "werkt"],
+    ["wij / we", "wij", "we", "zijn", "hebben", "werken"],
+    ["jullie", "jullie", "you all", "zijn", "hebben", "werken"],
+    ["zij / ze", "zij", "they", "zijn", "hebben", "werken"]
+  ],
+  past: [
+    ["ik", "ik", "I", "was", "had", "werkte"],
+    ["jij / je", "jij", "you", "was", "had", "werkte"],
+    ["u", "u", "you (formal)", "was", "had", "werkte"],
+    ["hij / zij / het", "hij", "he / she / it", "was", "had", "werkte"],
+    ["wij / we", "wij", "we", "waren", "hadden", "werkten"],
+    ["jullie", "jullie", "you all", "waren", "hadden", "werkten"],
+    ["zij / ze", "zij", "they", "waren", "hadden", "werkten"]
+  ]
+};
+const verbNotes = {
+  pres: "zijn and hebben are irregular, so learn them by heart. werken shows the normal pattern: ik = stem, jij/hij = stem + t, plural = full verb. Questions drop the t after jij/je: Ben jij…? Heb jij…? Werk jij…? With u the t stays: Bent u…? Heeft u…?",
+  past: "Past tense has only two forms: one for singular (was, had, werkte) and one for plural (waren, hadden, werkten). werkte is the normal pattern for most verbs: stem + te, plural stem + ten."
+};
+let tense = "pres";
+function renderVerbs() {
+  $("verbTable").innerHTML =
+    `<thead><tr><th>Who</th><th>zijn · to be</th><th>hebben · to have</th><th>werken · to work</th></tr></thead><tbody>` +
+    verbs[tense].map(([lab, say, en, z, h, w]) =>
+      `<tr><td class="who"><div lang="nl-NL"><b>${lab}</b></div><div class="en">${en}</div></td>` +
+      [z, h, w].map((v, k) => `<td><button class="cellbtn${k < 2 ? " odd" : ""}" type="button" data-t="${say} ${v}" lang="nl-NL">${v}</button></td>`).join("") +
+      `</tr>`).join("") + `</tbody>`;
+  $("verbNote").textContent = verbNotes[tense];
+  $("tPres").setAttribute("aria-selected", tense === "pres");
+  $("tPast").setAttribute("aria-selected", tense === "past");
+}
+$("tPres").onclick = () => { tense = "pres"; renderVerbs(); };
+$("tPast").onclick = () => { tense = "past"; renderVerbs(); };
+renderVerbs();
+
+// ---------- vowel table ----------
+// [spelling, sounds like, example word, meaning]
+const vowelRows = [
+  ["Short: one letter, syllable closed by a consonant"],
+  ["a", "Like British “hut”, mouth more open", "man", "man"],
+  ["e", "Like “bed”", "bed", "bed"],
+  ["i", "Like “sit”", "zit", "sit"],
+  ["o", "Like British “hot”", "pot", "pot"],
+  ["u", "Like “her” said short, no r", "bus", "bus"],
+  ["Long: doubled, or the syllable ends on the vowel"],
+  ["aa", "“aah” at the doctor", "maan", "moon"],
+  ["ee", "Like “say”, stop before the y", "been", "leg"],
+  ["oo", "Like “go”, stop before the w", "boot", "boat"],
+  ["uu", "Say “ee” and round your lips. No English match", "muur", "wall"],
+  ["Fixed combos: always the same sound"],
+  ["ie", "Like “see”", "niet", "not"],
+  ["oe", "Like “food”", "boek", "book"],
+  ["eu", "Like “her” held long, lips rounded", "leuk", "nice"],
+  ["ui", "Start from “how”, keep lips rounded. No English match", "huis", "house"],
+  ["ij / ei", "Like “day” with a wider mouth. Same sound, two spellings", "mijn, klein", "my, small"],
+  ["ou / au", "Like “how”. Same sound, two spellings", "koud, blauw", "cold, blue"],
+  ["Vowel + j / w endings"],
+  ["aai", "Like “eye”, stretched", "haai", "shark"],
+  ["ooi", "Like “oy”, stretched", "mooi", "beautiful"],
+  ["oei", "Like “ooey”", "groei", "growth"],
+  ["eeuw", "“ay” + “oo”", "leeuw", "lion"],
+  ["ieuw", "“ee” + “oo”", "nieuw", "new"],
+  ["Not Dutch spellings"],
+  ["ii", "Doesn't exist. The long “ee” sound is written ie", "drie", "three"],
+  ["ae", "Doesn't exist in normal words. Only in old names", "—", ""],
+  ["ai", "Only inside aai", "haai", "shark"]
+];
+$("vowelTable").innerHTML =
+  `<thead><tr><th>Spelling</th><th>Sounds like</th><th>Example</th><th>Meaning</th></tr></thead><tbody>` +
+  vowelRows.map(r => r.length === 1
+    ? `<tr class="grp"><td colspan="4">${r[0]}</td></tr>`
+    : `<tr><td class="sp" lang="nl-NL">${r[0]}</td><td class="like">${r[1]}</td>
+       <td>${r[2] === "—" ? "—" : `<button class="cellbtn" type="button" data-t="${r[2]}" lang="nl-NL">${r[2]}</button>`}</td>
+       <td class="en">${r[3]}</td></tr>`).join("") + `</tbody>`;
+
+function tableClick(e) {
+  const b = e.target.closest(".cellbtn"); if (!b || !synth || !(voices.length || window.AUDIO)) return;
+  stopAll(); synth.speak(utter(b.dataset.t, Math.min(+$("rate").value, 0.75)));
+}
+$("verbTable").addEventListener("click", tableClick);
+$("vowelTable").addEventListener("click", tableClick);
+
+// ---------- word bank ----------
+let wbLimit = 40;
+function renderBank() {
+  const all = (window.WORDBANK || []).map((w, i) => [i + 1, w[0], w[1]]);
+  const q = $("wbSearch").value.trim().toLowerCase();
+  const hits = q ? all.filter(([, nl, en]) => nl.toLowerCase().includes(q) || en.toLowerCase().includes(q)) : all;
+  const shown = hits.slice(0, wbLimit);
+  $("wbTable").innerHTML = `<thead><tr><th>#</th><th>Dutch</th><th>English</th></tr></thead><tbody>` +
+    shown.map(([n, nl, en]) => `<tr><td class="who" style="font-variant-numeric:tabular-nums">${n}</td><td><button class="cellbtn" type="button" data-t="${nl}" lang="nl-NL">${nl}</button></td><td class="en">${en}</td></tr>`).join("") + `</tbody>`;
+  $("wbCount").textContent = `Showing ${shown.length} of ${hits.length}`;
+  $("wbMore").hidden = shown.length >= hits.length;
+}
+$("wbSearch").addEventListener("input", () => { wbLimit = 40; renderBank(); });
+$("wbMore").onclick = () => { wbLimit += 60; renderBank(); };
+$("wbTable").addEventListener("click", tableClick);
+renderBank();
+
+refresh(); renderSaved();
+
+// say it back
+(function () { const b = document.getElementById("sayIt"); b.innerHTML = NLMic.icon + " Say it"; b.style.gap = "6px"; b.style.display = "inline-flex"; b.style.alignItems = "center";
+  b.onclick = () => { const t = document.getElementById("txt").value.trim(); if (t) NLMic.listen(t, document.getElementById("sayOut"), b); }; })();
+</script>
+
+</body></html>

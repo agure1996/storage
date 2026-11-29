@@ -1,0 +1,65 @@
+.card {
+  gap: var(--space-3);
+}
+
+.title {
+  font-size: var(--text-lg);
+  font-weight: 700;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.chip {
+  min-height: 38px;
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid var(--glass-edge);
+  border-radius: 999px;
+  background: var(--well);
+  color: inherit;
+  font: inherit;
+  font-size: var(--text-sm);
+  text-align: var(--align-start);
+  cursor: pointer;
+}
+
+.chip:hover {
+  background: var(--selected);
+}
+
+.empty {
+  font-size: var(--text-sm);
+  color: var(--muted);
+}
+
+.saved {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.saved li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.phrase {
+  flex: 1;
+  min-height: 40px;
+  padding: 0 var(--space-3);
+  border: none;
+  border-radius: var(--radius-md);
+  background: var(--well);
+  color: inherit;
+  font: inherit;
+  text-align: var(--align-start);
+  cursor: pointer;
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Gesprek: mark a message in the dokter scene (Dokter Visser) and reply as Dokter Visser",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "bodyPatterns": [
+      {
+        "contains": "marks the learner's LAST message"
+      },
+      {
+        "contains": "2. The conversation partner: Dokter Visser"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "request-id": "req_fake_{{randomValue length=24 type='ALPHANUMERIC'}}"
+    },
+    "bodyFileName": "mark-response.hbs",
+    "transformers": [
+      "response-template"
+    ],
+    "transformerParameters": {
+      "dutchHelp": "Ik heb pijn in mijn hoofd.",
+      "replies": [
+        [
+          "Waar doet het precies pijn?",
+          "Where exactly does it hurt?"
+        ],
+        [
+          "Sinds wanneer heeft u dat?",
+          "Since when have you had that?"
+        ],
+        [
+          "Heeft u ook koorts?",
+          "Do you also have a fever?"
+        ],
+        [
+          "Het is niet ernstig. Neem rust en drink veel water.",
+          "It's not serious. Rest and drink plenty of water."
+        ],
+        [
+          "Neem paracetamol als het veel pijn doet.",
+          "Take paracetamol if it hurts a lot."
+        ],
+        [
+          "Als het niet beter wordt, komt u volgende week terug. Beterschap!",
+          "If it doesn't get better, come back next week. Get well soon!"
+        ]
+      ]
+    },
+    "delayDistribution": {
+      "type": "uniform",
+      "lower": 600,
+      "upper": 1600
+    }
+  }
+}

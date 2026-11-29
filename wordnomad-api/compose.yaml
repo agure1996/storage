@@ -1,0 +1,34 @@
+# The local database. Started for you when you run the app from IntelliJ (Spring Boot's Docker Compose support)
+# and by WordNomad.bat. To start it by hand:  docker compose up -d
+# Data is kept in the "wordnomad-data" volume, so it survives restarts. To wipe it: docker compose down -v
+services:
+  postgres:
+    image: postgres:17-alpine          # keep in step with TestDatabase.IMAGE in the tests
+    environment:
+      POSTGRES_DB: wordnomad
+      POSTGRES_USER: wordnomad
+      POSTGRES_PASSWORD: wordnomad     # local only; real deployments get it from a secret store
+    ports:
+      - "5432:5432"
+    volumes:
+      - wordnomad-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U wordnomad -d wordnomad"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+
+  # A fake Claude API for local use: same requests, same reply shapes, no cost. Off unless you ask for it:
+  #   docker compose --profile fake-claude up -d     (or: WordNomad.bat fake)
+  # Then run the app with the "fake-claude" Spring profile, which points it here. See fake-claude/README.md.
+  fake-claude:
+    image: wiremock/wiremock:3.13.2
+    profiles: ["fake-claude"]
+    command: ["--disable-banner"]
+    ports:
+      - "8089:8080"
+    volumes:
+      - ./fake-claude:/home/wiremock
+
+volumes:
+  wordnomad-data:

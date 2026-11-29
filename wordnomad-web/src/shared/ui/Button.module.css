@@ -1,0 +1,62 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--control-height);
+  padding: 0 var(--space-4);
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  font-weight: 500;
+  font-size: var(--text-sm);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.15s var(--ease), border-color 0.15s var(--ease), transform 0.12s var(--ease);
+}
+
+.button:active {
+  transform: scale(0.98);
+}
+
+.button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.lg {
+  min-height: 52px;
+  padding: 0 var(--space-7);
+  font-size: var(--text-base);
+}
+
+/* An ink pill: "do this next". One per screen. */
+.primary {
+  color: var(--action-ink);
+  background: var(--action);
+}
+
+.primary:hover {
+  background: var(--action-hover);
+}
+
+.secondary {
+  color: var(--text);
+  background: var(--action-soft);
+  border-color: var(--border);
+}
+
+.secondary:hover {
+  background: var(--active);
+}
+
+.ghost {
+  background: transparent;
+  color: var(--muted);
+}
+
+.ghost:hover {
+  color: var(--text);
+  background: var(--hover);
+}

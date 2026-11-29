@@ -1,0 +1,7 @@
+{{!--
+  Fake Claude: the end-of-conversation review. Same JSON the Gesprek page asks for in finish():
+  headline, summary, goalMet, level, strengths, patterns (each with 3 drills of correct Dutch).
+--}}
+{{#assign 'prompt'}}{{jsonPath request.body '$.messages[0].content'}}{{/assign}}
+{{#assign 'inner'}}{"headline":"A steady, clear conversation","summary":"You got your message across and kept the conversation moving. The biggest thing to work on is putting the verb second after time words.","goalMet":true,"level":"A1","strengths":["You answered every question in Dutch.","You used polite forms like alstublieft and dank u wel."],"patterns":[{"title":"Verb second after a time word","rule":"When a sentence starts with a time or place word, the verb comes next, then the subject.","drills":["Morgen ga ik naar de markt.","Gisteren heb ik koffie gedronken.","Vandaag werk ik thuis."]},{"title":"Ik heb, jij hebt, hij heeft","rule":"Hebben changes with the person: ik heb, jij hebt, hij or zij heeft.","drills":["Ik heb een fiets.","Heb jij tijd?","Zij heeft een nieuwe baan."]}]}{{/assign}}
+{"id":"msg_fake_{{randomValue length=24 type='ALPHANUMERIC'}}","type":"message","role":"assistant","model":{{toJson (jsonPath request.body '$.model')}},"content":[{"type":"text","text":{{toJson inner}} }],"stop_reason":"end_turn","stop_sequence":null,"usage":{"input_tokens":{{math (size prompt) '/' 4}},"output_tokens":{{math (size inner) '/' 3}} }}

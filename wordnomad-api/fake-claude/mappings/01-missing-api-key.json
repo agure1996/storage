@@ -1,0 +1,30 @@
+{
+  "name": "No API key: 401, like the real API",
+  "priority": 1,
+  "request": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "headers": {
+      "x-api-key": {
+        "or": [
+          {
+            "absent": true
+          },
+          {
+            "matches": "^\\s*$"
+          }
+        ]
+      }
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": "{\"type\": \"error\", \"error\": {\"type\": \"authentication_error\", \"message\": \"invalid x-api-key\"}, \"request_id\": \"req_fake_{{randomValue length=24 type='ALPHANUMERIC'}}\"}",
+    "transformers": [
+      "response-template"
+    ]
+  }
+}

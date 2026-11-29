@@ -1,0 +1,23 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-7);
+  padding-block-start: var(--space-6);
+}
+
+.loading {
+  color: var(--soft);
+}
+
+/* The round, then adding a word as one slim row. */
+.top {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--gap);
+  align-items: start;
+}
+
+.review,
+.add {
+  grid-column: span 12;
+}

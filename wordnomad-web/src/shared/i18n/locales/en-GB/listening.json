@@ -1,0 +1,87 @@
+{
+  "title": "Listening",
+  "subtitle": "New dialogues at your level. Listen first, answer the questions, then read along and say it back.",
+  "loading": "Loading…",
+  "dialogue": {
+    "label": "Dialogue",
+    "none": "Dialogue",
+    "sub": "{{translation}} · {{level}} · {{a}} & {{b}}",
+    "empty": "No dialogues at {{level}} yet.",
+    "playAll": "Play all",
+    "new": "New dialogue",
+    "hideText": "Listen first, text hidden",
+    "showEnglish": "Show English",
+    "playLine": "Play line {{n}}",
+    "hidden": "Text hidden until you have answered the questions.",
+    "newWord": "{{word}}, new word: {{meaning}}",
+    "sayBack": "Say line {{n}} back",
+    "sayBackNote": "Say it back"
+  },
+  "level": {
+    "label": "Dialogue level",
+    "auto": "My level ({{level}})",
+    "count": "{{heard}} of {{total}} heard at {{level}}"
+  },
+  "quiz": {
+    "intro": "Listen, then answer",
+    "textAfter": "The text appears when you've answered",
+    "score": "{{right}} of {{total}} right",
+    "next": "Next dialogue"
+  },
+  "voice": {
+    "title": "Voices and speed",
+    "woman": "Woman's voice",
+    "female": "Fenna",
+    "colette": "Colette",
+    "man": "Men speak with Maarten's voice.",
+    "both": "Women and men each speak with their own voice.",
+    "speed": "Speed",
+    "times": "{{rate}}×",
+    "stop": "Stop",
+    "note": "Recorded voices play where there is a recording; anything else uses your browser's own {{language}} voice. Microsoft Edge has the most natural ones."
+  },
+  "pairs": {
+    "label": "Vowel pairs",
+    "title": "Kort of lang? Short or long vowels",
+    "note": "Play each pair. Left is short and clipped, right is long and stretched."
+  },
+  "numbers": {
+    "label": "Numbers",
+    "title": "Getallen: 1 to 10",
+    "note": "The slip is how beginners often write it from memory. Highlighted tips are the ones to fix.",
+    "slip": "often written: {{slip}}",
+    "playAll": "Play 1 to 10"
+  },
+  "wordOrder": {
+    "label": "Word order",
+    "title": "Woordvolgorde: where the verb goes",
+    "legend": "Colours",
+    "roles": {
+      "VERB": "verb",
+      "SUBJECT": "ik / subject",
+      "REST": "rest"
+    },
+    "play": "Play: {{sentence}}",
+    "playShort": "Play",
+    "build": "Build it yourself",
+    "buildNote": "Tap the words in order. Tap a placed word to send it back.",
+    "yourSentence": "Your sentence",
+    "words": "Words to place",
+    "check": "Check",
+    "reset": "Reset",
+    "result": {
+      "incomplete": "Use all the words.",
+      "right": "Well done!",
+      "wrong": "Not yet. Check where the verb sits, and whether ik comes after it."
+    }
+  },
+  "vowels": {
+    "label": "Vowel cheat sheet",
+    "title": "Klinkers: vowel cheat sheet",
+    "note": "Tap EN for the English sound-alike, NL for the Dutch word, or Compare to hear them back to back. The English is only a starting point: copy the Dutch.",
+    "english": "English: {{word}}",
+    "dutch": "Dutch: {{word}}",
+    "compare": "Compare",
+    "compareLabel": "Compare {{anchor}} with {{word}}"
+  }
+}

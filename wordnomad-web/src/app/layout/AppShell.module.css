@@ -1,0 +1,350 @@
+/*
+ * A floating glass bar over the aurora; no sidebar. The canvas centres a 1184px column (gutters 48px wide, 16px on a
+ * phone). Top bar: brand | pill nav (centred in the space left) | flags, script options, settings.
+ * At 1100px and below the pills move to a glass tab bar fixed at the bottom (four pages and "More").
+ */
+.shell {
+  min-height: calc(100vh / var(--zoom, 1));
+  display: flex;
+  flex-direction: column;
+}
+
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  isolation: isolate;
+  width: 100%;
+  max-width: calc(var(--content-max) + 2 * var(--space-8));
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-8) var(--space-2);
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+/*
+ * Once the page has scrolled, the bar gets a full-width strip of chrome (solid, blurred) with a hairline under it,
+ * so cards and their text slide away under it instead of showing through the pills.
+ */
+.top::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: calc(100vw / var(--zoom, 1));
+  transform: translateX(-50%);
+  background: var(--chrome);
+  -webkit-backdrop-filter: var(--chrome-blur);
+  backdrop-filter: var(--chrome-blur);
+  box-shadow: 0 1px 0 var(--border);
+  opacity: 0;
+  transition: opacity 200ms var(--ease);
+  pointer-events: none;
+}
+
+.top[data-scrolled='true']::before {
+  opacity: 1;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 12px 4px 4px;
+  border-radius: var(--radius-pill);
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: var(--text-base);
+  flex: none;
+  transition: background-color 150ms var(--ease);
+}
+
+/* The logo is the way to Today: it answers hover like a link, and shows when you're there. */
+.brand:hover {
+  background: var(--hover);
+}
+
+.brand.brandHere {
+  background: var(--active);
+  outline: 1px solid var(--active-edge);
+  outline-offset: -1px;
+}
+
+.mark {
+  width: 30px;
+  height: 30px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--action);
+}
+
+.mark svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: var(--action-ink);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* The pages, as one row of pills in a glass capsule. */
+.nav {
+  margin-inline: auto;
+  display: flex;
+  gap: 2px;
+  padding: 5px;
+  border-radius: var(--radius-pill);
+  min-width: 0;
+}
+
+.navItem {
+  display: inline-flex;
+  align-items: center;
+  height: 34px;
+  padding: 0 14px;
+  border-radius: var(--radius-pill);
+  color: var(--muted);
+  text-decoration: none;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background-color 150ms var(--ease), color 150ms var(--ease);
+}
+
+.navItem:hover {
+  color: var(--text);
+  background: var(--hover);
+}
+
+.navItem.active {
+  color: var(--text);
+  background: var(--active);
+  outline: 1px solid var(--active-edge);
+  outline-offset: -1px;
+}
+
+/* Settings has its own round button up here; it appears among the pills only in the phone's "More" sheet. Today's
+   pill is the logo up here; it appears only in the phone's tab bar, where the logo is small. */
+.settingsInMore,
+.more,
+.navItem.onBarOnly {
+  display: none;
+}
+
+.end {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.courses {
+  display: flex;
+  gap: 2px;
+  padding: 4px;
+  border-radius: var(--radius-pill);
+}
+
+.course {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  opacity: 0.55;
+  transition: opacity 150ms var(--ease), background-color 150ms var(--ease);
+}
+
+.course:hover {
+  opacity: 0.85;
+}
+
+.courseOn {
+  opacity: 1;
+  background: var(--active);
+  outline: 1px solid var(--active-edge);
+  outline-offset: -1px;
+}
+
+.flag {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.iconButton {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: none;
+  border-radius: 50%;
+  color: var(--text);
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.iconButton:hover,
+.iconOn {
+  background: var(--active);
+  outline: 1px solid var(--active-edge);
+  outline-offset: -1px;
+}
+
+.iconButton svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.scriptBox {
+  position: relative;
+}
+
+.popover {
+  position: absolute;
+  inset-inline-end: 0;
+  top: calc(100% + var(--space-2));
+  width: 300px;
+  padding: var(--space-4);
+  border-radius: 22px;
+  background: var(--surface-solid);
+  box-shadow: var(--overlay-shadow);
+}
+
+.tools {
+  width: 100%;
+  max-width: calc(var(--content-max) + 2 * var(--space-8));
+  margin: 0 auto;
+  padding: var(--space-2) var(--space-8) 0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.content {
+  width: 100%;
+  max-width: calc(var(--content-max) + 2 * var(--space-8));
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-8) var(--space-8);
+  flex: 1;
+}
+
+/* Tablet and phone: the pills become a tab bar at the bottom; the top bar keeps the brand, flags and settings. */
+@container app (max-width: 1100px) {
+  .top {
+    padding-inline: var(--space-6);
+  }
+
+  .tools,
+  .content {
+    padding-inline: var(--space-6);
+  }
+
+  .content {
+    padding-bottom: 112px;
+  }
+
+  .end {
+    margin-inline-start: auto;
+  }
+
+  /* The tab bar stays put over scrolling cards, so it is chrome, not glass. */
+  .nav {
+    background: var(--chrome);
+    -webkit-backdrop-filter: var(--chrome-blur);
+    backdrop-filter: var(--chrome-blur);
+    position: fixed;
+    z-index: 30;
+    inset-inline: var(--space-4);
+    bottom: max(var(--space-4), env(safe-area-inset-bottom));
+    margin: 0 auto;
+    max-width: 560px;
+    justify-content: space-between;
+  }
+
+  .navItem {
+    flex: 1;
+    justify-content: center;
+    padding: 0 6px;
+    height: 44px;
+  }
+
+  .navItem.onBarOnly {
+    display: inline-flex;
+  }
+
+  .navItem[data-more] {
+    display: none;
+  }
+
+  .more {
+    display: inline-flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    height: 44px;
+    border: none;
+    border-radius: var(--radius-pill);
+    background: transparent;
+    color: var(--muted);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    cursor: pointer;
+  }
+
+  /* "More" open: the capsule grows into a sheet with every page, two per row, and Close at the bottom. */
+  .nav[data-open='true'] {
+    flex-wrap: wrap;
+    border-radius: 26px;
+    padding: var(--space-3);
+    gap: var(--space-1);
+    background: var(--surface-solid);
+    box-shadow: var(--overlay-shadow);
+  }
+
+  .nav[data-open='true'] .navItem,
+  .nav[data-open='true'] .navItem[data-more],
+  .nav[data-open='true'] .settingsInMore {
+    display: inline-flex;
+    flex: 1 1 calc(50% - var(--space-1));
+  }
+
+  .nav[data-open='true'] .more {
+    flex: 1 1 100%;
+    background: var(--raised);
+  }
+}
+
+@container app (max-width: 600px) {
+  .top {
+    padding: var(--space-3) var(--space-4) var(--space-1);
+  }
+
+  .tools,
+  .content {
+    padding-inline: var(--space-4);
+  }
+
+  .brandName {
+    display: none;
+  }
+
+  .navItem,
+  .more {
+    font-size: var(--text-xs);
+  }
+}

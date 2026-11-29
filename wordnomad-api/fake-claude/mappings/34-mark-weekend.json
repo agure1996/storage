@@ -1,0 +1,61 @@
+{
+  "name": "Gesprek: mark a message in the weekend scene (Lotte) and reply as Lotte",
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "url": "/v1/messages",
+    "bodyPatterns": [
+      {
+        "contains": "marks the learner's LAST message"
+      },
+      {
+        "contains": "2. The conversation partner: Lotte"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "request-id": "req_fake_{{randomValue length=24 type='ALPHANUMERIC'}}"
+    },
+    "bodyFileName": "mark-response.hbs",
+    "transformers": [
+      "response-template"
+    ],
+    "transformerParameters": {
+      "dutchHelp": "Ik ben naar de markt gegaan.",
+      "replies": [
+        [
+          "Leuk! Wat heb je nog meer gedaan?",
+          "Nice! What else did you do?"
+        ],
+        [
+          "Klinkt gezellig. Heb je dit weekend tijd?",
+          "Sounds fun. Do you have time this weekend?"
+        ],
+        [
+          "Zullen we zaterdag afspreken?",
+          "Shall we meet on Saturday?"
+        ],
+        [
+          "Hoe laat past het jou?",
+          "What time suits you?"
+        ],
+        [
+          "Waar zullen we afspreken?",
+          "Where shall we meet?"
+        ],
+        [
+          "Top, dan zie ik je zaterdag. Doei!",
+          "Great, see you Saturday. Bye!"
+        ]
+      ]
+    },
+    "delayDistribution": {
+      "type": "uniform",
+      "lower": 600,
+      "upper": 1600
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "orbit": {
+    "title": "Your words",
+    "summary": "{{total}} words: {{strong}} strong, {{ok}} known, {{fading}} fading, {{lost}} lost",
+    "words": "words",
+    "bands": {
+      "STRONG": "strong",
+      "OK": "known",
+      "FADING": "fading",
+      "LOST": "lost"
+    },
+    "practise": "Practise your words"
+  },
+  "page": {
+    "title": "Words",
+    "subtitle": "Ten words a day. Unused words fade 15% every 24 hours, so the weak ones come back to you.",
+    "loading": "Loading your words…"
+  },
+  "review": {
+    "title": "Today",
+    "progress": "{{current}} / {{total}}",
+    "modes": {
+      "label": "Practice mode",
+      "read": "Read: {{language}} → English",
+      "type": "Type: English → {{language}}"
+    },
+    "newWord": "New word",
+    "dueWord": "Review",
+    "typeHint": "type the {{language}}",
+    "hearIt": "Hear it",
+    "showMeaning": "Show meaning",
+    "knewIt": "I knew it",
+    "didnt": "Didn't",
+    "letters_one": "{{count}} letter",
+    "letters_other": "{{count}} letters",
+    "nounHint": "it's a noun, add de or het if you know it",
+    "answerLabel": "Type the {{language}} word",
+    "check": "Check",
+    "dontKnow": "I don't know",
+    "next": "Next",
+    "right": "Right!",
+    "rightAddArticle": "Right! It's {{article}} {{word}}.",
+    "wrongArticle": "Right word, wrong article. It's {{article}}.",
+    "gaveUp": "Here it is:",
+    "wrong": "Not quite.",
+    "youTyped": "You typed: {{typed}}",
+    "doneTitle": "Done for today",
+    "doneScore": "{{right}} / {{total}}",
+    "doneNote": "Come back tomorrow for a fresh set. Words you missed will come back sooner.",
+    "again": "Do another round",
+    "saveFailed": "That answer wasn't saved. Check the server is running, then answer again."
+  },
+  "bands": {
+    "STRONG": "Strong 75+",
+    "OK": "OK 50–74",
+    "FADING": "Fading 25–49",
+    "LOST": "Lost <25",
+    "rule": "Right: +20 and the clock resets. Wrong: −15 and the clock resets. Not used: loses 15% of its score per day."
+  },
+  "add": {
+    "title": "Add a word",
+    "text": "In {{language}}",
+    "textLabel": "{{language}} word",
+    "translation": "English, e.g. bike",
+    "translationLabel": "English meaning",
+    "submit": "Add",
+    "added": "Added {{text}}. It comes up in your next round."
+  },
+  "list": {
+    "title": "All tracked words",
+    "filters": {
+      "label": "Show words",
+      "all": "All"
+    },
+    "bandNames": {
+      "STRONG": "Strong",
+      "OK": "OK",
+      "FADING": "Fading",
+      "LOST": "Lost"
+    },
+    "usedToday": "used today",
+    "unused_one": "unused {{count}} day",
+    "unused_other": "unused {{count}} days",
+    "counts": "✓ {{right}} · ✗ {{wrong}}",
+    "markRight": "Used {{text}} correctly",
+    "markWrong": "Got {{text}} wrong",
+    "empty": "No words yet. Add one, or do a round.",
+    "emptyBand": "No words in this band.",
+    "score": "Score {{score}} of 100"
+  },
+  "dictionary": {
+    "title": "Dictionary",
+    "search": "Search in {{language}} or English…",
+    "searchLabel": "Search the dictionary",
+    "filters": {
+      "label": "Show",
+      "nouns": "Nouns",
+      "DE": "de",
+      "HET": "het",
+      "PLURAL": "Plurals",
+      "all": "All words"
+    },
+    "plural": "de · plural",
+    "count_one": "{{count}} word, most common first",
+    "count_other": "{{count}} words, most common first",
+    "matches_one": "{{count}} match",
+    "matches_other": "{{count}} matches",
+    "guess": "{{query}} isn't in the list, but it ends in {{part}} ({{article}} {{part}}), so it's most likely {{article}} {{query}}.",
+    "more": "Show more",
+    "rules": "More than one → de. Ends in -je → het. Glued word → last part decides (het boek → het kookboek). No idea → de."
+  },
+  "learned": {
+    "withHint": "with hint",
+    "saveFailed": "Couldn't save that to your words. Is the server running?"
+  },
+  "inbox": {
+    "view": "View",
+    "list": "List",
+    "cards": "Cards",
+    "weakestFirst": "weakest first",
+    "percent": "{{score}}%",
+    "showMeaning": "Show what {{text}} means",
+    "showWord": "Show {{text}} again",
+    "turnOver": "Tap to turn over",
+    "score": "Score",
+    "right": "Right",
+    "wrong": "Wrong",
+    "lastUsed": "Last used",
+    "today": "today",
+    "daysAgo_one": "{{count}} day",
+    "daysAgo_other": "{{count}} days",
+    "chartTitle": "Score since you last used it",
+    "chartNote": "dashed line: 50%, fading below",
+    "chartLabel_one": "{{text}} went from {{from}}% to {{to}}% in {{count}} day unused",
+    "chartLabel_other": "{{text}} went from {{from}}% to {{to}}% in {{count}} days unused",
+    "sentence": "In a sentence",
+    "usedIt": "Used it somewhere else?",
+    "gotRight": "Got it right",
+    "gotWrong": "Got it wrong"
+  }
+}
