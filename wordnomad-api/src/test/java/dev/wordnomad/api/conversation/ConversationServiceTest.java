@@ -7,7 +7,7 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 import static org.mockito.ArgumentMatchers.any;
 
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.databind.json.JsonMapper;
 import dev.wordnomad.api.common.error.ConflictException;
 import dev.wordnomad.api.common.error.NotFoundException;
 import dev.wordnomad.api.language.LanguagePair;
@@ -39,7 +39,7 @@ class ConversationServiceTest {
     void savingAnIdThatBelongsToAnotherPairIsAConflict() throws Exception {
         when(repository.findById("c1")).thenReturn(Optional.of(new Conversation("c1", SPANISH)));
 
-        assertThatThrownBy(() -> service.save(PAIR, new ObjectMapper().readTree("{\"id\":\"c1\"}")))
+        assertThatThrownBy(() -> service.save(PAIR, new JsonMapper().readTree("{\"id\":\"c1\"}")))
                 .isInstanceOf(ConflictException.class);
         verify(repository, never()).save(any());
     }

@@ -3,7 +3,7 @@ package dev.wordnomad.api.content;
 import static dev.wordnomad.api.support.Fixtures.PAIR;
 import static org.assertj.core.api.Assertions.assertThat;
 
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.databind.json.JsonMapper;
 import dev.wordnomad.api.language.LanguagePair;
 import java.util.HashSet;
 import java.util.List;
@@ -17,7 +17,7 @@ import org.springframework.core.io.DefaultResourceLoader;
  */
 class CourseContentFilesTest {
 
-    private final CourseContentSource source = new ClasspathCourseContentSource(new DefaultResourceLoader(), new ObjectMapper());
+    private final CourseContentSource source = new ClasspathCourseContentSource(new DefaultResourceLoader(), new JsonMapper());
 
     @Test
     void wordBankIsRankedOneToNWithoutDuplicates() {

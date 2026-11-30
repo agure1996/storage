@@ -1,10 +1,11 @@
 package dev.wordnomad.api.claude.check;
 
-import com.fasterxml.jackson.databind.JsonNode;
-import com.fasterxml.jackson.databind.ObjectMapper;
-import java.io.IOException;
+import tools.jackson.databind.JsonNode;
+import tools.jackson.databind.ObjectMapper;
+import tools.jackson.databind.json.JsonMapper;
 import java.util.ArrayList;
 import java.util.List;
+import tools.jackson.core.JacksonException;
 
 /**
  * Reads Claude's answer and keeps only what was asked for: four known fields, plain strings, sensible lengths, at
@@ -19,7 +20,7 @@ final class CheckReplyReader {
     static final int MAX_WORD = 80;
     static final int MAX_MEANING = 160;
 
-    private static final ObjectMapper JSON = new ObjectMapper();
+    private static final ObjectMapper JSON = new JsonMapper();
 
     private CheckReplyReader() {
     }
@@ -32,7 +33,7 @@ final class CheckReplyReader {
      */
     static SentenceCheck.Answer read(String text, String stopReason, String original) {
         JsonNode root = parse(text);
-        if (root == null || !root.isObject() || !root.path("translation").isTextual()) {
+        if (root == null || !root.isObject() || !root.path("translation").isString()) {
             throw new UnreadableCheckException("max_tokens".equals(stopReason));
         }
         String corrected = CheckText.answer(textOf(root, "corrected"), MAX_CORRECTED);
@@ -63,13 +64,13 @@ final class CheckReplyReader {
         }
         try {
             return JSON.readTree(text.substring(start, end + 1));
-        } catch (IOException notJson) {
+        } catch (JacksonException notJson) {
             return null;
         }
     }
 
     private static String textOf(JsonNode node, String field) {
         JsonNode value = node.path(field);
-        return value.isTextual() ? value.asText() : "";
+        return value.isString() ? value.asString() : "";
     }
 }

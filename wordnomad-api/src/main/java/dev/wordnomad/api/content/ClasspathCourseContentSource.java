@@ -1,15 +1,15 @@
 package dev.wordnomad.api.content;
 
-import com.fasterxml.jackson.databind.ObjectMapper;
-import com.fasterxml.jackson.databind.ObjectReader;
-import com.fasterxml.jackson.databind.DeserializationFeature;
+import tools.jackson.databind.ObjectMapper;
+import tools.jackson.databind.ObjectReader;
+import tools.jackson.databind.DeserializationFeature;
 import dev.wordnomad.api.language.LanguagePair;
-import java.io.IOException;
 import java.io.InputStream;
 import java.util.List;
 import org.springframework.core.io.Resource;
 import org.springframework.core.io.ResourceLoader;
 import org.springframework.stereotype.Component;
+import tools.jackson.core.JacksonException;
 
 /**
  * Reads content from JSON files on the classpath: {@code content/{target}/{source}/{file}}, for example
@@ -59,7 +59,7 @@ public class ClasspathCourseContentSource implements CourseContentSource {
         }
         try (InputStream in = resource.getInputStream()) {
             return reader.with(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES).readValue(in);
-        } catch (IOException | IllegalArgumentException e) {
+        } catch (JacksonException | IllegalArgumentException e) {
             throw new IllegalStateException("Content file " + location + " is broken: " + e.getMessage(), e);
         }
     }

@@ -1,6 +1,6 @@
 package dev.wordnomad.api.conversation.api;
 
-import com.fasterxml.jackson.databind.JsonNode;
+import tools.jackson.databind.JsonNode;
 import dev.wordnomad.api.common.error.BadRequestException;
 import dev.wordnomad.api.conversation.ConversationService;
 import dev.wordnomad.api.generated.api.ConversationsApi;
@@ -43,7 +43,7 @@ public class ConversationController implements ConversationsApi {
                                                                    Map<String, Object> body) {
         LanguagePair pair = languages.require(source, target);
         JsonNode conversation = mapper.toJsonTree(body);
-        if (!id.equals(conversation.path("id").asText())) {
+        if (!id.equals(conversation.path("id").asString())) {
             throw new BadRequestException("The id in the URL and in the body must match.");
         }
         return ResponseEntity.ok(mapper.toSummaryDto(conversationService.save(pair, conversation)));

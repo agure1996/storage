@@ -1,7 +1,6 @@
 package dev.wordnomad.api.speech;
 
 import java.io.IOException;
-import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
@@ -35,7 +34,7 @@ public class EdgeTtsSynthesizer implements SpeechSynthesizer {
         // edge-tts's messages go to a file, not a pipe: a full pipe nobody reads would stall the process.
         Path outputFile = target.resolveSibling(target.getFileName() + ".log");
         try {
-            Files.writeString(textFile, text, StandardCharsets.UTF_8);
+            Files.writeString(textFile, text);
             run(commandFor(textFile, voice, target), voice, target, outputFile);
         } catch (IOException e) {
             throw new SpeechUnavailableException("Couldn't prepare the text for edge-tts.", e);
@@ -60,7 +59,7 @@ public class EdgeTtsSynthesizer implements SpeechSynthesizer {
                 process.destroyForcibly();
                 throw new SpeechUnavailableException("edge-tts took longer than " + properties.timeout().toSeconds() + " s.");
             }
-            String output = Files.exists(outputFile) ? Files.readString(outputFile, StandardCharsets.UTF_8).strip() : "";
+            String output = Files.exists(outputFile) ? Files.readString(outputFile).strip() : "";
             if (process.exitValue() != 0 || !Files.isRegularFile(target) || Files.size(target) == 0) {
                 log.warn("edge-tts failed for voice {} (exit {}): {}", voice.key(), process.exitValue(), output);
                 throw new SpeechUnavailableException(

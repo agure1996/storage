@@ -1,6 +1,6 @@
 package dev.wordnomad.api.conversation;
 
-import com.fasterxml.jackson.databind.JsonNode;
+import tools.jackson.databind.JsonNode;
 import dev.wordnomad.api.common.error.BadRequestException;
 import java.time.Instant;
 
@@ -19,15 +19,15 @@ public record ConversationSummary(
         boolean ended) {
 
     public static ConversationSummary fromJson(JsonNode json) {
-        String id = json.path("id").asText("");
+        String id = json.path("id").asString("");
         if (!id.matches("[A-Za-z0-9_-]{1,64}")) {
             throw new BadRequestException("A conversation needs an 'id' of 1-64 letters, digits, '-' or '_'.");
         }
         return new ConversationSummary(
                 id,
-                json.path("scene").asText("vrij"),
-                json.path("mode").asText("type"),
-                json.path("level").asText("A1"),
+                json.path("scene").asString("vrij"),
+                json.path("mode").asString("type"),
+                json.path("level").asString("A1"),
                 Instant.ofEpochMilli(json.path("date").asLong(0)),
                 averageScore(json.path("turns")),
                 json.path("ended").asBoolean(false));

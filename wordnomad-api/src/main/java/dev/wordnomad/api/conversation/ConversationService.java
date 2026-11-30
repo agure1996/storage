@@ -1,6 +1,6 @@
 package dev.wordnomad.api.conversation;
 
-import com.fasterxml.jackson.databind.JsonNode;
+import tools.jackson.databind.JsonNode;
 import dev.wordnomad.api.common.error.ConflictException;
 import dev.wordnomad.api.common.error.NotFoundException;
 import dev.wordnomad.api.language.LanguagePair;

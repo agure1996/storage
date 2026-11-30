@@ -1,14 +1,14 @@
 package dev.wordnomad.api.conversation.api;
 
-import com.fasterxml.jackson.core.JsonProcessingException;
-import com.fasterxml.jackson.core.type.TypeReference;
-import com.fasterxml.jackson.databind.JsonNode;
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.core.type.TypeReference;
+import tools.jackson.databind.JsonNode;
+import tools.jackson.databind.ObjectMapper;
 import dev.wordnomad.api.common.api.ApiTimes;
 import dev.wordnomad.api.conversation.Conversation;
 import dev.wordnomad.api.generated.model.ConversationSummaryDto;
 import java.util.Map;
 import org.springframework.stereotype.Component;
+import tools.jackson.core.JacksonException;
 
 /**
  * Converts conversations to and from the contract models.
@@ -36,7 +36,7 @@ class ConversationApiMapper {
     Map<String, Object> toJsonObject(String storedJson) {
         try {
             return objectMapper.readValue(storedJson, JSON_OBJECT);
-        } catch (JsonProcessingException corrupt) {
+        } catch (JacksonException corrupt) {
             throw new IllegalStateException("A stored conversation is not valid JSON.", corrupt);
         }
     }

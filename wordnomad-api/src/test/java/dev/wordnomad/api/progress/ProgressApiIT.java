@@ -12,10 +12,12 @@ import dev.wordnomad.api.support.Fixtures;
 import dev.wordnomad.api.support.IntegrationTest;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.webmvc.test.autoconfigure.AutoConfigureMockMvc;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.transaction.annotation.Transactional;
 
+@AutoConfigureMockMvc
 @IntegrationTest
 @Transactional
 class ProgressApiIT {

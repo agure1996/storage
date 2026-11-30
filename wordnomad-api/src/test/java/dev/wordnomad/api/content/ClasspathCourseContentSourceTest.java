@@ -3,7 +3,7 @@ package dev.wordnomad.api.content;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.databind.json.JsonMapper;
 import dev.wordnomad.api.language.LanguagePair;
 import org.junit.jupiter.api.Test;
 import org.springframework.core.io.DefaultResourceLoader;
@@ -14,7 +14,7 @@ class ClasspathCourseContentSourceTest {
     /** A pair with deliberately broken files in the test resources. */
     private static final LanguagePair GERMAN = LanguagePair.of("en-GB", "de-DE");
 
-    private final ClasspathCourseContentSource source = new ClasspathCourseContentSource(new DefaultResourceLoader(), new ObjectMapper());
+    private final ClasspathCourseContentSource source = new ClasspathCourseContentSource(new DefaultResourceLoader(), new JsonMapper());
 
     @Test
     void looksInTargetThenSourceFolder() {

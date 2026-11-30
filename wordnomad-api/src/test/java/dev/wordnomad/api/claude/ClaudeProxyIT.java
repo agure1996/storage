@@ -22,6 +22,7 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.RegisterExtension;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.webmvc.test.autoconfigure.AutoConfigureMockMvc;
 import org.springframework.http.MediaType;
 import org.springframework.test.context.DynamicPropertyRegistry;
 import org.springframework.test.context.DynamicPropertySource;
@@ -31,6 +32,7 @@ import org.springframework.test.web.servlet.MockMvc;
  * The whole proxy, end to end: browser-style request → controller → service → real HTTP client → WireMock.
  * WireMock stands in for Anthropic, so this test costs nothing and works offline.
  */
+@AutoConfigureMockMvc
 @IntegrationTest
 class ClaudeProxyIT {
 

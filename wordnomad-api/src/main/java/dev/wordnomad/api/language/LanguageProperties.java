@@ -33,7 +33,7 @@ public record LanguageProperties(
             @NotBlank String flag,
             @NotBlank String ttsVoice,
             @NotBlank String speechLocale,
-            TextDirection direction,
+    @Valid TextDirection direction,
             List<@Valid DialectEntry> dialects) {
     }
 

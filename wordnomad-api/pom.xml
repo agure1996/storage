@@ -8,7 +8,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>3.5.16</version>
+        <version>4.0.10</version>
         <relativePath/>
     </parent>
 
@@ -20,8 +20,8 @@
 
     <properties>
         <java.version>21</java.version>
-        <springdoc.version>2.9.0</springdoc.version>
-        <openapi-generator.version>7.14.0</openapi-generator.version>
+        <springdoc.version>3.0.3</springdoc.version>
+        <openapi-generator.version>7.16.0</openapi-generator.version>
         <wiremock.version>3.13.0</wiremock.version>
     </properties>
 
@@ -29,7 +29,7 @@
         <!-- Web layer: REST controllers, JSON (Jackson), embedded Tomcat, RestClient -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-web</artifactId>
+            <artifactId>spring-boot-starter-webmvc</artifactId>
         </dependency>
         <!-- Bean Validation (@NotBlank, @Size …) on request bodies -->
         <dependency>
@@ -54,13 +54,17 @@
 
         <!-- Database schema is owned by versioned Flyway scripts in src/main/resources/db/migration -->
         <dependency>
-            <groupId>org.flywaydb</groupId>
-            <artifactId>flyway-core</artifactId>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-flyway</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-restclient</artifactId>
         </dependency>
         <dependency>
             <groupId>org.flywaydb</groupId>
             <artifactId>flyway-database-postgresql</artifactId>
-            <scope>runtime</scope>
+            <scope>compile</scope>
         </dependency>
 
         <!-- The database is PostgreSQL everywhere: on your machine, in tests and in the cloud. -->
@@ -105,6 +109,11 @@
             <artifactId>spring-boot-starter-test</artifactId>
             <scope>test</scope>
         </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-webmvc-test</artifactId>
+            <scope>test</scope>
+        </dependency>
         <!-- Integration tests run against a real, throwaway PostgreSQL in Docker (Testcontainers),
              the same version as compose.yaml, so tests see exactly what production sees. -->
         <dependency>
@@ -114,7 +123,7 @@
         </dependency>
         <dependency>
             <groupId>org.testcontainers</groupId>
-            <artifactId>postgresql</artifactId>
+            <artifactId>testcontainers-postgresql</artifactId>
             <scope>test</scope>
         </dependency>
         <!-- A fake Anthropic API for tests, so no test ever calls the real (paid) one.
@@ -157,6 +166,10 @@
                             <generateModelDocumentation>false</generateModelDocumentation>
                             <generateApiTests>false</generateApiTests>
                             <generateModelTests>false</generateModelTests>
+                            <configOptions>
+                                <useSpringBoot4>true</useSpringBoot4>
+                                <useJackson3>true</useJackson3>
+                            </configOptions>
                         </configuration>
                     </execution>
                 </executions>

@@ -4,11 +4,11 @@ import java.sql.Connection;
 import java.sql.SQLException;
 import javax.sql.DataSource;
 import org.flywaydb.core.Flyway;
-import org.springframework.boot.autoconfigure.flyway.FlywayMigrationStrategy;
+import org.springframework.boot.flyway.autoconfigure.FlywayMigrationStrategy;
 import org.springframework.boot.test.context.TestConfiguration;
 import org.springframework.boot.testcontainers.service.connection.ServiceConnection;
 import org.springframework.context.annotation.Bean;
-import org.testcontainers.containers.PostgreSQLContainer;
+import org.testcontainers.postgresql.PostgreSQLContainer;
 import org.testcontainers.utility.DockerImageName;
 
 /**
@@ -31,12 +31,12 @@ public class TestDatabase {
     /** Same version as compose.yaml: tests should see exactly what you run. */
     public static final String IMAGE = "postgres:17-alpine";
 
-    private static final PostgreSQLContainer<?> POSTGRES =
-            new PostgreSQLContainer<>(DockerImageName.parse(IMAGE)).withReuse(true);
+    private static final PostgreSQLContainer POSTGRES =
+            new PostgreSQLContainer(DockerImageName.parse(IMAGE)).withReuse(true);
 
     @Bean
     @ServiceConnection
-    PostgreSQLContainer<?> postgres() {
+    PostgreSQLContainer postgres() {
         return POSTGRES;
     }
 

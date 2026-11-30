@@ -1,7 +1,8 @@
 package dev.wordnomad.api.claude.client;
 
-import com.fasterxml.jackson.databind.JsonNode;
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.databind.JsonNode;
+import tools.jackson.databind.ObjectMapper;
+import tools.jackson.databind.json.JsonMapper;
 import dev.wordnomad.api.claude.ClaudeProperties;
 import java.io.IOException;
 import java.io.InputStream;
@@ -17,6 +18,7 @@ import org.springframework.http.client.JdkClientHttpRequestFactory;
 import org.springframework.stereotype.Component;
 import org.springframework.web.client.ResourceAccessException;
 import org.springframework.web.client.RestClient;
+import tools.jackson.core.JacksonException;
 
 /**
  * Calls the Anthropic Messages API ({@code POST {base-url}/v1/messages}).
@@ -39,7 +41,7 @@ public class AnthropicClaudeClient implements ClaudeClient {
     static final Duration READ_TIMEOUT = Duration.ofSeconds(90);
 
     private static final Logger log = LoggerFactory.getLogger(AnthropicClaudeClient.class);
-    private static final ObjectMapper JSON = new ObjectMapper();
+    private static final ObjectMapper JSON = new JsonMapper();
 
     private final RestClient restClient;
 
@@ -96,8 +98,8 @@ public class AnthropicClaudeClient implements ClaudeClient {
         }
         try {
             JsonNode message = JSON.readTree(body).path("error").path("message");
-            return message.isTextual() ? message.asText() : null;
-        } catch (IOException notJson) {
+            return message.isString() ? message.asString() : null;
+        } catch (JacksonException notJson) {
             return null;
         }
     }

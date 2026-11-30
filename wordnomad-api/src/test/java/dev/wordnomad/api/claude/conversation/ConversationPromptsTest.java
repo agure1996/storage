@@ -2,14 +2,14 @@ package dev.wordnomad.api.claude.conversation;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import com.fasterxml.jackson.databind.JsonNode;
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.databind.JsonNode;
+import tools.jackson.databind.ObjectMapper;
+import tools.jackson.databind.json.JsonMapper;
 import dev.wordnomad.api.content.ConversationGuide;
 import dev.wordnomad.api.content.ConversationScene;
 import dev.wordnomad.api.content.SpeechProfile;
 import dev.wordnomad.api.content.TalkStyle;
 import dev.wordnomad.api.content.WordBankEntry;
-import java.io.IOException;
 import java.io.InputStream;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -19,6 +19,7 @@ import java.util.stream.Stream;
 import org.junit.jupiter.api.DynamicTest;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.TestFactory;
+import tools.jackson.core.JacksonException;
 
 /**
  * Gesprek's prompts, built on the server, are exactly what the web app used to build: the reference prompts in
@@ -28,46 +29,46 @@ import org.junit.jupiter.api.TestFactory;
  */
 class ConversationPromptsTest {
 
-    private static final ObjectMapper JSON = new ObjectMapper();
+    private static final ObjectMapper JSON = new JsonMapper();
     private static final Map<String, ConversationGuide> GUIDES = Map.of("nl-NL", guide("nl-NL"), "ar-SA", guide("ar-SA"));
     private static final Map<String, List<WordBankEntry>> BANKS = Map.of("nl-NL", bank("nl-NL"), "ar-SA", bank("ar-SA"));
 
     @TestFactory
     Stream<DynamicTest> markingPromptsMatchTheReference() {
-        return cases("marks").map(c -> DynamicTest.dynamicTest(c.path("name").asText(), () -> {
-            ConversationGuide guide = GUIDES.get(c.path("lang").asText());
-            ConversationScene scene = scene(guide, c.path("scene").asText());
-            TalkStyle style = guide.styles().stream().filter(s -> s.id().equals(c.path("style").asText())).findFirst().orElseThrow();
+        return cases("marks").map(c -> DynamicTest.dynamicTest(c.path("name").asString(), () -> {
+            ConversationGuide guide = GUIDES.get(c.path("lang").asString());
+            ConversationScene scene = scene(guide, c.path("scene").asString());
+            TalkStyle style = guide.styles().stream().filter(s -> s.id().equals(c.path("style").asString())).findFirst().orElseThrow();
             SpeechProfile profile = style.dialect() == null ? null
                     : guide.profiles().stream().filter(p -> p.dialect().equals(style.dialect())).findFirst().orElse(null);
             List<ChatTurn> turns = turns(c.path("turns"));
-            List<String> hints = WordBankHints.of(turns.get(turns.size() - 1).text(), BANKS.get(c.path("lang").asText()));
+            List<String> hints = WordBankHints.of(turns.get(turns.size() - 1).text(), BANKS.get(c.path("lang").asString()));
 
-            String prompt = ConversationPrompts.mark(turns, scene, style, c.path("level").asText(), guide.learnerFocus(), hints,
-                    PromptLanguage.forCode(c.path("lang").asText()), profile);
+            String prompt = ConversationPrompts.mark(turns, scene, style, c.path("level").asString(), guide.learnerFocus(), hints,
+                    PromptLanguage.forCode(c.path("lang").asString()), profile);
 
-            assertThat(prompt).isEqualTo(c.path("expected").asText());
+            assertThat(prompt).isEqualTo(c.path("expected").asString());
         }));
     }
 
     @TestFactory
     Stream<DynamicTest> reviewPromptsMatchTheReference() {
-        return cases("reviews").map(c -> DynamicTest.dynamicTest(c.path("name").asText(), () -> {
-            ConversationScene scene = scene(GUIDES.get(c.path("lang").asText()), c.path("scene").asText());
+        return cases("reviews").map(c -> DynamicTest.dynamicTest(c.path("name").asString(), () -> {
+            ConversationScene scene = scene(GUIDES.get(c.path("lang").asString()), c.path("scene").asString());
 
-            String prompt = ConversationPrompts.review(turns(c.path("turns")), scene, PromptLanguage.forCode(c.path("lang").asText()));
+            String prompt = ConversationPrompts.review(turns(c.path("turns")), scene, PromptLanguage.forCode(c.path("lang").asString()));
 
-            assertThat(prompt).isEqualTo(c.path("expected").asText());
+            assertThat(prompt).isEqualTo(c.path("expected").asString());
         }));
     }
 
     @TestFactory
     Stream<DynamicTest> wordBankHintsMatchTheReference() {
-        return cases("hints").map(c -> DynamicTest.dynamicTest(c.path("text").asText(), () -> {
+        return cases("hints").map(c -> DynamicTest.dynamicTest(c.path("text").asString(), () -> {
             List<String> expected = new ArrayList<>();
-            c.path("expected").forEach(h -> expected.add(h.asText()));
+            c.path("expected").forEach(h -> expected.add(h.asString()));
 
-            assertThat(WordBankHints.of(c.path("text").asText(), BANKS.get(c.path("lang").asText()))).isEqualTo(expected);
+            assertThat(WordBankHints.of(c.path("text").asString(), BANKS.get(c.path("lang").asString()))).isEqualTo(expected);
         }));
     }
 
@@ -90,7 +91,7 @@ class ConversationPromptsTest {
             JSON.readTree(in).path(kind).forEach(list::add);
             assertThat(list).isNotEmpty();
             return list.stream();
-        } catch (IOException e) {
+        } catch (JacksonException e) {
             throw new IllegalStateException(e);
         }
     }
@@ -98,19 +99,19 @@ class ConversationPromptsTest {
     private static List<ChatTurn> turns(JsonNode array) {
         List<ChatTurn> turns = new ArrayList<>();
         for (JsonNode t : array) {
-            if (!"you".equals(t.path("role").asText())) {
-                turns.add(ChatTurn.partner(t.path("nl").asText(), t.hasNonNull("style") ? t.path("style").asText() : null));
+            if (!"you".equals(t.path("role").asString())) {
+                turns.add(ChatTurn.partner(t.path("nl").asString(), t.hasNonNull("style") ? t.path("style").asString() : null));
                 continue;
             }
             List<String> alts = new ArrayList<>();
-            t.path("alts").forEach(a -> alts.add(a.asText()));
+            t.path("alts").forEach(a -> alts.add(a.asString()));
             ChatTurn.Feedback feedback = null;
             if (t.has("fb")) {
                 List<ChatTurn.Issue> issues = new ArrayList<>();
-                t.path("fb").path("issues").forEach(i -> issues.add(new ChatTurn.Issue(i.path("type").asText(), i.path("wrong").asText(), i.path("right").asText())));
-                feedback = new ChatTurn.Feedback(t.path("fb").path("corrected").asText(), issues);
+                t.path("fb").path("issues").forEach(i -> issues.add(new ChatTurn.Issue(i.path("type").asString(), i.path("wrong").asString(), i.path("right").asString())));
+                feedback = new ChatTurn.Feedback(t.path("fb").path("corrected").asString(), issues);
             }
-            turns.add(ChatTurn.learner(t.path("text").asText(), t.path("voice").asBoolean(), alts, feedback));
+            turns.add(ChatTurn.learner(t.path("text").asString(), t.path("voice").asBoolean(), alts, feedback));
         }
         return turns;
     }
@@ -130,7 +131,7 @@ class ConversationPromptsTest {
     private static <T> T read(String resource, Class<T> type) {
         try (InputStream in = ConversationPromptsTest.class.getResourceAsStream(resource)) {
             return JSON.readValue(in, type);
-        } catch (IOException e) {
+        } catch (JacksonException e) {
             throw new IllegalStateException(e);
         }
     }

@@ -4,8 +4,9 @@ import static com.github.tomakehurst.wiremock.core.WireMockConfiguration.wireMoc
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
-import com.fasterxml.jackson.databind.JsonNode;
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.databind.JsonNode;
+import tools.jackson.databind.ObjectMapper;
+import tools.jackson.databind.json.JsonMapper;
 import com.github.tomakehurst.wiremock.junit5.WireMockExtension;
 import dev.wordnomad.api.claude.ClaudeProperties;
 import java.math.BigDecimal;
@@ -22,7 +23,7 @@ import org.springframework.web.client.RestClient;
 class FakeClaudeMappingsTest {
 
     private static final String HAIKU = "claude-haiku-4-5-20251001";
-    private static final ObjectMapper JSON = new ObjectMapper();
+    private static final ObjectMapper JSON = new JsonMapper();
 
     @RegisterExtension
     static WireMockExtension fakeClaude = WireMockExtension.newInstance()
@@ -48,8 +49,8 @@ class FakeClaudeMappingsTest {
 
         JsonNode answer = JSON.readTree(reply.text());
         assertThat(answer.path("feedback").path("score").asInt()).isEqualTo(5);
-        assertThat(answer.path("feedback").path("corrected").asText()).isEqualTo("Ik wil graag een \"koffie\".");
-        assertThat(answer.path("reply").path("nl").asText()).isNotBlank();
+        assertThat(answer.path("feedback").path("corrected").asString()).isEqualTo("Ik wil graag een \"koffie\".");
+        assertThat(answer.path("reply").path("nl").asString()).isNotBlank();
         assertThat(answer.path("ended").isBoolean()).isTrue();
         assertThat(reply.inputTokens()).isPositive();
     }
