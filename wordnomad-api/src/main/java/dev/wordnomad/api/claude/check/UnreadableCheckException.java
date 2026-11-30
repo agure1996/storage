@@ -1,8 +1,9 @@
 package dev.wordnomad.api.claude.check;
 
 import dev.wordnomad.api.common.error.ApiException;
-import java.util.Map;
 import org.springframework.http.HttpStatus;
+
+import java.util.Map;
 
 /**
  * Claude answered, but not in the shape asked for (reason {@code garbled}), or ran out of room and was cut off

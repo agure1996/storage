@@ -1,8 +1,8 @@
 package dev.wordnomad.api.content;
 
-import static dev.wordnomad.api.content.ContentChecks.notBlank;
-
 import java.util.List;
+
+import static dev.wordnomad.api.content.ContentChecks.notBlank;
 
 /**
  * One row of a verb table: who, and the form of each verb.

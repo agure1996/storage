@@ -1,10 +1,11 @@
 package dev.wordnomad.api.conversation;
 
+import dev.wordnomad.api.language.LanguagePair;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
-import dev.wordnomad.api.language.LanguagePair;
+
 import java.time.Instant;
 
 /**

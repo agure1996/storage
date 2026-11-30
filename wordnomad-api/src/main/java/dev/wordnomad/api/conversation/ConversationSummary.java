@@ -1,7 +1,8 @@
 package dev.wordnomad.api.conversation;
 
-import tools.jackson.databind.JsonNode;
 import dev.wordnomad.api.common.error.BadRequestException;
+import tools.jackson.databind.JsonNode;
+
 import java.time.Instant;
 
 /**

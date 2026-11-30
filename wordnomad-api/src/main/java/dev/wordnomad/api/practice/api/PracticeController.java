@@ -6,11 +6,12 @@ import dev.wordnomad.api.generated.model.RecordAttemptRequestDto;
 import dev.wordnomad.api.language.LanguageCatalog;
 import dev.wordnomad.api.practice.PracticeAttempt;
 import dev.wordnomad.api.practice.PracticeService;
-import java.time.Duration;
-import java.util.List;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.RestController;
+
+import java.time.Duration;
+import java.util.List;
 
 /** Implements the "Practice" part of the contract. */
 @RestController

@@ -2,6 +2,8 @@ package dev.wordnomad.api.speech;
 
 import dev.wordnomad.api.common.config.AudioProperties;
 import dev.wordnomad.api.common.error.BadRequestException;
+import org.springframework.stereotype.Service;
+
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.AtomicMoveNotSupportedException;
@@ -12,7 +14,6 @@ import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 import java.util.HexFormat;
 import java.util.concurrent.ConcurrentHashMap;
-import org.springframework.stereotype.Service;
 
 /**
  * A recording for any short text: the existing file when there is one, otherwise made now and kept.

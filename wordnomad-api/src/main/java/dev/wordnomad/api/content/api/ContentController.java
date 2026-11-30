@@ -2,12 +2,7 @@ package dev.wordnomad.api.content.api;
 
 import dev.wordnomad.api.content.CourseContentService;
 import dev.wordnomad.api.generated.api.ContentApi;
-import dev.wordnomad.api.generated.model.ConversationGuideDto;
-import dev.wordnomad.api.generated.model.DialoguesDto;
-import dev.wordnomad.api.generated.model.ExampleSentencesDto;
-import dev.wordnomad.api.generated.model.ListeningDrillsDto;
-import dev.wordnomad.api.generated.model.PronunciationGuideDto;
-import dev.wordnomad.api.generated.model.WordBankDto;
+import dev.wordnomad.api.generated.model.*;
 import dev.wordnomad.api.language.LanguageCatalog;
 import dev.wordnomad.api.language.LanguagePair;
 import org.springframework.http.CacheControl;

@@ -3,12 +3,13 @@ package dev.wordnomad.api.word;
 import dev.wordnomad.api.common.error.BadRequestException;
 import dev.wordnomad.api.common.error.NotFoundException;
 import dev.wordnomad.api.language.LanguagePair;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
 import java.time.Clock;
 import java.time.Instant;
 import java.util.Comparator;
 import java.util.List;
-import org.springframework.stereotype.Service;
-import org.springframework.transaction.annotation.Transactional;
 
 /** Use cases for words in one language pair: list them, record answers, count how many are known. */
 @Service

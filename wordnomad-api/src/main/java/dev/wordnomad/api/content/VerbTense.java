@@ -1,9 +1,9 @@
 package dev.wordnomad.api.content;
 
-import static dev.wordnomad.api.content.ContentChecks.notBlank;
-
 import java.util.List;
 import java.util.Objects;
+
+import static dev.wordnomad.api.content.ContentChecks.notBlank;
 
 /**
  * The verb table for one tense.

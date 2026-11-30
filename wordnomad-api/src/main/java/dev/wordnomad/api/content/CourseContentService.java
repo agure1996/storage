@@ -1,10 +1,11 @@
 package dev.wordnomad.api.content;
 
 import dev.wordnomad.api.language.LanguagePair;
-import java.util.Comparator;
-import java.util.List;
 import org.springframework.cache.annotation.Cacheable;
 import org.springframework.stereotype.Service;
+
+import java.util.Comparator;
+import java.util.List;
 
 /**
  * Course content for a pair. Content only changes with a new release, so each piece is read once and then

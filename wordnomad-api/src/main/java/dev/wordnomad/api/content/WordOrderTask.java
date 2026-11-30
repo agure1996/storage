@@ -1,8 +1,8 @@
 package dev.wordnomad.api.content;
 
-import static dev.wordnomad.api.content.ContentChecks.notBlank;
-
 import java.util.List;
+
+import static dev.wordnomad.api.content.ContentChecks.notBlank;
 
 /**
  * A sentence to build: the page shuffles {@code words} and the learner puts them back in order.

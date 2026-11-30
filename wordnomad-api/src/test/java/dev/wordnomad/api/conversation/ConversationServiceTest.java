@@ -1,23 +1,22 @@
 package dev.wordnomad.api.conversation;
 
-import static dev.wordnomad.api.support.Fixtures.PAIR;
-import static org.assertj.core.api.Assertions.assertThatThrownBy;
-import static org.mockito.Mockito.never;
-import static org.mockito.Mockito.verify;
-import static org.mockito.Mockito.when;
-import static org.mockito.ArgumentMatchers.any;
-
-import tools.jackson.databind.json.JsonMapper;
 import dev.wordnomad.api.common.error.ConflictException;
 import dev.wordnomad.api.common.error.NotFoundException;
 import dev.wordnomad.api.language.LanguagePair;
 import dev.wordnomad.api.support.Fixtures;
-import java.util.Optional;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
+import tools.jackson.databind.json.JsonMapper;
+
+import java.util.Optional;
+
+import static dev.wordnomad.api.support.Fixtures.PAIR;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.Mockito.*;
 
 /** A conversation belongs to exactly one language pair. */
 @ExtendWith(MockitoExtension.class)

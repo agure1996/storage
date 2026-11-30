@@ -1,6 +1,7 @@
 package dev.wordnomad.api.content;
 
 import dev.wordnomad.api.language.LanguagePair;
+
 import java.util.List;
 
 /**

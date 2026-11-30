@@ -1,10 +1,10 @@
 package dev.wordnomad.api.claude;
 
-import static org.assertj.core.api.Assertions.assertThat;
-
 import dev.wordnomad.api.support.IntegrationTest;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+
+import static org.assertj.core.api.Assertions.assertThat;
 
 /**
  * A tripwire: fails the build if someone changes the test settings so that tests could reach the real,

@@ -1,9 +1,9 @@
 package dev.wordnomad.api.content;
 
-import static dev.wordnomad.api.content.ContentChecks.notBlank;
-
 import java.util.HashSet;
 import java.util.List;
+
+import static dev.wordnomad.api.content.ContentChecks.notBlank;
 
 /**
  * Fixed material for conversation practice (the Gesprek page): the role-play scenes and the partner's speaking

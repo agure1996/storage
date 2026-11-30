@@ -1,8 +1,8 @@
 package dev.wordnomad.api.content;
 
-import static dev.wordnomad.api.content.ContentChecks.notBlank;
-
 import java.util.List;
+
+import static dev.wordnomad.api.content.ContentChecks.notBlank;
 
 /** An example sentence split into coloured parts, with what it shows and what it means. */
 public record WordOrderExample(String title, String translation, List<SentencePart> parts) {

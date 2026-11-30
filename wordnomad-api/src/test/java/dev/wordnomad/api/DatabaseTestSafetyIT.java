@@ -1,12 +1,13 @@
 package dev.wordnomad.api;
 
-import static org.assertj.core.api.Assertions.assertThat;
-
 import dev.wordnomad.api.support.IntegrationTest;
-import java.sql.Connection;
-import javax.sql.DataSource;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+
+import javax.sql.DataSource;
+import java.sql.Connection;
+
+import static org.assertj.core.api.Assertions.assertThat;
 
 /**
  * A tripwire: integration tests must run against the throwaway Testcontainers database,

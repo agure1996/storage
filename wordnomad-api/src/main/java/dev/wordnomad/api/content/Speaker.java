@@ -1,8 +1,8 @@
 package dev.wordnomad.api.content;
 
-import static dev.wordnomad.api.content.ContentChecks.notBlank;
-
 import java.util.Objects;
+
+import static dev.wordnomad.api.content.ContentChecks.notBlank;
 
 /** One of the two people in a dialogue. */
 public record Speaker(String name, Voice voice) {

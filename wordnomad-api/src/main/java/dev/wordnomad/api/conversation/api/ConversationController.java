@@ -1,16 +1,17 @@
 package dev.wordnomad.api.conversation.api;
 
-import tools.jackson.databind.JsonNode;
 import dev.wordnomad.api.common.error.BadRequestException;
 import dev.wordnomad.api.conversation.ConversationService;
 import dev.wordnomad.api.generated.api.ConversationsApi;
 import dev.wordnomad.api.generated.model.ConversationSummaryDto;
 import dev.wordnomad.api.language.LanguageCatalog;
 import dev.wordnomad.api.language.LanguagePair;
-import java.util.List;
-import java.util.Map;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.RestController;
+import tools.jackson.databind.JsonNode;
+
+import java.util.List;
+import java.util.Map;
 
 /** Implements the "Conversations" part of the contract. */
 @RestController

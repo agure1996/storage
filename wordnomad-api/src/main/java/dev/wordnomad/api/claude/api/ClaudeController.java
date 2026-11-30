@@ -4,12 +4,7 @@ import dev.wordnomad.api.claude.ClaudeService;
 import dev.wordnomad.api.claude.check.SentenceCheckService;
 import dev.wordnomad.api.claude.conversation.ConversationClaudeService;
 import dev.wordnomad.api.generated.api.ClaudeApi;
-import dev.wordnomad.api.generated.model.CompletionResponseDto;
-import dev.wordnomad.api.generated.model.ConversationMarkRequestDto;
-import dev.wordnomad.api.generated.model.ConversationReviewRequestDto;
-import dev.wordnomad.api.generated.model.SentenceCheckDto;
-import dev.wordnomad.api.generated.model.SentenceCheckRequestDto;
-import dev.wordnomad.api.generated.model.UsageDto;
+import dev.wordnomad.api.generated.model.*;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.RestController;
 

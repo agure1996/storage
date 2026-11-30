@@ -1,9 +1,10 @@
 package dev.wordnomad.api.word;
 
 import dev.wordnomad.api.language.LanguagePair;
+import org.springframework.data.jpa.repository.JpaRepository;
+
 import java.util.List;
 import java.util.Optional;
-import org.springframework.data.jpa.repository.JpaRepository;
 
 /**
  * Words are always read within one language pair. The default methods take a {@link LanguagePair}

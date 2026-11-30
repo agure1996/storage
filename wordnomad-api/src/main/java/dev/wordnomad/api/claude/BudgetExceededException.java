@@ -1,9 +1,10 @@
 package dev.wordnomad.api.claude;
 
 import dev.wordnomad.api.common.error.ApiException;
+import org.springframework.http.HttpStatus;
+
 import java.math.BigDecimal;
 import java.util.Map;
-import org.springframework.http.HttpStatus;
 
 /** This month's spending has reached the budget. Becomes HTTP 429. */
 public class BudgetExceededException extends ApiException {

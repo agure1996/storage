@@ -2,6 +2,7 @@ package dev.wordnomad.api.claude.client;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonProperty;
+
 import java.util.List;
 
 /** JSON reply of Anthropic's {@code POST /v1/messages} (only the fields we read; the rest is ignored). */

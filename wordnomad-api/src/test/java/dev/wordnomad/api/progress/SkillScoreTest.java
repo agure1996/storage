@@ -1,5 +1,10 @@
 package dev.wordnomad.api.progress;
 
+import org.junit.jupiter.api.Test;
+
+import java.util.ArrayList;
+import java.util.List;
+
 import static dev.wordnomad.api.practice.ContentLevel.SENTENCES;
 import static dev.wordnomad.api.practice.ContentLevel.WORDS;
 import static dev.wordnomad.api.practice.PracticeMode.COMPREHENSION;
@@ -8,10 +13,6 @@ import static dev.wordnomad.api.support.Fixtures.NOW;
 import static dev.wordnomad.api.support.Fixtures.daysAgo;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.within;
-
-import java.util.ArrayList;
-import java.util.List;
-import org.junit.jupiter.api.Test;
 
 class SkillScoreTest {
 

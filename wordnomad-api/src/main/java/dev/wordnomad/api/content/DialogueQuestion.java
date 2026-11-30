@@ -1,8 +1,8 @@
 package dev.wordnomad.api.content;
 
-import static dev.wordnomad.api.content.ContentChecks.notBlank;
-
 import java.util.List;
+
+import static dev.wordnomad.api.content.ContentChecks.notBlank;
 
 /**
  * A multiple-choice question about a dialogue, asked in the source language.

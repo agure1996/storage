@@ -1,8 +1,8 @@
 package dev.wordnomad.api.content.api;
 
-import static org.assertj.core.api.Assertions.assertThat;
-
 import org.junit.jupiter.api.Test;
+
+import static org.assertj.core.api.Assertions.assertThat;
 
 /** The ETag filter only touches content URLs. */
 class ContentEtagFilterTest {

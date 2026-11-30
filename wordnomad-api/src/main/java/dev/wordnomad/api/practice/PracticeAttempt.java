@@ -1,14 +1,8 @@
 package dev.wordnomad.api.practice;
 
-import jakarta.persistence.Column;
-import jakarta.persistence.Entity;
-import jakarta.persistence.EnumType;
-import jakarta.persistence.Enumerated;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
-import jakarta.persistence.Table;
 import dev.wordnomad.api.language.LanguagePair;
+import jakarta.persistence.*;
+
 import java.time.Instant;
 
 /** One answer given in an exercise, in one language pair: right or wrong, and when. */

@@ -1,12 +1,13 @@
 package dev.wordnomad.api.content;
 
-import static org.assertj.core.api.Assertions.assertThat;
-import static org.assertj.core.api.Assertions.assertThatThrownBy;
-
 import dev.wordnomad.api.content.DialectForms.Form;
+import org.junit.jupiter.api.Test;
+
 import java.util.List;
 import java.util.Map;
-import org.junit.jupiter.api.Test;
+
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 /** A further dialect's forms replace the default dialect's; a text it says like the standard has none. */
 class DialectFormsTest {

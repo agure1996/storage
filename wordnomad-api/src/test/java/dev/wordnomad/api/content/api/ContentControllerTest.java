@@ -1,55 +1,22 @@
 package dev.wordnomad.api.content.api;
 
-import static dev.wordnomad.api.support.Fixtures.PAIR;
-import static dev.wordnomad.api.support.Fixtures.PAIR_URL;
-import static org.mockito.Mockito.when;
-import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
-import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.header;
-import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
-import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
-
-import dev.wordnomad.api.content.Article;
-import dev.wordnomad.api.content.ConjugationRow;
-import dev.wordnomad.api.content.ContentFile;
-import dev.wordnomad.api.content.ContentNotFoundException;
-import dev.wordnomad.api.content.ConversationGuide;
-import dev.wordnomad.api.content.ConversationScene;
-import dev.wordnomad.api.content.CourseContentService;
-import dev.wordnomad.api.content.Dialogue;
-import dev.wordnomad.api.content.DialogueLevel;
-import dev.wordnomad.api.content.DialogueLine;
-import dev.wordnomad.api.content.DialogueQuestion;
-import dev.wordnomad.api.content.ListeningDrills;
-import dev.wordnomad.api.content.LocalPhrase;
-import dev.wordnomad.api.content.ProfileSection;
-import dev.wordnomad.api.content.SpeechProfile;
-import dev.wordnomad.api.content.NumberWord;
-import dev.wordnomad.api.content.PronunciationGuide;
-import dev.wordnomad.api.content.SentencePart;
-import dev.wordnomad.api.content.SentenceRole;
-import dev.wordnomad.api.content.Speaker;
-import dev.wordnomad.api.content.TalkStyle;
-import dev.wordnomad.api.content.Tense;
-import dev.wordnomad.api.content.Verb;
-import dev.wordnomad.api.content.VerbTense;
-import dev.wordnomad.api.content.Voice;
-import dev.wordnomad.api.content.VowelGroup;
-import dev.wordnomad.api.content.VowelPair;
-import dev.wordnomad.api.content.VowelSound;
-import dev.wordnomad.api.content.WordBankEntry;
-import dev.wordnomad.api.content.WordOrderExample;
-import dev.wordnomad.api.content.WordOrderGuide;
-import dev.wordnomad.api.content.WordOrderRule;
-import dev.wordnomad.api.content.WordOrderTask;
+import dev.wordnomad.api.content.*;
 import dev.wordnomad.api.language.LanguagePair;
 import dev.wordnomad.api.support.TestLanguages;
-import java.util.List;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
 import org.springframework.context.annotation.Import;
 import org.springframework.test.context.bean.override.mockito.MockitoBean;
 import org.springframework.test.web.servlet.MockMvc;
+
+import java.util.List;
+
+import static dev.wordnomad.api.support.Fixtures.PAIR;
+import static dev.wordnomad.api.support.Fixtures.PAIR_URL;
+import static org.mockito.Mockito.when;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 
 /** The HTTP layer of course content: JSON shape, caching headers, and language-pair errors. */
 @WebMvcTest(ContentController.class)

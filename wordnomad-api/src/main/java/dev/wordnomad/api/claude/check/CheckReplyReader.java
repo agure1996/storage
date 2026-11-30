@@ -1,11 +1,12 @@
 package dev.wordnomad.api.claude.check;
 
+import tools.jackson.core.JacksonException;
 import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.ObjectMapper;
 import tools.jackson.databind.json.JsonMapper;
+
 import java.util.ArrayList;
 import java.util.List;
-import tools.jackson.core.JacksonException;
 
 /**
  * Reads Claude's answer and keeps only what was asked for: four known fields, plain strings, sensible lengths, at

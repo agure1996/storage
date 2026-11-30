@@ -1,9 +1,10 @@
 package dev.wordnomad.api.practice;
 
 import dev.wordnomad.api.language.LanguagePair;
+import org.springframework.data.jpa.repository.JpaRepository;
+
 import java.time.Instant;
 import java.util.List;
-import org.springframework.data.jpa.repository.JpaRepository;
 
 /**
  * Answers are always read within one language pair. Spring Data writes the queries from the long method names;

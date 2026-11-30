@@ -1,10 +1,11 @@
 package dev.wordnomad.api.claude.client;
 
 import dev.wordnomad.api.common.error.ApiException;
+import org.springframework.http.HttpStatus;
+
 import java.util.LinkedHashMap;
 import java.util.Locale;
 import java.util.Map;
-import org.springframework.http.HttpStatus;
 
 /**
  * Claude could not be reached or refused the call. Becomes HTTP 502 (429 when rate limited), with a {@code reason}

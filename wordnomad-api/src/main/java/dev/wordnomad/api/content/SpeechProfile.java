@@ -1,9 +1,9 @@
 package dev.wordnomad.api.content;
 
-import static dev.wordnomad.api.content.ContentChecks.notBlank;
-
 import java.util.HashSet;
 import java.util.List;
+
+import static dev.wordnomad.api.content.ContentChecks.notBlank;
 
 /**
  * How locals really talk in one dialect, beyond its words: the replies a greeting expects, how people address each

@@ -1,8 +1,9 @@
 package dev.wordnomad.api.claude;
 
 import dev.wordnomad.api.common.error.ApiException;
-import java.util.Map;
 import org.springframework.http.HttpStatus;
+
+import java.util.Map;
 
 /** More Claude calls in the last minute than allowed. Becomes HTTP 429 with reason {@code tooFast}. */
 public class TooFastException extends ApiException {

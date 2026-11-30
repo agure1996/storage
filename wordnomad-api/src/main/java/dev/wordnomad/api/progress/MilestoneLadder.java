@@ -1,14 +1,13 @@
 package dev.wordnomad.api.progress;
 
-import static dev.wordnomad.api.practice.ContentLevel.SENTENCES;
-import static dev.wordnomad.api.practice.ContentLevel.WORDS;
-import static dev.wordnomad.api.practice.PracticeMode.COMPREHENSION;
-import static dev.wordnomad.api.practice.PracticeMode.DICTATION;
-import static dev.wordnomad.api.practice.PracticeMode.SPEAKING;
-
 import dev.wordnomad.api.progress.Requirement.Skill;
 import dev.wordnomad.api.progress.Requirement.Vocabulary;
+
 import java.util.List;
+
+import static dev.wordnomad.api.practice.ContentLevel.SENTENCES;
+import static dev.wordnomad.api.practice.ContentLevel.WORDS;
+import static dev.wordnomad.api.practice.PracticeMode.*;
 
 /**
  * The milestones in order, the same for every language pair (CEFR levels are language-neutral).

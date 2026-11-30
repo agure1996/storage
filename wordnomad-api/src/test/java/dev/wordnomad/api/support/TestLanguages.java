@@ -2,13 +2,14 @@ package dev.wordnomad.api.support;
 
 import dev.wordnomad.api.language.LanguageCatalog;
 import dev.wordnomad.api.language.LanguageProperties;
-import dev.wordnomad.api.language.TextDirection;
 import dev.wordnomad.api.language.LanguageProperties.DialectEntry;
 import dev.wordnomad.api.language.LanguageProperties.LanguageEntry;
 import dev.wordnomad.api.language.LanguageProperties.PairEntry;
-import java.util.List;
+import dev.wordnomad.api.language.TextDirection;
 import org.springframework.boot.test.context.TestConfiguration;
 import org.springframework.context.annotation.Bean;
+
+import java.util.List;
 
 /**
  * A real {@link LanguageCatalog} with Dutch (the default pair, en-GB → nl-NL) and Arabic with two dialects, for {@code @WebMvcTest} slices,

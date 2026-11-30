@@ -4,6 +4,7 @@ import dev.wordnomad.api.content.ConversationScene;
 import dev.wordnomad.api.content.LocalPhrase;
 import dev.wordnomad.api.content.SpeechProfile;
 import dev.wordnomad.api.content.TalkStyle;
+
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.UncheckedIOException;
@@ -55,7 +56,7 @@ public final class ConversationPrompts {
     public static String mark(List<ChatTurn> turns, ConversationScene scene, TalkStyle style, String level, String learnerFocus,
                               List<String> hints, PromptLanguage language, SpeechProfile profile) {
         String name = language.name();
-        ChatTurn last = turns.get(turns.size() - 1);
+        ChatTurn last = turns.getLast();
         long n = turns.stream().filter(ChatTurn::isLearner).count();
         String recent = turns.subList(Math.max(0, turns.size() - RECENT_TURNS), turns.size()).stream()
                 .map(t -> t.isLearner() ? "Learner: " + t.text() : scene.partner() + ": " + t.nl())

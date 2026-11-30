@@ -1,11 +1,12 @@
 package dev.wordnomad.api.practice;
 
 import dev.wordnomad.api.language.LanguagePair;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
 import java.time.Clock;
 import java.time.Duration;
 import java.util.List;
-import org.springframework.stereotype.Service;
-import org.springframework.transaction.annotation.Transactional;
 
 /** Use cases for exercise answers in one language pair: record one, list recent ones. */
 @Service

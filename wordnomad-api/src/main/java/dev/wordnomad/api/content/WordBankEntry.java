@@ -1,9 +1,9 @@
 package dev.wordnomad.api.content;
 
+import java.util.Objects;
+
 import static dev.wordnomad.api.content.ContentChecks.notBlank;
 import static dev.wordnomad.api.content.ContentChecks.nullOrText;
-
-import java.util.Objects;
 
 /**
  * One word of the word bank: the target-language word without its article, its meaning, and how common it is.

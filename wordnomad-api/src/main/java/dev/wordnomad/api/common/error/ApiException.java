@@ -1,7 +1,8 @@
 package dev.wordnomad.api.common.error;
 
-import java.util.Map;
 import org.springframework.http.HttpStatus;
+
+import java.util.Map;
 
 /**
  * Base class for every error we raise on purpose. Each subclass picks its HTTP status,

@@ -1,14 +1,11 @@
 package dev.wordnomad.api.claude.check;
 
+import org.junit.jupiter.api.Test;
+
+import java.time.*;
+
 import static org.assertj.core.api.Assertions.assertThatCode;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
-
-import java.time.Clock;
-import java.time.Duration;
-import java.time.Instant;
-import java.time.ZoneId;
-import java.time.ZoneOffset;
-import org.junit.jupiter.api.Test;
 
 class CheckRateLimiterTest {
 

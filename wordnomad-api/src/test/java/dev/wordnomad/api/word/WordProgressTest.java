@@ -1,12 +1,10 @@
 package dev.wordnomad.api.word;
 
-import static dev.wordnomad.api.support.Fixtures.NOW;
-import static dev.wordnomad.api.support.Fixtures.PAIR;
-import static dev.wordnomad.api.support.Fixtures.daysAgo;
+import org.junit.jupiter.api.Test;
+
+import static dev.wordnomad.api.support.Fixtures.*;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.within;
-
-import org.junit.jupiter.api.Test;
 
 class WordProgressTest {
 

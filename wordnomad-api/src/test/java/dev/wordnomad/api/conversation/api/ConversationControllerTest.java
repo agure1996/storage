@@ -1,14 +1,5 @@
 package dev.wordnomad.api.conversation.api;
 
-import static dev.wordnomad.api.support.Fixtures.PAIR;
-import static dev.wordnomad.api.support.Fixtures.PAIR_URL;
-import static org.mockito.Mockito.verifyNoInteractions;
-import static org.mockito.Mockito.when;
-import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
-import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.put;
-import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
-import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
-
 import dev.wordnomad.api.conversation.ConversationService;
 import dev.wordnomad.api.support.TestLanguages;
 import org.junit.jupiter.api.Test;
@@ -18,6 +9,15 @@ import org.springframework.context.annotation.Import;
 import org.springframework.http.MediaType;
 import org.springframework.test.context.bean.override.mockito.MockitoBean;
 import org.springframework.test.web.servlet.MockMvc;
+
+import static dev.wordnomad.api.support.Fixtures.PAIR;
+import static dev.wordnomad.api.support.Fixtures.PAIR_URL;
+import static org.mockito.Mockito.verifyNoInteractions;
+import static org.mockito.Mockito.when;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.put;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 /** HTTP layer for conversations: the stored JSON goes out unchanged, and bad input is refused before the service. */
 @WebMvcTest(ConversationController.class)

@@ -4,12 +4,8 @@ import dev.wordnomad.api.claude.ClaudeCompletion;
 import dev.wordnomad.api.claude.ClaudeUsage;
 import dev.wordnomad.api.claude.check.SentenceCheck;
 import dev.wordnomad.api.claude.conversation.ChatTurn;
-import dev.wordnomad.api.generated.model.ChatTurnDto;
-import dev.wordnomad.api.generated.model.CheckedWordDto;
-import dev.wordnomad.api.generated.model.CompletionResponseDto;
-import dev.wordnomad.api.generated.model.SentenceCheckDto;
-import dev.wordnomad.api.generated.model.TurnFeedbackDto;
-import dev.wordnomad.api.generated.model.UsageDto;
+import dev.wordnomad.api.generated.model.*;
+
 import java.util.List;
 
 /** Converts between the Claude proxy's domain records and the generated contract models. */

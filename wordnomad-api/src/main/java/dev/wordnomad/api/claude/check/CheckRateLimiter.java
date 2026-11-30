@@ -1,8 +1,9 @@
 package dev.wordnomad.api.claude.check;
 
 import dev.wordnomad.api.claude.SlidingWindowLimiter;
-import java.time.Clock;
 import org.springframework.stereotype.Component;
+
+import java.time.Clock;
 
 /**
  * At most {@link #PER_MINUTE} checks in any 60 seconds, for the whole server. A person checking sentences never gets

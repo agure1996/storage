@@ -2,6 +2,7 @@ package dev.wordnomad.api.progress;
 
 import dev.wordnomad.api.practice.ContentLevel;
 import dev.wordnomad.api.practice.PracticeMode;
+
 import java.time.Duration;
 import java.time.Instant;
 import java.util.Collection;

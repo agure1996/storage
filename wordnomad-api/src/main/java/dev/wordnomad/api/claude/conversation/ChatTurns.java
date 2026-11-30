@@ -2,6 +2,7 @@ package dev.wordnomad.api.claude.conversation;
 
 import dev.wordnomad.api.claude.check.CheckText;
 import dev.wordnomad.api.common.error.BadRequestException;
+
 import java.util.List;
 
 /**
@@ -25,7 +26,7 @@ public final class ChatTurns {
     /** The turns up to the message to mark: the last one is the learner's, and there are at most 8 of theirs. */
     public static List<ChatTurn> forMarking(List<ChatTurn> turns) {
         List<ChatTurn> clean = cleaned(turns);
-        if (!clean.get(clean.size() - 1).isLearner()) {
+        if (!clean.getLast().isLearner()) {
             throw new BadRequestException("The last turn must be the learner's message to mark.");
         }
         if (clean.stream().filter(ChatTurn::isLearner).count() > ConversationPrompts.MAX_MESSAGES) {

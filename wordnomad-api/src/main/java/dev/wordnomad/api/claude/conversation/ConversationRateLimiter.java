@@ -2,8 +2,9 @@ package dev.wordnomad.api.claude.conversation;
 
 import dev.wordnomad.api.claude.SlidingWindowLimiter;
 import dev.wordnomad.api.claude.TooFastException;
-import java.time.Clock;
 import org.springframework.stereotype.Component;
+
+import java.time.Clock;
 
 /**
  * At most {@link #PER_MINUTE} Gesprek calls (markings and reviews) a minute: far more than a person chatting needs,

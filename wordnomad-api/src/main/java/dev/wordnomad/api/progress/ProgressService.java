@@ -3,11 +3,12 @@ package dev.wordnomad.api.progress;
 import dev.wordnomad.api.language.LanguagePair;
 import dev.wordnomad.api.practice.PracticeService;
 import dev.wordnomad.api.word.WordService;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
 import java.time.Clock;
 import java.time.Instant;
 import java.util.List;
-import org.springframework.stereotype.Service;
-import org.springframework.transaction.annotation.Transactional;
 
 /**
  * Gathers the inputs for one language pair (known words, recent answers) and asks {@link ProgressCalculator}

@@ -1,8 +1,9 @@
 package dev.wordnomad.api.speech;
 
+import org.springframework.boot.context.properties.ConfigurationProperties;
+
 import java.time.Duration;
 import java.util.List;
-import org.springframework.boot.context.properties.ConfigurationProperties;
 
 /**
  * How recordings are made on request, bound from {@code wordnomad.speech.*}. Every setting is optional:

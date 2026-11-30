@@ -2,6 +2,7 @@ package dev.wordnomad.api.progress;
 
 import dev.wordnomad.api.progress.Requirement.Skill;
 import dev.wordnomad.api.progress.Requirement.Vocabulary;
+
 import java.time.Instant;
 import java.util.Collection;
 import java.util.List;

@@ -1,12 +1,12 @@
 package dev.wordnomad.api.content;
 
-import static org.assertj.core.api.Assertions.assertThat;
-import static org.assertj.core.api.Assertions.assertThatThrownBy;
-
-import tools.jackson.databind.json.JsonMapper;
 import dev.wordnomad.api.language.LanguagePair;
 import org.junit.jupiter.api.Test;
 import org.springframework.core.io.DefaultResourceLoader;
+import tools.jackson.databind.json.JsonMapper;
+
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 /** Where content files are looked for, and what happens when one is missing or broken (test files: src/test/resources/content/de-DE). */
 class ClasspathCourseContentSourceTest {

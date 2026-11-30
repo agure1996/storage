@@ -1,15 +1,16 @@
 package dev.wordnomad.api.content;
 
-import static dev.wordnomad.api.support.Fixtures.PAIR;
-import static org.assertj.core.api.Assertions.assertThat;
-
-import tools.jackson.databind.json.JsonMapper;
 import dev.wordnomad.api.language.LanguagePair;
+import org.junit.jupiter.api.Test;
+import org.springframework.core.io.DefaultResourceLoader;
+import tools.jackson.databind.json.JsonMapper;
+
 import java.util.HashSet;
 import java.util.List;
 import java.util.stream.IntStream;
-import org.junit.jupiter.api.Test;
-import org.springframework.core.io.DefaultResourceLoader;
+
+import static dev.wordnomad.api.support.Fixtures.PAIR;
+import static org.assertj.core.api.Assertions.assertThat;
 
 /**
  * Checks the real content files in src/main/resources/content, so a mistake made while editing them

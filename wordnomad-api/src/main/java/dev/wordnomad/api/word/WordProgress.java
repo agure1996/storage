@@ -1,11 +1,8 @@
 package dev.wordnomad.api.word;
 
 import dev.wordnomad.api.language.LanguagePair;
-import jakarta.persistence.Column;
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
-import jakarta.persistence.IdClass;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
+
 import java.time.Instant;
 
 /** A word you have practised in one language pair, with its memory score. */

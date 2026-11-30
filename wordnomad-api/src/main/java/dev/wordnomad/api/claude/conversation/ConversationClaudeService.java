@@ -4,16 +4,13 @@ import dev.wordnomad.api.claude.ClaudeCompletion;
 import dev.wordnomad.api.claude.ClaudePrompt;
 import dev.wordnomad.api.claude.ClaudeService;
 import dev.wordnomad.api.common.error.BadRequestException;
-import dev.wordnomad.api.content.ConversationGuide;
-import dev.wordnomad.api.content.ConversationScene;
-import dev.wordnomad.api.content.CourseContentService;
-import dev.wordnomad.api.content.SpeechProfile;
-import dev.wordnomad.api.content.TalkStyle;
+import dev.wordnomad.api.content.*;
 import dev.wordnomad.api.language.LanguageCatalog;
 import dev.wordnomad.api.language.LanguagePair;
+import org.springframework.stereotype.Service;
+
 import java.util.List;
 import java.util.Set;
-import org.springframework.stereotype.Service;
 
 /**
  * Gesprek's Claude calls, with the prompt built here: the browser names the scene and the style, gives the level and
@@ -58,7 +55,7 @@ public class ConversationClaudeService {
         PromptLanguage language = PromptLanguage.forCode(pair.target().value());
         SpeechProfile profile = style.dialect() == null ? null
                 : guide.profiles().stream().filter(p -> p.dialect().equals(style.dialect())).findFirst().orElse(null);
-        List<String> hints = WordBankHints.of(clean.get(clean.size() - 1).text(), content.wordBank(pair));
+        List<String> hints = WordBankHints.of(clean.getLast().text(), content.wordBank(pair));
         String prompt = ConversationPrompts.mark(clean, scene, style, level, guide.learnerFocus(), hints, language, profile);
         return claude.complete(new ClaudePrompt(prompt, language.scaled(MARK_TOKENS), model, "mark"));
     }

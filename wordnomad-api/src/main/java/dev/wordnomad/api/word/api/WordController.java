@@ -7,9 +7,10 @@ import dev.wordnomad.api.generated.model.WordDto;
 import dev.wordnomad.api.generated.model.WordStatsDto;
 import dev.wordnomad.api.language.LanguageCatalog;
 import dev.wordnomad.api.word.WordService;
-import java.util.List;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.RestController;
+
+import java.util.List;
 
 /**
  * Implements the "Words" part of contract/wordnomad-api.yaml. Paths, validation and JSON shapes

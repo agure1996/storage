@@ -1,14 +1,15 @@
 package dev.wordnomad.api.conversation.api;
 
-import tools.jackson.core.type.TypeReference;
-import tools.jackson.databind.JsonNode;
-import tools.jackson.databind.ObjectMapper;
 import dev.wordnomad.api.common.api.ApiTimes;
 import dev.wordnomad.api.conversation.Conversation;
 import dev.wordnomad.api.generated.model.ConversationSummaryDto;
-import java.util.Map;
 import org.springframework.stereotype.Component;
 import tools.jackson.core.JacksonException;
+import tools.jackson.core.type.TypeReference;
+import tools.jackson.databind.JsonNode;
+import tools.jackson.databind.ObjectMapper;
+
+import java.util.Map;
 
 /**
  * Converts conversations to and from the contract models.

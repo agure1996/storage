@@ -3,13 +3,14 @@ package dev.wordnomad.api.claude;
 import dev.wordnomad.api.claude.client.ClaudeClient;
 import dev.wordnomad.api.claude.client.ClaudeReply;
 import dev.wordnomad.api.common.error.BadRequestException;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
 import java.math.BigDecimal;
 import java.time.Clock;
 import java.time.Instant;
 import java.time.YearMonth;
 import java.time.ZoneOffset;
-import org.springframework.stereotype.Service;
-import org.springframework.transaction.annotation.Transactional;
 
 /**
  * Sends the server's prompts to Claude, so the API key stays on the server. Every call is checked against the model

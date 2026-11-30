@@ -1,8 +1,8 @@
 package dev.wordnomad.api.content;
 
-import static dev.wordnomad.api.content.ContentChecks.notBlank;
-
 import java.util.Map;
+
+import static dev.wordnomad.api.content.ContentChecks.notBlank;
 
 /**
  * A further dialect's forms, laid over a pair's content. The content files carry the standard text and the default

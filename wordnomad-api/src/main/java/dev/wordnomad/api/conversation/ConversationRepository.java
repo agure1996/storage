@@ -1,8 +1,9 @@
 package dev.wordnomad.api.conversation;
 
 import dev.wordnomad.api.language.LanguagePair;
-import java.util.List;
 import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
 
 /** Saved conversations. Lists are always read within one language pair. */
 public interface ConversationRepository extends JpaRepository<Conversation, String> {

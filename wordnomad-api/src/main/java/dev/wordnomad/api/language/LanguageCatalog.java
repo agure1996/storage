@@ -1,10 +1,11 @@
 package dev.wordnomad.api.language;
 
+import org.springframework.stereotype.Component;
+
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
-import org.springframework.stereotype.Component;
 
 /**
  * The one place that knows which languages and pairs exist. Built from {@link LanguageProperties}
